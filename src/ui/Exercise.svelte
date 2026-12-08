@@ -240,7 +240,8 @@
     credited += clock.end();
     let correct: boolean;
     if (context === 'review') correct = (grade ?? 1) > 1;
-    else if (verdict === 'self') correct = !!selfKnew;
+    // 'close' asks "Did you say it right?" with the same Missed it / Got it buttons as self-grading.
+    else if (verdict === 'self' || verdict === 'close') correct = !!selfKnew;
     else correct = verdict === 'right' || verdict === 'almost';
     onresult({
       correct,
