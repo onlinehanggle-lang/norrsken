@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="40" y="92" width="176" height="124" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M40 113H216M40 134H216M40 155H216M40 176H216M40 197H216M70 92V113M130 92V113M190 92V113M100 113V134M160 113V134M70 134V155M190 134V155M70 176V197M190 176V197M100 197V216M160 197V216" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M88 112L100 104L106 113L118 100L132 106L144 98L156 108L168 104L172 120L182 128L176 144L184 158L176 172L184 186L174 200L160 206L144 202L128 208L112 202L96 206L84 196L76 180L82 166L74 150L80 136L74 122Z" fill="#2A3366" stroke="#8A5A2A"/>
+<path d="M90 212Q88 170 128 162Q168 170 166 212Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M98 180Q72 170 66 132" stroke="#2A86B5" stroke-width="15"/>
+<path d="M98 180Q72 170 66 132" stroke="#5BC8F5" stroke-width="9"/>
+<path d="M158 180Q184 170 190 132" stroke="#2A86B5" stroke-width="15"/>
+<path d="M158 180Q184 170 190 132" stroke="#5BC8F5" stroke-width="9"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="65" cy="124" r="9"/><circle cx="191" cy="124" r="9"/><circle cx="128" cy="142" r="22"/></g>
+<path d="M104 140Q98 186 128 198Q158 186 152 140Q142 156 128 154Q114 156 104 140Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M120 160q8 10 16 0Z" fill="#B83A50" stroke="#B83A50" stroke-width="2"/>
+<path d="M114 153q7 6 14 0q7 6 14 0" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2.5"/>
+<path d="M100 134Q106 98 120 66Q140 100 158 134Q128 142 100 134Z" fill="#FF6B81" stroke="#B83A50"/>
+<ellipse cx="119" cy="141" rx="3" ry="4" fill="#1B1F3B"/>
+<ellipse cx="137" cy="141" rx="3" ry="4" fill="#1B1F3B"/>
+<circle cx="128" cy="149" r="6" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<g fill="#C98B4A" stroke="#8A5A2A">
+<rect x="-9" y="-5" width="18" height="10" transform="translate(48 80) rotate(-25)"/>
+<rect x="-9" y="-5" width="18" height="10" transform="translate(210 76) rotate(30)"/>
+<rect x="-8" y="-4" width="16" height="9" transform="translate(28 140) rotate(15)"/>
+<rect x="-8" y="-4" width="16" height="9" transform="translate(230 150) rotate(-20)"/>
+<rect x="-7" y="-4" width="14" height="8" transform="translate(78 64) rotate(10)"/>
+</g>
+<path d="M74 212q-6-10 4-13q2-9 11-7q9-4 12 5q8 2 5 15ZM156 212q-4-12 6-13q4-8 12-5q10-1 10 8q6 4 1 10Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M60 96l-8-6M196 94l8-6M44 124l-10-2M214 124l10-2" stroke="#B8C0E0"/>
+</g>
+<path d="M106 14H226Q240 14 240 28V40Q240 54 226 54H150L132 72L134 54H106Q92 54 92 40V28Q92 14 106 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="166" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Yay, gnome!</text>
+</svg>

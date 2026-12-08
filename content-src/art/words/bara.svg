@@ -9,7 +9,7 @@
 <path d="M16 94a12 12 0 1 0 24 0a12 12 0 1 0-24 0M25 80a14 14 0 1 0 28 0a14 14 0 1 0-28 0M39 94a12 12 0 1 0 24 0a12 12 0 1 0-24 0M193 94a12 12 0 1 0 24 0a12 12 0 1 0-24 0M203 80a14 14 0 1 0 28 0a14 14 0 1 0-28 0M216 94a12 12 0 1 0 24 0a12 12 0 1 0-24 0" stroke="#3A8A45" stroke-width="6"/>
 <path d="M16 94a12 12 0 1 0 24 0a12 12 0 1 0-24 0M25 80a14 14 0 1 0 28 0a14 14 0 1 0-28 0M39 94a12 12 0 1 0 24 0a12 12 0 1 0-24 0M193 94a12 12 0 1 0 24 0a12 12 0 1 0-24 0M203 80a14 14 0 1 0 28 0a14 14 0 1 0-28 0M216 94a12 12 0 1 0 24 0a12 12 0 1 0-24 0" fill="#6BCB77"/>
 <path d="M45 112L56 118M211 112L200 118" stroke="#C9B48F"/>
-<ellipse cx="132" cy="146" rx="58" ry="24" fill="#9C6440" stroke="#5E3A22"/>
+<path d="M76 141.3C78 128 96 123 116 122.5C140 121.5 164 122 180 130C188 134 194 128 196 123.8Q136 198.3 76 141.3Z" fill="#9C6440" stroke="#5E3A22"/>
 <ellipse cx="138" cy="138" rx="28" ry="11" fill="#D9A273" stroke="#9A6A40" stroke-width="2"/>
 <ellipse cx="180" cy="124" rx="8" ry="11" fill="#9C6440" stroke="#5E3A22" transform="rotate(-15 180 124)"/>
 <ellipse cx="195" cy="119" rx="8" ry="11" fill="#9C6440" stroke="#5E3A22" transform="rotate(-25 195 119)"/>
@@ -25,9 +25,8 @@
 <path d="M112 146Q114 120 128 108" stroke="#9C6440" stroke-width="7"/>
 <circle cx="131" cy="104" r="7" fill="#9C6440" stroke="#5E3A22"/>
 <path d="M126 112C116 122 122 140 138 140C154 140 160 122 150 112Z" fill="#5BC8F5" stroke="#2A86B5"/>
-<path d="M124 110C126 98 150 98 152 110" fill="#FFD66B" stroke="#C79A2E"/>
 <rect x="122" y="108" width="32" height="8" rx="4" fill="#5BC8F5" stroke="#2A86B5"/>
-<path d="M146 114v8q0 4 3 4q3 0 3-4v-8Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M123 112C123 99 153 99 153 112V124A3 3 0 0 1 147 124V113H133V120A2.5 2.5 0 0 1 128 120V113Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
 <path d="M54 116Q128 196 202 116Q128 236 54 116Z" fill="#FF6B81" stroke="#B83A50"/>
 <path d="M62 126Q128 206 194 126" stroke="#FFFFFF"/>
 </g>

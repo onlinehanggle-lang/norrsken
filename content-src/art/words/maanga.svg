@@ -34,6 +34,6 @@
 <use href="#b" stroke="#8E7CF0" stroke-width="4"/>
 <path d="M116 132q4 6 0 10q-4-4 0-10zm12 0q4 6 0 10q-4-4 0-10zm12 0q4 6 0 10q-4-4 0-10zm12 0q4 6 0 10q-4-4 0-10zm12 0q4 6 0 10q-4-4 0-10zm12 0q4 6 0 10q-4-4 0-10zm12 0q4 6 0 10q-4-4 0-10zm12 0q4 6 0 10q-4-4 0-10zm12 0q4 6 0 10q-4-4 0-10z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
 </g>
-<path d="M142 16H226Q240 16 240 30V42Q240 56 226 56H154L126 76L138 56Q128 56 128 42V30Q128 16 142 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
-<text x="184" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">so many!</text>
+<path d="M136 16H226Q240 16 240 30V42Q240 56 226 56H154L126 76L138 56H136Q122 56 122 42V30Q122 16 136 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="181" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">so many!</text>
 </svg>

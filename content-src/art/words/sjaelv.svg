@@ -6,6 +6,7 @@
 <path d="M166 162L178 104M190 162L214 116" stroke="#C9B48F" stroke-width="15"/>
 <path d="M166 162L178 104M190 162L214 116" stroke="#FFF4E0" stroke-width="9"/>
 <path d="M132 168L144 156H232L220 168Z" fill="#2A3366" stroke="#8A5A2A"/>
+<path d="M220 168L232 156V202L220 214Z" fill="#C98B4A" stroke="#8A5A2A"/>
 <rect x="132" y="168" width="88" height="46" rx="2" fill="#C98B4A" stroke="#8A5A2A"/>
 <path d="M164 178H188V206H164ZM164 192H188" stroke="#FFF4E0" stroke-width="2.5"/>
 <path d="M128 188Q150 170 140 138" stroke="#5A47B8" stroke-width="15"/>
@@ -30,7 +31,7 @@
 <circle cx="140" cy="136" r="8" fill="#D9A273" stroke="#9A6A40"/>
 </g>
 <g stroke-linejoin="round">
-<path d="M28 14H162Q176 14 176 28V42Q176 56 162 56H100L88 72L84 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
-<text x="95" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Do it yourself!</text>
+<path d="M28 14H182Q196 14 196 28V42Q196 56 182 56H100L88 72L84 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="105" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Do it yourself…</text>
 </g>
 </svg>

@@ -3,20 +3,20 @@
 <circle cx="128" cy="144" r="106" fill="url(#g)"/>
 <ellipse cx="128" cy="222" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
 <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
-<path d="M135.8 172.8Q133 135 168 129.4Q203 135 200.2 172.8Z" fill="#8E7CF0" stroke="#5A47B8"/>
-<path d="M190 138Q204 128 206 108" fill="none" stroke="#5A47B8" stroke-width="10"/>
-<path d="M190 138Q204 128 206 108" fill="none" stroke="#8E7CF0" stroke-width="5"/>
-<circle cx="207" cy="104" r="5" fill="#D9A273" stroke="#9A6A40"/>
-<path d="M215 96q4 5 0 10M220 92q6 9 0 18" fill="none" stroke="#B8C0E0" stroke-width="2.5"/>
-<rect x="161.7" y="118.2" width="12.6" height="14" rx="4.9" fill="#D9A273" stroke="#9A6A40"/>
-<circle cx="147" cy="102.8" r="4.9" fill="#D9A273" stroke="#9A6A40"/>
-<circle cx="189" cy="102.8" r="4.9" fill="#D9A273" stroke="#9A6A40"/>
-<circle cx="168" cy="100" r="21" fill="#D9A273" stroke="#9A6A40"/>
-<path d="M146.3 94.4C144.2 76.2 159.6 70.6 169.4 72C182 73.4 191.8 81.8 189.7 94.4C184.8 87.4 176.4 84.6 166.6 84.6C156.8 84.6 151.2 88.8 146.3 94.4Z" fill="#3B2A20" stroke="#22160F"/>
-<ellipse cx="158.8" cy="101.4" rx="2.5" ry="3.2" fill="#1B1F3B"/>
-<ellipse cx="174.2" cy="101.4" rx="2.5" ry="3.2" fill="#1B1F3B"/>
-<path d="M156.1 93.7q4.2-2.1 8.4 0M171.5 93.7q4.2-2.1 8.4 0" fill="none" stroke="#22160F" stroke-width="2.5"/>
-<path d="M160 109.5q8 7 16 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M145.8 172.8Q143 135 178 129.4Q213 135 210.2 172.8Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M200 138Q214 128 216 108" fill="none" stroke="#5A47B8" stroke-width="10"/>
+<path d="M200 138Q214 128 216 108" fill="none" stroke="#8E7CF0" stroke-width="5"/>
+<circle cx="217" cy="104" r="5" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M225 96q4 5 0 10M230 92q6 9 0 18" fill="none" stroke="#B8C0E0" stroke-width="2.5"/>
+<rect x="171.7" y="118.2" width="12.6" height="14" rx="4.9" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="157" cy="102.8" r="4.9" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="199" cy="102.8" r="4.9" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="178" cy="100" r="21" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M156.3 94.4C154.2 76.2 169.6 70.6 179.4 72C192 73.4 201.8 81.8 199.7 94.4C194.8 87.4 186.4 84.6 176.6 84.6C166.8 84.6 161.2 88.8 156.3 94.4Z" fill="#3B2A20" stroke="#22160F"/>
+<ellipse cx="168.8" cy="101.4" rx="2.5" ry="3.2" fill="#1B1F3B"/>
+<ellipse cx="184.2" cy="101.4" rx="2.5" ry="3.2" fill="#1B1F3B"/>
+<path d="M166.1 93.7q4.2-2.1 8.4 0M181.5 93.7q4.2-2.1 8.4 0" fill="none" stroke="#22160F" stroke-width="2.5"/>
+<path d="M170 109.5q8 7 16 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
 <path d="M142 140H216Q236 142 238 160V186Q238 196 228 196H225A19 19 0 0 0 187 196H142L138 189L142 182L138 175L142 168L138 161L142 154L138 147Z" fill="#FFD66B" stroke="#C79A2E"/>
 <rect x="230" y="152" width="6" height="12" rx="2" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
 <path d="M108 140H36Q18 142 18 160V186Q18 196 28 196H33A19 19 0 0 1 71 196H108L104 189L108 182L104 175L108 168L104 161L108 154L104 147Z" fill="#FFD66B" stroke="#C79A2E"/>
@@ -35,6 +35,6 @@
 <text x="64" y="172" font-size="16">AUTOMO</text>
 <text x="178" y="173" font-size="22">BIL</text>
 </g>
-<path d="M48 14H208Q222 14 222 28V38Q222 52 208 52H172L164 66L154 52H48Q34 52 34 38V28Q34 14 48 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<path d="M48 14H208Q222 14 222 28V38Q222 52 208 52H182L174 66L164 52H48Q34 52 34 38V28Q34 14 48 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
 <text x="128" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Tschüss, Automo!</text>
 </svg>

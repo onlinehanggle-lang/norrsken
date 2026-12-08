@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="122" cy="222" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M132 184Q176 168 190 92" fill="none" stroke="#1B1F3B" stroke-width="15"/>
+<path d="M132 184Q176 168 190 92" fill="none" stroke="#2A3366" stroke-width="9"/>
+<path d="M56 220Q52 166 102 158Q152 166 148 220Z" fill="#2A3366" stroke="#1B1F3B"/>
+<rect x="88" y="138" width="28" height="24" rx="9" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M91 151h22" stroke="#1B1F3B" stroke-width="2"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="72" cy="118" r="7"/><circle cx="132" cy="118" r="7"/><circle cx="102" cy="114" r="30"/></g>
+<path d="M71 106C68 80 90 72 104 74C122 76 136 88 133 106C126 96 114 92 100 92C86 92 78 98 71 106Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M91 116v2M113 116v2" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M82 117a9 9 0 1 0 18 0a9 9 0 1 0-18 0m22 0a9 9 0 1 0 18 0a9 9 0 1 0-18 0m-4 0h4" fill="none" stroke="#2A3366" stroke-width="2"/>
+<path d="M84 101q6-3 12 0M108 101q6-3 12 0" fill="none" stroke="#22160F" stroke-width="2.5"/>
+<path d="M93 131q10 7 19-1" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
+<path d="M178 99v-8q0-5 5-5h18q5 0 5 5v8" fill="none" stroke="#5E3A22" stroke-width="4"/>
+<rect x="164" y="98" width="56" height="40" rx="6" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M164 113h56" stroke="#8A5A2A" stroke-width="2"/>
+<rect x="187" y="108" width="10" height="9" rx="2" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<circle cx="192" cy="87" r="8" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M230 74l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM158 70l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M28 14H186Q200 14 200 28V40Q200 54 186 54H100L88 70L84 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="107" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">I’m Steve Yobbs!</text>
+</svg>

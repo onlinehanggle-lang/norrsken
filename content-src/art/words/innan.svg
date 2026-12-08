@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="144" r="106" fill="url(#g)"/>
+<ellipse cx="130" cy="221" rx="102" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-50 6)">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" fill="none" stroke="#5A47B8"/>
+<path d="M120 170V188M136 170V188" stroke="#FFFFFF"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<ellipse cx="117" cy="112" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+<path d="M133 113q6-5 12 0" fill="none" stroke="#1B1F3B"/>
+<path d="M111 103q6-3 12 0M133 99q6-5 12-1" fill="none" stroke="#22160F" stroke-width="2.5"/>
+<path d="M116 123q12 12 24-2" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
+</g>
+<path d="M98 192Q130 188 142 160" fill="none" stroke="#5A47B8" stroke-width="15"/>
+<path d="M98 192Q130 188 142 160" fill="none" stroke="#8E7CF0" stroke-width="9"/>
+<path d="M134 170L159 145" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M134 170L153 151" stroke="#2A3366" stroke-width="4"/>
+<path d="M154 150L159 145" stroke="#FFFFFF" stroke-width="4"/>
+<circle cx="143" cy="158" r="8" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M206 102C195 102 188 94 189 85C190 78 194 74 198 72C192 62 187 48 191 41C195 35 202 42 204 70H210C212 42 219 35 223 41C227 48 222 62 216 73C220 76 224 80 224 86C224 95 217 102 206 102Z" fill="#FFFFFF" fill-opacity=".15" stroke="#B8C0E0" stroke-width="2.5" stroke-dasharray="5 6"/>
+<path d="M182 158Q166 160 168 148Q158 138 168 128Q166 112 184 114Q190 100 206 104Q220 96 228 110Q244 112 238 128Q246 140 236 150Q234 162 218 160Q210 168 198 162Q190 166 182 158Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M170 176L174 212Q198 220 222 212L226 176Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M170.4 181Q198 187 225.6 181L224.8 191Q198 197 171.2 191Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M179 198L180 210" stroke="#FFFFFF"/>
+<ellipse cx="198" cy="174" rx="36" ry="9" fill="#2A3366" stroke="#1B1F3B"/>
+<ellipse cx="198" cy="174" rx="25" ry="5" fill="#1B1F3B"/>
+<g fill="#FFD66B" stroke="#C79A2E" stroke-width="2">
+<path d="M186 108l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/>
+<path d="M150 112l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+<path d="M236 66l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+</g>
+</g>
+<path d="M28 14H172Q186 14 186 28V42Q186 56 172 56H86L64 70L70 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="100" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">In an instant!</text>
+</svg>

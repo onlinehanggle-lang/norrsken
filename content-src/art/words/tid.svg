@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
  <defs>
   <radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient>
+  <g id="s"><path id="f" d="M0-10V10M-3-8.5L0-5.5 3-8.5M-3 8.5L0 5.5 3 8.5"/><use href="#f" transform="rotate(60)"/><use href="#f" transform="rotate(-60)"/></g>
  </defs>
  <circle cx="128" cy="144" r="104" fill="url(#g)"/>
  <ellipse cx="128" cy="222" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
-  <path d="M222 62v16M215 66l14 8M215 74l14-8M32 146v12M27 149l10 6M27 155l10-6" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.5"><use href="#s" x="222" y="70"/><use href="#s" transform="translate(32 152) scale(.75)" stroke-width="3"/></g>
   <g transform="translate(-31 21.4) scale(.9)" stroke-width="3.3">
    <path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
    <path d="M128 156V214" stroke="#2A86B5"/>

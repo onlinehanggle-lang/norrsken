@@ -13,15 +13,16 @@
 <path d="M51.8 116A28 32 0 0 1 71.1 100.5Q78 108 70 115Q61 120 51.8 116Z" fill="#2A3366" stroke="#1B1F3B" stroke-width="2"/>
 <circle cx="70" cy="132" r="4.5" fill="#1B1F3B"/>
 <circle cx="92" cy="132" r="4.5" fill="#1B1F3B"/>
+<circle cx="71.5" cy="130.5" r="1.5" fill="#FFFFFF"/>
+<circle cx="93.5" cy="130.5" r="1.5" fill="#FFFFFF"/>
 <path d="M60 123h10M84 120q6 -4 12 -1" fill="none" stroke="#7680A8" stroke-width="2.5"/>
 <ellipse cx="76" cy="154" rx="24" ry="14" fill="#F38BC2" stroke="#B0538A"/>
 <path d="M67 151v3M85 151v3" stroke="#B0538A" stroke-width="4"/>
 <path d="M69 161h14" stroke="#B0538A" stroke-width="2"/>
 <path d="M152 210V166Q180 156 208 166V210Z" fill="#9C6440" stroke="#5E3A22"/>
-<path d="M200 204Q218 180 220 148" fill="none" stroke="#5E3A22" stroke-width="20"/>
-<path d="M200 204Q218 180 220 148" fill="none" stroke="#9C6440" stroke-width="14"/>
-<path d="M208 152Q208 131 220 131Q232 131 232 152Z" fill="#3B2A20" stroke="#22160F"/>
-<path d="M220 134v14" stroke="#22160F" stroke-width="2"/>
+<path d="M200 190Q222 176 227 148" fill="none" stroke="#5E3A22" stroke-width="20"/>
+<path d="M200 190Q222 176 227 148" fill="none" stroke="#9C6440" stroke-width="14"/>
+<path d="M-9 2V-8Q-9 -16 -3.5 -16Q0 -16 0 -10Q0 -16 3.5 -16Q9 -16 9 -8V2Z" transform="translate(227 149) rotate(13)" fill="#3B2A20" stroke="#22160F"/>
 <path d="M158 112C142 112 128 100 126 82C136 94 148 98 162 98ZM202 112C218 112 232 100 234 82C224 94 212 98 198 98Z" fill="#FFF4E0" stroke="#C9B48F"/>
 <ellipse cx="151" cy="122" rx="12" ry="6" transform="rotate(20 151 122)" fill="#9C6440" stroke="#5E3A22"/>
 <ellipse cx="209" cy="122" rx="12" ry="6" transform="rotate(-20 209 122)" fill="#9C6440" stroke="#5E3A22"/>
@@ -42,7 +43,7 @@
 <rect x="16" y="200" width="224" height="12" rx="5" fill="#C98B4A" stroke="#8A5A2A"/>
 </g>
 <g stroke-linejoin="round">
-<path d="M136 14H226Q240 14 240 28V42Q240 56 226 56H186L172 74L170 56H136Q122 56 122 42V28Q122 14 136 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
-<text x="181" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Ox också!</text>
+<path d="M128 14H226Q240 14 240 28V42Q240 56 226 56H186L172 74L170 56H128Q114 56 114 42V28Q114 14 128 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="177" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Ox också!</text>
 </g>
 </svg>

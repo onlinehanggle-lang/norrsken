@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="219" rx="100" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g fill="#FFD66B" stroke="#C79A2E"><rect x="40" y="152" width="8" height="58" rx="3"/><circle cx="44" cy="148" r="7"/><ellipse cx="44" cy="212" rx="13" ry="5"/><rect x="208" y="152" width="8" height="58" rx="3"/><circle cx="212" cy="148" r="7"/><ellipse cx="212" cy="212" rx="13" ry="5"/></g>
+<path d="M50 160Q128 216 206 160" fill="none" stroke="#B83A50" stroke-width="9"/>
+<path d="M50 160Q128 216 206 160" fill="none" stroke="#FF6B81" stroke-width="4"/>
+<path d="M84 220Q82 188 128 182Q174 188 172 220Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<g transform="translate(28.2 41.7) scale(.78)" stroke-width="3.8">
+<g fill="#FFF4E0" stroke="#C9B48F"><path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84Z"/><path d="M172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z"/></g>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74C144 74 156 80 156 96L156 150C156 176 144 196 128 196C112 196 100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132C140 132 152 136 152 150C152 174 142 190 128 190C114 190 104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<ellipse cx="117" cy="162" rx="5" ry="7" fill="#1B1F3B" stroke="none"/>
+<ellipse cx="139" cy="162" rx="5" ry="7" fill="#1B1F3B" stroke="none"/>
+<path d="M116 178q14 9 24-3" fill="none" stroke="#5E3A22" stroke-width="3.2"/>
+<path d="M101 101l-5-3M155 101l5-3" stroke="#1B1F3B" stroke-width="3.2"/>
+<path d="M101 98h26v7q0 13-13 13t-13-13ZM129 98h26v7q0 13-13 13t-13-13Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M108 103l5 5M136 103l5 5" stroke="#FFFFFF" stroke-width="2.6"/>
+<path d="M132 88q9-6 18 0" fill="none" stroke="#5E3A22" stroke-width="3.2"/>
+</g>
+<path d="M109 188L122 201M147 188L134 201" stroke="#B83A50" stroke-width="4"/>
+<rect x="108" y="199" width="40" height="20" rx="4" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M30 100l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM224 92l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<text x="128" y="214.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="14" fill="#1B1F3B" text-anchor="middle">VIP</text>
+<path d="M50 14H206Q220 14 220 28V42Q220 56 206 56H138L126 76L120 56H50Q36 56 36 42V28Q36 14 50 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Ich bin wichtig!</text>
+</svg>

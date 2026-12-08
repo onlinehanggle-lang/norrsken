@@ -13,7 +13,7 @@
 <path d="M100 163q10 11 20 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
 <circle cx="95" cy="162" r="4" fill="#F38BC2" opacity=".5"/>
 <circle cx="125" cy="162" r="4" fill="#F38BC2" opacity=".5"/>
-<path d="M48 115l6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6" fill="none" stroke="#C9B48F" stroke-width="2"/>
+<path d="M50 115l6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6" fill="none" stroke="#C9B48F" stroke-width="2"/>
 <rect x="40" y="88" width="140" height="26" rx="8" fill="#FF6B81" stroke="#B83A50"/>
 <path d="M82 80V94M138 80V94" stroke="#7680A8" stroke-width="9"/>
 <path d="M82 80V94M138 80V94" stroke="#B8C0E0"/>

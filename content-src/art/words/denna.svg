@@ -27,7 +27,7 @@
 <path d="M-9 -4Q-9 -9 -4 -9H16Q20 -9 20 -5.5Q20 -2 16 -2H8V5Q8 9 4 9H-4Q-9 9 -9 4ZM8 2.5H3" transform="translate(140 152) scale(1.1)" fill="#F6CFA8" stroke="#B5835A" stroke-width="2.7"/>
 </g>
 <g stroke-linejoin="round" stroke-width="3">
-<path d="M28 12H168Q182 12 182 26V38Q182 52 168 52H86L74 68L70 52H28Q14 52 14 38V26Q14 12 28 12Z" fill="#FFFFFF" stroke="#AEB6D9"/>
-<text x="98" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Dinner: denna!</text>
+<path d="M28 14H168Q182 14 182 28V40Q182 54 168 54H86L74 68L70 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="98" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Dinner: denna!</text>
 </g>
 </svg>

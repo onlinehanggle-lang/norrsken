@@ -11,8 +11,8 @@
     <path d="M142 182 Q166 170 168 120" fill="none" stroke="#3DDBB0" stroke-width="9"/>
     <path d="M168 118 L180 58" stroke="#8A5A2A" stroke-width="6"/>
     <path d="M168 118 L180 58" stroke="#C98B4A" stroke-width="2"/>
-    <path d="M180 60 Q191 55 201 60 Q211 65 222 60 V88 Q211 93 201 88 Q191 83 180 88 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="3"/>
-    <path d="M193 58 V86 M180 74 Q191 69 201 74 Q211 79 222 74" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="butt"/>
+    <path d="M180 60 Q192 55 201 60 Q210 65 222 60 L216.4 88 Q204.4 93 195.4 88 Q186.4 83 174.4 88 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="3"/>
+    <path d="M193.4 58 L187.8 86 M177.2 74 Q189.2 69 198.2 74 Q207.2 79 219.2 74" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="butt"/>
     <circle cx="168" cy="116" r="8" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
     <rect x="105" y="150" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
     <path d="M78 140 C74 110 90 98 114 98 C138 98 154 110 150 140 L152 156 Q136 158 132 146 L96 146 Q92 158 76 156 Z" fill="#F2CF6B" stroke="#B08F2E" stroke-width="3"/>
@@ -27,8 +27,14 @@
     <circle cx="133" cy="142" r="4" fill="#F38BC2" opacity=".45"/>
     <rect x="26" y="164" width="56" height="50" rx="7" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/>
     <path d="M44 164 V157 H64 V164" fill="none" stroke="#B83A50" stroke-width="3"/>
-    <path d="M42 166 V212 M66 166 V212" stroke="#FFF4E0" stroke-width="4"/>
+    <path d="M39 166 V212 M69 166 V212" stroke="#FFF4E0" stroke-width="4"/>
     <path d="M30 167 V194 M30 167 L53 180 M30 167 L43 190 M30 167 H57 M30 177 Q33 175 34.5 175.5 Q35 173 38.5 172 Q38 169 40 167 M30 186 Q35 183 38.5 182.5 Q40 178 46.5 176.5 Q47 171 49 167" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    <g transform="rotate(-6 54 198)">
+      <rect x="44" y="191" width="20" height="14" rx="2" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+      <rect x="46.5" y="193.5" width="15" height="3" fill="#1B1F3B"/>
+      <rect x="46.5" y="196.5" width="15" height="3" fill="#FF6B81"/>
+      <rect x="46.5" y="199.5" width="15" height="3" fill="#FFD66B"/>
+    </g>
     <path d="M58 114 l2.5 6 l6 2.5 l-6 2.5 l-2.5 6 l-2.5 -6 l-6 -2.5 l6 -2.5 Z M156 78 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 Z M198 110 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
   </g>
   <g stroke-linejoin="round">

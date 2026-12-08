@@ -3,6 +3,8 @@
 <circle cx="128" cy="140" r="106" fill="url(#g)"/>
 <ellipse cx="128" cy="222" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
 <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M104 194Q128 204 142 186" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M104 194Q128 204 142 186" fill="none" stroke="#F6CFA8" stroke-width="7"/>
 <g transform="translate(-46 6)">
 <path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
 <circle cx="96" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
@@ -17,8 +19,6 @@
 <circle cx="104" cy="138" r="4.5" fill="#F38BC2" opacity=".5"/>
 <circle cx="152" cy="138" r="4.5" fill="#F38BC2" opacity=".5"/>
 </g>
-<path d="M106 196Q128 202 142 186" fill="none" stroke="#B5835A" stroke-width="13"/>
-<path d="M106 196Q128 202 142 186" fill="none" stroke="#F6CFA8" stroke-width="7"/>
 <circle cx="180" cy="148" r="46" fill="#C98B4A" stroke="#8A5A2A"/>
 <circle cx="180" cy="148" r="37" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
 <g fill="#FF6B81" stroke="#B83A50" stroke-width="2">

@@ -1,0 +1,195 @@
+id: G08
+introduces: []
+intro: |
+  German and English put *the* in front of the noun: *das Haus, the house*. Swedish glues it onto the **end**: **huset**.
+
+  Think of it as the **en** or **ett** you already know hopping to the back. And unlike German, there's no *der, den, dem* to juggle: one form, whatever job the noun does.
+
+teach:
+  - text:
+      title: Glued to the end
+      md: |
+        You know [[en bil]] (*a car*) and [[ett hus]] (*a house*). To say *the car*, take the **en** and hop it to the back of the noun:
+
+        [[en bil]] → [[bil==en==|bilen]] – *the car*
+        [[ett hus]] → [[hus==et==|huset]] – *the house*
+
+        One word, no gap. The **en** doesn't stay in front (never *en bilen*), and **ett** sheds a t on the way.
+
+        Danish and Norwegian do exactly the same – a proper Viking habit.
+  - rule:
+      title: "-en or -et"
+      md: |
+        - **en**-words add **-en**: [[dag==en==|dagen]], [[tid==en==|tiden]], [[sak==en==|saken]]
+        - **ett**-words add **-et**: [[barn==et==|barnet]], [[land==et==|landet]], [[år==et==|året]]
+
+        That's why you learn every noun **with** en or ett: the ending depends on it. Your das-hint still helps (*das Haus* – [[huset]]), but it's only a hint: *das Auto* is [[en bil]], so it's [[bilen]].
+
+        Careful, German brain: [[den]] looks like *den Mann*, but on its own it means *it*. *The car* isn't *den bil* – it's simply [[bilen]].
+  - table:
+      title: a … → the …
+      md: |
+        Tap a word to hear it. The ending is never stressed – **BI**-len, **HU**-set.
+
+        Listen out: just as [[det]] is usually said *de*, the t of **-et** often fades in everyday speech – *huset* can sound like *huse*.
+      head: ["a …", "the …", "German", "English"]
+      rows:
+        - ["[[en bil]]", "[[bil==en==|bilen]]", "das Auto", "the car"]
+        - ["[[en dag]]", "[[dag==en==|dagen]]", "der Tag", "the day"]
+        - ["[[en tid]]", "[[tid==en==|tiden]]", "die Zeit", "(the) time"]
+        - ["[[en sak]]", "[[sak==en==|saken]]", "die Sache", "the thing"]
+        - ["[[en gång]]", "[[gång==en==|gången]]", "das Mal", "the time (occasion)"]
+        - ["[[ett hus]]", "[[hus==et==|huset]]", "das Haus", "the house"]
+        - ["[[ett barn]]", "[[barn==et==|barnet]]", "das Kind", "the child"]
+        - ["[[ett land]]", "[[land==et==|landet]]", "das Land", "the country"]
+        - ["[[ett år]]", "[[år==et==|året]]", "das Jahr", "the year"]
+        - ["[[ett liv]]", "[[liv==et==|livet]]", "das Leben", "(the) life"]
+        - ["[[ett folk]]", "[[folk==et==|folket]]", "das Volk", "the people"]
+  - practice:
+      title: Hop to the back
+      items:
+        - type: { en: "the car", sv: "bilen" }
+        - read: { sv: "huset", en: "the house", de: "das Haus" }
+        - speak: { en: "the child", sv: "barnet", note: "**ett barn** → barn**et**." }
+        - listen: { sv: "dagen", en: "the day", de: "der Tag", note: "In **dagen** the g is back: DAH-gen. (Fast speech often squeezes it to *dan*.)" }
+        - type: { en: "the year", sv: "året", note: "**ett år** → år**et** – the ett hops to the back and drops a t." }
+  - rule:
+      title: Vowel at the end? Just -n
+      md: |
+        **en**-words that already end in a vowel don't need another e – they just add **-n**:
+
+        [[en mamma]] → [[mamma==n==|mamman]] · [[en pappa]] → [[pappa==n==|pappan]]
+        [[en kvinna]] → [[kvinna==n==|kvinnan]] · [[en människa]] → [[människa==n==|människan]]
+
+        **ett**-words that end in a vowel usually just add **-t**. None of those in your word bank yet – but now you're ready for them.
+  - rule:
+      title: Short vowel + n? Double it
+      md: |
+        Two of your nouns end in a single **n** after a **short** vowel. Add an ending and the n doubles:
+
+        [[en man]] → [[man==nen==|mannen]] · [[en vän]] → [[vän==nen==|vännen]]
+
+        English does exactly this: *run → running*, *swim → swimming* – the double consonant keeps the vowel short. German writes *Mann* with nn from the start; Swedish waits until an ending arrives. (A final **m** after a short vowel doubles the same way.)
+  - table:
+      title: All the endings at a glance
+      head: ["The noun ends in …", "en-word", "ett-word"]
+      rows:
+        - ["a consonant", "+ **en**: [[bil==en==|bilen]]", "+ **et**: [[hus==et==|huset]]"]
+        - ["a vowel", "+ **n**: [[kvinna==n==|kvinnan]]", "+ **t**"]
+        - ["short vowel + n", "+ **n** + **en**: [[man==nen==|mannen]]", "–"]
+  - practice:
+      title: Vowels and doubles
+      items:
+        - type: { en: "the woman", sv: "kvinnan", note: "**kvinna** already ends in a vowel – just add **-n**." }
+        - speak: { en: "the man", sv: "mannen", note: "Short a + n: double it – **mannen**, with nn like German *Mann*." }
+        - read: { sv: "vännen", en: "the friend", de: "der Freund" }
+        - listen: { sv: "människan", en: "the human being", de: "der Mensch" }
+        - type: { en: "the father", sv: "pappan", note: "With the ending it's *the* father – somebody's dad. More on that in a moment." }
+  - compare:
+      title: "der, den, dem? Just mannen."
+      md: |
+        German changes the article to fit the case. Swedish nouns don't care what job they do in the sentence: **mannen** is always **mannen** – just like English *the man*.
+      rows:
+        - { sv: "Mannen är här.", de: "**Der** Mann ist hier.", en: "The man is here." }
+        - { sv: "Jag ser mannen.", de: "Ich sehe **den** Mann.", en: "I see the man." }
+        - { sv: "Hon pratar med mannen.", de: "Sie spricht mit **dem** Mann.", en: "She's talking to the man." }
+        - { sv: "Barnet är i huset.", de: "Das Kind ist **im** Haus.", en: "The child is in the house.", note: "German squeezes *dem* into *im* – Swedish glues *the* onto the noun." }
+  - examples:
+      title: In real sentences
+      md: |
+        Tap a sentence to hear it. Questions, [[inte]] and verb-second work just as before. And, like German, a car *stands* ([[står]]) and a house *lies* ([[ligger]]).
+      items:
+        - { sv: "Var@var~where är bilen?", en: "Where's the car?", de: "Wo ist das Auto?" }
+        - { sv: "Bilen står där.", en: "The car's over there.", de: "Das Auto steht da." }
+        - { sv: "Där är huset!", en: "There's the house!", de: "Da ist das Haus!" }
+        - { sv: "Mannen står vid bilen.", en: "The man is standing by the car.", de: "Der Mann steht am Auto." }
+        - { sv: "Idag tar vi bilen.", en: "Today we're taking the car.", de: "Heute nehmen wir das Auto." }
+        - { sv: "Jag hittar inte bilen.", en: "I can't find the car.", de: "Ich finde das Auto nicht." }
+        - { sv: "Är barnet här?", en: "Is the child here?", de: "Ist das Kind hier?" }
+        - { sv: "Idag är dagen!", en: "Today's the day!", de: "Heute ist der Tag!" }
+  - compare:
+      title: When German says the, so does Swedish
+      md: |
+        English often drops *the* with big, general words like *life* and *time*. German keeps it – and so does Swedish. Unsure? Ask your inner German – it's usually right.
+      rows:
+        - { sv: "Så är livet.", de: "So ist **das** Leben.", en: "That's life." }
+        - { sv: "Tiden går.", de: "**Die** Zeit vergeht.", en: "Time passes." }
+        - { sv: "Hon är på landet.", de: "Sie ist auf **dem** Land.", en: "She's in the countryside.", note: "**på landet** = *auf dem Land* – even the preposition matches." }
+        - { sv: "Hur är livet?", de: "Was macht **das** Leben?", en: "How's life?" }
+        - { sv: "Mamma är här.", de: "Mama ist hier.", en: "Mom is here.", note: "The exception, same as in German: **mamma** and **pappa** work like names – no ending. **mamman** is *the mother* – somebody's." }
+  - rule:
+      title: "This car: den här bilen"
+      md: |
+        After [[den här]] (*this*), the noun **keeps** its ending – Swedish marks it twice:
+
+        - [[den här bilen]] – *this car*
+        - [[det här huset]] – *this house* (ett-words take **det här**)
+        - [[den här gången]] – *this time*, {de:dieses Mal}
+
+        Your mnemonic already pointed the way – *den hier!* Think {de:das Auto hier}: [[den här bilen]]. Never *den här bil*.
+
+        One exception, mostly in writing: after the bookish [[detta]], the noun stays bare – [[detta hus]]. In speech you'll hear [[det här huset]].
+  - practice:
+      title: Put it to work
+      items:
+        - type: { en: "Where's the car?", sv: "Var@var~where är bilen?", accept: ["Var@var~where står bilen?"] }
+        - speak: { en: "That's life.", sv: "Så är livet.", accept: ["Sådant är livet."], note: "*So ist **das** Leben* – Swedish keeps *the*, too." }
+        - type: { en: "I see the man.", sv: "Jag ser mannen.", note: "*Ich sehe **den** Mann* – Swedish: still just **mannen**." }
+        - read: { sv: "[Den här]@den_haer gången tar vi bilen.", en: "This time we're taking the car.", de: "Dieses Mal nehmen wir das Auto." }
+        - listen: { sv: "Pappa tar bilen.", en: "Dad's taking the car.", de: "Papa nimmt das Auto.", note: "**Pappa** = Dad, used like a name – but *the car* gets its ending: **bilen**." }
+
+practice:
+  - type: { en: "the house", sv: "huset" }
+  - type: { en: "the mother", sv: "mamman", note: "Ends in a vowel – just add **-n**. (Your own Mom is plain **mamma**, like a name.)" }
+  - type: { en: "the friend", sv: "vännen", note: "Short **ä** + n: the n doubles – **vännen**." }
+  - type: { en: "The car isn't here.", sv: "Bilen är inte här.", accept: ["Bilen står inte här."] }
+  - type: { en: "Where is the child?", sv: "Var@var~where är barnet?" }
+  - type: { en: "The child is in the house.", sv: "Barnet är i huset.", note: "German squeezes *in dem* into *im* – Swedish glues *the* onto the noun: **i huset**." }
+  - type: { en: "Today we're taking the car.", sv: "Idag tar vi bilen.", accept: ["I dag tar vi bilen.", "Vi tar bilen idag.", "Vi tar bilen i dag."], note: "**Idag** first, so the verb comes second: **idag tar vi** – like *heute nehmen wir*." }
+  - type: { en: "This car is new.", sv: "[Den här]@den_haer bilen är ny.", note: "*this car* = **den här bilen** – the noun keeps its ending after *den här*." }
+  - type: { en: "Mom has the car today.", sv: "Mamma har bilen idag.", accept: ["Mamma har bilen i dag.", "Idag har mamma bilen.", "I dag har mamma bilen."], note: "**Mamma** works like a name, so no ending – but *the car* is **bilen**." }
+  - speak: { en: "the country", sv: "landet" }
+  - speak: { en: "There's the house!", sv: "Där är huset!", accept: ["Där ligger huset!"], note: "**Där** comes first, so the verb comes second – *Da ist das Haus!*" }
+  - speak: { en: "Time passes.", sv: "Tiden går.", note: "*Die Zeit vergeht* – Swedish needs *the* too: **tiden**." }
+  - speak: { en: "She's in the countryside.", sv: "Hon är på landet.", note: "**på landet** = *auf dem Land* – even the preposition matches." }
+  - speak: { en: "Who is the woman?", sv: "Vem är kvinnan?" }
+  - speak: { en: "Today's the day!", sv: "Idag är dagen!", accept: ["I dag är dagen!"] }
+  - speak: { en: "This time we're taking the car.", sv: "[Den här]@den_haer gången tar vi bilen.", accept: ["Vi tar bilen [den här]@den_haer gången."], note: "**Den här gången** counts as one element – so the verb comes right after it." }
+  - read: { sv: "Jag hittar inte bilen.", en: "I can't find the car.", de: "Ich finde das Auto nicht.", note: "No *can* needed – like *Ich finde das Auto nicht*. But **inte** stays right behind the verb, before **bilen**." }
+  - read: { sv: "Kvinnan pratar med mannen.", en: "The woman is talking to the man.", de: "Die Frau spricht mit dem Mann.", note: "German needs *dem* – Swedish just says **mannen**." }
+  - read: { sv: "Huset ligger på landet.", en: "The house is in the countryside.", de: "Das Haus liegt auf dem Land.", note: "A house *lies* (**ligger**), a car *stands* (**står**) – just like *liegen* and *stehen*." }
+  - read: { sv: "Mamman och pappan är här.", en: "The mother and the father are here.", de: "Die Mutter und der Vater sind hier.", note: "With the ending it's *the* mother and *the* father – somebody's. Your own are just **mamma** and **pappa**." }
+  - read: { sv: "[Den här]@den_haer bilen är gammal.", en: "This car is old.", de: "Dieses Auto ist alt." }
+  - read: { sv: "[Det här]@den_haer är huset.", en: "This is the house.", de: "Das hier ist das Haus." }
+  - listen: { sv: "Var@var~where ligger huset?", en: "Where's the house?", de: "Wo liegt das Haus?" }
+  - listen: { sv: "Här är bilen!", en: "Here's the car!", de: "Hier ist das Auto!" }
+  - listen: { sv: "Barnet äter inte.", en: "The child isn't eating.", de: "Das Kind isst nicht." }
+  - listen: { sv: "Ser du mannen?", en: "Do you see the man?", de: "Siehst du den Mann?" }
+  - listen: { sv: "Vännen kommer också.", en: "The friend is coming too.", de: "Der Freund kommt auch." }
+  - listen: { sv: "Hon skriver om livet.", en: "She writes about life.", de: "Sie schreibt über das Leben.", note: "**om** = *about* here – and *life* is **livet**, like *das Leben*." }
+
+patterns:
+  - id: definite-suffix
+    title: "Noun + -en / -et"
+    md: "*The* is an ending: bil → **bilen**, hus → **huset**, kvinna → **kvinnan**, man → **mannen**."
+    sentences:
+      - { sv: "Bilen är här.", en: "The car is here.", accept: ["Bilen står här."] }
+      - { sv: "Huset är där.", en: "The house is there.", accept: ["Huset ligger där."] }
+      - { sv: "Var@var~where är barnet?", en: "Where's the child?" }
+      - { sv: "Barnet är i huset.", en: "The child is in the house." }
+      - { sv: "Mannen står vid bilen.", en: "The man is standing by the car." }
+      - { sv: "Kvinnan pratar med mannen.", en: "The woman is talking to the man.", accept: ["Kvinnan talar med mannen."] }
+      - { sv: "Vem är kvinnan?", en: "Who's the woman?" }
+      - { sv: "Jag ser mannen.", en: "I see the man." }
+      - { sv: "Pappan är inte här.", en: "The father isn't here." }
+      - { sv: "Idag tar vi bilen.", en: "Today we're taking the car.", accept: ["I dag tar vi bilen.", "Vi tar bilen idag.", "Vi tar bilen i dag."] }
+      - { sv: "Där är huset!", en: "There's the house!", accept: ["Där ligger huset!"] }
+      - { sv: "Folket säger nej.", en: "The people say no." }
+      - { sv: "Så är livet.", en: "That's life.", accept: ["Sådant är livet.", "Sånt@saadan är livet."] }
+      - { sv: "Tiden går.", en: "Time passes." }
+      - { sv: "Hon är på landet.", en: "She's in the countryside." }
+      - { sv: "Idag är dagen!", en: "Today's the day!", accept: ["I dag är dagen!"] }
+      - { sv: "[Den här]@den_haer bilen är ny.", en: "This car is new." }
+      - { sv: "[Den här]@den_haer gången tar vi bilen.", en: "This time we're taking the car.", accept: ["Vi tar bilen [den här]@den_haer gången."] }
+      - { sv: "[Det här]@den_haer är huset.", en: "This is the house.", accept: ["Detta är huset."] }
+      - { sv: "Mamma har bilen idag.", en: "Mom has the car today.", accept: ["Mamma har bilen i dag.", "Idag har mamma bilen.", "I dag har mamma bilen."] }

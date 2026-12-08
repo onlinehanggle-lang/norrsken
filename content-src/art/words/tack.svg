@@ -21,19 +21,19 @@
 <path d="M88 165C78 151 67 159 76 167ZM88 165C98 151 109 159 100 167Z" fill="#F38BC2" stroke="#B0538A"/>
 <circle cx="64" cy="194" r="7.5" fill="#D9A273" stroke="#9A6A40"/>
 <circle cx="112" cy="194" r="7.5" fill="#D9A273" stroke="#9A6A40"/>
-<path d="M176 100v14M186 94v20M196 100v14" stroke="#B8C0E0"/>
-<path d="M218 128Q224 137 218 142Q212 137 218 128Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M172 98v14M182 92v20M192 98v14" stroke="#B8C0E0"/>
 <path d="M40 146l3 7 7 3-7 3-3 7-3-7-7-3 7-3ZM132 128l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
 </g>
-<g transform="rotate(20 188 146)" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700">
-<rect x="171" y="129" width="34" height="34" rx="8" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
-<text x="188" y="155" font-size="28" fill="#1B1F3B" text-anchor="middle">n</text>
+<g transform="rotate(20 184 144)" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700">
+<rect x="167" y="127" width="34" height="34" rx="8" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="184" y="153" font-size="28" fill="#1B1F3B" text-anchor="middle">n</text>
 </g>
 <g stroke-linejoin="round">
 <path d="M126 16H224Q238 16 238 30V44Q238 58 224 58H142L122 76L128 58H126Q112 58 112 44V30Q112 16 126 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<path d="M175 48H185" stroke="#FF6B81" stroke-width="3" stroke-linecap="round"/>
 <g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B">
 <text x="170" y="46" text-anchor="end">Tha</text>
-<text x="186" y="46">ks!</text>
+<text x="190" y="46">ks!</text>
 </g>
 </g>
 </svg>

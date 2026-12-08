@@ -17,10 +17,10 @@
     <rect x="80" y="78" width="30" height="20" rx="2" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
     <path d="M100 79.5 V96.5 M81.5 88 H108.5" stroke="#FFD66B" stroke-width="5" stroke-linecap="butt"/>
     <path d="M38 170 H218 L206 208 H50 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
-    <path d="M44 183 H212 M48 195 H208" stroke="#5BC8F5" stroke-width="4"/>
+    <path d="M47 183 H209 M51 195 H205" stroke="#5BC8F5" stroke-width="4"/>
   </g>
   <g stroke-linejoin="round">
-    <path d="M30 16 H188 Q202 16 202 30 V44 Q202 58 188 58 H72 L52 76 L56 58 H30 Q16 58 16 44 V30 Q16 16 30 16 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <path d="M30 16 H188 Q202 16 202 30 V44 Q202 58 188 58 H80 L68 76 L62 58 H30 Q16 58 16 44 V30 Q16 16 30 16 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
     <text x="109" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Fish och chips!</text>
   </g>
 </svg>

@@ -27,7 +27,7 @@
 <path d="M-9 -4Q-9 -9 -4 -9H16Q20 -9 20 -5.5Q20 -2 16 -2H8V5Q8 9 4 9H-4Q-9 9 -9 4ZM8 2.5H3" transform="translate(134 160) rotate(-20) scale(1.1)" fill="#D9A273" stroke="#9A6A40" stroke-width="2.7"/>
 </g>
 <g stroke-linejoin="round" stroke-width="3">
-<path d="M28 14H176Q190 14 190 28V42Q190 56 176 56H98L82 72L80 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
-<text x="102" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Das da… detta!</text>
+<path d="M28 14H186Q200 14 200 28V42Q200 56 186 56H98L82 72L80 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="107" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Das da… detta!</text>
 </g>
 </svg>

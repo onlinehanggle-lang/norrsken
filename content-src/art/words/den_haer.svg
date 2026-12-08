@@ -30,11 +30,11 @@
    <path d="M138 125q6 8 2 14q-6-2-2-14Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.2"/>
    <path d="M109 121h0M149 119h0" stroke="#F38BC2" stroke-width="8" opacity=".45"/>
   </g>
-  <path d="M98 180Q120 174 124 154" fill="none" stroke="#1E8F70" stroke-width="14"/>
-  <path d="M98 180Q120 174 124 154" fill="none" stroke="#3DDBB0" stroke-width="8"/>
-  <path d="M128 150l10-5" stroke="#B5835A" stroke-width="9"/>
-  <path d="M128 150l10-5" stroke="#F6CFA8" stroke-width="4"/>
-  <circle cx="126" cy="152" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
+  <path d="M98 182Q116 178 118 160" fill="none" stroke="#1E8F70" stroke-width="14"/>
+  <path d="M98 182Q116 178 118 160" fill="none" stroke="#3DDBB0" stroke-width="8"/>
+  <path d="M122 154l11-6" stroke="#B5835A" stroke-width="10"/>
+  <path d="M122 154l11-6" stroke="#F6CFA8" stroke-width="5"/>
+  <circle cx="120" cy="157" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
  </g>
  <g stroke-linejoin="round">
   <path d="M28 16H130Q144 16 144 30V44Q144 58 130 58H84L72 74L68 58H28Q14 58 14 44V30Q14 16 28 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>

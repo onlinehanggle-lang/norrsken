@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
 <defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
 <circle cx="128" cy="140" r="106" fill="url(#g)"/>
-<ellipse cx="124" cy="224" rx="98" ry="9" fill="#0B1026" opacity=".45"/>
+<ellipse cx="126" cy="224" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
 <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
 <rect x="170" y="94" width="56" height="62" rx="6" fill="#FFFFFF" stroke="#AEB6D9"/>
 <path d="M170 114V100Q170 94 176 94H220Q226 94 226 100V114Z" fill="#FF6B81" stroke="#B83A50"/>
 <path d="M184 88v10M212 88v10" stroke="#7680A8" stroke-width="4"/>
-<g transform="translate(-30 14)">
-<path d="M82 210Q78 160 128 152Q178 160 174 210Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<g transform="translate(-30 8)">
+<path d="M82 216Q78 160 128 152Q178 160 174 216Z" fill="#8E7CF0" stroke="#5A47B8"/>
 <path d="M108 156Q128 174 148 156" fill="none" stroke="#5A47B8"/>
 <rect x="119" y="136" width="18" height="20" rx="7" fill="#D9A273" stroke="#9A6A40"/>
 <circle cx="98" cy="114" r="7" fill="#D9A273" stroke="#9A6A40"/>
@@ -22,17 +22,17 @@
 <path d="M116 123q12 16 24 0z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
 <path d="M143 128q3 6 0 9q-3-3 0-9z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
 </g>
-<path d="M52 222Q46 206 60 196M144 222Q150 206 136 196" fill="none" stroke="#5A47B8" stroke-width="15"/>
-<path d="M52 222Q46 206 60 196M144 222Q150 206 136 196" fill="none" stroke="#8E7CF0" stroke-width="9"/>
-<path d="M64 204H132Q134 214 124 214H72Q62 214 64 204Z" fill="#C98B4A" stroke="#8A5A2A"/>
-<rect x="60" y="192" width="76" height="13" rx="6" fill="#8A5A2A" stroke="#5E3A22"/>
-<path d="M60 190H136L128 198L120 192L108 200L100 192L88 198L80 192L70 198Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
-<path d="M58 186q5 6 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" fill="none" stroke="#3A8A45" stroke-width="9"/>
-<path d="M58 186q5 6 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" fill="none" stroke="#6BCB77" stroke-width="5"/>
-<path d="M62 184Q62 160 98 160Q134 160 134 184Z" fill="#C98B4A" stroke="#8A5A2A"/>
-<path d="M80 172l3-1M96 167h3M112 171l3 1M88 178h3M106 177h3" fill="none" stroke="#FFF4E0" stroke-width="3"/>
-<circle cx="60" cy="196" r="8" fill="#D9A273" stroke="#9A6A40"/>
-<circle cx="136" cy="196" r="8" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M62 215H134Q136 224 126 224H70Q60 224 62 215Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="58" y="205" width="80" height="11" rx="5.5" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M60 204H136L129 211L121 205L109 213L98 205L87 212L77 205L67 211Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M58 202q5 6 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" fill="none" stroke="#3A8A45" stroke-width="9"/>
+<path d="M58 202q5 6 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0" fill="none" stroke="#6BCB77" stroke-width="5"/>
+<path d="M62 202C62 188 76 180 98 180C120 180 134 188 134 202Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M80 192l3-1M96 186h3M112 190l3 1M88 197h3M106 196h3" fill="none" stroke="#FFF4E0" stroke-width="3"/>
+<path d="M72 176Q42 180 54 204M124 176Q154 180 142 204" fill="none" stroke="#5A47B8" stroke-width="15"/>
+<path d="M72 176Q42 180 54 204M124 176Q154 180 142 204" fill="none" stroke="#8E7CF0" stroke-width="9"/>
+<circle cx="56" cy="207" r="8" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="140" cy="207" r="8" fill="#D9A273" stroke="#9A6A40"/>
 </g>
 <g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" text-anchor="middle">
 <text x="198" y="109.5" font-size="14" fill="#FFFFFF">MON</text>

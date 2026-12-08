@@ -8,35 +8,37 @@ teach:
       md: |
         Most Swedish words are stressed on the **first syllable**, just like German: [[flicka]], [[svenska]], [[lyssna]].
 
-        The prefixes **be-** and **för-** are never stressed – exactly like German *be-* and *ver-*:
+        The prefixes **be-** and **för-** are unstressed – exactly like German *be-* and *ver-*:
 
         - [[betala]] (*to pay*) – {de:bezahlen}
         - [[förstå]] (*to understand*) – {de:verstehen}
 
-        Words borrowed from French or Latin stress the **end**: [[musik]], [[station]], [[restaurang]], and verbs in **-era**: [[studera]] – {de:studieren}.
+        But when **för-** means *before* – German *vor-* – it is usually stressed: [[förmiddag]] – {de:Vormittag}.
+
+        Words borrowed from French or Latin usually stress the **last** syllable, as in German: [[musik]], [[station]], [[restaurang]]. Verbs in **-era** stress the *e*: [[studera]] – {de:studieren}.
 
   - text:
       title: The two word accents
       md: |
-        Swedish has a melody that no other Germanic language has (except Norwegian): **two word accents**.
+        Swedish – like Norwegian, but unlike German or English – has a melody built into its words: **two word accents**.
 
-        - **Accent 1** is a single peak, like German or English. One-syllable words have it, and keep it when they get an ending: [[bil]] → [[bilen]].
-        - **Accent 2** is the typical Swedish **sing-song**: the pitch rises twice, *down-UP*. Most two-syllable words stressed on the first syllable have it: [[flicka]], [[gata]], [[pojke]], [[svenska]].
+        - **Accent 1** is a single peak, like German or English. One-syllable words have it, and keep it when they get the ending for *the*: [[bil]] → [[bilen]]. (Plurals in -ar and -or switch to accent 2: [[bilar]].)
+        - **Accent 2** is the typical Swedish **sing-song** with **two peaks**: the pitch falls on the stressed syllable and rises again on the next one. Most two-syllable words stressed on the first syllable have it: [[flicka]], [[gata]], [[pojke]], [[svenska]].
 
-        A few word pairs differ only in their accent – context always tells you which is meant, so don't worry. But hearing the melody is what makes you sound Swedish.
+        Some word pairs differ only in their accent – context always tells you which is meant, so don't worry. But the melody is what makes you sound Swedish, so listen for it.
 
   - compare:
       title: Same letters, different melody
       rows:
-        - { sv: "anden", en: "the duck – accent 1", note: "single peak" }
-        - { sv: "anden", en: "the spirit – accent 2", note: "sing-song (the phone's voice may not show the difference)" }
-        - { sv: "tomten", en: "the plot of land – accent 1" }
-        - { sv: "tomten", en: "Santa / the house gnome – accent 2" }
+        - { sv: "tanken", de: "der Tank", en: "the tank – accent 1", note: "single peak" }
+        - { sv: "tanken", de: "der Gedanke", en: "the thought – accent 2", note: "sing-song (the phone's voice may not show the difference)" }
+        - { sv: "biten", de: "das Stück", en: "the piece – accent 1" }
+        - { sv: "biten", de: "gebissen", en: "bitten – accent 2" }
 
   - table:
       title: Written vs spoken Swedish
       md: |
-        Swedes write one thing and say another for many of the most common words. You'll **write** the left column, but **hear and say** the right one. Both are always correct.
+        Swedes write one thing and say another for many of the most common words. You'll **write** the left column, but **hear and say** the right one – that's normal, correct Swedish, not slang.
       head: ["Written", "Spoken", "Meaning"]
       rows:
         - ["[[jag]]", "*ja*", "I"]
@@ -78,8 +80,8 @@ sounds:
   - id: stress-prefix
     title: Unstressed be- and för-
     words: ["betala", "förstå", "berätta", "förklara"]
-    hint: Like German be- and ver-, these prefixes are never stressed.
+    hint: Like German be- and ver-, these prefixes are unstressed.
   - id: accent-2
     title: The sing-song accent
     words: ["flicka", "gata", "pojke", "svenska", "lyssna"]
-    hint: Two-syllable words stressed on the first syllable rise twice – the Swedish melody.
+    hint: Most two-syllable words stressed on the first syllable have two pitch peaks – the Swedish melody.

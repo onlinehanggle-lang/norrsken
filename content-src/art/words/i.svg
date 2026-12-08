@@ -39,7 +39,7 @@
     </g>
   </g>
   <g stroke-linejoin="round">
-    <path d="M32 18 H94 Q108 18 108 32 V48 Q108 62 94 62 H84 L100 80 L70 62 H32 Q18 62 18 48 V32 Q18 18 32 18 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <path d="M32 18 H94 Q108 18 108 32 V48 Q108 62 94 62 H84 L100 76 L70 62 H32 Q18 62 18 48 V32 Q18 18 32 18 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
     <text x="63" y="50" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Eee!</text>
   </g>
 </svg>

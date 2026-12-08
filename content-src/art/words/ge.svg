@@ -19,14 +19,14 @@
 <rect x="42" y="78" width="64" height="14" rx="7" fill="#FFFFFF" stroke="#AEB6D9"/>
 <circle cx="120" cy="66" r="8" fill="#FFFFFF" stroke="#AEB6D9"/>
 <path d="M154 216Q152 174 188 168Q224 174 222 216Z" fill="#FFD66B" stroke="#C79A2E"/>
-<path d="M164 194Q152 188 152 176M214 192Q232 172 230 142" stroke="#C79A2E" stroke-width="15"/>
-<path d="M164 194Q152 188 152 176M214 192Q232 172 230 142" stroke="#FFD66B" stroke-width="9"/>
+<path d="M164 194Q152 188 152 176M212 198Q238 194 233 165" stroke="#C79A2E" stroke-width="15"/>
+<path d="M164 194Q152 188 152 176M212 198Q238 194 233 165" stroke="#FFD66B" stroke-width="9"/>
 <rect x="106" y="150" width="44" height="40" rx="3" fill="#6BCB77" stroke="#3A8A45"/>
 <path d="M128 150v40M106 170h44" stroke="#FF6B81" stroke-width="6"/>
 <path d="M128 150q-14-14-16-2q2 6 16 2q14 4 16-2q-2-12-16 2Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
 <path d="M114 200Q100 188 104 176" stroke="#2A86B5" stroke-width="15"/>
 <path d="M114 200Q100 188 104 176" stroke="#5BC8F5" stroke-width="9"/>
-<g fill="#F6CFA8" stroke="#B5835A"><circle cx="106" cy="172" r="8"/><circle cx="151" cy="172" r="8"/><circle cx="230" cy="136" r="8"/></g>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="106" cy="172" r="8"/><circle cx="151" cy="172" r="8"/><circle cx="233" cy="157" r="8"/></g>
 <path d="M128 112l4 10l10 4l-10 4l-4 10l-4-10l-10-4l10-4Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
 <g fill="#D9653B" stroke="#8F3A1C"><circle cx="156" cy="88" r="14"/><circle cx="220" cy="88" r="14"/></g>
 <circle cx="188" cy="128" r="36" fill="#F6CFA8" stroke="#B5835A"/>
@@ -39,5 +39,5 @@
 <circle cx="212" cy="142" r="4.5" fill="#F38BC2" opacity=".5"/>
 </g>
 <path d="M156 14H222Q236 14 236 28V40Q236 54 222 54H200L190 72L182 54H156Q142 54 142 40V28Q142 14 156 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
-<text x="189" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="27" fill="#1B1F3B" text-anchor="middle">Yeah!</text>
+<text x="189" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Yeah!</text>
 </svg>

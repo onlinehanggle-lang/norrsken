@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="30" y="118" width="36" height="96" fill="#FF6B81" stroke="#B83A50"/>
+<rect x="66" y="100" width="38" height="114" fill="#8E7CF0" stroke="#5A47B8"/>
+<rect x="104" y="122" width="36" height="92" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M140 96L155 52L170 96Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<rect x="140" y="96" width="30" height="118" fill="#FFF4E0" stroke="#C9B48F"/>
+<rect x="170" y="112" width="44" height="102" fill="#F38BC2" stroke="#B0538A"/>
+<circle cx="155" cy="114" r="7" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M155 114v-4M155 114h3" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M37 126h7v8h-7zM52 126h7v8h-7zM37 142h7v8h-7zM52 142h7v8h-7zM37 158h7v8h-7zM52 158h7v8h-7zM37 174h7v8h-7zM52 174h7v8h-7zM74 108h7v8h-7zM89 108h7v8h-7zM74 124h7v8h-7zM89 124h7v8h-7zM111 130h7v8h-7zM126 130h7v8h-7zM178 120h7v8h-7zM199 120h7v8h-7zM178 136h7v8h-7zM199 136h7v8h-7zM199 158h7v8h-7zM199 174h7v8h-7z" fill="#FFD66B" stroke="none"/>
+<path d="M98 188V214M158 188V214" stroke="#7680A8" stroke-width="9"/>
+<path d="M98 188V214M158 188V214" stroke="#B8C0E0" stroke-width="3"/>
+<rect x="70" y="148" width="116" height="42" rx="4" fill="#FFD66B" stroke="#C79A2E"/>
+<rect x="76" y="154" width="104" height="30" rx="2" fill="none" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M190 160q10 0 14 8M196 150q14 0 20 10" fill="none" stroke="#B8C0E0"/>
+<rect x="200" y="178" width="28" height="34" rx="3" fill="#FFD66B" stroke="#C79A2E" transform="rotate(24 214 195)"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B">
+<text x="86" y="179" font-size="26">STAD</text>
+<text x="214" y="204" font-size="26" text-anchor="middle" transform="rotate(24 214 195)">T</text>
+</g>
+<path d="M28 14H106Q120 14 120 28V42Q120 56 106 56H62L54 74L48 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="67" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Stadt!</text>
+</svg>

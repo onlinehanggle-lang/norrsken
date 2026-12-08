@@ -29,7 +29,7 @@
 </g>
 <text x="118" y="104" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="40" fill="#FFD66B">?</text>
 <g stroke-linejoin="round">
-<path d="M28 16H168Q182 16 182 30V44Q182 58 168 58H84L72 76L70 58H28Q14 58 14 44V30Q14 16 28 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
-<text x="98" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Welcher Weg?</text>
+<path d="M28 16H182Q196 16 196 30V44Q196 58 182 58H84L72 76L70 58H28Q14 58 14 44V30Q14 16 28 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="105" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Welcher Weg?</text>
 </g>
 </svg>

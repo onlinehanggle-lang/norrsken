@@ -1,0 +1,181 @@
+id: G04
+introduces: []
+intro: |
+  Remember how [[är]] stays the same for every person? That was no lucky exception – it's how **every** Swedish verb works. German needs {de:komme, kommst, kommt, kommen}, English sneaks an *-s* into *he comes*; Swedish just says [[kommer]], to everyone.
+
+  Here's the one ending almost every present tense shares, the few rebels you learn by heart, and why one form covers both *I'm coming* and *I'll come*.
+
+teach:
+  - text:
+      title: Spot the pattern
+      md: |
+        Here are nine verbs you already know, in the present tense. Tap them and look at their ends:
+
+        [[kommer]] · [[säger]] · [[går]] · [[ser]] · [[tar]] · [[har]] · [[får]] · [[blir]] · [[tror]]
+
+        Every one ends in **-r**. That **-r** *is* the Swedish present tense – and it never changes with the person. No *-e, -st, -t, -en* to pick from like in German, no *-s* to remember like in English.
+  - compare:
+      title: Four German forms, one Swedish
+      md: "German needs four forms of *kommen*, English two of *come*. Swedish? One."
+      rows:
+        - { sv: "jag kommer", de: "ich komme", en: "I come" }
+        - { sv: "du kommer", de: "du kommst", en: "you come" }
+        - { sv: "han kommer · hon kommer", de: "er kommt · sie kommt", en: "he comes · she comes" }
+        - { sv: "vi kommer", de: "wir kommen", en: "we come" }
+        - { sv: "ni kommer", de: "ihr kommt", en: "you come (several people)" }
+        - { sv: "de kommer", de: "sie kommen", en: "they come" }
+  - rule:
+      title: Where the -r comes from
+      md: |
+        Start from the dictionary form (the infinitive):
+
+        - **One-syllable verbs** simply add **-r**: [[gå]] → [[går]], [[se]] → [[ser]], [[ta]] → [[tar]].
+        - **Verbs ending in -a** either keep the -a and add -r (**-ar** – the biggest group, coming soon) or swap the -a for **-er**: [[komma]] → [[kommer]], [[säga]] → [[säger]].
+
+        You can't always tell from the infinitive whether it's -ar or -er, so learn every verb **with its present form** – each verb card shows it under *now*.
+  - table:
+      title: Your -r verbs so far
+      md: "Tap to hear them. One form each – for every person."
+      head: ["Infinitive", "Present", "German · English"]
+      rows:
+        - ["[[gå]]", "[[går]]", "gehen · go"]
+        - ["[[se]]", "[[ser]]", "sehen · see"]
+        - ["[[ta]]", "[[tar]]", "nehmen · take"]
+        - ["[[ha]]", "[[har]]", "haben · have"]
+        - ["[[få]]", "[[får]]", "bekommen, dürfen · get, may"]
+        - ["[[bli]]", "[[blir]]", "werden · become"]
+        - ["[[tro]]", "[[tror]]", "glauben · believe, think"]
+        - ["[[komma]]", "[[kommer]]", "kommen · come"]
+        - ["[[säga]]", "[[säger]]", "sagen · say"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "She sees it.", sv: "Hon ser det." }
+        - speak: { en: "They say no.", sv: "De säger nej.", note: "Written **de**, said *dom*." }
+        - read: { sv: "Han kommer också.", en: "He's coming too.", de: "Er kommt auch." }
+        - type: { en: "He takes a little.", sv: "Han tar lite." }
+        - listen: { sv: "Vi har allt.", en: "We have everything.", de: "Wir haben alles." }
+  - table:
+      title: The rebels
+      md: |
+        A handful of very common verbs skip the -r. Recognise them? German treats the very same verbs specially: {de:er kann, er will, er soll, er muss, er weiß} – no *-t*. And English says *he can, he must* – never *he cans*.
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[han är]]", "er ist", "he is"]
+        - ["[[han kan]]", "er kann", "he can"]
+        - ["[[han vill]]", "er will", "he wants"]
+        - ["[[han ska]]", "er soll", "he shall, he's going to"]
+        - ["[[han måste]]", "er muss", "he must"]
+        - ["[[han vet]]", "er weiß", "he knows"]
+  - text:
+      title: Watch out
+      md: |
+        - [[vill]] is German {de:will} – it means **want**, never the English future *will*.
+        - [[göra]] → [[gör]]: the stem already ends in *r*, so nothing more is added.
+        - [[finnas]] → [[finns]] ends in **-s**: it belongs to a small family you'll meet later. For now, just enjoy [[det finns]] – {de:es gibt}, *there is*.
+  - examples:
+      title: Rebels in action
+      md: "Tap a sentence to hear it. Notice: no *do*, just like German."
+      items:
+        - { sv: "Jag vet.", en: "I know.", de: "Ich weiß." }
+        - { sv: "Jag kan inte.", en: "I can't.", de: "Ich kann nicht." }
+        - { sv: "Hon vill inte.", en: "She doesn't want to.", de: "Sie will nicht." }
+        - { sv: "Måste du?", en: "Do you have to?", de: "Musst du?" }
+        - { sv: "Ska vi?", en: "Shall we?", de: "Sollen wir?" }
+        - { sv: "Det gör inget.", en: "It doesn't matter.", de: "Das macht nichts." }
+  - practice:
+      title: Rebels only
+      items:
+        - type: { en: "I know.", sv: "Jag vet.", accept: ["Jag vet det.", "Det vet jag."] }
+        - speak: { en: "Can you?", sv: "Kan du?", accept: ["Kan ni?"] }
+        - read: { sv: "Hon kan mycket.", en: "She knows a lot. / She can do a lot.", de: "Sie kann viel." }
+        - type: { en: "He doesn't want to.", sv: "Han vill inte.", note: "No *do*: just **vill** + **inte**, exactly like *Er will nicht*." }
+        - listen: { sv: "Måste jag? – Ja, du måste.", en: "Do I have to? – Yes, you have to.", de: "Muss ich? – Ja, du musst.", note: "German switches *muss* → *musst*; Swedish keeps **måste** for everyone." }
+  - rule:
+      title: One present for now and later
+      md: |
+        Like German, Swedish has **no** continuous tense – nothing like English *I am going*. [[jag går]] covers both *I go* and *I'm going*.
+
+        And just like {de:Ich komme gleich}, the present happily talks about the future. When it's clear you mean later, that's all you need: [[jag kommer sedan]] – *I'll come later*. Swedish does have future helpers too – you'll meet them further down the road – but, like German, it very often manages without them.
+  - compare:
+      title: "English needs -ing and will – Swedish doesn't"
+      rows:
+        - { sv: "Jag kommer!", de: "Ich komme!", en: "I'm coming!" }
+        - { sv: "Vi går nu.", de: "Wir gehen jetzt.", en: "We're leaving now." }
+        - { sv: "Jag tar det.", de: "Ich nehme es.", en: "I'll take it." }
+        - { sv: "Han kommer sedan.", de: "Er kommt nachher.", en: "He'll come later." }
+        - { sv: "Det blir bra.", de: "Das wird gut.", en: "It'll be fine." }
+  - examples:
+      title: Little phrases, big mileage
+      md: "You'll hear these every day – and many of them work word for word in German."
+      items:
+        - { sv: "Det går bra.", en: "That's fine. / It's going well.", de: "Das geht gut." }
+        - { sv: "Det går inte.", en: "That doesn't work.", de: "Das geht nicht." }
+        - { sv: "Jag tror det.", en: "I think so.", de: "Ich glaube schon." }
+        - { sv: "Jag tror inte det.", en: "I don't think so.", de: "Ich glaube nicht." }
+        - { sv: "Vi gör så.", en: "Let's do that.", de: "Machen wir es so." }
+        - { sv: "Kommer du med?", en: "Are you coming along?", de: "Kommst du mit?" }
+  - practice:
+      title: Now or later?
+      items:
+        - type: { en: "I'm coming!", sv: "Jag kommer!" }
+        - speak: { en: "I'll do it.", sv: "Jag gör det.", accept: ["Det gör jag."] }
+        - read: { sv: "Hon kommer sedan.", en: "She's coming later.", de: "Sie kommt nachher." }
+        - type: { en: "It'll be fine.", sv: "Det blir bra.", accept: ["Det går bra."], note: "**blir** = German *wird*: *Das wird gut*." }
+        - listen: { sv: "Kommer du med?", en: "Are you coming along?", de: "Kommst du mit?" }
+
+practice:
+  - type: { en: "She's coming now.", sv: "Hon kommer nu.", accept: ["Nu kommer hon."] }
+  - type: { en: "He says yes.", sv: "Han säger ja." }
+  - type: { en: "They take everything.", sv: "De tar allt." }
+  - type: { en: "I don't know.", sv: "Jag vet inte.", accept: ["Det vet jag inte."], note: "No *do* in Swedish: **vet** + **inte** – exactly *Ich weiß nicht*." }
+  - type: { en: "We'll take it.", sv: "Vi tar det.", accept: ["Det tar vi."], note: "No *will* needed – the present does the job, as in German *Wir nehmen es*." }
+  - type: { en: "Everyone knows that.", sv: "Alla vet det.", accept: ["Det vet alla."] }
+  - type: { en: "I think so.", sv: "Jag tror det.", accept: ["Det tror jag."], note: "Swedish says *I believe it*: **jag tror det** – not *så*." }
+  - type: { en: "It doesn't matter.", sv: "Det gör inget.", note: "Word for word German *Das macht nichts* – **inget** is *nichts*, the *nothing* form of **ingen**." }
+  - type: { en: "Nobody's coming.", sv: "Ingen kommer.", accept: ["Det kommer ingen."], note: "**ingen** already means *not anybody* – no **inte** needed, just like German *Keiner kommt*." }
+  - type: { en: "She has everything.", sv: "Hon har allt." }
+  - type: { en: "She's tired, but she's coming.", sv: "Hon är trött, men hon kommer." }
+  - speak: { en: "We're leaving now.", sv: "Vi går nu.", accept: ["Nu går vi."], note: "**går** = German *gehen* – and just like *Wir gehen jetzt*, it can also mean *leave*." }
+  - speak: { en: "Do you want to?", sv: "Vill du?", accept: ["Vill ni?"], note: "**vill** is German *will* = *want* – not the English future *will*." }
+  - speak: { en: "She can't.", sv: "Hon kan inte." }
+  - speak: { en: "I have to.", sv: "Jag måste.", note: "**måste** never gets an -r – just like *er muss*." }
+  - speak: { en: "Someone's coming.", sv: "Någon kommer.", accept: ["Det kommer någon."] }
+  - speak: { en: "He's getting tired.", sv: "Han blir trött.", note: "**blir** looks like *bleibt*, but it means *wird*: *Er wird müde*." }
+  - speak: { en: "Do you see it?", sv: "Ser du det?", accept: ["Ser ni det?"] }
+  - read: { sv: "Det går inte.", en: "It doesn't work. / That's not possible.", de: "Das geht nicht." }
+  - read: { sv: "Får jag?", en: "May I?", de: "Darf ich?", note: "**få** is *bekommen* – and *dürfen*. Here it's *dürfen*." }
+  - read: { sv: "Ingen vet.", en: "Nobody knows.", de: "Keiner weiß es." }
+  - read: { sv: "Han vet allt.", en: "He knows everything.", de: "Er weiß alles." }
+  - read: { sv: "Ska vi?", en: "Shall we?", de: "Sollen wir?", note: "**ska** = *soll* / *shall* – and like them, no ending." }
+  - listen: { sv: "Vi gör så.", en: "Let's do that.", de: "Machen wir es so." }
+  - listen: { sv: "Hon tar bara lite.", en: "She only takes a little.", de: "Sie nimmt nur ein bisschen." }
+  - listen: { sv: "Ni kommer också.", en: "You're all coming too.", de: "Ihr kommt auch." }
+  - listen: { sv: "Jag vill också.", en: "I want to, too.", de: "Ich will auch." }
+  - listen: { sv: "Man säger så.", en: "That's how you say it. / That's what people say.", de: "Man sagt das so." }
+
+patterns:
+  - id: present-r
+    title: "Present tense: -r for everyone"
+    md: "One form for every person, ending in -r: jag kommer, hon säger, vi går … And it covers *I'm coming* and *I'll come* too."
+    sentences:
+      - { sv: "Jag kommer nu.", en: "I'm coming now.", accept: ["Nu kommer jag."] }
+      - { sv: "Hon säger ja.", en: "She says yes." }
+      - { sv: "Vi går nu.", en: "We're leaving now.", accept: ["Nu går vi."] }
+      - { sv: "De ser det.", en: "They see it." }
+      - { sv: "Han tar allt.", en: "He takes everything." }
+      - { sv: "De har allt.", en: "They have everything." }
+      - { sv: "Det blir bra.", en: "It'll be fine.", accept: ["Det går bra."] }
+      - { sv: "Jag tror det.", en: "I think so.", accept: ["Det tror jag."] }
+      - { sv: "Ni kommer också.", en: "You (several people) are coming too." }
+      - { sv: "Någon kommer.", en: "Someone's coming.", accept: ["Det kommer någon."] }
+      - { sv: "Alla säger det.", en: "Everybody says so.", accept: ["Alla säger så.", "Det säger alla."] }
+      - { sv: "Han blir trött.", en: "He's getting tired." }
+      - { sv: "Ser du det?", en: "Do you see it?", accept: ["Ser ni det?"] }
+      - { sv: "Vi tar det.", en: "We'll take it.", accept: ["Det tar vi."] }
+      - { sv: "Jag gör det.", en: "I'll do it.", accept: ["Det gör jag."] }
+      - { sv: "Det går inte.", en: "It doesn't work." }
+      - { sv: "Kommer du med?", en: "Are you coming along?", accept: ["Kommer ni med?", "Ska du med?", "Ska ni med?"] }
+      - { sv: "Får jag?", en: "May I?" }
+      - { sv: "Ingen kommer.", en: "Nobody's coming.", accept: ["Det kommer ingen."] }
+      - { sv: "Hon får allt.", en: "She gets everything." }

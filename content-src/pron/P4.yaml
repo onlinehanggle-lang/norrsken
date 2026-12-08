@@ -22,11 +22,11 @@ teach:
       letters: "g + e i y ä ö"
       ipa: "j"
       md: |
-        Before a soft vowel, **g sounds like j** (German j, English y): [[ge]] (*to give*) sounds like *ye*.
+        Before a soft vowel, **g sounds like j** (German j, English y): [[ge]] (*to give*) sounds like German *je*.
 
         Before a hard vowel it stays a normal g: [[gå]], [[god]], [[gul]].
       de: "*ge* klingt wie *je*"
-      en: "*ge* sounds like *yeh*"
+      en: "*ge* sounds like *yay*, without the glide"
       examples: ["ge|to give", "göra|to do, make", "gärna|gladly", "gilla|to like", "gå|to go (hard g)", "god|good (hard g)"]
 
   - sound:
@@ -39,7 +39,7 @@ teach:
         [[köpa]] (*to buy*) starts like German *ch* in *ich*, followed by ö.
       de: "fast genau der *ich*-Laut"
       en: "like the *h* in *huge*, said with more air"
-      examples: ["köpa|to buy", "kär|in love", "kyrka|church", "kök|kitchen", "kille|guy", "katt|cat (hard k)"]
+      examples: ["köpa|to buy", "kär|in love", "kyrka|church", "kök|kitchen", "känna|to know, to feel", "katt|cat (hard k)"]
 
   - sound:
       title: SK before soft vowels = the sj-sound
@@ -56,8 +56,8 @@ teach:
   - rule:
       title: When the rule doesn't apply
       md: |
-        - In **unstressed endings** k and g stay hard: [[pojke]], [[flicka]].
-        - Some **loanwords** keep a hard k: [[kilo]].
+        - In **unstressed endings** k and g stay hard: [[pojke]] (*boy*), [[mage]] (*stomach*).
+        - Some **loanwords** keep a hard k or g: [[kilo]], [[gitarr]]. So does one everyday word you'll hear all the time: [[kille]] (*guy*) has a plain k.
         - After **l** or **r** at the end of a word, **g sounds like j**: [[berg]] (*mountain*) is *ber-j*, [[helg]] (*weekend*) is *hel-j*, [[arg]] (*angry*) is *ar-j*.
 
   - sound:
@@ -98,7 +98,7 @@ practice:
   - speakAloud: { sv: "köpa", en: "to buy", note: "k before ö = the ich-sound." }
   - speakAloud: { sv: "kyrka", en: "church" }
   - listen: { sv: "kök", en: "kitchen" }
-  - speakAloud: { sv: "kille", en: "guy" }
+  - speakAloud: { sv: "känna", en: "to know, to feel" }
   - speakAloud: { sv: "sked", en: "spoon", note: "sk before e = the sj-sound." }
   - speakAloud: { sv: "skola", en: "school", note: "Hard sk before o." }
   - speakAloud: { sv: "skön", en: "comfortable, nice" }
@@ -110,6 +110,7 @@ practice:
   - speakAloud: { sv: "tjugo", en: "twenty" }
   - speakAloud: { sv: "tjej", en: "girl" }
   - read: { sv: "pojke", en: "boy", note: "Unstressed ending: the k stays hard." }
+  - read: { sv: "kille", en: "guy", note: "The exception: a plain, hard k." }
 
 sounds:
   - id: soft-g

@@ -18,6 +18,8 @@
 <path d="M145 214Q145 206 161 205Q177 206 177 214Z" fill="#F38BC2" stroke="#B0538A"/>
 <circle cx="161" cy="192" r="15" fill="#9C6440" stroke="#5E3A22"/>
 <path d="M145.5 188C144 175 155 171 162 172C171 173 178 179 176.5 188C173 183 167 181 160 181C153 181 149 184 145.5 188Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M142 130Q164 132 170 113" fill="none" stroke="#B5835A" stroke-width="11"/>
+<path d="M142 130Q164 132 170 113" fill="none" stroke="#F6CFA8" stroke-width="5"/>
 <circle cx="121.3" cy="103.6" r="6.4" fill="#D9653B" stroke="#8F3A1C"/>
 <circle cx="150.7" cy="103.6" r="6.4" fill="#D9653B" stroke="#8F3A1C"/>
 <circle cx="136" cy="122" r="16.6" fill="#F6CFA8" stroke="#B5835A"/>
@@ -26,8 +28,6 @@
 <path d="M131.4 130.3q4.6 4.1 9.2 0ZM106 199q5 4.5 10 0ZM131 185q5 4.5 10 0ZM156 199q5 4.5 10 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
 <circle cx="125" cy="128.5" r="2.4" fill="#F38BC2" opacity=".6"/>
 <circle cx="147" cy="128.5" r="2.4" fill="#F38BC2" opacity=".6"/>
-<path d="M150 135Q166 129 170 113" fill="none" stroke="#B5835A" stroke-width="11"/>
-<path d="M150 135Q166 129 170 113" fill="none" stroke="#F6CFA8" stroke-width="5"/>
 <circle cx="171" cy="109" r="5.5" fill="#F6CFA8" stroke="#B5835A"/>
 <path d="M36 214Q44 198 52 214M216 214Q224 198 232 214" fill="#6BCB77" stroke="#3A8A45"/>
 </g>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="130" cy="142" r="104" fill="url(#g)"/>
+<ellipse cx="130" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M202 76Q195 90 206 102M227 92Q226 101 210 102" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M199 76L202 72L205 76Z" fill="#3DDBB0" stroke="#1E8F70" stroke-width="2"/>
+<ellipse cx="202" cy="58" rx="12" ry="14" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M224 92L227 88L230 92Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<ellipse cx="227" cy="76" rx="11" ry="13" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M196 54q1-5 5-7M222 73q1-5 4-6" stroke="#FFFFFF" stroke-width="2.5"/>
+<rect x="200" y="102" width="14" height="30" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M128 214V148H224V214Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M116 152L176 102L236 152Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M132 155V212M220 155V212" stroke="#FFFFFF" stroke-width="5"/>
+<rect x="150" y="158" width="52" height="18" rx="4" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<rect x="164" y="182" width="24" height="32" rx="3" fill="#FFF4E0" stroke="#C9B48F"/>
+<circle cx="183" cy="199" r="2" fill="#C79A2E"/>
+<g fill="#FFD66B" stroke="#FFFFFF"><rect x="139" y="182" width="19" height="19"/><rect x="194" y="182" width="19" height="19"/></g>
+<path d="M148.5 182V201M139 191.5H158M203.5 182V201M194 191.5H213" stroke="#FFFFFF" stroke-width="2"/>
+<g transform="translate(68 137.5) scale(.85) translate(-128 -124)" stroke-width="3.5">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="96" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="160" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M110 92L134 48L150 90Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<circle cx="134" cy="46" r="6" fill="#FFD66B" stroke="#C79A2E" stroke-width="2.5"/>
+<circle cx="126" cy="80" r="3" fill="#FFFFFF" stroke="none"/>
+<circle cx="138" cy="66" r="3" fill="#FFFFFF" stroke="none"/>
+<circle cx="140" cy="84" r="3" fill="#FFFFFF" stroke="none"/>
+<circle cx="119" cy="128" r="5" fill="#1B1F3B" stroke="none"/>
+<circle cx="145" cy="128" r="5" fill="#1B1F3B" stroke="none"/>
+<circle cx="121" cy="126" r="1.6" fill="#FFFFFF" stroke="none"/>
+<circle cx="147" cy="126" r="1.6" fill="#FFFFFF" stroke="none"/>
+<path d="M110 112q6-4 12-1M138 109q6-5 12-1" stroke="#8F3A1C" stroke-width="3"/>
+<ellipse cx="132" cy="146" rx="5" ry="6" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/>
+<circle cx="104" cy="138" r="4.5" fill="#F38BC2" stroke="none" opacity=".5"/>
+<circle cx="154" cy="138" r="4.5" fill="#F38BC2" stroke="none" opacity=".5"/>
+</g>
+<rect x="46" y="178" width="44" height="34" rx="3" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M68 179V211M47 195H89" stroke="#FFD66B" stroke-width="5"/>
+<path d="M68 178C58 166 52 176 68 178C84 176 78 166 68 178Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<circle cx="45" cy="194" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="91" cy="194" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M28 14H162Q176 14 176 28V40Q176 54 162 54H108L92 70L94 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="95" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Whose place?</text>
+<text x="176" y="172" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="14" fill="#1B1F3B" text-anchor="middle" letter-spacing="1">ANNA</text>
+</g>
+</svg>

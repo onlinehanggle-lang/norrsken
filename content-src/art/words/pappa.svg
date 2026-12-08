@@ -23,10 +23,10 @@
 <path d="M66 146Q52 140 50 128" fill="none" stroke="#B5835A" stroke-width="10"/>
 <path d="M66 146Q52 140 50 128" fill="none" stroke="#F6CFA8" stroke-width="5"/>
 <circle cx="50" cy="124" r="5.5" fill="#F6CFA8" stroke="#B5835A"/>
-<path d="M63 168Q62 142 84 138Q106 142 105 168Z" fill="#6BCB77" stroke="#3A8A45"/>
-<rect x="88" y="151" width="9" height="8" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
 <path d="M132 172Q108 182 70 172" fill="none" stroke="#AEB6D9" stroke-width="15"/>
 <path d="M132 172Q108 182 70 172" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M63 168Q62 142 84 138Q106 142 105 168Z" fill="#6BCB77" stroke="#3A8A45"/>
+<rect x="88" y="151" width="9" height="8" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
 <path d="M76 172L74 194" stroke="#2A86B5" stroke-width="11"/>
 <path d="M76 172L74 194" stroke="#5BC8F5" stroke-width="6"/>
 <path d="M92 172L94 194" stroke="#B83A50" stroke-width="11"/>

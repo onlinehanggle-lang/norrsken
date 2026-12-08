@@ -15,10 +15,10 @@
 <path d="M78 111h4" stroke="#2A3366" stroke-width="2"/>
 <circle cx="69" cy="111" r="9" stroke="#2A3366" stroke-width="2"/>
 <circle cx="91" cy="111" r="9" stroke="#2A3366" stroke-width="2"/>
-<path d="M88 134L110 128" stroke="#AEB6D9" stroke-width="7"/>
-<path d="M88 134L110 128" stroke="#FFFFFF" stroke-width="3"/>
-<circle cx="111" cy="128" r="3" fill="#FF6B81"/>
-<path d="M114 122q-8-8 0-16t0-16q-6-6 2-12" stroke="#B8C0E0"/>
+<path d="M88 134L111 137" stroke="#AEB6D9" stroke-width="7"/>
+<path d="M88 134L111 137" stroke="#FFFFFF" stroke-width="3"/>
+<circle cx="112" cy="137" r="3" fill="#FF6B81"/>
+<path d="M116 132C126 128 123 120 127 114S135 104 131 94" stroke="#B8C0E0"/>
 <path d="M148 82Q157.6 68.8 148 55.6Q138.4 68.8 148 82Q160.7 78.5 159.7 65.3Q147 68.8 148 82Q149 68.8 136.3 65.3Q135.3 78.5 148 82Q155.9 86.1 160.8 78.6Q152.8 74.5 148 82Q143.2 74.5 135.2 78.6Q140.1 86.1 148 82v7.2" fill="#6BCB77" stroke="#3A8A45" stroke-width="2"/>
 <path d="M146 214L218 194M150 194L222 214" stroke="#8A5A2A" stroke-width="13"/>
 <path d="M146 214L218 194M150 194L222 214" stroke="#C98B4A" stroke-width="7"/>

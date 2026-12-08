@@ -26,8 +26,8 @@
     <path d="M100 146 Q100 131 112 131 Q124 131 124 146 Q112 141 100 146 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
     <circle cx="92" cy="133" r="4.5" fill="#FF6B81" opacity=".5"/>
     <circle cx="132" cy="133" r="4.5" fill="#FF6B81" opacity=".5"/>
-    <path d="M0 -8 Q7 3 0 8 Q-7 3 0 -8 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2" transform="translate(72 110) rotate(-60)"/>
-    <path d="M0 -8 Q7 3 0 8 Q-7 3 0 -8 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2" transform="translate(152 110) rotate(60)"/>
+    <path d="M0 -8 Q7 3 0 8 Q-7 3 0 -8 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2" transform="translate(72 118) rotate(-60)"/>
+    <path d="M0 -8 Q7 3 0 8 Q-7 3 0 -8 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2" transform="translate(152 118) rotate(60)"/>
     <path d="M128 211 h12 M132 217 h9 M86 207 l-7 -4 M85 216 h-8" stroke="#B8C0E0" stroke-width="3"/>
     <path d="M186 142 L222 142 L204 198 Z" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3"/>
     <path d="M193 150 L211 178 M203 146 L216 165 M215 150 L197 178 M205 146 L192 165" stroke="#8A5A2A" stroke-width="2"/>

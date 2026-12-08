@@ -5,8 +5,8 @@
 <g stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
 <rect x="34" y="86" width="14" height="130" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
 <rect x="208" y="86" width="14" height="130" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
-<path d="M52 214C44 198 52 176 82 172C112 168 150 166 166 186C172 196 172 206 170 214Z" fill="#C98B4A" stroke="#8A5A2A"/>
-<ellipse cx="80" cy="200" rx="22" ry="14" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M59 214C51 198 59 176 88 172C116 168 150 166 166 186C172 196 172 206 170 214Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="86" cy="200" rx="22" ry="14" fill="#C98B4A" stroke="#8A5A2A"/>
 <g fill="#3B2A20" stroke="#22160F"><ellipse cx="102" cy="211" rx="8" ry="4.5"/><ellipse cx="134" cy="212" rx="8" ry="4.5"/><ellipse cx="176" cy="212" rx="8" ry="4.5"/></g>
 <path d="M125 130.3C109.1 127.7 103.8 113.2 110.4 103.9C113.1 113.2 119.7 115.8 125 113.2C122.3 105.2 125 98.6 130.2 96C130.2 105.2 134.2 110.5 139.5 110.5L138.2 122.4ZM183 130.3C198.9 127.7 204.2 113.2 197.6 103.9C194.9 113.2 188.3 115.8 183 113.2C185.7 105.2 183 98.6 177.8 96C177.8 105.2 173.8 110.5 168.5 110.5L169.8 122.4Z" fill="#FFF4E0" stroke="#C9B48F"/>
 <ellipse cx="130.2" cy="135.6" rx="10.6" ry="5.9" transform="rotate(-25 130.2 135.6)" fill="#C98B4A" stroke="#8A5A2A"/>

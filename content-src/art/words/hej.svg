@@ -37,10 +37,10 @@
 </g>
 <circle cx="36" cy="110" r="8" fill="#F6CFA8" stroke="#B5835A"/>
 <circle cx="225" cy="138" r="8" fill="#F6CFA8" stroke="#B5835A"/>
-<path d="M27 98l-5-5M37 96v-7M24 111h-7M234 126l4-5M238 137h5" stroke="#B8C0E0" stroke-width="2.5"/>
+<path d="M27 98l-5-5M37 96v-7M24 111h-7M233 126l4-5M237 138h4" stroke="#B8C0E0" stroke-width="2.5"/>
 </g>
 <g stroke-linejoin="round">
-<path d="M30 16H146Q160 16 160 30V44Q160 58 146 58H96L84 76L80 58H30Q16 58 16 44V30Q16 16 30 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
-<text x="88" y="46" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Hey, boss!</text>
+<path d="M30 16H152Q166 16 166 30V44Q166 58 152 58H96L84 76L80 58H30Q16 58 16 44V30Q16 16 30 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="91" y="46" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Hey, boss!</text>
 </g>
 </svg>

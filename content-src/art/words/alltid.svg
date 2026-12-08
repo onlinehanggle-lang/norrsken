@@ -21,8 +21,8 @@
 <path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
 <path d="M108 170Q128 180 148 170L128 204Z" fill="#FF6B81" stroke="#B83A50"/>
 <circle cx="128" cy="181" r="5" fill="#C98B4A" stroke="#8A5A2A" stroke-width="2.6"/>
-<circle cx="96" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
-<circle cx="160" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="85" cy="107" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="171" cy="107" r="14" fill="#D9653B" stroke="#8F3A1C"/>
 <circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
 <path d="M93 118C92 92 110 84 128 84S164 92 163 118C156 104 144 100 128 100S100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
 <ellipse cx="128" cy="96" rx="52" ry="10" fill="#C98B4A" stroke="#8A5A2A"/>
@@ -42,6 +42,6 @@
 </g>
 </g>
 </g>
-<path d="M76 16H228Q242 16 242 30V44Q242 58 228 58H136L114 76L120 58H76Q62 58 62 44V30Q62 16 76 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
-<text x="152" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Allzeit bereit!</text>
+<path d="M72 16H224Q238 16 238 30V44Q238 58 224 58H132L110 76L116 58H72Q58 58 58 44V30Q58 16 72 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="148" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Allzeit bereit!</text>
 </svg>

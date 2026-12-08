@@ -42,7 +42,7 @@
 <path d="M28 167l-4-5M24 178h-6" stroke="#B8C0E0" stroke-width="2.5"/>
 </g>
 <g stroke-linejoin="round">
-<path d="M30 14H176Q190 14 190 28V42Q190 56 176 56H98L86 74L82 56H30Q16 56 16 42V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
-<text x="103" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Ich kenne dich!</text>
+<path d="M30 14H184Q198 14 198 28V42Q198 56 184 56H98L86 74L82 56H30Q16 56 16 42V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="107" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Ich kenne dich!</text>
 </g>
 </svg>

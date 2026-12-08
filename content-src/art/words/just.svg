@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M172 160L157 216M196 160L211 216" fill="none" stroke="#8A5A2A" stroke-width="10"/>
+<path d="M172 160L157 216M196 160L211 216" fill="none" stroke="#C98B4A" stroke-width="5"/>
+<circle cx="184" cy="124" r="44" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="184" cy="124" r="32" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<circle cx="184" cy="124" r="20" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<circle cx="184" cy="124" r="8" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M134 140Q128 108 140 100" fill="none" stroke="#B8C0E0" stroke-dasharray="2 7"/>
+<path d="M161.5 109L161.5 98.2L151.6 91.5L149.9 101.2L141.6 106.5L151.5 113.2Z" fill="#3DDBB0" stroke="#1E8F70" stroke-width="2"/>
+<path d="M184 124L148.2 100.1" stroke="#7680A8" stroke-width="7"/>
+<path d="M184 124L148.2 100.1" stroke="#B8C0E0" stroke-width="3"/>
+<path d="M229 70l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M92 190Q118 184 125 154" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M92 190Q118 184 125 154" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+<g transform="translate(-56 6)">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M107 128q8-8 16 0M133 128q8-8 16 0" fill="none" stroke="#1B1F3B"/>
+<path d="M114 140q14 16 28 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M104 140h0M152 140h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+</g>
+<circle cx="126" cy="149" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<path d="M28 14H132Q146 14 146 28V42Q146 56 132 56H82L70 74L66 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="80" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Just det!</text>
+</svg>

@@ -1,0 +1,190 @@
+id: G06
+introduces: []
+intro: |
+  German asks with **w** (*was, wer, wo*), English with **wh** – and Swedish with **v**: [[vad]], [[vem]], [[var]]. Even better, the word order is pure German: question word, verb, subject – [[Var är du?]] is *Wo bist du?* And still no *do* in sight.
+
+teach:
+  - text:
+      title: v is the new w
+      md: |
+        You've met all seven question words already – now they get to work.
+
+        Most of them start with **v**, the Swedish version of German **w** and English **wh**: [[vad]] – *was* – *what*, [[vem]] – *wer* – *who*, [[var]] – *wo* – *where*. Only two rebels skip the v: [[när]] (*when*) and [[hur]] (*how*).
+  - table:
+      title: The seven question words
+      md: |
+        Tap a word to hear it. In speech [[vad]] usually loses its d – you'll hear **va?** all day long.
+
+        Two traps: [[när]] looks like *near* but means *wann*. And [[var]] is only *wo* – where something **is**. (*Wohin* gets its own word later.)
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[vad]]", "was", "what"]
+        - ["[[vem]]", "wer · wen · wem", "who"]
+        - ["[[var]]", "wo", "where"]
+        - ["[[varför]]", "warum", "why"]
+        - ["[[vilken]]", "welcher", "which"]
+        - ["[[när]]", "wann", "when"]
+        - ["[[hur]]", "wie", "how"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "where", sv: "var@var~where" }
+        - read: { sv: "varför", en: "why", de: "warum" }
+        - speak: { en: "who", sv: "vem" }
+        - listen: { sv: "när", en: "when", de: "wann", note: "Not *near* – **när** is *wann*." }
+        - type: { en: "how", sv: "hur" }
+
+  - rule:
+      title: Question word, verb, subject
+      md: |
+        The question word comes **first**, the verb **second**, then the subject:
+
+        ==question word → verb → subject==
+
+        That's German word order, slot for slot: *Wo **bist** du?* English needs helpers – *Where **do** you…?*, *What **are** you do**ing**?* – but Swedish, like German, simply puts the real verb straight after the question word.
+
+        One thing Swedish shares with English instead: a little word like [[från]] or [[på]] usually waits at the **end** – [[Var kommer du från?]] (*Where do you come from?*).
+  - compare:
+      title: Slot for slot like German
+      md: Same order, same verb slot – only English needs its *do* and *-ing*.
+      rows:
+        - { sv: "Var@var~where är du?", de: "Wo bist du?", en: "Where are you?" }
+        - { sv: "Vad gör du?", de: "Was machst du?", en: "What are you doing?" }
+        - { sv: "När kommer hon?", de: "Wann kommt sie?", en: "When is she coming?" }
+        - { sv: "Varför kommer du inte?", de: "Warum kommst du nicht?", en: "Why aren't you coming?", note: "**inte** goes after the subject – exactly where German puts *nicht*." }
+        - { sv: "Var@var~where kommer du från?", de: "Woher kommst du?", en: "Where do you come from?", note: "**från** waits at the end, like English *from*. Casual German does it too: *Wo kommst du **her**?*" }
+  - examples:
+      title: Questions for every day
+      md: |
+        Learn these as whole chunks. [[Hur är det?]] (literally *how is it?*) is the everyday *how are you?* – and [[Hur går det?]] is word for word *Wie geht es?*, though it means more *Wie läuft's?*
+
+        And just like *wie*, [[hur]] teams up with other words: [[hur många]] – *wie viele*, [[hur mycket]] – *wie viel*.
+      items:
+        - { sv: "Hej! Hur är det?", en: "Hi! How are you?", de: "Hallo! Wie geht's?" }
+        - { sv: "Bra, tack! Och du?", en: "Good, thanks! And you?", de: "Gut, danke! Und dir?" }
+        - { sv: "Hur går det?", en: "How's it going?", de: "Wie läuft's?" }
+        - { sv: "Vad tycker du?", en: "What do you think?", de: "Was meinst du?" }
+        - { sv: "Vad är det här?", en: "What's this?", de: "Was ist das hier?" }
+        - { sv: "Vad tänker du på?", en: "What are you thinking about?", de: "Woran denkst du?" }
+        - { sv: "Hur många är ni?", en: "How many of you are there?", de: "Wie viele seid ihr?" }
+        - { sv: "Varför inte?", en: "Why not?", de: "Warum nicht?" }
+        - { sv: "Vem vet?", en: "Who knows?", de: "Wer weiß?" }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "Where are you?", sv: "Var@var~where är du?", accept: ["Var@var~where är ni?"] }
+        - speak: { en: "What are you doing?", sv: "Vad gör du?", accept: ["Vad gör ni?"], note: "No *are … -ing* in Swedish: **gör** is *do* and *are doing* in one – like German *machst*." }
+        - type: { en: "When is she coming?", sv: "När kommer hon?" }
+        - read: { sv: "Varför kommer du inte?", en: "Why aren't you coming?", de: "Warum kommst du nicht?" }
+        - listen: { sv: "Hej! Hur är det?", en: "Hi! How are you?", de: "Hallo! Wie geht's?" }
+
+  - compare:
+      title: "vem: wer, wen and wem in one"
+      md: |
+        German changes *wer* with the case. Swedish doesn't bother: [[vem]] fits every slot, like everyday English *who*. Only *whose* gets its own form: [[vems]].
+      rows:
+        - { sv: "Vem är det?", de: "**Wer** ist das?", en: "**Who** is it?" }
+        - { sv: "Vem ser du?", de: "**Wen** siehst du?", en: "**Who** do you see?" }
+        - { sv: "Vem kommer du med?", de: "Mit **wem** kommst du?", en: "**Who** are you coming with?", note: "And again the little word goes to the **end** – like English." }
+        - { sv: "Vems bil är det?", de: "**Wessen** Auto ist das?", en: "**Whose** car is it?" }
+        - { sv: "Vem kommer?", de: "**Wer** kommt?", en: "**Who**'s coming?", note: "Here **vem** is the subject itself – so the verb follows straight away." }
+  - practice:
+      title: Who, whom, whose
+      items:
+        - type: { en: "Who do you see?", sv: "Vem ser du?", accept: ["Vem ser ni?"], note: "German needs *wen* – Swedish just says **vem**." }
+        - speak: { en: "Who are you coming with?", sv: "Vem kommer du med?", accept: ["Vem kommer ni med?", "Med vem kommer du?", "Med vem kommer ni?"], note: "**med** waits at the end – like English *with*. German needs *mit wem* up front." }
+        - listen: { sv: "Vems bil är det?", en: "Whose car is it?", de: "Wessen Auto ist das?" }
+
+  - rule:
+      title: vilken or vilket?
+      md: |
+        [[vilken]] is German *welcher*, and it agrees with its noun – the same en/ett switch you know from the articles:
+
+        - **en**-word → [[vilken]]: [[vilken dag?]]
+        - **ett**-word → [[vilket]]: [[vilket hus?]]
+
+        Question word and noun travel together into first place, then comes the verb: [[Vilken dag kommer han?]] – *An welchem Tag kommt er?*
+
+        English *what* + noun is usually [[vilken]] too: [[Vilken tid kommer du?]] – *What time are you coming?*
+
+        The plural is [[vilka]] – and it's also the *who* for several people: [[Vilka är de?]] – *Who are they?*
+  - table:
+      title: Which one?
+      md: |
+        The neuter **-t** is German's **-s**: *welches* – [[vilket]], just like *das* – [[det]]. German gender is a good hint, but only a hint: *das Auto* is [[en bil]], so it's [[vilken bil]].
+
+        Bonus: German's split *was … für* works in Swedish too. *Was hast du für ein Auto?* is [[Vad har du för bil?]] – just without the *ein*.
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[vilken dag]]", "welcher Tag", "which day"]
+        - ["[[vilken vän]]", "welcher Freund", "which friend"]
+        - ["[[vilken bil]]", "welches Auto", "which car"]
+        - ["[[vilket hus]]", "welches Haus", "which house"]
+        - ["[[vilket land]]", "welches Land", "which country"]
+        - ["[[vilket år]]", "welches Jahr", "which year"]
+  - practice:
+      title: Mixed check
+      items:
+        - type: { en: "Which country?", sv: "Vilket land?", note: "**ett land** → **vilket**." }
+        - speak: { en: "Which car is it?", sv: "Vilken bil är det?", note: "*welches Auto* – but **en bil**, so **vilken**." }
+        - type: { en: "What time is she coming?", sv: "Vilken tid kommer hon?", note: "*what* + noun = **vilken** – and **vilken tid** goes first as one block, then the verb." }
+        - speak: { en: "Where do you come from?", sv: "Var@var~where kommer du från?", accept: ["Var@var~where är du från?", "Var@var~where kommer ni från?", "Var@var~where är ni från?"], note: "**från** goes to the very end – *Where … from?*" }
+        - listen: { sv: "Vilken vän kommer du med?", en: "Which friend are you coming with?", de: "Mit welchem Freund kommst du?", note: "**vilken vän** up front, **med** at the end – like English." }
+
+practice:
+  - type: { en: "Where is Dad?", sv: "Var@var~where är pappa?" }
+  - read: { sv: "Vad behöver du?", en: "What do you need?", de: "Was brauchst du?" }
+  - speak: { en: "When does it start?", sv: "När börjar det?", accept: ["När börjar den?"] }
+  - type: { en: "What is she doing?", sv: "Vad gör hon?", note: "**gör** covers *does* and *is doing* – like German *macht*." }
+  - listen: { sv: "Var@var~where kommer hon från?", en: "Where does she come from?", de: "Woher kommt sie?" }
+  - type: { en: "Why are you here?", sv: "Varför är du här?", accept: ["Varför är ni här?"] }
+  - speak: { en: "Who's coming?", sv: "Vem kommer?", accept: ["Vilka kommer?"], note: "**vem** is the subject – straight on to the verb, like *Wer kommt?*" }
+  - read: { sv: "Vem känner du här?", en: "Who do you know here?", de: "Wen kennst du hier?", note: "**känner** = *kennen* – to know a person." }
+  - type: { en: "When is Mom coming?", sv: "När kommer mamma?" }
+  - listen: { sv: "Varför är hon så glad?", en: "Why is she so happy?", de: "Warum ist sie so froh?" }
+  - type: { en: "Who is it?", sv: "Vem är det?" }
+  - speak: { en: "How are you?", sv: "Hur är det?", accept: ["Hur går det?", "Hur har du det?", "Hur har ni det?"], note: "Word for word *how is it?* – the everyday greeting. Not *hur är du* – that sounds like *what are you like?*" }
+  - type: { en: "How do you know that?", sv: "Hur vet du det?", accept: ["Hur vet ni det?"], note: "German asks *woher* here – Swedish and English ask *how*." }
+  - read: { sv: "Vad säger du?", en: "What are you saying? / What do you say?", de: "Was sagst du?" }
+  - type: { en: "Which house is it?", sv: "Vilket hus är det?", note: "**ett hus** → **vilket**." }
+  - speak: { en: "Where is Mom?", sv: "Var@var~where är mamma?", note: "**mamma** works like a name here – no article, just like *Wo ist Mama?*" }
+  - listen: { sv: "Hur gör man det?", en: "How do you do that?", de: "Wie macht man das?", note: "**man** = German *man* – the general *you*." }
+  - type: { en: "Why isn't he coming?", sv: "Varför kommer han inte?", note: "**inte** after the subject – *Warum kommt er nicht?*" }
+  - speak: { en: "What do you think?", sv: "Vad tycker du?", accept: ["Vad tror du?", "Vad tycker ni?", "Vad tror ni?"], note: "**tycker** = opinion (*Was meinst du?*), **tror** = guess (*Was glaubst du?*), **tänker** = the thinking itself (*denken*)." }
+  - type: { en: "Whose house is it?", sv: "Vems hus är det?" }
+  - read: { sv: "Vilken tid kommer du?", en: "What time are you coming?", de: "Um wie viel Uhr kommst du?", note: "*what* + noun = **vilken**." }
+  - type: { en: "What are you thinking about?", sv: "Vad tänker du på?", accept: ["Vad tänker ni på?"], note: "**på** waits at the end – like English *about*." }
+  - listen: { sv: "Vem kommer du med?", en: "Who are you coming with?", de: "Mit wem kommst du?" }
+  - speak: { en: "Which country does she come from?", sv: "Vilket land kommer hon från?", accept: ["Från vilket land kommer hon?", "Vilket land är hon från?"] }
+  - type: { en: "Which day is he coming?", sv: "Vilken dag kommer han?", note: "**vilken dag** goes first as one block, then the verb – *An welchem Tag kommt er?*" }
+  - read: { sv: "Vilka är de?", en: "Who are they?", de: "Wer sind sie?", note: "Several people → **vilka** instead of **vem**. (**de** – said *dom*.)" }
+  - type: { en: "How much time do you have?", sv: "Hur mycket tid har du?", accept: ["Hur mycket tid har ni?"], note: "**hur mycket tid** goes first as one block – just like *Wie viel Zeit hast du?*" }
+  - listen: { sv: "Hur många är ni?", en: "How many of you are there?", de: "Wie viele seid ihr?" }
+  - speak: { en: "When do you have time?", sv: "När har du tid?", accept: ["När har ni tid?"], note: "Slot for slot German: *Wann hast du Zeit?*" }
+  - speak: { en: "Why not?", sv: "Varför inte?" }
+
+patterns:
+  - id: wh-question
+    title: "Question word + verb + subject"
+    md: "Question word first, verb second – like German: Var är du? = Wo bist du?"
+    sentences:
+      - { sv: "Var@var~where är du?", en: "Where are you?", accept: ["Var@var~where är ni?"] }
+      - { sv: "Vad gör du?", en: "What are you doing?", accept: ["Vad gör ni?"] }
+      - { sv: "När kommer hon?", en: "When is she coming?" }
+      - { sv: "Varför är du trött?", en: "Why are you tired?" }
+      - { sv: "Hur är det?", en: "How are you?", accept: ["Hur går det?", "Hur har du det?", "Hur har ni det?"] }
+      - { sv: "Vem är det?", en: "Who is it?" }
+      - { sv: "Vad tycker du?", en: "What do you think?", accept: ["Vad tror du?", "Vad tycker ni?", "Vad tror ni?"] }
+      - { sv: "Var@var~where är pappa?", en: "Where is Dad?" }
+      - { sv: "När börjar det?", en: "When does it start?", accept: ["När börjar den?"] }
+      - { sv: "Hur vet du det?", en: "How do you know that?", accept: ["Hur vet ni det?"] }
+      - { sv: "Varför kommer han inte?", en: "Why isn't he coming?" }
+      - { sv: "Vem kommer?", en: "Who's coming?", accept: ["Vilka kommer?"] }
+      - { sv: "Vem ser du?", en: "Who do you see?", accept: ["Vem ser ni?"] }
+      - { sv: "Vilken bil har du?", en: "Which car do you have?", accept: ["Vilken bil har ni?", "Vad har du för bil?", "Vad har ni för bil?"] }
+      - { sv: "Vilket land kommer hon från?", en: "Which country does she come from?", accept: ["Från vilket land kommer hon?", "Vilket land är hon från?"] }
+      - { sv: "Var@var~where kommer du från?", en: "Where do you come from?", accept: ["Var@var~where är du från?", "Var@var~where kommer ni från?", "Var@var~where är ni från?"] }
+      - { sv: "Vad tänker du på?", en: "What are you thinking about?", accept: ["Vad tänker ni på?"] }
+      - { sv: "När har du tid?", en: "When do you have time?", accept: ["När har ni tid?"] }
+      - { sv: "Hur många är ni?", en: "How many of you are there?" }
+      - { sv: "Vems hus är det?", en: "Whose house is it?" }

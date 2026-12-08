@@ -34,9 +34,7 @@
     </g>
     <path d="M162 176 Q132 194 146 156" fill="none" stroke="#5A47B8" stroke-width="15"/>
     <path d="M162 176 Q132 194 146 156" fill="none" stroke="#8E7CF0" stroke-width="9"/>
-    <path d="M143 148 L131 141" stroke="#9A6A40" stroke-width="9"/>
-    <path d="M143 148 L131 141" stroke="#D9A273" stroke-width="4"/>
-    <circle cx="147" cy="152" r="8" fill="#D9A273" stroke="#9A6A40"/>
+    <path d="M-9 -4 Q-9 -9 -4 -9 H16 Q20 -9 20 -5.5 Q20 -2 16 -2 H8 V5 Q8 9 4 9 H-4 Q-9 9 -9 4 Z M8 2.5 H3" transform="translate(146 151) rotate(12) scale(-1.1 1.1)" fill="#D9A273" stroke="#9A6A40" stroke-width="2.7"/>
   </g>
   <g stroke-linejoin="round">
     <path d="M150 16 H222 Q236 16 236 30 V44 Q236 58 222 58 H192 L180 72 L176 58 H150 Q136 58 136 44 V30 Q136 16 150 16 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>

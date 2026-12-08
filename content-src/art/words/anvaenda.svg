@@ -25,7 +25,8 @@
 <circle cx="128" cy="108" r="30" fill="#F6CFA8" stroke="#B5835A"/>
 <path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="7"/>
 <path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
-<path d="M116 124q12-6 24 0M110 95q7-4 13 0M133 95q7-4 13 0" stroke="#7680A8"/>
+<path d="M119 130q9 11 18 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M116 124q12-6 24 0M110 94q7-5 13-1M133 93q7-4 13 1" stroke="#7680A8"/>
 <ellipse cx="120" cy="106" rx="3" ry="3.8" fill="#1B1F3B"/>
 <ellipse cx="142" cy="106" rx="3" ry="3.8" fill="#1B1F3B"/>
 <path d="M108 106a9 9 0 0 0 18 0a9 9 0 0 0-18 0M130 106a9 9 0 0 0 18 0a9 9 0 0 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.4"/>
@@ -36,7 +37,7 @@
 <path d="M174 130l3-5M180 136l5-2M180 145l5 2" stroke="#FFFFFF" stroke-width="2.5"/>
 </g>
 <g stroke-linejoin="round">
-<path d="M28 14H150Q164 14 164 28V42Q164 56 150 56H86L74 80L70 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
-<text x="89" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Anwendung!</text>
+<path d="M28 14H156Q170 14 170 28V42Q170 56 156 56H86L74 80L70 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="92" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Anwendung!</text>
 </g>
 </svg>

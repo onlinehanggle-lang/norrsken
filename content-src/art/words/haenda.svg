@@ -18,7 +18,7 @@
 <circle cx="139" cy="113" r="4" fill="#1B1F3B"/>
 <path d="M109 99q6-5 12-2M135 97q6-3 12 2" stroke="#22160F"/>
 <ellipse cx="128" cy="129" rx="5" ry="6.5" fill="#FF6B81" stroke="#B83A50"/>
-<path d="M164 86q5 8 0 12q-5-4 0-12Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.4"/>
+<path d="M167 92q5 8 0 12q-5-4 0-12Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.4"/>
 </g>
 <g fill="#D9A273" stroke="#9A6A40">
 <g transform="translate(70 104) scale(1.1)">
@@ -34,7 +34,11 @@
 <rect x="188" y="62" width="36" height="10" rx="3" fill="#B8C0E0" stroke="#7680A8"/>
 <path d="M192 62Q192 34 206 34Q220 34 220 62Z" fill="#5BC8F5" stroke="#2A86B5"/>
 <path d="M200 56Q199 46 204 41" stroke="#FFFFFF"/>
-<path d="M184 40l-7-4M206 26v-8M228 40l7-4M182 56h-8M230 56h8" stroke="#5BC8F5"/>
+<path d="M206 26v-8M228 40l7-4M182 56h-8M230 56h8" stroke="#5BC8F5"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="30">
+<text x="110" y="86" fill="#FFD66B" transform="rotate(-8 124 76)">?</text>
+<text x="128" y="84" fill="#FF6B81" transform="rotate(8 124 76)">!</text>
 </g>
 <g stroke-linejoin="round">
 <path d="M28 14H152Q166 14 166 28L182 34L166 40V42Q166 56 152 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>

@@ -15,11 +15,12 @@
 <path d="M144 162V220" stroke="#2A86B5"/>
 <circle cx="136" cy="184" r="3" fill="#FFFFFF"/>
 <circle cx="136" cy="202" r="3" fill="#FFFFFF"/>
-<path d="M182 184Q212 176 206 142" fill="none" stroke="#2A86B5" stroke-width="15"/>
-<path d="M182 184Q212 176 206 142" fill="none" stroke="#5BC8F5" stroke-width="9"/>
-<rect x="202.5" y="112" width="7" height="22" rx="3.5" fill="#F6CFA8" stroke="#B5835A"/>
-<circle cx="206" cy="138" r="8" fill="#F6CFA8" stroke="#B5835A"/>
-<path d="M195 112q-5 7 0 14M217 112q5 7 0 14" fill="none" stroke="#B8C0E0"/>
+<path d="M182 184Q210 178 207 148" fill="none" stroke="#2A86B5" stroke-width="15"/>
+<path d="M182 184Q210 178 207 148" fill="none" stroke="#5BC8F5" stroke-width="9"/>
+<rect x="199" y="104" width="8" height="28" rx="4" fill="#F6CFA8" stroke="#B5835A"/>
+<rect x="197" y="126" width="20" height="21" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M209 132h8M209 138h8M198 141q6 1 12-3" fill="none" stroke="#B5835A" stroke-width="2"/>
+<path d="M191 106q-5 7 0 14M215 106q5 7 0 14" fill="none" stroke="#B8C0E0"/>
 <circle cx="114" cy="118" r="7" fill="#F6CFA8" stroke="#B5835A"/>
 <circle cx="174" cy="118" r="7" fill="#F6CFA8" stroke="#B5835A"/>
 <circle cx="144" cy="114" r="30" fill="#F6CFA8" stroke="#B5835A"/>

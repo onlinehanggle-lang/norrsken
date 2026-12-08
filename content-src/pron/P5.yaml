@@ -9,8 +9,8 @@ teach:
         Swedes say the sj-sound in many ways, and all of them are fine. The easiest way for a German speaker:
 
         1. Say the German **ach**-sound (as in *Bach*).
-        2. Now **round your lips** as if you were saying *u*.
-        3. Let lots of air through – no voice.
+        2. Now **round your lips and push them forward**, as for German *u* in *gut* (not the squeezed Swedish u).
+        3. Let lots of air through, softly – no scraping, no voice.
 
         English speakers can start from **sh** and round the lips more. Either way you land in the right place: [[sju]] (*seven*).
 
@@ -27,7 +27,7 @@ teach:
         - **sk** + soft vowel [[sked]], [[skön]]
         - **sch** [[dusch]] (*shower*)
         - **ch** in French loans [[choklad]], [[chef]] (*boss*)
-        - **-tion / -sion** [[station]] (*sta-sjoon*), [[information]]
+        - **-tion / -sion** [[station]] (*sta-sjoon*), [[information]], [[diskussion]]
       de: "*ach* mit gerundeten Lippen"
       en: "a rounded, breathy *sh*"
       examples: ["sju|seven", "sjuk|sick", "sjö|lake", "skjorta|shirt", "stjärna|star", "dusch|shower", "choklad|chocolate", "station|station"]
@@ -53,6 +53,10 @@ teach:
         - **rn** [[barn]] (*child*)
         - **rl** [[kärlek]] (*love*)
         - **rs** sounds like English **sh**: [[först]] (*first*), [[kurs]] (*course*)
+
+        Watch the vowel: before **rd, rn** and **rl** it's often **long**, even though two consonants follow – [[barn]], [[bord]], [[gård]]. Before **rt** and **rs** it's usually short: [[kort]], [[kurs]].
+
+        The blends belong to the **tongue-tip r**. A back r – your German one, or the one they use in Skåne – doesn't melt: southern Swedes simply say r and d one after the other. So even if you keep your German r elsewhere, try the curled sound here: drop the r and curl your tongue tip back for the d, t, n, l or s.
       de: "das r verschmilzt mit dem nächsten Laut – kein eigenes r mehr"
       en: "like American *card*, *art*; *rs* = *sh*"
       examples: ["bord|table", "kort|short, card", "svart|black", "barn|child", "kärlek|love", "först|first"]
@@ -60,7 +64,7 @@ teach:
   - rule:
       title: It happens across words too
       md: |
-        The blend also happens between words in normal speech: [[har du]] sounds like *ha-du* with a curled d, and [[var så god]] (*here you go*) is one word: *varsågod*.
+        The blend also happens between words in normal speech: [[har du]] sounds like *ha-du* with a curled d, and in [[var så god]] (*here you go*) the r and s melt into one *sh* – Swedes say it as one word: *va-shå-god*.
 
         You don't have to do this to be understood – but listen for it, and it will come by itself.
 
@@ -86,11 +90,11 @@ practice:
   - speakAloud: { sv: "bord", en: "table", note: "rd melts into one sound." }
   - speakAloud: { sv: "kort", en: "short, card" }
   - speakAloud: { sv: "svart", en: "black" }
-  - speakAloud: { sv: "barn", en: "child" }
+  - speakAloud: { sv: "barn", en: "child", note: "Long a – then rn melts into one curled n." }
   - listen: { sv: "kärlek", en: "love" }
   - speakAloud: { sv: "först", en: "first", note: "rs sounds like English sh." }
   - speakAloud: { sv: "kurs", en: "course" }
-  - read: { sv: "var så god", en: "here you go / please", note: "Said as one word: *varsågod*." }
+  - read: { sv: "var så god", en: "here you go / please", note: "Said as one word, with rs = sh: *va-shå-god*." }
 
 sounds:
   - id: sj-sound

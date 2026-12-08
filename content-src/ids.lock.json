@@ -3002,7 +3002,16 @@
     "yttre"
   ],
   "patterns": [
-    "pron-vara"
+    "definite-plural",
+    "definite-suffix",
+    "en-ett",
+    "neg-inte",
+    "plural",
+    "present-r",
+    "pron-vara",
+    "v2-inversion",
+    "wh-question",
+    "yn-question"
   ],
   "sounds": [
     "aa-sound",

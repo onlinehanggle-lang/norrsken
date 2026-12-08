@@ -9,7 +9,7 @@
 <path d="M182 40V184M142 46H222" stroke="#C98B4A"/>
 <path d="M146 48h72q8 36-4 72h-64q-12-36-4-72z" fill="#FFFFFF" stroke="#AEB6D9"/>
 <path d="M160 48h14v72h-14zM190 48h14v72h-14z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
-<path d="M143 146q-11-4-9-20q6 12 14 13zm26 0q11-4 9-20q-6 12-14 13zm2-6q-11-4-9-20q6 12 14 13zm26 0q11-4 9-20q-6 12-14 13zm2 6q-11-4-9-20q6 12 14 13zm26 0q11-4 9-20q-6 12-14 13z" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<path d="M143 146q-11-4-9-20q6 12 14 13zm28-6q-11-4-9-20q6 12 14 13zm26 0q11-4 9-20q-6 12-14 13z" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
 <circle cx="156" cy="154" r="14" fill="#F6CFA8" stroke="#B5835A"/>
 <circle cx="212" cy="154" r="14" fill="#F6CFA8" stroke="#B5835A"/>
 <circle cx="184" cy="148" r="14" fill="#F6CFA8" stroke="#B5835A"/>

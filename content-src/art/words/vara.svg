@@ -32,8 +32,8 @@
     <path d="M74 176 Q68 206 110 198" fill="none" stroke="#5BC8F5" stroke-width="9"/>
     <circle cx="114" cy="196" r="8" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
     <circle cx="195" cy="151" r="8" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
-    <ellipse cx="186" cy="98" rx="8" ry="6" transform="rotate(-20 186 98)" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
-    <path d="M193 96 V66 Q204 70 206 84" fill="none" stroke="#C79A2E" stroke-width="3"/>
+    <ellipse cx="180" cy="106" rx="8" ry="6" transform="rotate(-20 180 106)" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+    <path d="M187 104 V74 Q198 78 200 92" fill="none" stroke="#C79A2E" stroke-width="3"/>
     <ellipse cx="208" cy="76" rx="8" ry="6" transform="rotate(-20 208 76)" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
     <ellipse cx="229" cy="68" rx="8" ry="6" transform="rotate(-20 229 68)" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
     <path d="M215 74 V44 L236 36 V66" fill="none" stroke="#B0538A" stroke-width="3"/>

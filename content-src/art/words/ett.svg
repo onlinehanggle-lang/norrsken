@@ -9,11 +9,11 @@
 <path d="M178 172L206 148L234 172Z" fill="#2A3366" stroke="#1B1F3B"/>
 <rect x="193" y="188" width="12" height="24" rx="2" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
 <rect x="210" y="180" width="10" height="10" fill="#FFD66B" stroke="#FFFFFF" stroke-width="2"/>
-<path d="M152 178V68" stroke="#8A5A2A" stroke-width="9"/>
-<path d="M152 178V68" stroke="#C98B4A"/>
-<rect x="155" y="70" width="54" height="34" rx="2" fill="#5BC8F5" stroke="#2A86B5"/>
-<path d="M175 71.5V102.5M156.5 87H207.5" stroke="#FFD66B" stroke-width="7" stroke-linecap="butt"/>
-<circle cx="152" cy="65" r="5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M152 178V75" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M152 178V75" stroke="#C98B4A"/>
+<rect x="155" y="77" width="54" height="34" rx="2" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M175 78.5V109.5M156.5 94H207.5" stroke="#FFD66B" stroke-width="7" stroke-linecap="butt"/>
+<circle cx="152" cy="72" r="5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
 <path d="M124 194Q146 184 150 154" fill="none" stroke="#B5835A" stroke-width="15"/>
 <path d="M124 194Q146 184 150 154" fill="none" stroke="#F6CFA8" stroke-width="9"/>
 <circle cx="151" cy="150" r="8" fill="#F6CFA8" stroke="#B5835A"/>
@@ -33,9 +33,9 @@
 <g stroke-linejoin="round" stroke-width="3">
 <path d="M38 14H216Q230 14 230 28V44Q230 58 216 58H110L98 76L96 58H38Q24 58 24 44V28Q24 14 38 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
 <g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700">
-<text x="121" y="44" font-size="20" fill="#7680A8" text-anchor="end">das Kind</text>
-<text x="130" y="44" font-size="22" fill="#1B1F3B">ett barn!</text>
+<text x="118" y="44" font-size="20" fill="#7680A8" text-anchor="end">das Kind</text>
+<text x="127" y="44" font-size="22" fill="#1B1F3B">ett barn!</text>
 </g>
-<path d="M37 37H121" stroke="#FF6B81" stroke-linecap="round"/>
+<path d="M34 37H118" stroke="#FF6B81" stroke-linecap="round"/>
 </g>
 </svg>

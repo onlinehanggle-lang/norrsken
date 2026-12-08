@@ -17,12 +17,11 @@
 <path d="M128 156v3M134 154v3M140 155v3" stroke="#FFF4E0" stroke-width="4"/>
 <circle cx="166" cy="94" r="36"/>
 <path d="M152 118q-8 8-4 18q6-6 10-14M180 118q8 8 4 18q-6-6-10-14" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
-<path d="M166 110Q204 114 208 80Q210 62 198 60" fill="none" stroke-width="20"/>
-<path d="M166 110Q204 114 208 80Q210 62 198 60" fill="none" stroke="#B8C0E0" stroke-width="14"/>
+<path d="M166.9 101.5Q196.5 104.7 199.6 79Q200.7 69.1 196.6 68.4A8.5 8.5 0 0 1 199.4 51.6Q219.3 55 216.4 80.9Q211.5 123.3 165.1 118.5"/>
 <path d="M190 60q-2 4 2 8M141 84q8-6 17-3M170 81q8-3 17 3" fill="none" stroke-width="2.5"/>
 <path d="M145.5 97a4.5 5.5 0 0 0 9 0zM173.5 97a4.5 5.5 0 0 0 9 0z" fill="#1B1F3B" stroke="none"/>
 <path d="M142 98a8 8 0 0 1 16 0zM170 98a8 8 0 0 1 16 0z" stroke-width="2.5"/>
-<g fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"><circle cx="212" cy="46" r="4"/><circle cx="222" cy="37" r="5.5"/><circle cx="20" cy="198" r="3"/><circle cx="28" cy="192" r="2"/></g>
+<g fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"><circle cx="20" cy="198" r="3"/><circle cx="28" cy="192" r="2"/></g>
 <path d="M54 196L28 208M62 196L80 202L82 210" fill="none" stroke-width="14"/>
 <path d="M54 196L28 208M62 196L80 202L82 210" fill="none" stroke="#B8C0E0" stroke-width="9"/>
 <path d="M16 216H36Q40 216 40 212Q40 209 36 208L29 206Q26 202 21 204L16 205ZM76 218H96Q100 218 100 214Q100 211 96 210L89 208Q86 204 81 206L76 207Z" fill="#FF6B81" stroke="#B83A50"/>

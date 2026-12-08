@@ -18,10 +18,10 @@
 <rect x="64" y="176" width="38" height="38" rx="5" fill="#5BC8F5" stroke="#2A86B5"/>
 <rect x="106" y="176" width="38" height="38" rx="5" fill="#5BC8F5" stroke="#2A86B5"/>
 <g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="27" fill="#1B1F3B" text-anchor="middle" stroke="none"><text x="41" y="205">O</text><text x="83" y="205">F</text><text x="125" y="205">T</text>
-<g transform="rotate(10 169 189)"><rect x="150" y="170" width="38" height="38" rx="5" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/><text x="169" y="199">A</text></g></g>
-<path d="M140 178Q148 168 156 176V186Q153 192 151 186Q148 194 145 186Q142 190 140 185Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
-<path d="M140 172Q162 154 180 162" fill="none" stroke="#B5835A" stroke-width="13"/>
-<path d="M140 172Q162 154 180 162" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+<g transform="rotate(10 169 189)"><rect x="150" y="170" width="38" height="38" rx="5" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/><text x="169" y="199">A</text>
+<path d="M157 174Q149 171 147.5 177Q144.5 181 147 185Q144 189 146.5 193V200Q146.5 205 149.5 205Q152.5 205 152.5 200V197Q153 194 157 194Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/></g></g>
+<path d="M135 171Q160 152 180 162" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M135 171Q160 152 180 162" fill="none" stroke="#F6CFA8" stroke-width="7"/>
 <circle cx="182" cy="164" r="8" fill="#F6CFA8" stroke="#B5835A"/>
 <path d="M202 214V184Q202 180 206 180H222Q226 180 226 184V214Z" fill="#FFFFFF" stroke="#AEB6D9"/>
 <path d="M202 192H226V202H202Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>

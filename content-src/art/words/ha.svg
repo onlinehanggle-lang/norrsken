@@ -28,8 +28,8 @@
       <circle cx="158" cy="154" r="2"/>
       <circle cx="156" cy="184" r="2"/>
     </g>
-    <path d="M76 200 Q96 200 114 188" fill="none" stroke="#2A86B5" stroke-width="15"/>
-    <path d="M76 200 Q96 200 114 188" fill="none" stroke="#5BC8F5" stroke-width="9"/>
+    <path d="M64 198 Q94 202 114 188" fill="none" stroke="#2A86B5" stroke-width="15"/>
+    <path d="M64 198 Q94 202 114 188" fill="none" stroke="#5BC8F5" stroke-width="9"/>
     <circle cx="116" cy="186" r="8" fill="#F6CFA8" stroke="#B5835A"/>
     <g fill="#FFD66B" stroke="#C79A2E" stroke-width="2">
       <circle cx="90" cy="141" r="2.5"/>

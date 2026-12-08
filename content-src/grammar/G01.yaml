@@ -9,7 +9,7 @@ teach:
   - text:
       title: Who's who
       md: |
-        Personal pronouns are the most frequent words in any language – in Swedish, [[jag]] (*I*) is the single most common word in everyday speech.
+        Personal pronouns are among the most frequent words in any language – [[jag]] (*I*) is the single most common word in Swedish film and TV dialogue.
 
         Here come the first four. Listen to each one, and look at its memory hook.
   - words: [jag, du, han, hon]
@@ -56,7 +56,7 @@ teach:
         - { sv: "du är", de: "du bist", en: "you are" }
         - { sv: "han är · hon är", de: "er ist · sie ist", en: "he is · she is" }
         - { sv: "vi är", de: "wir sind", en: "we are" }
-        - { sv: "ni är", de: "ihr seid", en: "you are" }
+        - { sv: "ni är", de: "ihr seid", en: "you are (several people)" }
         - { sv: "de är", de: "sie sind", en: "they are" }
   - words: [glad, troett, haer, daer, ja, nej, och]
   - examples:
@@ -66,16 +66,17 @@ teach:
         - { sv: "Jag är glad.", en: "I am happy.", de: "Ich bin froh." }
         - { sv: "Du är trött.", en: "You are tired.", de: "Du bist müde." }
         - { sv: "Hon är här.", en: "She is here.", de: "Sie ist hier." }
-        - { sv: "Vi är där.", en: "We are there.", de: "Wir sind da." }
+        - { sv: "Vi är där.", en: "We are there.", de: "Wir sind dort." }
         - { sv: "Ja, det är han.", en: "Yes, it's him.", de: "Ja, das ist er." }
-        - { sv: "Jag är här och du är där.", en: "I'm here and you're there." }
+        - { sv: "Jag är här och du är där.", en: "I'm here and you're there.", accept: ["Jag är här och ni är där."] }
   - rule:
-      title: Two spoken shortcuts
+      title: Three spoken shortcuts
       md: |
         - [[jag]] is usually said **ja** – the g disappears.
         - [[de]] (*they*) is said **dom**.
+        - [[det]] (*it*) is usually said **de** – the t disappears.
 
-        You write *jag* and *de*, but you'll hear *ja* and *dom* all the time.
+        You write *jag*, *de* and *det*, but you'll hear *ja*, *dom* and *de* all the time. So the *de* you hear is usually **det**.
   - practice:
       title: Build a sentence
       items:
@@ -86,7 +87,7 @@ teach:
 
 practice:
   - type: { en: "I am happy.", sv: "Jag är glad." }
-  - type: { en: "You are tired.", sv: "Du är trött." }
+  - type: { en: "You (one person) are tired.", sv: "Du är trött." }
   - type: { en: "He is here.", sv: "Han är här." }
   - type: { en: "She is there.", sv: "Hon är där." }
   - type: { en: "They are here.", sv: "De är här.", note: "**de** – said *dom*." }
@@ -105,7 +106,7 @@ practice:
   - listen: { sv: "Ja, det är vi.", en: "Yes, it's us." }
   - listen: { sv: "Hon är här och han är där.", en: "She is here and he is there." }
   - type: { en: "No, it's him.", sv: "Nej, det är han." }
-  - type: { en: "I'm here and you're there.", sv: "Jag är här och du är där." }
+  - type: { en: "I'm here and you're there.", sv: "Jag är här och du är där.", accept: ["Jag är här och ni är där."] }
   - speak: { en: "They are there.", sv: "De är där.", note: "Written **de**, said *dom*." }
   - type: { en: "yes", sv: "ja" }
   - type: { en: "no", sv: "nej" }
@@ -116,7 +117,7 @@ patterns:
     md: "One form for every person: jag är, du är, vi är …"
     sentences:
       - { sv: "Jag är glad.", en: "I am happy." }
-      - { sv: "Du är trött.", en: "You are tired." }
+      - { sv: "Du är trött.", en: "You (one person) are tired." }
       - { sv: "Han är här.", en: "He is here." }
       - { sv: "Hon är där.", en: "She is there." }
       - { sv: "Vi är här.", en: "We are here." }
@@ -124,5 +125,5 @@ patterns:
       - { sv: "De är här.", en: "They are here." }
       - { sv: "Det är jag.", en: "It's me." }
       - { sv: "Det är hon.", en: "It's her." }
-      - { sv: "Jag är här och du är där.", en: "I'm here and you're there." }
+      - { sv: "Jag är här och du är där.", en: "I'm here and you're there.", accept: ["Jag är här och ni är där."] }
       - { sv: "Han är glad och hon är trött.", en: "He is happy and she is tired." }

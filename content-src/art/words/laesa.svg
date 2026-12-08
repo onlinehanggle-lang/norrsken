@@ -3,19 +3,19 @@
 <circle cx="128" cy="144" r="104" fill="url(#g)"/>
 <ellipse cx="128" cy="221" rx="84" ry="9" fill="#0B1026" opacity=".45"/>
 <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
-<g transform="translate(25.6 46) scale(.8)" stroke-width="3.75">
+<g transform="translate(25.6 46) scale(.8)" stroke-width="3.8">
 <g fill="#FFF4E0" stroke="#C9B48F"><path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84Z"/><path d="M172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z"/></g>
 <g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74C144 74 156 80 156 96L156 150C156 176 144 196 128 196C112 196 100 176 100 150Z"/></g>
 <path d="M104 150C104 136 116 132 128 132C140 132 152 136 152 150C152 174 142 190 128 190C114 190 104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
 <circle cx="116" cy="111" r="5.5" fill="#1B1F3B"/>
 <circle cx="140" cy="111" r="5.5" fill="#1B1F3B"/>
-<circle cx="117" cy="113" r="1.8" fill="#FFFFFF"/>
-<circle cx="141" cy="113" r="1.8" fill="#FFFFFF"/>
+<circle cx="118" cy="109" r="1.8" fill="#FFFFFF"/>
+<circle cx="142" cy="109" r="1.8" fill="#FFFFFF"/>
 <path d="M126 108h4M106 108a10 10 0 1 0 20 0a10 10 0 1 0-20 0M130 108a10 10 0 1 0 20 0a10 10 0 1 0-20 0" fill="none" stroke="#2A3366" stroke-width="2.5"/>
 </g>
 <path d="M80 162Q104 158 128 170Q152 158 176 162L178 168L128 178L78 168Z" fill="#FFFFFF" stroke="#AEB6D9"/>
 <g fill="#5BC8F5" stroke="#2A86B5"><path d="M78 168L128 178V214L78 204Z"/><path d="M178 168L128 178V214L178 204Z"/></g>
-<path d="M144 177V208M131 195.4L175 186.6" stroke="#FFD66B" stroke-width="6" stroke-linecap="butt"/>
+<path d="M144 176.3V209.3M130 195.6L176 186.4" stroke="#FFD66B" stroke-width="6" stroke-linecap="butt"/>
 <g fill="#8A5A2A" stroke="#5E3A22"><rect x="70" y="178" width="14" height="20" rx="6"/><rect x="172" y="174" width="14" height="20" rx="6"/></g>
 <path d="M77 182v12M179 178v12" stroke="#5E3A22" stroke-width="2"/>
 <path d="M54 129L57 137L65 140L57 143L54 151L51 143L43 140L51 137ZM206 124L208 130L214 132L208 134L206 140L204 134L198 132L204 130Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>

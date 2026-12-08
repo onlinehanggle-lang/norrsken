@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".32"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="146" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="96" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M62 82Q58 66 70 70Q74 56 84 64Q94 58 94 72Q96 80 90 84Z" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#AEB6D9" stroke="#AEB6D9" stroke-width="6">
+<path d="M158 132Q164 100 188 90Q192 110 184 124Q200 110 216 114Q208 138 188 148Q202 148 210 156Q192 170 172 166Z"/>
+<ellipse cx="118" cy="158" rx="60" ry="42"/>
+<circle cx="76" cy="104" r="25"/>
+</g>
+<g fill="#FFFFFF">
+<path d="M158 132Q164 100 188 90Q192 110 184 124Q200 110 216 114Q208 138 188 148Q202 148 210 156Q192 170 172 166Z"/>
+<ellipse cx="118" cy="158" rx="60" ry="42"/>
+<circle cx="76" cy="104" r="25"/>
+</g>
+<path d="M102 150Q126 130 156 144Q154 172 128 176Q106 172 102 150Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2.5"/>
+<path d="M116 160q12 2 24-4M120 168q10 0 18-4" fill="none" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M53 100L38 107L53 114Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2.5"/>
+<path d="M55 114q-6 10 0 14q6-4 0-14Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M63 97q6-6 12 0" fill="none" stroke="#1B1F3B"/>
+<circle cx="78" cy="112" r="4.5" fill="#F38BC2" opacity=".5"/>
+<ellipse cx="192" cy="175" rx="15" ry="18" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M185 165q3-5 8-6" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M40 184Q44 220 124 220Q204 220 208 184Q124 198 40 184Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M58 196l14 4M88 206l16-2M136 208l16-3M172 200l14-5M40 184l-6-6M208 184l6-6M30 188l10-2M214 186l8 2" fill="none" stroke="#8A5A2A" stroke-width="2"/>
+<g fill="#FFD66B" stroke="#C79A2E" stroke-width="2">
+<path d="M226 150l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5Z"/>
+<path d="M232 185l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+</g>
+</g>
+<path d="M118 16H226Q240 16 240 30V42Q240 56 226 56H138L112 74L121 56H118Q104 56 104 42V30Q104 16 118 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="172" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Eier legen!</text>
+</svg>

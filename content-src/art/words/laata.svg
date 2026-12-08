@@ -8,7 +8,7 @@
 <path d="M150 92v10m-4.3-7.5 8.6 5m-8.6 0 8.6-5M108 142v10m-4.3-7.5 8.6 5m-8.6 0 8.6-5M192 142v10m-4.3-7.5 8.6 5m-8.6 0 8.6-5M112 196v10m-4.3-7.5 8.6 5m-8.6 0 8.6-5M188 198v10m-4.3-7.5 8.6 5m-8.6 0 8.6-5" stroke="#FFFFFF" stroke-width="2"/>
 <path d="M100 86L62 76V226L100 220Z" fill="#C98B4A" stroke="#8A5A2A"/>
 <path d="M72 96L92 100V136L72 133ZM72 158L92 160V200L72 202Z" stroke="#8A5A2A" stroke-width="2"/>
-<circle cx="88" cy="150" r="4" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<circle cx="68" cy="149" r="4" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
 <path d="M138 190L134 220H168L162 190Z" fill="#C98B4A" stroke="#8A5A2A"/>
 <g transform="translate(150 152) scale(.7) translate(-128 -128)" stroke-width="4.3">
 <path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
@@ -24,7 +24,7 @@
 <circle cx="143" cy="107" r="3" fill="#FFFFFF"/>
 <path d="M104 98L120 91M152 98L136 91" stroke="#5E3A22" stroke-width="3.6"/>
 <path d="M119 183q9-6 18 0" stroke="#5E3A22" stroke-width="3.6"/>
-<path d="M139 172Q146 184 139 188Q132 184 139 172Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.9"/>
+<path d="M147 117Q154 129 147 133Q140 129 147 117Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.9"/>
 <path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
 </g>
 <path d="M124 162l-8 3m8 6-8 3M176 162l8 3m-8 6 8 3" stroke="#B8C0E0"/>

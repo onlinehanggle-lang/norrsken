@@ -25,7 +25,7 @@
 <path d="M24 81l-6-6M37 77v-9M22 95h-7" fill="none" stroke="#B8C0E0"/>
 <ellipse cx="200" cy="210" rx="38" ry="7" fill="#FFFFFF" stroke="#AEB6D9"/>
 <rect x="170" y="166" width="60" height="42" rx="4" fill="#FFF4E0" stroke="#C9B48F"/>
-<path d="M171 192H229" stroke="#F38BC2" stroke-width="5"/>
+<path d="M171.5 192H228.5" stroke="#F38BC2" stroke-width="5" stroke-linecap="butt"/>
 <path d="M168 176V166Q168 158 176 158H224Q232 158 232 166V176H226C226 192 218 192 218 176H204C204 188 196 188 196 176H184C184 194 176 194 176 176Z" fill="#F38BC2" stroke="#B0538A"/>
 <path d="M200 143Q201 134 208 131" fill="none" stroke="#3A8A45" stroke-width="2.5"/>
 <circle cx="200" cy="150" r="8" fill="#FF6B81" stroke="#B83A50"/>

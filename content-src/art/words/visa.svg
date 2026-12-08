@@ -32,7 +32,7 @@
 <circle cx="121" cy="156" r="7" fill="#F6CFA8" stroke="#B5835A"/>
 </g>
 <g stroke-linejoin="round" stroke-width="3">
-<path d="M28 10H172Q186 10 186 24V34Q186 48 172 48H92L78 62L76 48H28Q14 48 14 34V24Q14 10 28 10Z" fill="#FFFFFF" stroke="#AEB6D9"/>
-<text x="100" y="36" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Here’s my visa!</text>
+<path d="M28 14H172Q186 14 186 28V38Q186 52 172 52H92L78 62L76 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="100" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Here’s my visa!</text>
 </g>
 </svg>

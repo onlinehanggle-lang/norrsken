@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient><g id="d" stroke-width="2.7"><path d="M-21-20C-15-17-8-21 2-21C12-21 18-16 18-10C18-2 10-2 0-2C-12-2-17-5-19-11C-20-14-20-17-21-20Z" fill="#FFD66B" stroke="#C79A2E"/><circle cx="8" cy="-32" r="11" fill="#FFD66B" stroke="#C79A2E"/><path d="M17-38q9-2 10 2l-10 1ZM17-32h9q-2 5-9 3Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="1.8"/><circle cx="11" cy="-35" r="2.6" fill="#1B1F3B" stroke="none"/><path d="M-8-14q6-6 14-2" fill="none" stroke="#C79A2E" stroke-width="1.8"/><g fill="#D9653B" stroke="#8F3A1C" stroke-width="1.8"><ellipse cx="-7" cy="0" rx="5" ry="2.5"/><ellipse cx="6" cy="0" rx="5" ry="2.5"/></g></g></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="218" rx="108" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(19.2 17.3) scale(.92)" stroke-width="3.26">
+<g fill="#D9653B" stroke="#8F3A1C" stroke-width="2.7"><ellipse cx="175" cy="211" rx="10" ry="4.5"/><ellipse cx="199" cy="211" rx="10" ry="4.5"/></g>
+<path d="M150 140C160 152 176 152 192 148C190 140 188 132 188 124C188 112 196 104 206 104C216 104 224 112 224 122C224 132 220 136 218 142C232 148 240 160 236 178C232 198 220 206 202 206C184 206 172 206 162 198C152 190 148 170 150 140Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M166 168Q186 154 208 172Q188 190 166 168Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2.7"/>
+<path d="M220 114C228 110 240 112 240 118C240 124 228 126 220 124Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="2.7"/>
+<path d="M223 119q7 2 14-1" fill="none" stroke="#8F3A1C" stroke-width="2.2"/>
+<path d="M205 119q5-5 10 0" fill="none" stroke="#1B1F3B"/>
+<circle cx="214" cy="130" r="4" fill="#F38BC2" opacity=".6"/>
+</g>
+<use href="#d" transform="translate(36 214) rotate(-2)"/>
+<use href="#d" transform="translate(80 213) rotate(4)"/>
+<use href="#d" transform="translate(124 214) rotate(-3)"/>
+</g>
+<path d="M28 46H170Q184 46 184 60V74Q184 88 170 88H90L74 112L74 88H28Q14 88 14 74V60Q14 46 28 46Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="99" y="74" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">We'll follow ya!</text>
+</svg>

@@ -3,14 +3,14 @@
 <circle cx="128" cy="140" r="104" fill="url(#g)"/>
 <ellipse cx="116" cy="221" rx="90" ry="8" fill="#0B1026" opacity=".45"/>
 <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M122 182Q160 178 168 144" fill="none" stroke="#B0538A" stroke-width="15"/>
+<path d="M122 182Q160 178 168 144" fill="none" stroke="#F38BC2" stroke-width="9"/>
 <path d="M50 214Q46 166 96 158Q146 166 142 214Z" fill="#F38BC2" stroke="#B0538A"/>
 <path d="M96 170V214" stroke="#B0538A"/>
 <circle cx="89" cy="186" r="3" fill="#FFFFFF"/>
 <circle cx="89" cy="202" r="3" fill="#FFFFFF"/>
 <rect x="87" y="144" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
 <path d="M82 160L96 172L110 160Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
-<path d="M128 184Q160 178 168 144" fill="none" stroke="#B0538A" stroke-width="15"/>
-<path d="M128 184Q160 178 168 144" fill="none" stroke="#F38BC2" stroke-width="9"/>
 <circle cx="96" cy="80" r="13" fill="#B8C0E0" stroke="#7680A8"/>
 <circle cx="96" cy="120" r="30" fill="#F6CFA8" stroke="#B5835A"/>
 <path d="M64 124C58 86 80 89 96 89S134 86 128 124C122 108 110 102 96 102S70 108 64 124Z" fill="#B8C0E0" stroke="#7680A8"/>

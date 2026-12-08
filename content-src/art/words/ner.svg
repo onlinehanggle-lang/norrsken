@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="108" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M16 104H43V132H70V160H97V188H124V216H16Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M30 72Q56 40 62 98M74 104Q92 82 96 124M108 130Q132 108 136 176" fill="none" stroke="#B8C0E0" stroke-width="2.5" stroke-dasharray="4 7"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<g font-size="19">
+<g transform="translate(31 86) rotate(-20)"><rect x="-13" y="-13" width="26" height="26" rx="5" fill="#B8C0E0" stroke="#7680A8"/><text y="7">I</text></g>
+<g transform="translate(60 114) rotate(18)"><rect x="-13" y="-13" width="26" height="26" rx="5" fill="#B8C0E0" stroke="#7680A8"/><text y="7">E</text></g>
+<g transform="translate(90 136) rotate(-35)"><rect x="-13" y="-13" width="26" height="26" rx="5" fill="#B8C0E0" stroke="#7680A8"/><text y="7">D</text></g>
+</g>
+<g font-size="25">
+<g transform="translate(146 198)"><rect x="-17" y="-17" width="34" height="34" rx="6" fill="#FF6B81" stroke="#B83A50"/><text y="9">N</text></g>
+<g transform="translate(184 198)"><rect x="-17" y="-17" width="34" height="34" rx="6" fill="#5BC8F5" stroke="#2A86B5"/><text y="9">E</text></g>
+<g transform="translate(222 198)"><rect x="-17" y="-17" width="34" height="34" rx="6" fill="#FFD66B" stroke="#C79A2E"/><text y="9">R</text></g>
+</g>
+</g>
+<path d="M166 152l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM204 148l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M126 26H218Q232 26 232 40V54Q232 68 218 68H158L128 96L142 68H126Q112 68 112 54V40Q112 26 126 26Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="172" y="55" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Nieder!</text>
+</svg>

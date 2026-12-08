@@ -25,7 +25,6 @@
 <path d="M145 159C146 147 155 144 162 145C169 146 175 150 175 158C170 153 164 152 158 153C152 154 148 156 145 159Z" fill="#F2CF6B" stroke="#B08F2E"/>
 <path d="M196 214Q194 187 219 183Q244 187 242 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
 <rect x="215" y="175" width="9" height="10" rx="3.5" fill="#D9A273" stroke="#9A6A40"/>
-<circle cx="204" cy="164" r="3.5" fill="#D9A273" stroke="#9A6A40"/>
 <circle cx="234" cy="164" r="3.5" fill="#D9A273" stroke="#9A6A40"/>
 <circle cx="219" cy="162" r="15" fill="#D9A273" stroke="#9A6A40"/>
 <path d="M204 158C202 145 213 141 220 142C229 143 236 149 235 158C231 153 225 151 218 151C211 151 207 154 204 158Z" fill="#3B2A20" stroke="#22160F"/>
@@ -38,7 +37,7 @@
 <path d="M160 169.5v1M219 169.5v1M190 185v1" stroke="#B83A50" stroke-width="6.6"/>
 <path d="M160 169.5v1M219 169.5v1M190 185v1" stroke="#FF6B81" stroke-width="2.6"/>
 <path d="M188 136Q192 142 188 146Q184 142 188 136ZM239 140Q243 146 239 150Q235 146 239 140ZM146 128Q150 134 146 138Q142 134 146 128Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
-<path d="M146 18h72q14 0 14 14v18q0 14-14 14h-60l-32 24 20-24q-14 0-14-14V32q0-14 14-14z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M146 18h72q14 0 14 14v18q0 14-14 14h-56l-28 20 12-20q-14 0-14-14V32q0-14 14-14z" fill="#FFFFFF" stroke="#AEB6D9"/>
 <text x="182" y="50" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Ni! Ni!</text>
 </g>
 </svg>

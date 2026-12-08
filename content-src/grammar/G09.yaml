@@ -1,0 +1,200 @@
+id: G09
+intro: |
+  English adds an **-s**. German makes you learn the plural with almost every noun: *Tage, Frauen, Kinder, Häuser, Autos, Zimmer* …
+
+  Swedish sits comfortably in between: **five** plural groups, and the singular often tells you which one. Two questions get you most of the way: is it an **en**-word or an **ett**-word, and how does it end?
+
+teach:
+  - text:
+      title: Goodbye, article
+      md: |
+        In the plural, [[en]] and [[ett]] simply vanish – just like *a car → cars* and {de:ein Auto → Autos}. What's left is the noun plus an ending:
+
+        - [[en kvinna]] → [[kvinn==or==|kvinnor]]
+        - [[en dag]] → [[dag==ar==|dagar]]
+        - [[en sak]] → [[sak==er==|saker]]
+        - [[ett hus]] → [[hus]] – no ending at all!
+
+        **-or, -ar, -er, -n** or **nothing**: those are the five groups. Let's meet them one by one.
+  - rule:
+      title: "Group 1: -a becomes -or"
+      md: |
+        An en-word ending in **-a** swaps its **-a** for **-or**:
+
+        [[kvinna]] → [[kvinn==or==|kvinnor]] · [[mamma]] → [[mamm==or==|mammor]] · [[pappa]] → [[papp==or==|pappor]] · [[människa]] → [[människ==or==|människor]]
+
+        This is the most loyal group of all: practically every en-word in -a does it. German has families like that too – feminines in -e all take -n ({de:Katze → Katzen, Blume → Blumen}).
+  - rule:
+      title: "Group 2: -ar, the old classic"
+      md: |
+        Lots of en-words ending in a consonant add **-ar**:
+
+        [[dag]] → [[dag==ar==|dagar]] · [[bil]] → [[bil==ar==|bilar]] · [[del]] → [[del==ar==|delar]]
+
+        Fun fact: this is the same old ending as English **-s**. A Viking said *dagar*, an Anglo-Saxon *dagas* – and *dagas* became *days*. German wore the same ending down to **-e**: {de:Tage}.
+  - compare:
+      title: "-or and -ar at work"
+      md: |
+        German needs three different endings for these: {de:Mamas, Frauen, Tage}. Swedish gets by with two.
+      rows:
+        - { sv: "Mammor och pappor har aldrig tid.", de: "Mamas und Papas haben nie Zeit.", en: "Moms and dads never have time." }
+        - { sv: "Där sitter några kvinnor.", de: "Da sitzen ein paar Frauen.", en: "Some women are sitting there." }
+        - { sv: "Det tar några dagar.", de: "Es dauert ein paar Tage.", en: "It takes a few days." }
+        - { sv: "Det finns många bilar här.", de: "Hier gibt es viele Autos.", en: "There are lots of cars here.", note: "**det finns** = *es gibt*" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "women", sv: "kvinnor", note: "en-word in **-a**: drop the a, add **-or**." }
+        - speak: { en: "days", sv: "dagar" }
+        - listen: { sv: "människor", en: "people, human beings", de: "Menschen", note: "Said *MEN-ni-shor*: the **sk** is the sj-sound here." }
+        - read: { sv: "Hur många bilar har ni?", en: "How many cars do you have?", de: "Wie viele Autos habt ihr?" }
+        - type: { en: "moms and dads", sv: "mammor och pappor" }
+  - rule:
+      title: "Group 3: -er, sometimes with an umlaut"
+      md: |
+        Many other en-words take **-er**: [[tid]] → [[tid==er==|tider]] · [[sak]] → [[sak==er==|saker]] · [[gång]] → [[gång==er==|gånger]]
+
+        Two words in this group need a little extra:
+
+        - [[vän]] doubles its n: [[vän==ner==|vänner]]. The double consonant keeps the ä short.
+        - [[land]] changes its vowel – exactly like German: [[l==ä==nd==er==|länder]], {de:Länder}! And yes, [[land]] is an ett-word: a few ett-words sneak into this group.
+  - table:
+      title: German's plural zoo
+      md: |
+        German needs three kinds of plural for these five words. Swedish needs one ending: **-er**.
+      head: ["One", "Many", "German"]
+      rows:
+        - ["[[en tid]]", "[[tid==er==|tider]]", "Zeit – Zeit**en**"]
+        - ["[[en sak]]", "[[sak==er==|saker]]", "Sache – Sache**n**"]
+        - ["[[en gång]]", "[[gång==er==|gånger]]", "Mal – Mal**e**"]
+        - ["[[en vän]]", "[[vän==ner==|vänner]]", "Freund – Freund**e**"]
+        - ["[[ett land]]", "[[l==ä==nd==er==|länder]]", "Land – L**ä**nd**er**"]
+  - rule:
+      title: Three to watch
+      md: |
+        - [[man]] → [[män]]: just a vowel change, no ending – exactly like English *man → men*. German changes the vowel too, but adds **-er** on top: {de:Mann → Männer}. Bonus: [[män]] sounds just like English *men* – and like Swedish [[men]] (*but*).
+        - [[pengar]] is a plural already – an old plural meaning *coins*, your *pennies*. No ending to add, no singular to learn. Yet Swedes say [[mycket pengar]], just like {de:viel Geld}.
+        - English *times* splits in two: [[gånger]] are occasions ({de:Male}, *three times*), [[tider]] are periods or clock times ({de:Zeiten}, *hard times*).
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "things", sv: "saker" }
+        - listen: { sv: "länder", en: "countries", de: "Länder", note: "Umlaut plus **-er** – just like German." }
+        - speak: { en: "friends", sv: "vänner", note: "Double **n**: **vän → vänner**." }
+        - type: { en: "How many times?", sv: "Hur många gånger?", note: "Occasions are **gånger** – German *Male*, as in *dreimal*." }
+        - read: { sv: "män och kvinnor", en: "men and women", de: "Männer und Frauen" }
+  - rule:
+      title: "ett-words: -n or nothing"
+      md: |
+        Now the lazy ones. An ett-word ending in a **consonant** takes **no ending at all**:
+
+        [[ett hus]] → [[hus]] · [[ett barn]] → [[barn]] · [[ett år]] → [[år]] · [[ett liv]] → [[liv]]
+
+        German does this with some words too ({de:das Zimmer → die Zimmer}), English with a few (*sheep, deer*). In Swedish it's a whole group – and a big one.
+
+        An ett-word ending in a **vowel** simply adds **-n**, a bit like {de:das Auge → die Augen}. None of your words does that yet – you'll meet them soon.
+  - compare:
+      title: Where German adds, Swedish rests
+      md: |
+        So how do you know whether [[barn]] means *child* or *children*? From its company: [[ett barn]] is one, [[många barn]] are many – and [[barnet]] is *the child*.
+      rows:
+        - { sv: "ett hus – många hus", de: "ein Haus – viele Häuser", en: "a house – many houses" }
+        - { sv: "ett barn – många barn", de: "ein Kind – viele Kinder", en: "a child – many children" }
+        - { sv: "ett år – många år", de: "ein Jahr – viele Jahre", en: "a year – many years" }
+        - { sv: "ett liv – många liv", de: "ein Leben – viele Leben", en: "a life – many lives", note: "Here German doesn't change either." }
+        - { sv: "Hur många barn har du?", de: "Wie viele Kinder hast du?", en: "How many children do you have?" }
+  - table:
+      title: Five groups at a glance
+      md: |
+        Two questions find the group:
+
+        1. **en or ett?** Most ett-words take **nothing** – or **-n** if they end in a vowel.
+        2. **en-word ending in -a?** Then it's **-or** – almost always.
+
+        Other en-words take **-ar** or **-er**, and no simple rule tells you which: [[dag==ar==|dagar]], but [[tid==er==|tider]]. Swedes just know – so learn the plural with the word (your word cards show it). One hint for later: longer loanwords stressed on the last syllable – think German *Person, Student, Telefon* – take **-er**.
+      head: ["", "Ending", "Who", "Example"]
+      rows:
+        - ["1", "**-or**", "en-words in -a", "[[kvinn==or==|kvinnor]]"]
+        - ["2", "**-ar**", "many en-words", "[[dag==ar==|dagar]]"]
+        - ["3", "**-er**", "many en-words, a few ett-words", "[[sak==er==|saker]], [[l==ä==nd==er==|länder]]"]
+        - ["4", "**-n**", "ett + vowel", "*soon*"]
+        - ["5", "–", "ett + consonant", "[[hus]]"]
+  - examples:
+      title: Plurals at work
+      md: |
+        Plurals love company: [[många]] *many*, [[några]] *some, a few*, [[inga]] *no*, [[alla]] *all*, [[andra]] *other*. Three of them are plural forms of words you know – [[någon]] → [[några]], [[ingen]] → [[inga]], [[annan]] → [[andra]] – just like {de:kein → keine}. And since [[pengar]] is plural, *no money* is [[inga pengar]], where German says {de:kein Geld}.
+      items:
+        - { sv: "Hon har många vänner.", en: "She has many friends.", de: "Sie hat viele Freunde." }
+        - { sv: "Jag träffar några vänner idag.", en: "I'm meeting some friends today.", de: "Ich treffe heute ein paar Freunde." }
+        - { sv: "Jag har inga pengar.", en: "I have no money.", de: "Ich habe kein Geld." }
+        - { sv: "Alla människor behöver vänner.", en: "All people need friends.", de: "Alle Menschen brauchen Freunde." }
+        - { sv: "Hon talar med människor från andra länder.", en: "She talks to people from other countries.", de: "Sie spricht mit Menschen aus anderen Ländern." }
+        - { sv: "Sådana saker händer.", en: "Things like that happen.", de: "Solche Dinge passieren." }
+        - { sv: "Bra saker tar tid.", en: "Good things take time.", de: "Gut Ding will Weile haben." }
+        - { sv: "Vi är bara människor.", en: "We're only human.", de: "Wir sind auch nur Menschen." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "years", sv: "år", note: "ett-word ending in a consonant: no ending. German needs *Jahre*." }
+        - type: { en: "lives (plural of life)", sv: "liv", note: "Like German *Leben – Leben*: no change at all." }
+        - speak: { en: "It takes many years.", sv: "Det tar många år.", note: "Like English *it takes*, not German *es dauert*." }
+        - listen: { sv: "Det finns många hus här.", en: "There are lots of houses here.", de: "Hier gibt es viele Häuser." }
+        - read: { sv: "Har du barn?", en: "Do you have children?", de: "Hast du Kinder?" }
+
+practice:
+  - type: { en: "houses", sv: "hus", note: "ett-word ending in a consonant: no ending at all. German needs *Häuser* – Swedish just says **hus**." }
+  - listen: { sv: "Vi är vänner.", en: "We are friends.", de: "Wir sind Freunde." }
+  - type: { en: "children", sv: "barn", note: "One **barn**, many **barn**. German *Kinder* and English *children* work much harder." }
+  - speak: { en: "moms and dads", sv: "mammor och pappor", note: "Two **-a** words, so both take **-or**." }
+  - read: { sv: "Hon har inga barn.", en: "She has no children.", de: "Sie hat keine Kinder." }
+  - type: { en: "countries", sv: "länder", note: "Umlaut plus **-er** – exactly German *Land – Länder*." }
+  - speak: { en: "She has many friends.", sv: "Hon har många vänner.", note: "**vän → vänner**: the n doubles." }
+  - type: { en: "human beings", sv: "människor", note: "en-word in **-a** → **-or**. Said *MEN-ni-shor*." }
+  - read: { sv: "Där står några män.", en: "Some men are standing there.", de: "Da stehen ein paar Männer.", note: "**män** – German *Männer*. It sounds just like English *men*." }
+  - type: { en: "times (occasions)", sv: "gånger", note: "Occasions are **gånger** (German *Male*, as in *dreimal*). **tider** are *Zeiten*." }
+  - listen: { sv: "Alla människor behöver vänner.", en: "All people need friends.", de: "Alle Menschen brauchen Freunde." }
+  - speak: { en: "There are lots of cars here.", sv: "Det finns många bilar här.", accept: ["Här finns det många bilar.", "Här finns många bilar.", "Det är många bilar här."], note: "**det finns** = German *es gibt*." }
+  - type: { en: "I have no money.", sv: "Jag har inga pengar.", accept: ["Jag har inte några pengar."], note: "**pengar** is plural, so *no* goes plural too: **inga**, like German *keine* – where German itself says *kein Geld*." }
+  - read: { sv: "Mammor och pappor har aldrig tid.", en: "Moms and dads never have time.", de: "Mamas und Papas haben nie Zeit." }
+  - listen: { sv: "Idag träffar jag några vänner.", en: "Today I'm meeting some friends.", de: "Heute treffe ich ein paar Freunde." }
+  - type: { en: "How many children do you have?", sv: "Hur många barn har du?", accept: ["Hur många barn har ni?"], note: "**barn** stays **barn** – one child or ten." }
+  - speak: { en: "Things like that happen.", sv: "Sådana saker händer.", accept: ["Sådant händer."], note: "In everyday speech you'll hear *såna saker*." }
+  - read: { sv: "Det finns inga bilar här.", en: "There are no cars here.", de: "Hier gibt es keine Autos." }
+  - type: { en: "It takes a few days.", sv: "Det tar några dagar.", note: "Like English *it takes*, not German *es dauert*." }
+  - listen: { sv: "Bra saker tar tid.", en: "Good things take time.", de: "Gut Ding will Weile haben." }
+  - speak: { en: "I have friends in many countries.", sv: "Jag har vänner i många länder." }
+  - read: { sv: "Vi är bara vänner.", en: "We're just friends.", de: "Wir sind nur Freunde." }
+  - type: { en: "He doesn't have many friends.", sv: "Han har inte många vänner.", accept: ["Han har inte så många vänner."], note: "No *do*: **har inte** = *hat nicht*." }
+  - listen: { sv: "Hur många länder finns det?", en: "How many countries are there?", de: "Wie viele Länder gibt es?" }
+  - speak: { en: "We're only human.", sv: "Vi är bara människor.", accept: ["Vi är ju bara människor."], note: "German says it the same way: *Wir sind auch nur Menschen.*" }
+  - read: { sv: "Hon talar med människor från andra länder.", en: "She talks to people from other countries.", de: "Sie spricht mit Menschen aus anderen Ländern." }
+  - listen: { sv: "Barnet tittar på bilar.", en: "The child is looking at cars.", de: "Das Kind schaut sich Autos an." }
+  - speak: { en: "Some women are sitting there.", sv: "Där sitter några kvinnor.", accept: ["Några kvinnor sitter där.", "Det sitter några kvinnor där."], note: "**Där** comes first, so the verb comes before the subject – V2, just like German *Da sitzen ein paar Frauen*." }
+  - read: { sv: "Barn är barn.", en: "Kids will be kids.", de: "Kinder sind eben Kinder.", note: "The plural **barn** looks just like the singular." }
+  - listen: { sv: "Vi åker till andra delar av landet.", en: "We're going to other parts of the country.", de: "Wir fahren in andere Teile des Landes." }
+
+patterns:
+  - id: plural
+    title: "Plural endings"
+    md: "Five groups: **-or** (kvinnor), **-ar** (dagar), **-er** (saker), **-n** – or nothing at all (hus, barn)."
+    sentences:
+      - { sv: "Det finns många bilar här.", en: "There are lots of cars here.", accept: ["Här finns det många bilar.", "Här finns många bilar.", "Det är många bilar här."] }
+      - { sv: "Hon har många vänner.", en: "She has many friends." }
+      - { sv: "Vi är bara vänner.", en: "We're just friends." }
+      - { sv: "Jag har inga pengar.", en: "I have no money.", accept: ["Jag har inte några pengar."] }
+      - { sv: "Hur många barn har du?", en: "How many children do you have?", accept: ["Hur många barn har ni?"] }
+      - { sv: "Det tar några dagar.", en: "It takes a few days." }
+      - { sv: "Det tar många år.", en: "It takes many years." }
+      - { sv: "Jag har vänner i många länder.", en: "I have friends in many countries." }
+      - { sv: "Alla människor behöver vänner.", en: "All people need friends." }
+      - { sv: "Vi är bara människor.", en: "We're only human.", accept: ["Vi är ju bara människor."] }
+      - { sv: "Bra saker tar tid.", en: "Good things take time." }
+      - { sv: "Där står några män.", en: "Some men are standing there.", accept: ["Några män står där.", "Det står några män där."] }
+      - { sv: "Där sitter några kvinnor.", en: "Some women are sitting there.", accept: ["Några kvinnor sitter där.", "Det sitter några kvinnor där."] }
+      - { sv: "Mammor och pappor har aldrig tid.", en: "Moms and dads never have time." }
+      - { sv: "Hon talar med människor från andra länder.", en: "She talks to people from other countries.", accept: ["Hon pratar med människor från andra länder.", "Hon pratar med folk från andra länder.", "Hon talar med folk från andra länder."] }
+      - { sv: "Hur många gånger?", en: "How many times?" }
+      - { sv: "Barnet tittar på bilar.", en: "The child is looking at cars.", accept: ["Barnet ser på bilar."] }
+      - { sv: "Det finns många hus här.", en: "There are lots of houses here.", accept: ["Här finns det många hus.", "Här finns många hus.", "Det är många hus här."] }
+      - { sv: "Hon har inga barn.", en: "She has no children.", accept: ["Hon har inte några barn."] }
+      - { sv: "Vi åker till andra delar av landet.", en: "We're going to other parts of the country." }

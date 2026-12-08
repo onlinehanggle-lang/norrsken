@@ -27,7 +27,7 @@
 <text x="128" y="216" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="15" fill="#FFFFFF" text-anchor="middle" stroke="none"><tspan fill="#FFD66B">VÄL</tspan>KOMMEN</text>
 </g>
 <g stroke-linejoin="round" stroke-width="3">
-<path d="M28 14H146Q160 14 160 28V42Q160 56 146 56H122L110 76L100 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
-<text x="87" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">Well-come!</text>
+<path d="M28 14H156Q170 14 170 28V42Q170 56 156 56H124L113 67L104 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="92" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">Well-come!</text>
 </g>
 </svg>

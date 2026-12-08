@@ -21,6 +21,8 @@ teach:
 
         One Swedish twist: after a short vowel, the consonant itself is held **longer**, like in Italian. [[tack]] sounds like *tak-k*.
 
+        One spelling trap: **m** at the end of a word is usually written single, even after a short vowel – [[fem]] (*five*), [[vem]] (*who*) and [[hem]] (*home*) are all short. A few tiny everyday words like [[han]] (*he*) are short too.
+
   - compare:
       title: Hear the difference
       md: One letter changes the length – and the meaning.
@@ -54,7 +56,7 @@ teach:
 
         **Short e** is open, like German *Bett*. In Central Swedish it sounds the same as short ä: [[sett]] (*seen*) and [[sätt]] (*way*) are pronounced identically.
 
-        At the end of a word, an unstressed **-e** is a soft half-vowel, like German *bitte*: [[ute]], [[inne]].
+        At the end of a word, an unstressed **-e** is a short, relaxed e – like in German *bitte*, and never silent: [[ute]], [[inne]].
       de: "long: *See* · short: *Bett* · at the end: *bitte*"
       en: "long: no English match – say *ay* without gliding · short: *bed*"
       examples: ["se|to see", "veta|to know", "fem|five", "vem|who", "ute|outside", "inne|inside"]
@@ -100,12 +102,12 @@ teach:
   - sound:
       title: The letter Ö
       letters: "ö"
-      ipa: "øː · œ"
+      ipa: "øː · œ · œː"
       md: |
-        Swedish **ö** is the German **ö**: long like *schön* or *hören*, short like *können*.
+        Swedish **ö** is the German **ö**: long like *schön* or *Öl*, short like *können*.
 
         Like ä, it opens up **before r**: [[höra]] (*to hear*) and [[för]] (*for*) have a more open ö than [[söt]] (*sweet*).
-      de: "long: *schön* · short: *können*"
+      de: "long: *schön* · short: *können* · before r: offener"
       en: "say *ay* and round your lips"
       examples: ["öga|eye", "söt|sweet", "röd|red", "bröd|bread", "kött|meat", "söndag|Sunday", "höra|to hear", "för|for"]
 
@@ -125,8 +127,8 @@ practice:
   - listen: { sv: "glas", en: "glass", note: "Long a – one s." }
   - listen: { sv: "glass", en: "ice cream", note: "Short a – double s." }
   - speakAloud: { sv: "vit", en: "white" }
-  - speakAloud: { sv: "vitt", en: "white (ett-words)" }
-  - speakAloud: { sv: "fem", en: "five" }
+  - speakAloud: { sv: "vitt@vit", en: "white (ett-words)" }
+  - speakAloud: { sv: "fem", en: "five", note: "Short e – a final m is usually written single." }
   - speakAloud: { sv: "vem", en: "who" }
   - speakAloud: { sv: "bil", en: "car", note: "Tense, long i." }
   - speakAloud: { sv: "fisk", en: "fish" }
@@ -141,7 +143,7 @@ practice:
   - listen: { sv: "kött", en: "meat", note: "Short ö like in *können*." }
   - speakAloud: { sv: "söndag", en: "Sunday" }
   - read: { sv: "se", en: "to see", note: "A pure e, like German *See* – no glide." }
-  - read: { sv: "ute", en: "outside", note: "The final e is soft, like in German *bitte*." }
+  - read: { sv: "ute", en: "outside", note: "The final e is short and relaxed, like in German *bitte* – but always said." }
 
 sounds:
   - id: vowel-length
@@ -155,4 +157,4 @@ sounds:
   - id: ae-oe-before-r
     title: Ä and ö before r
     words: ["är", "här", "där", "höra", "för", "äta", "söt"]
-    hint: Before r, ä and ö open up and sound brighter.
+    hint: Before r, ä and ö open up – drop your jaw more for *här* and *för* than for *äta* and *söt*.

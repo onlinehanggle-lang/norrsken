@@ -20,8 +20,10 @@
 <circle cx="70" cy="154" r="8" fill="#F6CFA8" stroke="#B5835A"/>
 <circle cx="186" cy="154" r="8" fill="#F6CFA8" stroke="#B5835A"/>
 </g>
-<path d="M196 182L182 206M204 186L198 212M220 186L230 208M228 182L238 200" stroke="#8A5A2A" stroke-width="10"/>
-<path d="M196 182L182 206M204 186L198 212M220 186L230 208M228 182L238 200" stroke="#C98B4A" stroke-width="4"/>
+<path d="M196 180L179 205M206 184L199 212M217 184L224 211M226 180L237 203" stroke="#8A5A2A" stroke-width="12"/>
+<path d="M196 180L179 205M206 184L199 212M217 184L224 211M226 180L237 203" stroke="#C98B4A" stroke-width="6"/>
+<path d="M181.8 200.9L179 205M200.2 207.1L199 212M222.7 206.2L224 211M234.8 198.5L237 203" stroke="#5E3A22" stroke-width="12"/>
+<path d="M181.8 200.9L179 205M200.2 207.1L199 212M222.7 206.2L224 211M234.8 198.5L237 203" stroke="#8A5A2A" stroke-width="6"/>
 <ellipse cx="212" cy="172" rx="26" ry="17" fill="#C98B4A" stroke="#8A5A2A" transform="rotate(-8 212 172)"/>
 <g transform="translate(180 136) rotate(-8) scale(.5) translate(-128 -130)" stroke-width="6">
 <path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>

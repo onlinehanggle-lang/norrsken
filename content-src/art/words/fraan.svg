@@ -9,6 +9,7 @@
 <path d="M26 212Q28 186 48 184Q68 186 70 212Z" fill="#6BCB77" stroke="#3A8A45"/>
 <path d="M72 162h10M68 174h12M74 186h8" stroke="#B8C0E0" stroke-width="4"/>
 <path d="M114 200Q110 167 152 161Q194 167 190 200Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<rect x="144.5" y="142" width="15" height="21" rx="6" fill="#F6CFA8" stroke="#B5835A"/>
 <path d="M176 168Q200 158 196 125" stroke="#2A86B5" stroke-width="13"/>
 <path d="M176 168Q200 158 196 125" stroke="#5BC8F5" stroke-width="7"/>
 <circle cx="196" cy="119" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
@@ -42,7 +43,7 @@
 <path d="M22 206q8-6 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0V212q0 4-4 4H26q-4 0-4-4Z" fill="#5BC8F5" stroke="#2A86B5"/>
 </g>
 <g stroke-linejoin="round">
-<path d="M86 16H222Q236 16 236 30V42Q236 56 222 56H164L148 72L150 56H86Q72 56 72 42V30Q72 16 86 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
-<text x="154" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">from Sweden!</text>
+<path d="M80 16H226Q240 16 240 30V42Q240 56 226 56H164L148 72L150 56H80Q66 56 66 42V30Q66 16 80 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="153" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">from Sweden!</text>
 </g>
 </svg>

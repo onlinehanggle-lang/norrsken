@@ -26,7 +26,7 @@
 <circle cx="201.5" cy="129" r="6" fill="#D9A273" stroke="#9A6A40"/>
 <circle cx="176" cy="125.6" r="25.5" fill="#D9A273" stroke="#9A6A40"/>
 <path d="M149.7 118.8C147 96.7 165.8 90 177.7 91.6C193 93.3 205 103.5 202.4 118.8C196.4 110.3 186.2 107 174.3 107S155.6 112 149.7 118.8Z" fill="#3B2A20" stroke="#22160F"/>
-<path d="M166.7 125V129M185.4 125V129" stroke="#1B1F3B"/>
+<path d="M166.7 125.5V128.5M185.4 125.5V128.5" stroke="#1B1F3B" stroke-width="5.5"/>
 <path d="M167.5 138.4Q176 145 184.5 138.4" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
 <circle cx="158" cy="136" r="4.3" fill="#FF6B81" opacity=".6"/>
 <circle cx="194" cy="136" r="4.3" fill="#FF6B81" opacity=".6"/>

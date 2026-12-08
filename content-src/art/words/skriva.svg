@@ -34,7 +34,7 @@
 <circle cx="158" cy="178" r="8" fill="#F6CFA8" stroke="#B5835A"/>
 </g>
 <g stroke-linejoin="round" stroke-width="3">
-<path d="M28 14H144Q158 14 158 28V42Q158 56 144 56H112L100 74L94 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
-<text x="86" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Schreiben!</text>
+<path d="M28 14H156Q170 14 170 28V42Q170 56 156 56H112L100 74L94 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="92" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Schreiben!</text>
 </g>
 </svg>

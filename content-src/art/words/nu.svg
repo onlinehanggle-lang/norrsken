@@ -11,8 +11,8 @@
     <ellipse cx="162" cy="214" rx="10" ry="6" fill="#FF6B81" stroke="#B83A50"/>
     <path d="M124 100 V86" stroke="#B83A50"/>
     <circle cx="124" cy="82" r="5" fill="#FFD66B" stroke="#C79A2E"/>
-    <circle cx="80" cy="110" r="20" fill="#FFD66B" stroke="#C79A2E"/>
-    <circle cx="168" cy="110" r="20" fill="#FFD66B" stroke="#C79A2E"/>
+    <g transform="translate(90 117) rotate(-40)"><path d="M-24 6 C-24 -16 -13 -26 0 -26 C13 -26 24 -16 24 6 Z" fill="#FFD66B" stroke="#C79A2E"/><circle cy="-29" r="4" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/></g>
+    <g transform="translate(158 117) rotate(40)"><path d="M-24 6 C-24 -16 -13 -26 0 -26 C13 -26 24 -16 24 6 Z" fill="#FFD66B" stroke="#C79A2E"/><circle cy="-29" r="4" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/></g>
     <circle cx="124" cy="156" r="54" fill="#FF6B81" stroke="#B83A50"/>
     <circle cx="124" cy="156" r="42" fill="#FFF4E0" stroke="#C9B48F"/>
     <path d="M124 118 v6 M162 156 h-6 M86 156 h6" stroke="#C9B48F"/>

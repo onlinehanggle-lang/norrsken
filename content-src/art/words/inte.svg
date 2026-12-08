@@ -18,10 +18,12 @@
 <path d="M111 101q7 0 12 -5M134 96q5 5 12 5" fill="none" stroke="#22160F" stroke-width="2.5"/>
 <path d="M119 128q3.5 -3 7 0t7 0t7 0" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
 <path d="M109 119Q115 128 109 132Q103 128 109 119Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M86 208Q82 195 98 186M170 208Q174 195 158 186" fill="none" stroke="#5A47B8" stroke-width="15"/>
+<path d="M86 208Q82 195 98 186M170 208Q174 195 158 186" fill="none" stroke="#8E7CF0" stroke-width="9"/>
 <path d="M0 0C-14 -12 -28 -22 -22 -34C-18 -42 -6 -42 0 -32L-4 -24L4 -17L-3 -9Z" transform="translate(126 210) rotate(-8)" fill="#FF6B81" stroke="#B83A50"/>
 <path d="M0 0C14 -12 28 -22 22 -34C18 -42 6 -42 0 -32L-4 -24L4 -17L-3 -9Z" transform="translate(130 210) rotate(8)" fill="#FF6B81" stroke="#B83A50"/>
-<circle cx="104" cy="198" r="8" fill="#D9A273" stroke="#9A6A40"/>
-<circle cx="152" cy="198" r="8" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="99" cy="186" r="8" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="157" cy="186" r="8" fill="#D9A273" stroke="#9A6A40"/>
 </g>
 <g transform="translate(52 8)">
 <path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
@@ -34,8 +36,10 @@
 <path d="M111 112h13M133 112h13" stroke="#1B1F3B" stroke-width="2.5"/>
 <path d="M112 105h10M134 102q5 -5 11 -1" fill="none" stroke="#B08F2E" stroke-width="2.5"/>
 <path d="M121 125h14" stroke="#B5835A" stroke-width="2.5"/>
-<rect x="83" y="179" width="80" height="16" rx="8" transform="rotate(-32.2 123 187)" fill="#3DDBB0" stroke="#1E8F70"/>
-<rect x="93" y="179" width="80" height="16" rx="8" transform="rotate(32.2 133 187)" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M95 205L150 170" stroke="#1E8F70" stroke-width="15"/>
+<path d="M95 205L150 170" stroke="#3DDBB0" stroke-width="9"/>
+<path d="M161 205L106 170" stroke="#1E8F70" stroke-width="15"/>
+<path d="M161 205L106 170" stroke="#3DDBB0" stroke-width="9"/>
 <circle cx="106" cy="170" r="8" fill="#F6CFA8" stroke="#B5835A"/>
 <circle cx="150" cy="170" r="8" fill="#F6CFA8" stroke="#B5835A"/>
 </g>

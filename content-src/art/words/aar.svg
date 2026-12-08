@@ -28,7 +28,7 @@
 </g>
 </g>
 <g stroke-linejoin="round">
-<path d="M28 14H176Q190 14 190 28V40Q190 54 176 54H100L88 70L84 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
-<text x="102" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Schon ein Jahr?!</text>
+<path d="M28 14H182Q196 14 196 28V40Q196 54 182 54H100L88 70L84 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="105" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Schon ein Jahr?!</text>
 </g>
 </svg>

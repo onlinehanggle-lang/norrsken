@@ -6,6 +6,7 @@
   <ellipse cx="128" cy="226" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
   <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
     <path d="M56 204 Q52 172 100 166 Q148 172 144 204 Z" fill="#8E7CF0" stroke="#5A47B8"/>
+    <rect x="91" y="150" width="18" height="20" rx="7" fill="#D9A273" stroke="#9A6A40"/>
     <circle cx="70" cy="128" r="7" fill="#D9A273" stroke="#9A6A40"/>
     <circle cx="130" cy="128" r="7" fill="#D9A273" stroke="#9A6A40"/>
     <circle cx="100" cy="124" r="30" fill="#D9A273" stroke="#9A6A40"/>
@@ -28,14 +29,13 @@
     <ellipse cx="181" cy="140" rx="7" ry="8.5" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
     <circle cx="160" cy="131" r="4.5" fill="#F38BC2" opacity=".5"/>
     <circle cx="208" cy="131" r="4.5" fill="#F38BC2" opacity=".5"/>
-    <path d="M100 178 Q86 168 74 158" fill="none" stroke="#5A47B8" stroke-width="13"/>
-    <path d="M100 178 Q86 168 74 158" fill="none" stroke="#8E7CF0" stroke-width="7"/>
-    <ellipse cx="66" cy="164" rx="4.5" ry="12" transform="rotate(-15 66 164)" fill="none" stroke="#7680A8" stroke-width="4"/>
-    <circle cx="71" cy="155" r="6" fill="#D9A273" stroke="#9A6A40"/>
+    <path d="M84 180 Q74 172 71 162" fill="none" stroke="#5A47B8" stroke-width="15"/>
+    <path d="M84 180 Q74 172 71 162" fill="none" stroke="#8E7CF0" stroke-width="9"/>
+    <g transform="translate(66 166) rotate(-15)" fill="none"><ellipse rx="6" ry="13" stroke="#7680A8" stroke-width="6"/><ellipse rx="6" ry="13" stroke="#B8C0E0" stroke-width="2.5"/></g>
+    <circle cx="71" cy="157" r="7" fill="#D9A273" stroke="#9A6A40"/>
     <path d="M16 202 Q16 188 30 186 L58 184 Q64 176 76 176 H224 Q240 176 240 192 V200 Q240 212 228 212 H28 Q16 212 16 202 Z" fill="#5BC8F5" stroke="#2A86B5"/>
     <path d="M38 186 L48 150 H55 L47 186 Z" fill="#FFFFFF" fill-opacity=".4" stroke="#AEB6D9"/>
-    <path d="M128 182 V206" stroke="#2A86B5" stroke-width="2"/>
-    <path d="M136 189 h10" stroke="#2A86B5"/>
+    <path d="M128 182 V206 M136 189 h10" stroke="#2A86B5" stroke-width="2.5"/>
     <ellipse cx="24" cy="193" rx="4" ry="5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
     <rect x="233" y="184" width="6" height="10" rx="2" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
     <circle cx="66" cy="212" r="16" fill="#2A3366" stroke="#1B1F3B"/>

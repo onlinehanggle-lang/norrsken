@@ -1,0 +1,188 @@
+id: G03
+introduces: []
+intro: |
+  Asking a yes/no question in Swedish works exactly like in German: **the verb jumps to the front**. *Du är trött* becomes *Är du trött?* – just like *Du bist müde* becomes *Bist du müde?*
+
+  And unlike English, Swedish never needs a helper: no *do*, no *does*, no *are you …-ing*. Flip the verb, done.
+
+  You'll also learn how to answer – and how to offer a choice with **eller** (*or*).
+
+teach:
+  - text:
+      title: Flip it
+      md: |
+        You can already say [[Du är trött.]] – *You are tired.*
+
+        To make it a yes/no question, **swap the verb and the subject** so the verb comes first: [[Är du trött?]]
+
+        It's the very same move German makes: {de:Du bist müde.} → {de:Bist du müde?}
+  - compare:
+      title: Statement → question
+      md: "The verb jumps to the front. Nothing else moves, nothing else changes."
+      rows:
+        - { sv: "Hon är här.", de: "Sie ist hier.", en: "She is here." }
+        - { sv: "Är hon här?", de: "**Ist** sie hier?", en: "**Is** she here?" }
+        - { sv: "Det är bra.", de: "Das ist gut.", en: "It's good." }
+        - { sv: "Är det bra?", de: "**Ist** das gut?", en: "**Is** it good?" }
+        - { sv: "Ni är där.", de: "Ihr seid da.", en: "You (all) are there." }
+        - { sv: "Är ni där?", de: "**Seid** ihr da?", en: "**Are** you (all) there?" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "Are you tired?", sv: "Är du trött?" }
+        - read: { sv: "Är han glad?", en: "Is he happy?", de: "Ist er froh?" }
+        - speak: { en: "Is she there?", sv: "Är hon där?" }
+        - listen: { sv: "Är de här?", en: "Are they here?", de: "Sind sie hier?", note: "**de** – said *dom*." }
+  - rule:
+      title: Every verb – and no helpers
+      md: |
+        It isn't only [[är]]: **every** Swedish verb goes first in a question – [[Kommer du?]] · [[Vet hon?]] · [[Ser du det?]]
+
+        English can only flip *be* and a few little helper verbs (*Are you…? Can you…? May I…?*). Every other verb has to call in a helper – usually *do* (*Do you know?*) or *be* + *-ing* (*Are you coming?*).
+
+        Swedish needs no helper at all – just as it needed no *do* with [[inte]] – and German doesn't either: {de:Weißt du? Kommst du?} The verb goes first in its normal form – nothing added, nothing changed.
+  - table:
+      title: Helpers? Not in Swedish
+      md: |
+        The **bold** bits are what English needs and Swedish doesn't. English flips only *be* and helpers like *can* – Swedish and German flip every verb.
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[Kommer du?]]", "Kommst du?", "**Are** you com**ing**?"]
+        - ["[[Vet du?]]", "Weißt du?", "**Do** you know?"]
+        - ["[[Ser hon det?]]", "Sieht sie das?", "**Does** she see it?"]
+        - ["[[Har han det?]]", "Hat er das?", "**Does** he have it?"]
+        - ["[[Går vi?]]", "Gehen wir?", "**Are** we go**ing**?"]
+        - ["[[Kan du?]]", "Kannst du?", "Can you?"]
+  - examples:
+      title: Small but mighty
+      md: "Some of the handiest questions are tiny – and almost word for word German. Tap to hear them."
+      items:
+        - { sv: "Får jag?", en: "May I?", de: "Darf ich?" }
+        - { sv: "Ska vi?", en: "Shall we?", de: "Sollen wir?" }
+        - { sv: "Måste vi?", en: "Do we have to?", de: "Müssen wir?" }
+        - { sv: "Kan du det?", en: "Can you do it?", de: "Kannst du das?" }
+        - { sv: "Kommer du med?", en: "Are you coming along?", de: "Kommst du mit?" }
+        - { sv: "Vill du med?", en: "Do you want to come along?", de: "Willst du mit?" }
+        - { sv: "Går det?", en: "Does that work? Is that possible?", de: "Geht das?" }
+        - { sv: "Säger man så?", en: "Is that how you say it?", de: "Sagt man so?" }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "Do you know?", sv: "Vet du?", accept: ["Vet du det?", "Vet ni?", "Vet ni det?"], note: "No *do* – the verb goes first, like *Weißt du?*" }
+        - speak: { en: "Are you coming?", sv: "Kommer du?", accept: ["Kommer ni?"], note: "No *are*, no *-ing* – just **kommer**, first." }
+        - type: { en: "Does she see it?", sv: "Ser hon det?", note: "No *does*: *Sieht sie das?*" }
+        - read: { sv: "Får jag?", en: "May I?", de: "Darf ich?" }
+        - listen: { sv: "Vill du med?", en: "Do you want to come along?", de: "Willst du mit?", note: "**med** = *mit* – no second verb needed." }
+  - rule:
+      title: Answering
+      md: |
+        Answer with a simple [[ja]] or [[nej]] – or add a whole sentence. An answer is a statement again, so the **subject comes first**:
+
+        - [[Är du trött?]] – [[Ja, jag är trött.]]
+        - [[Kommer du?]] – [[Nej, jag kommer inte.]]
+
+        **Asking with inte:** in a question the subject sits right behind the verb, so [[inte]] moves one step back – after the subject, exactly where German puts {de:nicht}. [[Är du inte trött?]] = {de:Bist du nicht müde?}
+
+        And when you'd answer that with a German {de:doch}? Swedish has its very own word for it – you'll meet it later.
+  - examples:
+      title: Ask and answer
+      md: |
+        Tap to hear question and answer together. A name works just like a pronoun: verb first, then the name.
+
+        The last pair is a set phrase – literally *have you it good?* – and a very common way to ask how someone is.
+      items:
+        - { sv: "Är du trött? – Ja, jag är trött.", en: "Are you tired? – Yes, I'm tired.", de: "Bist du müde? – Ja, ich bin müde." }
+        - { sv: "Kommer hon? – Nej, hon kommer inte.", en: "Is she coming? – No, she isn't.", de: "Kommt sie? – Nein, sie kommt nicht." }
+        - { sv: "Är @name:Anna här? – Nej, hon är inte här.", en: "Is Anna here? – No, she isn't.", de: "Ist Anna hier? – Nein, sie ist nicht hier." }
+        - { sv: "Är det du? – Ja, det är jag.", en: "Is it you? – Yes, it's me.", de: "Bist du das? – Ja, ich bin's." }
+        - { sv: "Vet han det? – Nej, han vet inte.", en: "Does he know? – No, he doesn't.", de: "Weiß er das? – Nein, er weiß es nicht." }
+        - { sv: "Har du det bra? – Ja, jag har det bra.", en: "Are you doing well? – Yes, I'm doing well.", de: "Geht's dir gut? – Ja, mir geht's gut." }
+  - practice:
+      title: Answer back
+      items:
+        - type: { en: "No, I'm not coming.", sv: "Nej, jag kommer inte.", note: "An answer is a statement again: subject, verb, **inte**. No *am*, no *-ing*." }
+        - speak: { en: "Aren't you tired?", sv: "Är du inte trött?", note: "**inte** after the subject – like *Bist du nicht müde?*" }
+        - listen: { sv: "Kommer han inte?", en: "Isn't he coming?", de: "Kommt er nicht?" }
+        - speak: { en: "Yes, I'm here.", sv: "Ja, jag är här." }
+  - text:
+      title: "This or that: eller"
+      md: |
+        [[eller]] means *or* – it's the *else* in *or else* – and it works just like German {de:oder}: [[Är du glad eller trött?]]
+
+        Swedes also love tacking [[eller]] onto a statement to check they've got it right – exactly like German {de:…, oder?}
+        [[Du kommer, eller?]] = {de:Du kommst, oder?}
+
+        A bit fuller and just as common: [[eller hur?]] – literally *or how?* – meaning *right?* or *isn't it?*
+  - compare:
+      title: "eller = oder"
+      rows:
+        - { sv: "Är du glad eller trött?", de: "Bist du froh oder müde?", en: "Are you happy or tired?" }
+        - { sv: "Kommer du eller inte?", de: "Kommst du oder nicht?", en: "Are you coming or not?" }
+        - { sv: "Ja eller nej?", de: "Ja oder nein?", en: "Yes or no?" }
+        - { sv: "Du är trött, eller?", de: "Du bist müde, oder?", en: "You're tired, aren't you?" }
+        - { sv: "Det är bra, eller hur?", de: "Das ist gut, oder?", en: "It's good, isn't it?" }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "Are you happy or tired?", sv: "Är du glad eller trött?" }
+        - read: { sv: "Du kommer, eller hur?", en: "You're coming, aren't you?", de: "Du kommst, oder?" }
+        - speak: { en: "You're tired, aren't you?", sv: "Du är trött, eller?", accept: ["Du är trött, eller hur?"], note: "A statement plus **eller?** or **eller hur?** – like *…, oder?*" }
+        - listen: { sv: "Är det han eller hon?", en: "Is it him or her?", de: "Ist das er oder sie?", note: "English says *him or her*, Swedish keeps **han** and **hon** – just like **Det är jag** (*It's me*)." }
+
+practice:
+  - type: { en: "Is he tired?", sv: "Är han trött?" }
+  - type: { en: "Are you happy?", sv: "Är du glad?" }
+  - type: { en: "Is it good?", sv: "Är det bra?" }
+  - type: { en: "Is Anna here?", sv: "Är @name:Anna här?", note: "A name works just like a pronoun: verb first, then the name." }
+  - type: { en: "Is he coming?", sv: "Kommer han?", note: "No *is*, no *-ing* – just **kommer**, first." }
+  - type: { en: "Does she know?", sv: "Vet hon?", accept: ["Vet hon det?", "Vet hon om det?"], note: "No *does* – like German *Weiß sie?*" }
+  - type: { en: "Do you see it?", sv: "Ser du det?", accept: ["Ser ni det?"] }
+  - type: { en: "Do we have to?", sv: "Måste vi?", note: "Like *Müssen wir?* – no *do*, no *to*." }
+  - type: { en: "Aren't you coming?", sv: "Kommer du inte?", accept: ["Kommer ni inte?"], note: "**inte** after the subject – *Kommst du nicht?*" }
+  - type: { en: "No, I'm not tired.", sv: "Nej, jag är inte trött." }
+  - type: { en: "Are you coming or not?", sv: "Kommer du eller inte?", accept: ["Kommer ni eller inte?"] }
+  - speak: { en: "Is she here?", sv: "Är hon här?" }
+  - speak: { en: "Are they there?", sv: "Är de där?", note: "**de** – said *dom*." }
+  - speak: { en: "Does he have it?", sv: "Har han det?", note: "No *does*: *Hat er das?*" }
+  - speak: { en: "May I?", sv: "Får jag?", note: "= *Darf ich?*" }
+  - speak: { en: "Shall we?", sv: "Ska vi?", accept: ["Skall vi?"], note: "= *Sollen wir?*" }
+  - speak: { en: "Are you coming along?", sv: "Kommer du med?", accept: ["Kommer ni med?", "Ska du med?", "Ska ni med?"], note: "**med** = *mit*: *Kommst du mit?*" }
+  - speak: { en: "Yes, I'm coming.", sv: "Ja, jag kommer.", note: "*I'm coming* is just **jag kommer** – no *är*." }
+  - speak: { en: "Is it you?", sv: "Är det du?", accept: ["Är det ni?"], note: "Here Swedish sides with English (*is it you?*) – German says *Bist du das?*" }
+  - read: { sv: "Går det?", en: "Does that work? / Is that possible?", de: "Geht das?", note: "Literally *goes it?*" }
+  - read: { sv: "Säger man så?", en: "Is that how you say it?", de: "Sagt man so?", note: "**man** = German *man*." }
+  - read: { sv: "Är du inte glad?", en: "Aren't you happy?", de: "Bist du nicht froh?" }
+  - read: { sv: "Du är trött, eller?", en: "You're tired, aren't you?", de: "Du bist müde, oder?", note: "**…, eller?** works exactly like *…, oder?*" }
+  - read: { sv: "Vet du vad?", en: "You know what?", de: "Weißt du was?" }
+  - read: { sv: "Kan du det?", en: "Can you do it?", de: "Kannst du das?", note: "Just like *Kannst du das?* it can also mean *Do you know it?*" }
+  - listen: { sv: "Har du det bra?", en: "Are you doing well?", de: "Geht's dir gut?", note: "Literally *have you it good?* – a very common way to ask how someone is." }
+  - listen: { sv: "Nej, jag vet inte.", en: "No, I don't know.", de: "Nein, ich weiß es nicht." }
+  - listen: { sv: "Det är bra, eller hur?", en: "It's good, isn't it?", de: "Das ist gut, oder?" }
+  - listen: { sv: "Kommer @name:Erik nu?", en: "Is Erik coming now?", de: "Kommt Erik jetzt?" }
+  - listen: { sv: "Är du med?", en: "Are you in? / Are you with me?", de: "Bist du dabei?" }
+
+patterns:
+  - id: yn-question
+    title: "Yes/no question: verb first"
+    md: "The verb starts the question – no *do*, no *-ing*: Är du trött? Kommer du? Vet hon det?"
+    sentences:
+      - { sv: "Är du trött?", en: "Are you tired?" }
+      - { sv: "Är hon glad?", en: "Is she happy?" }
+      - { sv: "Är de där?", en: "Are they there?" }
+      - { sv: "Är det bra?", en: "Is it good?" }
+      - { sv: "Är det du?", en: "Is it you?", accept: ["Är det ni?"] }
+      - { sv: "Är @name:Anna här?", en: "Is Anna here?" }
+      - { sv: "Kommer du?", en: "Are you coming?", accept: ["Kommer ni?"] }
+      - { sv: "Kommer hon nu?", en: "Is she coming now?" }
+      - { sv: "Vet du det?", en: "Do you know that?", accept: ["Vet ni det?"] }
+      - { sv: "Ser han det?", en: "Does he see it?" }
+      - { sv: "Har du det?", en: "Do you have it?", accept: ["Har ni det?"] }
+      - { sv: "Tar du det?", en: "Are you taking it?", accept: ["Tar ni det?"] }
+      - { sv: "Gör du det nu?", en: "Are you doing it now?", accept: ["Gör ni det nu?"] }
+      - { sv: "Vill du?", en: "Do you want to?", accept: ["Vill ni?"] }
+      - { sv: "Får jag?", en: "May I?" }
+      - { sv: "Måste vi?", en: "Do we have to?" }
+      - { sv: "Kommer du med?", en: "Are you coming along?", accept: ["Ska du med?", "Kommer ni med?", "Ska ni med?"] }
+      - { sv: "Är du glad eller trött?", en: "Are you happy or tired?" }
+      - { sv: "Kommer du eller inte?", en: "Are you coming or not?", accept: ["Kommer ni eller inte?"] }
+      - { sv: "Är du inte trött?", en: "Aren't you tired?" }

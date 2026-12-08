@@ -7,8 +7,8 @@
 <path d="M146 150L136 216M212 150L222 216" stroke="#C98B4A" stroke-width="4"/>
 <rect x="126" y="78" width="106" height="74" fill="#3A8A45" stroke="#8A5A2A" stroke-width="12"/>
 <rect x="126" y="78" width="106" height="74" fill="none" stroke="#C98B4A" stroke-width="6"/>
-<text x="181" y="124" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF" text-anchor="middle">lära sig</text>
-<path d="M148 134q33 4 66 0" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<text x="179" y="124" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#FFFFFF" text-anchor="middle">lära sig</text>
+<path d="M146 134q33 4 66 0" fill="none" stroke="#FFFFFF" stroke-width="2"/>
 <path d="M34 218Q32 176 68 170Q104 176 102 218Z" fill="#FFD66B" stroke="#C79A2E"/>
 <circle cx="36" cy="88" r="14" fill="#D9653B" stroke="#8F3A1C"/>
 <circle cx="100" cy="88" r="14" fill="#D9653B" stroke="#8F3A1C"/>
@@ -18,8 +18,8 @@
 <path d="M59 130h0M85 130h0" stroke="#FFFFFF" stroke-width="3.2"/>
 <path d="M58 146q10 9 20 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
 <path d="M44 142h0M92 142h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
-<path d="M120 158L150 126" stroke="#8A5A2A" stroke-width="6"/>
-<path d="M120 158L150 126" stroke="#C98B4A" stroke-width="2"/>
+<path d="M120 158L147 129" stroke="#8A5A2A" stroke-width="6"/>
+<path d="M120 158L147 129" stroke="#C98B4A" stroke-width="2"/>
 <path d="M94 190Q108 176 118 162" fill="none" stroke="#B5835A" stroke-width="13"/>
 <path d="M94 190Q108 176 118 162" fill="none" stroke="#F6CFA8" stroke-width="7"/>
 <circle cx="120" cy="158" r="7" fill="#F6CFA8" stroke="#B5835A"/>

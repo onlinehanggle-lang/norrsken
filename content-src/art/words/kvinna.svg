@@ -8,6 +8,8 @@
 <path d="M186 210L202 106" stroke="#FFD66B" stroke-width="3"/>
 <circle cx="203" cy="99" r="8" fill="#FFD66B" stroke="#C79A2E"/>
 <path d="M203 91v-9M199 86h8" stroke="#C79A2E"/>
+<path d="M104 178Q76 188 68 158M152 178Q182 190 190 168" stroke="#1E8F70" stroke-width="15"/>
+<path d="M104 178Q76 188 68 158M152 178Q182 190 190 168" stroke="#3DDBB0" stroke-width="9"/>
 <g transform="translate(19.2 32.1) scale(.85)" stroke-width="3.5">
 <path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
 <path d="M110 156Q128 170 146 156" stroke="#1E8F70"/>
@@ -26,8 +28,6 @@
 <path d="M93.5 44a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0M123.5 36a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0M153.5 44a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0-9 0" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
 </g>
 </g>
-<path d="M100 188Q74 184 68 158M158 188Q182 190 190 168" stroke="#1E8F70" stroke-width="15"/>
-<path d="M100 188Q74 184 68 158M158 188Q182 190 190 168" stroke="#3DDBB0" stroke-width="9"/>
 <circle cx="192" cy="164" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
 <g transform="translate(66 144) rotate(-12)" fill="#F6CFA8" stroke="#B5835A">
 <path d="M-8 8V-6Q-8-14 0-14Q8-14 8-6V-1L12-4Q16-5 15 0L8 9Q6 13 0 13Q-8 13-8 8Z"/>

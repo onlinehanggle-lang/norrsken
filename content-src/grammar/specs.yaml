@@ -26,7 +26,7 @@
 - id: G04
   stage: 1
   title: "The present tense"
-  subtitle: "-r for every person: jag talar, du talar, hon talar"
+  subtitle: "-r for every person: jag kommer, du kommer, hon kommer"
   needs: [ha, komma, gaa, goera]
 - id: G05
   stage: 1

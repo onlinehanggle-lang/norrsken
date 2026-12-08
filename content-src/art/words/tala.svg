@@ -4,8 +4,8 @@
 <ellipse cx="126" cy="222" rx="84" ry="9" fill="#0B1026" opacity=".45"/>
 <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
 <g transform="translate(8.8 10.8) scale(.9)" stroke-width="3.3">
-<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
-<path d="M128 156V214" stroke="#2A86B5"/>
+<path d="M88.5 176Q99.5 156.6 128 152Q156.5 156.6 167.5 176Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 156V176" stroke="#2A86B5"/>
 <circle cx="98" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A"/>
 <circle cx="158" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A"/>
 <circle cx="128" cy="108" r="30" fill="#F6CFA8" stroke="#B5835A"/>
@@ -33,7 +33,7 @@
 <path d="M158 150Q170 150 172 158" fill="none" stroke="#2A86B5" stroke-width="15"/>
 <path d="M158 150Q170 150 172 158" fill="none" stroke="#5BC8F5" stroke-width="9"/>
 <circle cx="172" cy="161" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
-<path d="M166 112q6 9 0 18M176 106q10 15 0 30" fill="none" stroke="#B8C0E0" stroke-width="3.5"/>
+<path d="M166 120q6 9 0 18M176 114q10 15 0 30" fill="none" stroke="#B8C0E0" stroke-width="3.5"/>
 </g>
 <path d="M46 14H212Q226 14 226 28V42Q226 56 212 56H116L112 74L98 56H46Q32 56 32 42V28Q32 14 46 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
 <text x="129" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">talk, talk, talk…</text>

@@ -3,7 +3,7 @@
 <circle cx="128" cy="144" r="104" fill="url(#g)"/>
 <ellipse cx="134" cy="222" rx="98" ry="9" fill="#0B1026" opacity=".45"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
-<path d="M16 162H34M22 176H36M14 190H32" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M19 162H35M25 176H36M17 190H33" stroke="#B8C0E0" stroke-width="4"/>
 <path d="M45 212a5 5 0 1 0 10 0a5 5 0 1 0-10 0M31 205a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
 <path d="M80 158Q62 152 58 112" stroke="#B5835A" stroke-width="12"/>
 <path d="M80 158Q62 152 58 112" stroke="#F6CFA8" stroke-width="6"/>

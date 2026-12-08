@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient><clipPath id="c"><circle cx="114" cy="142" r="62"/></clipPath></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="116" cy="221" rx="84" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<circle cx="114" cy="142" r="62" fill="#5BC8F5"/>
+<g clip-path="url(#c)" fill="#6BCB77" stroke="#3A8A45" stroke-width="2">
+<path d="M40 96Q62 82 84 90Q98 98 88 110Q78 118 82 130Q88 142 80 152Q74 162 78 176Q70 186 60 178Q50 160 52 140Q40 124 40 96Z"/>
+<path d="M136 84Q152 78 168 90Q178 104 172 116Q162 122 164 136Q170 150 162 164Q152 176 144 166Q140 152 142 140Q130 132 134 118Q124 108 136 84Z"/>
+<path d="M96 200Q112 190 128 198Q120 210 104 208Z"/>
+</g>
+<circle cx="114" cy="142" r="62" fill="none" stroke="#2A86B5"/>
+<g fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"><circle cx="100" cy="128" r="9"/><circle cx="128" cy="128" r="9"/></g>
+<circle cx="103" cy="125" r="4.5" fill="#1B1F3B"/>
+<circle cx="131" cy="125" r="4.5" fill="#1B1F3B"/>
+<path d="M90 112q8-6 16-2M122 110q8-4 16 2" fill="none" stroke="#1B1F3B" stroke-width="2.5"/>
+<ellipse cx="114" cy="148" rx="5" ry="6" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M48 168H28L36 180L28 192H48ZM180 168H200L192 180L200 192H180Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M42 164Q114 172 186 164V190Q114 198 42 190Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<rect x="125" y="171" width="15" height="19" rx="2" fill="none" stroke="#C9B48F" stroke-width="2" stroke-dasharray="3 4"/>
+<path d="M174 118l-14 16M186 124l-12 14M168 106l-12 14" stroke="#B8C0E0"/>
+<path d="M0 0H11V24H25V35H0Z" transform="translate(190 66) rotate(24)" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#FFD66B" stroke="#C79A2E" stroke-width="2">
+<path d="M232 104l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+<path d="M176 64l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+</g>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B">
+<text x="122" y="188" font-size="22" text-anchor="end">WOR</text>
+<text x="143" y="188" font-size="22">D</text>
+</g>
+<path d="M28 14H200Q214 14 214 28V40Q214 54 200 54H116L104 72L98 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="114" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Where'd my L go?</text>
+</svg>

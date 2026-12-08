@@ -29,7 +29,7 @@
 <circle cx="163" cy="179" r="8" fill="#F6CFA8" stroke="#B5835A"/>
 </g>
 <g stroke-linejoin="round">
-<path d="M142 16H222Q236 16 236 30V42Q236 56 222 56H160L138 72L146 56H142Q128 56 128 42V30Q128 16 142 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
-<text x="182" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Nur eins!</text>
+<path d="M136 16H226Q240 16 240 30V42Q240 56 226 56H160L138 72L146 56H136Q122 56 122 42V30Q122 16 136 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="181" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Nur eins!</text>
 </g>
 </svg>

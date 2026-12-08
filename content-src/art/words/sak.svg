@@ -29,6 +29,6 @@
 <path d="M126 88Q132 88 132 82M136 82Q136 88 142 88M142 92Q136 92 136 98M132 98Q132 92 126 92" stroke="#FF6B81" stroke-width="3.5"/>
 <path d="M214 104l10-4M214 120h12M214 136l10 4" stroke="#B8C0E0" stroke-width="3"/>
 </g>
-<path d="M28 14H164Q178 14 178 28V40Q178 54 164 54H112L102 72L96 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<path d="M28 14H164Q178 14 178 28V40Q178 54 164 54H114L106 84L96 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
 <text x="96" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Meine Sache!</text>
 </svg>
