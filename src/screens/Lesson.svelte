@@ -11,7 +11,7 @@
   import { app, caps, data, refreshDue, refreshLevels } from '../lib/app.svelte';
   import { router } from '../lib/router.svelte';
   import { loadLevel, prefetchArt } from '../lib/content/loader';
-  import { vocabPractice, vocabTeach } from '../lib/content/templates';
+  import { authoredPractice, vocabPractice, vocabTeach } from '../lib/content/templates';
   import type { ExerciseItem, LevelContent, TeachStep } from '../lib/content/types';
   import { finishPractice, finishTeach, PASS_MARK, testOut, TEST_OUT_MARK } from '../lib/progress';
   import { clock } from '../lib/time/clock.svelte';
@@ -192,7 +192,7 @@
   // ---------------- practice / test ----------------
   function startPractice() {
     if (!content || !meta) return;
-    const items = meta.kind === 'vocab' ? vocabPractice(words, caps()) : content.practice.filter((i) => i.mode !== 'speak' || caps().asr);
+    const items = meta.kind === 'vocab' ? vocabPractice(words, caps()) : authoredPractice(content.practice, caps());
     queue = items.length ? items : vocabPractice(words, caps());
     unique = queue.length;
     answered = 0;

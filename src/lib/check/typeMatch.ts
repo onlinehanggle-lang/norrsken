@@ -92,6 +92,24 @@ export function checkTyped(inp: TypeCheckInput): TypeCheckResult {
     if (singleTargets.length && inp.isKnownForm(raw)) return result('wrong', 'otherForm');
   }
 
+  // In a sentence, compare word by word with each answer of the same length.
+  if (rawTokens.length > 1) {
+    for (const t of targets) {
+      const tt = tokenize(t);
+      if (tt.length !== rawTokens.length) continue;
+      const swaps = rawTokens
+        .map((x, i) => [x, tt[i]] as const)
+        .filter(([x, y]) => stripDiacritics(x) !== stripDiacritics(y));
+      if (!swaps.length) continue;
+      // Only en ↔ ett differs ("Jag har en hus"): like a single word with the wrong gender.
+      if (swaps.every(([x, y]) => ARTICLES.has(x) && ARTICLES.has(y))) return result('almost', 'gender', t);
+      // A swap to another real word is a grammar mistake, not a typo, even when it's one letter:
+      // "Det är stor" for "Den är stor", "Pappa är inte här" for "Pappan är inte här".
+      const typoClose = editDistance(rawPlain, stripDiacritics(t)) <= typoAllowance(t);
+      if (typoClose && inp.isKnownForm && swaps.some(([x]) => inp.isKnownForm!(x))) return result('wrong', 'otherForm', t);
+    }
+  }
+
   for (const t of targets) {
     if (editDistance(rawPlain, stripDiacritics(t)) <= typoAllowance(t)) return result('almost', 'typo', t);
   }

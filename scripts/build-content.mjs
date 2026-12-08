@@ -71,6 +71,30 @@ function checkSv(where, sv, level, opts = {}) {
   return tokens;
 }
 
+// Pronunciation examples are "seen", not taught: they only have to come from the word bank.
+// Words beyond the current batch have no form tables yet, so an inflected form of a bank
+// lemma (vitt, mår, tanken) is recognised by its ending.
+const bankLemmas = new Set([...lexicon.values()].map((w) => normalize(w.lemma)));
+function looksLikeBankForm(tok) {
+  for (const suf of ['en', 'et', 'na', 'ar', 'or', 'er', 'r', 'n', 't', 'a']) {
+    if (tok.length <= suf.length + 1 || !tok.endsWith(suf)) continue;
+    const stem = tok.slice(0, -suf.length);
+    if (bankLemmas.has(stem) || bankLemmas.has(stem.replace(/(\p{L})\1$/u, '$1'))) return true;
+  }
+  return false;
+}
+function bankCheck(where, sv) {
+  for (const t of analyze(sv)) if (!t.cands.length && !looksLikeBankForm(t.token)) warn(where, `“${t.token}” isn't in the word bank`);
+}
+
+// [[…]] Swedish spans in explanations, notes and cues.
+function checkMd(where, md, level, ctx) {
+  for (const s of swedishInMarkdown(md)) {
+    if (ctx.pron) bankCheck(where, s);
+    else checkSv(where, s, level, { mention: true });
+  }
+}
+
 function wordReady(w) {
   if (!w) return false;
   const inflects = w.pos === 'noun' || w.pos === 'verb' || w.pos === 'adj';
@@ -93,11 +117,9 @@ function toItem(raw, id, where, level, ctx) {
   }
   const svList = [b.sv, ...(b.accept ?? [])];
   if (!ctx.pron) for (const s of svList) checkSv(where, s, level);
-  else {
-    // Pronunciation examples are "seen", not taught: they only have to come from the word bank.
-    for (const t of analyze(b.sv)) if (!t.cands.length) warn(where, `“${t.token}” isn't in the word bank`);
-  }
+  else bankCheck(where, b.sv);
   if (b.promptSv && !ctx.pron) checkSv(where, b.promptSv, level);
+  for (const f of ['note', 'cue']) if (b[f]) checkMd(`${where} ${f}`, b[f], level, ctx);
   const plain = stripAnnotations(b.sv);
   const isSentence = plain.trim().split(/\s+/).length > 2;
   const item = {
@@ -136,9 +158,8 @@ function toSteps(teach, where, level, ctx) {
     const at = `${where} teach[${i}]`;
     const kind = Object.keys(raw)[0];
     const b = raw[kind];
-    const mdCheck = (md) => {
-      if (!ctx.pron) for (const s of swedishInMarkdown(md)) checkSv(at, s, level, { mention: true });
-    };
+    const mdCheck = (md) => checkMd(at, md, level, ctx);
+    if (b?.title) mdCheck(b.title);
     switch (kind) {
       case 'text':
       case 'rule':
@@ -147,7 +168,11 @@ function toSteps(teach, where, level, ctx) {
         break;
       case 'compare':
         mdCheck(b.md);
-        for (const r of b.rows) if (!ctx.pron) checkSv(at, r.sv, level);
+        for (const r of b.rows) {
+          if (ctx.pron) bankCheck(at, r.sv);
+          else checkSv(at, r.sv, level);
+          if (r.note) mdCheck(r.note);
+        }
         steps.push({ k: 'compare', title: b.title, md: b.md, rows: b.rows.map((r) => ({ ...r, sv: stripAnnotations(r.sv) })) });
         break;
       case 'table':
@@ -157,14 +182,20 @@ function toSteps(teach, where, level, ctx) {
         break;
       case 'examples':
         mdCheck(b.md);
-        for (const ex of b.items) if (!ctx.pron) checkSv(at, ex.sv, level);
+        for (const ex of b.items) {
+          if (ctx.pron) bankCheck(at, ex.sv);
+          else checkSv(at, ex.sv, level);
+          if (ex.note) mdCheck(ex.note);
+        }
         steps.push({ k: 'examples', title: b.title, md: b.md, items: b.items.map((x) => ({ ...x, sv: stripAnnotations(x.sv) })) });
         break;
       case 'sound': {
+        mdCheck(b.md);
         const examples = (b.examples ?? []).map((e) => {
           const [sv, en] = String(e).split('|');
           const gloss = en ?? lookupGloss(sv);
-          if (!en && !gloss) warn(at, `example “${sv}” isn't in the word bank`);
+          bankCheck(at, sv);
+          if (!en && !gloss) warn(at, `example “${sv}” has no meaning (add one with |)`);
           return { sv, en: gloss ?? '' };
         });
         steps.push({ k: 'sound', title: b.title, letters: b.letters, ipa: b.ipa, md: b.md, de: b.de, en: b.en, examples });
@@ -186,6 +217,46 @@ function toSteps(teach, where, level, ctx) {
     }
   });
   return steps;
+}
+
+// ---------------------------------------------------------------- art
+// Runs before the level loop: a word only counts as ready once its drawing is known (w.art).
+// floatPrecision 2 keeps small arcs and scale() values exact; removeUseless off keeps the
+// zero-length round-cap segments the drawings use as dots.
+const svgoConfig = (prefix) => ({
+  multipass: true,
+  floatPrecision: 2,
+  plugins: [
+    { name: 'preset-default', params: { overrides: { cleanupIds: false, convertPathData: { removeUseless: false } } } },
+    { name: 'prefixIds', params: { prefix, delim: '-' } },
+  ],
+});
+const artOut = [];
+let artLibFile;
+const libSrc = rel('content-src', 'art', 'lib.svg');
+if (fs.existsSync(libSrc)) {
+  const lib = fs.readFileSync(libSrc, 'utf8');
+  artLibFile = `art-lib.${hash8(lib)}.svg`;
+  artOut.push({ to: rel('public', 'content', artLibFile), text: lib });
+}
+for (const w of lexicon.values()) {
+  const f = rel('content-src', 'art', 'words', `${w.id}.svg`);
+  if (!fs.existsSync(f)) {
+    delete w.art;
+    continue;
+  }
+  const raw = fs.readFileSync(f, 'utf8');
+  const prefix = `w${hash8(w.id).slice(0, 6)}`;
+  let svg;
+  try {
+    svg = optimize(raw, svgoConfig(prefix)).data;
+  } catch (e) {
+    err(`art/${w.id}.svg`, `invalid SVG: ${e.message}`);
+    continue;
+  }
+  if (svg.length > 8192) warn(`art/${w.id}.svg`, `${svg.length} bytes after optimizing (budget 4 KB)`);
+  w.art = `${w.id}.${hash8(svg)}.svg`;
+  artOut.push({ to: rel('public', 'art', w.art), text: svg });
 }
 
 // ---------------------------------------------------------------- levels
@@ -217,6 +288,7 @@ for (const L of curriculum.levels) {
       const where = `${L.ref}`;
       for (const id of y.introduces ?? []) if (!L.words.includes(id)) err(where, `introduces "${id}" but the curriculum doesn't place it here`);
       content.intro = y.intro;
+      if (y.intro) checkMd(`${where} intro`, y.intro, L.n, ctx);
       content.teach = toSteps(y.teach ?? [], where, L.n, ctx);
       content.practice = (y.practice ?? []).map((it, j) => toItem(it, `${L.id}:p${j}`, `${where} practice[${j}]`, L.n, ctx)).filter(Boolean);
       if (content.practice.length < (ctx.pron ? 12 : 20)) warn(where, `only ${content.practice.length} practice items`);
@@ -224,6 +296,7 @@ for (const L of curriculum.levels) {
         const pat = (patterns[p.id] ??= { id: p.id, title: p.title, levelId: L.id, sentences: [] });
         content.patterns ??= [];
         content.patterns.push({ id: p.id, title: p.title, md: p.md, sentences: [] });
+        if (p.md) checkMd(`${where} pattern ${p.id}`, p.md, L.n, ctx);
         addSentences(p.id, p.sentences ?? [], `${where} pattern ${p.id}`, L.n);
         if (pat.sentences.length < 8) warn(where, `pattern ${p.id} has only ${pat.sentences.length} sentences`);
       }
@@ -232,6 +305,7 @@ for (const L of curriculum.levels) {
         else addSentences(pid, list, `${where} addSentences ${pid}`, L.n);
       }
       for (const s of y.sounds ?? []) {
+        for (const w of s.words ?? []) bankCheck(`${where} sound ${s.id}`, w);
         sounds[s.id] = { id: s.id, title: s.title, words: s.words, hint: s.hint, levelId: L.id };
         content.sounds ??= [];
         content.sounds.push({ id: s.id, title: s.title, words: s.words, hint: s.hint });
@@ -277,43 +351,6 @@ const lock = readJson(lockFile, { words: [], patterns: [], sounds: [] });
 for (const id of lock.words) if (!lexicon.has(id)) err('ids.lock', `word id "${id}" disappeared (review cards use it)`);
 for (const id of lock.patterns) if (!patterns[id]) err('ids.lock', `pattern "${id}" disappeared`);
 for (const id of lock.sounds) if (!sounds[id]) err('ids.lock', `sound "${id}" disappeared`);
-
-// ---------------------------------------------------------------- art
-const svgoConfig = (prefix) => ({
-  multipass: true,
-  floatPrecision: 1,
-  plugins: [
-    { name: 'preset-default', params: { overrides: { cleanupIds: false } } },
-    { name: 'prefixIds', params: { prefix, delim: '-' } },
-  ],
-});
-const artOut = [];
-let artLibFile;
-const libSrc = rel('content-src', 'art', 'lib.svg');
-if (fs.existsSync(libSrc)) {
-  const lib = fs.readFileSync(libSrc, 'utf8');
-  artLibFile = `art-lib.${hash8(lib)}.svg`;
-  artOut.push({ to: rel('public', 'content', artLibFile), text: lib });
-}
-for (const w of lexicon.values()) {
-  const f = rel('content-src', 'art', 'words', `${w.id}.svg`);
-  if (!fs.existsSync(f)) {
-    delete w.art;
-    continue;
-  }
-  const raw = fs.readFileSync(f, 'utf8');
-  const prefix = `w${hash8(w.id).slice(0, 6)}`;
-  let svg;
-  try {
-    svg = optimize(raw, svgoConfig(prefix)).data;
-  } catch (e) {
-    err(`art/${w.id}.svg`, `invalid SVG: ${e.message}`);
-    continue;
-  }
-  if (svg.length > 8192) warn(`art/${w.id}.svg`, `${svg.length} bytes after optimizing (budget 4 KB)`);
-  w.art = `${w.id}.${hash8(svg)}.svg`;
-  artOut.push({ to: rel('public', 'art', w.art), text: svg });
-}
 
 // ---------------------------------------------------------------- report
 // --only G03 (or L011): print only messages about that lesson/level.

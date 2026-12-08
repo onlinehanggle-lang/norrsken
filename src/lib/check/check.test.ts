@@ -110,6 +110,42 @@ describe('checkTyped', () => {
     expect(checkTyped({ accepted: ['restaurang'], input: 'restaurnag' })).toMatchObject({ verdict: 'almost', reason: 'typo' });
     expect(checkTyped({ accepted: ['hus'], input: 'hur', isKnownForm }).verdict).toBe('wrong');
   });
+  describe('in sentences', () => {
+    const sentenceForms = new Set(['det', 'den', 'är', 'stor', 'vilken', 'vilket', 'land', 'pappa', 'pappan', 'inte', 'här', 'jag', 'har', 'en', 'ett', 'hus']);
+    const isForm = (t: string) => sentenceForms.has(t);
+    it('rejects a one-letter swap to another real word', () => {
+      expect(checkTyped({ accepted: ['Den är stor.'], input: 'Det är stor', isKnownForm: isForm })).toMatchObject({
+        verdict: 'wrong',
+        reason: 'otherForm',
+      });
+      expect(checkTyped({ accepted: ['Vilket land?'], input: 'vilken land', isKnownForm: isForm })).toMatchObject({
+        verdict: 'wrong',
+        reason: 'otherForm',
+      });
+      expect(
+        checkTyped({ accepted: ['Pappan är inte här.'], input: 'Pappa är inte här', isKnownForm: isForm }),
+      ).toMatchObject({ verdict: 'wrong', reason: 'otherForm' });
+    });
+    it('still treats a typo that makes no real word as almost', () => {
+      expect(
+        checkTyped({ accepted: ['Pappan är inte här.'], input: 'Pappan är inte hær', isKnownForm: isForm }),
+      ).toMatchObject({ verdict: 'almost', reason: 'typo' });
+      expect(
+        checkTyped({ accepted: ['Pappan är inte här.'], input: 'Papan är inte här', isKnownForm: isForm }),
+      ).toMatchObject({ verdict: 'almost', reason: 'typo' });
+    });
+    it('treats only en/ett swapped as a gender slip', () => {
+      expect(checkTyped({ accepted: ['Jag har ett hus.'], input: 'Jag har en hus', isKnownForm: isForm })).toMatchObject({
+        verdict: 'almost',
+        reason: 'gender',
+      });
+    });
+    it('keeps word order mistakes as order', () => {
+      expect(
+        checkTyped({ accepted: ['Är det stor?'], input: 'Det är stor', isKnownForm: isForm }),
+      ).toMatchObject({ verdict: 'wrong', reason: 'order' });
+    });
+  });
   it('flags word order', () => {
     expect(checkTyped({ accepted: ['idag äter jag fisk'], input: 'idag jag äter fisk' })).toMatchObject({
       verdict: 'wrong',

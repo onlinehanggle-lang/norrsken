@@ -88,7 +88,7 @@
     <div class="train">
       <div class="label">Daily training</div>
       {#if app.dueCount > 0}
-        <div class="due"><span class="num">{app.dueCount}</span> cards due</div>
+        <div class="due"><span class="num">{app.dueCount}</span> {app.dueCount === 1 ? 'card' : 'cards'} due</div>
         <div class="row" style="--gap:8px">
           <button class="btn btn-primary btn-sm grow" onclick={() => router.go('/train')}>Start <Icon name="arrowRight" size={17} /></button>
           <button class="btn btn-glass btn-sm" onclick={() => router.go('/train/quick')} title="Quick 5 minutes">5 min</button>

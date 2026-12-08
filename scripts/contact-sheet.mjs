@@ -15,8 +15,15 @@ let ids = [];
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--out') out = path.resolve(args[++i]);
   else if (args[i] === '--level') {
+    // Read the level id once: an ++i inside find() would advance i for every level it checks.
+    const levelId = args[++i];
     const cur = readJson(rel('content-src', 'curriculum.json'));
-    ids.push(...(cur.levels.find((l) => l.id === args[++i])?.words ?? []));
+    const level = cur.levels.find((l) => l.id === levelId);
+    if (!level) {
+      console.error(`Unknown level "${levelId}".`);
+      process.exit(1);
+    }
+    ids.push(...level.words);
   } else ids.push(args[i]);
 }
 const dir = rel('content-src', 'art', 'words');

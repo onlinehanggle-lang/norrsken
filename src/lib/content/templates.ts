@@ -58,16 +58,25 @@ function shuffle<T>(a: T[], rand: () => number): T[] {
   return out;
 }
 
-/** Spread items so the same word isn't asked twice in a row. */
+/** Shuffle, then spread items so the same word (or sentence) isn't asked twice in a row. */
 function spread(items: ExerciseItem[], rand: () => number): ExerciseItem[] {
+  const key = (x: ExerciseItem) => x.wordId ?? x.sv[0];
   const pool = shuffle(items, rand);
   const out: ExerciseItem[] = [];
   while (pool.length) {
     const last = out[out.length - 1];
-    const i = pool.findIndex((x) => !last || x.wordId !== last.wordId);
+    const i = pool.findIndex((x) => !last || key(x) !== key(last));
     out.push(pool.splice(i === -1 ? 0 : i, 1)[0]);
   }
   return out;
+}
+
+/** A grammar or pronunciation lesson's written practice, in a fresh order each round. */
+export function authoredPractice(items: ExerciseItem[], caps: Caps, rand = Math.random): ExerciseItem[] {
+  return spread(
+    items.filter((i) => allowed(i.mode, caps)),
+    rand,
+  );
 }
 
 export interface Caps {
