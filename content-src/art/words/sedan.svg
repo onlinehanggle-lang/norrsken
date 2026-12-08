@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".3"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="146" r="104" fill="url(#g)"/>
+<ellipse cx="132" cy="226" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-34 10)">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<circle cx="98" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="158" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="128" cy="108" r="30" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" fill="none" stroke="#B8C0E0" stroke-width="6"/>
+<path d="M104 118C104 142 114 152 114 172C114 192 108 204 110 214H230C246 214 252 200 242 194C234 190 228 198 236 202C222 206 180 206 148 204C142 190 142 164 144 154C148 144 152 134 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M122 140q5 16 1 34M136 142q-4 18 -1 38M168 210q24 -3 50 0" fill="none" stroke="#7680A8" stroke-width="2"/>
+<path d="M116 126q12 -7 24 0" fill="none" stroke="#7680A8"/>
+<path d="M113.5 106h7a3.5 3.5 0 0 1 -7 0ZM135.5 106h7a3.5 3.5 0 0 1 -7 0Z" fill="#1B1F3B"/>
+<path d="M112 106h11M134 106h11" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M109 95h14M133 95h14" stroke="#7680A8"/>
+<circle cx="117" cy="106" r="9" fill="none" stroke="#2A3366" stroke-width="2"/>
+<circle cx="139" cy="106" r="9" fill="none" stroke="#2A3366" stroke-width="2"/>
+<path d="M126 106h4" stroke="#2A3366" stroke-width="2"/>
+<path d="M100 77l-9 -5M101 86l-9 1M156 77l9 -5M155 86l9 1" stroke="#8A5A2A" stroke-width="2.5"/>
+<ellipse cx="128" cy="76" rx="29" ry="6" fill="#8A5A2A" stroke="#5E3A22"/>
+<circle cx="124" cy="67" r="9" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M132 65l7 2.5l-7 3Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M127 64h0" stroke="#1B1F3B" stroke-width="4.5"/>
+<path d="M99 76Q99 97 128 97Q157 97 157 76Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M108 84q10 5 20 3M134 89q10 -1 17 -6" fill="none" stroke="#8A5A2A" stroke-width="2"/>
+</g>
+</g>
+<g stroke-linejoin="round">
+<path d="M114 14H226Q240 14 240 28V38Q240 52 226 52H156L136 72L142 52H114Q100 52 100 38V28Q100 14 114 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="170" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Seit dann…</text>
+</g>
+</svg>

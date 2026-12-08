@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="144" r="104" fill="url(#g)"/>
+  <ellipse cx="130" cy="222" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <rect x="142" y="74" width="84" height="142" rx="4" fill="#FFF4E0" stroke="#C9B48F"/>
+    <rect x="152" y="84" width="64" height="132" rx="2" fill="#C98B4A" stroke="#8A5A2A"/>
+    <rect x="164" y="96" width="40" height="46" rx="4" fill="#FFD66B" stroke="#8A5A2A"/>
+    <path d="M171 141 Q172 127 184 127 Q196 127 197 141 Z" fill="#2A3366" stroke="#1B1F3B" stroke-width="2"/>
+    <circle cx="184" cy="114" r="11" fill="#2A3366" stroke="#1B1F3B" stroke-width="2"/>
+    <rect x="164" y="156" width="40" height="46" rx="3" fill="none" stroke="#8A5A2A" stroke-width="2"/>
+    <circle cx="162" cy="152" r="4.5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+    <path d="M232 92 l8 -5 M233 106 h9 M232 120 l8 5" fill="none" stroke="#B8C0E0"/>
+    <g transform="translate(-50 0)">
+      <path d="M94 214 Q92 172 128 166 Q164 172 162 214 Z" fill="#FFD66B" stroke="#C79A2E"/>
+      <circle cx="96" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+      <circle cx="160" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+      <circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+      <path d="M93 118 C92 92 110 84 128 84 C146 84 164 92 163 118 C156 104 144 100 128 100 C112 100 100 104 93 118 Z" fill="#D9653B" stroke="#8F3A1C"/>
+      <circle cx="118" cy="128" r="5" fill="#1B1F3B" stroke="none"/>
+      <circle cx="144" cy="128" r="5" fill="#1B1F3B" stroke="none"/>
+      <path d="M120 126 h0 M146 126 h0" stroke="#FFFFFF" stroke-width="3.2"/>
+      <path d="M108 113 q6 -6 13 -3 M136 116 q6 -2 13 0" fill="none" stroke="#8F3A1C" stroke-width="2.5"/>
+      <ellipse cx="134" cy="146" rx="5" ry="6" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+      <circle cx="106" cy="139" r="4.5" fill="#F38BC2" opacity=".5" stroke="none"/>
+      <path d="M150 186 Q172 178 158 152" fill="none" stroke="#B5835A" stroke-width="15"/>
+      <path d="M150 186 Q172 178 158 152" fill="none" stroke="#F6CFA8" stroke-width="9"/>
+      <circle cx="157" cy="147" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+    </g>
+  </g>
+  <g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="184" y="120" font-size="17" fill="#FFFFFF">?</text>
+    <g font-size="17" fill="#FFD66B" transform="rotate(-8 208 50)">
+      <text x="203" y="40">knock</text>
+      <text x="216" y="62">knock</text>
+    </g>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M28 16 H152 Q166 16 166 30 V44 Q166 58 152 58 H96 L84 74 L80 58 H28 Q14 58 14 44 V30 Q14 16 28 16 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="90" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Vem? Wem?</text>
+  </g>
+</svg>

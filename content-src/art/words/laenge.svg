@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="98" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M206 88V220" stroke="#7680A8" stroke-width="9"/>
+<path d="M206 88V220" stroke="#B8C0E0" stroke-width="3"/>
+<circle cx="206" cy="74" r="22" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M198 64V84M214 64V84M198 74H214" stroke="#3A8A45" stroke-width="5"/>
+<g transform="translate(-11.2 25.4) scale(.9)" stroke-width="3.3">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M110 110q7 3 14 0M132 110q7 3 14 0" stroke="#B5835A"/>
+<path d="M113 112h0M135 112h0" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M111 103q6-2 12 0M133 103q6-2 12 0" stroke="#B08F2E" stroke-width="2.5"/>
+<path d="M120 126q8-3 16 0" stroke="#B5835A" stroke-width="2.5"/>
+</g>
+<path d="M174 128L134 100M174 128L203 104M174 128L203 127M174 128L203 150M174 128L140 166M174 128L140 132M158 116.8Q172.5 120.7 185.6 118.4Q182.1 124.5 185.6 127.6Q182.1 130.9 185.6 136.8Q173.3 136.4 160.4 143.2Q164.5 133.9 160.4 129.6Q163.6 124.6 158 116.8ZM144 107Q171.1 114.4 195.8 110Q189.3 121.5 195.8 127.3Q189.3 133.5 195.8 144.5Q172.7 143.8 148.5 156.5Q156.2 139.1 148.5 131Q154.6 121.7 144 107Z" stroke="#FFFFFF" stroke-width="1.5" opacity=".85"/>
+<circle cx="174" cy="128" r="6" fill="#8E7CF0" stroke="#5A47B8" stroke-width="2"/>
+<path d="M168 124l-6-4M168 130l-6 3M180 124l6-4M180 130l6 3" stroke="#5A47B8" stroke-width="2"/>
+<circle cx="172" cy="127" r="1.5" fill="#FFFFFF"/>
+<circle cx="177" cy="127" r="1.5" fill="#FFFFFF"/>
+</g>
+<path d="M28 14H128Q142 14 142 28V40Q142 54 128 54H86L76 72L72 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="78" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">Wie lange?</text>
+</svg>

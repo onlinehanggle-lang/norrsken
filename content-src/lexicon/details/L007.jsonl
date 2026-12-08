@@ -1,0 +1,16 @@
+{"id":"jag","ipa":"jɑː(ɡ)","accent":1,"pron":"usually just 'ja' – the g is silent","cognate":{"kind":"true","de":"ich","en":"I"}}
+{"id":"du","ipa":"dʉː","accent":1,"pron":"whistled u: German 'ü' with lips squeezed tight, almost whistling","cognate":{"kind":"true","de":"du","en":"thou"}}
+{"id":"han","ipa":"hanː","accent":1,"pron":"short a like German 'Hand' – not long like 'Hahn'","cognate":{"kind":"none"}}
+{"id":"hon","ipa":"hʊnː","accent":1,"pron":"short o like the u in 'put' – nearly 'hun'","cognate":{"kind":"none"}}
+{"id":"vi","ipa":"viː","accent":1,"pron":"just like German 'wie'","cognate":{"kind":"true","de":"wir","en":"we"}}
+{"id":"ni","ipa":"niː","accent":1,"pron":"just like German 'nie'","cognate":{"kind":"partial","de":"ihr","en":"ye","note":"Same old pronoun as German *ihr* and English *ye*: Old Swedish said *I* – the n- slid over from verb endings (*haven I* → *have ni*)."}}
+{"id":"de","ipa":"dɔmː","accent":1,"pron":"written de, said 'dom' – rhymes with 'Tom'","cognate":{"kind":"true","en":"they","de":"die","note":"English *they* is a Viking loan of this very word (th → d); colloquial German says *die* too."}}
+{"id":"det","ipa":"deː(t)","accent":1,"pron":"the t is usually silent: rhymes with German 'See'","cognate":{"kind":"true","de":"das","en":"that"}}
+{"id":"vara","forms":{"pres":"är","pret":"var","sup":"varit","imp":"var"},"cls":"irr","ipa":"ˈvɑːra","accent":2,"pron":"long dark a, then a short one; sing-song melody","cognate":{"kind":"partial","de":"war","en":"was","note":"Past **var** = German *war*, English *was*; **varit** ≈ *gewesen*. Present **är** ≈ English *are*."}}
+{"id":"ja","ipa":"jɑː","accent":1,"cognate":{"kind":"true","de":"ja","en":"yea"}}
+{"id":"nej","ipa":"nɛj","accent":1,"pron":"rhymes with 'hey'","cognate":{"kind":"true","de":"nein","en":"nay"}}
+{"id":"och","ipa":"ɔ(k)","accent":1,"pron":"everyday just 'å'; careful speech 'ock'","cognate":{"kind":"false","de":"auch","note":"Same old word as German *auch* – but **och** means *and*. *Also* is **också**."}}
+{"id":"glad","forms":{"neu":"glatt","pl":"glada","comp":"gladare","sup":"gladast"},"cls":"reg","ipa":"ɡlɑːd","accent":1,"pron":"long dark a: 'glahd', not English 'glad'","cognate":{"kind":"true","en":"glad","de":"glatt","note":"Same old word as German *glatt*, which kept the old sense *smooth* – Swedish **glad**, like English *glad*, moved on to *happy*."}}
+{"id":"troett","forms":{"neu":"trött","pl":"trötta","comp":"tröttare","sup":"tröttast"},"cls":"reg","ipa":"trœtː","accent":1,"pron":"short ö as in German 'können', then a long t","cognate":{"kind":"none"}}
+{"id":"haer","ipa":"hæːr","accent":1,"pron":"ä opens up before r: like English 'hair'","cognate":{"kind":"true","de":"hier","en":"here"}}
+{"id":"daer","ipa":"dæːr","accent":1,"pron":"ä opens up before r: like English 'dare'","cognate":{"kind":"true","de":"da","en":"there"}}

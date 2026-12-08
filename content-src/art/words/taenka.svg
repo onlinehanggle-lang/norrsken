@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="122" cy="224" rx="80" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-6 26)">
+<path d="M82 198Q78 160 128 152Q178 160 174 198Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 156V198" stroke="#2A86B5"/>
+<circle cx="120" cy="170" r="3" fill="#FFFFFF"/>
+<circle cx="98" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="158" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="128" cy="108" r="30" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" fill="none" stroke="#B8C0E0" stroke-width="6"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126S110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M116 125q12-5 24-2" fill="none" stroke="#7680A8"/>
+<ellipse cx="120" cy="103" rx="3" ry="3.8" fill="#1B1F3B"/>
+<ellipse cx="142" cy="103" rx="3" ry="3.8" fill="#1B1F3B"/>
+<path d="M110 92q7-6 14-2M133 94q7-3 13 0" fill="none" stroke="#7680A8"/>
+<path d="M126 106h4" stroke="#2A3366" stroke-width="2"/>
+<circle cx="117" cy="106" r="9" fill="none" stroke="#2A3366" stroke-width="2"/>
+<circle cx="139" cy="106" r="9" fill="none" stroke="#2A3366" stroke-width="2"/>
+<path d="M88 188H150" fill="none" stroke="#2A86B5" stroke-width="15"/>
+<path d="M88 188H150" fill="none" stroke="#5BC8F5" stroke-width="9"/>
+<path d="M153 186Q158 168 148 154" fill="none" stroke="#2A86B5" stroke-width="15"/>
+<path d="M153 186Q158 168 148 154" fill="none" stroke="#5BC8F5" stroke-width="9"/>
+<circle cx="146" cy="148" r="9" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M139 147q4-3 8-1" fill="none" stroke="#B5835A" stroke-width="2"/>
+</g>
+</g>
+<g fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round">
+<circle cx="158" cy="106" r="4"/>
+<circle cx="170" cy="95" r="6"/>
+<path d="M126.1 30.8Q131.5 16.8 153.1 21.5Q167.5 10.6 187.3 19.9Q208.9 13.7 217.9 29.3Q237.7 32.4 232.3 49.6Q239.5 66.7 216.1 69.8Q207.1 82.3 185.5 76.1Q169.3 85.4 151.3 76.1Q127.9 80.8 124.3 65.2Q104.5 58.9 113.5 43.3Q111.7 32.4 126.1 30.8Z"/>
+</g>
+<text x="172" y="56" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">denken…</text>
+</svg>

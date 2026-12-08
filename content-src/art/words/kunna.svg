@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="144" r="104" fill="url(#g)"/>
+  <ellipse cx="128" cy="231" rx="62" ry="8" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M106 198 Q70 180 72 88 M150 198 Q186 180 184 88" fill="none" stroke="#B5835A" stroke-width="15"/>
+    <path d="M106 198 Q70 180 72 88 M150 198 Q186 180 184 88" fill="none" stroke="#F6CFA8" stroke-width="9"/>
+    <path d="M30 78 H226" stroke="#7680A8" stroke-width="10"/>
+    <path d="M30 78 H226" stroke="#B8C0E0" stroke-width="4"/>
+    <rect x="26" y="54" width="20" height="48" rx="6" fill="#FF6B81" stroke="#B83A50"/>
+    <rect x="210" y="54" width="20" height="48" rx="6" fill="#FF6B81" stroke="#B83A50"/>
+    <rect x="46" y="63" width="10" height="30" rx="3" fill="#FFD66B" stroke="#C79A2E"/>
+    <rect x="200" y="63" width="10" height="30" rx="3" fill="#FFD66B" stroke="#C79A2E"/>
+    <circle cx="72" cy="80" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+    <circle cx="184" cy="80" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+    <g transform="translate(0 16)">
+      <path d="M94 214 Q92 172 128 166 Q164 172 162 214 Z" fill="#FFD66B" stroke="#C79A2E"/>
+      <circle cx="96" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+      <circle cx="160" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+      <circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+      <path d="M93 118 C92 92 110 84 128 84 C146 84 164 92 163 118 C156 104 144 100 128 100 C112 100 100 104 93 118 Z" fill="#D9653B" stroke="#8F3A1C"/>
+      <circle cx="115" cy="128" r="5" fill="#1B1F3B"/>
+      <circle cx="141" cy="128" r="5" fill="#1B1F3B"/>
+      <circle cx="117" cy="126" r="1.6" fill="#FFFFFF"/>
+      <circle cx="143" cy="126" r="1.6" fill="#FFFFFF"/>
+      <path d="M116 140 q12 13 24 0 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+      <circle cx="104" cy="138" r="4.5" fill="#F38BC2" opacity=".5"/>
+      <circle cx="152" cy="138" r="4.5" fill="#F38BC2" opacity=".5"/>
+    </g>
+    <path d="M36 118 L39 125 L46 128 L39 131 L36 138 L33 131 L26 128 L33 125 Z M220 118 L223 125 L230 128 L223 131 L220 138 L217 131 L210 128 L217 125 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M64 14 H192 Q206 14 206 28 V38 Q206 52 192 52 H136 L126 66 L118 52 H64 Q50 52 50 38 V28 Q50 14 64 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="128" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Ich kann das!</text>
+  </g>
+</svg>

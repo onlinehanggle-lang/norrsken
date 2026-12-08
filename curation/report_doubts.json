@@ -1,0 +1,17 @@
+{
+  "_doc": "Curator's open doubts, rendered into data/derived/ranking-report.md by build.mjs.",
+  "doubts": [
+    "**Pool size.** The union of Kelly's and SVALex's top 6000 is about 8,100 items after merges, not ~6,000; the two lists overlap less than expected. Nothing outside the pool reaches the top 3000 unless curated in.",
+    "**Hand splits are estimates.** The shares in `form_splits.json` (var, för, sen, dom, va, sätt, hjälp, sex, lag, fast …) are curator estimates of film/TV usage, not measurements. They decide the subtitle value of several mid-frequency homographs (e.g. `sex` number vs. noun, `lag~team` vs. `lag~law`, `fast` vs. `fast~firm`).",
+    "**Redistributed source values.** SVALex merges den/det, en/ett and the object/possessive pronouns into the subject pronoun; Kelly merges någon/något, ingen/inget, all/allt, er (object/possessive) and counts \"förlåt!\" under förlåta. These values were divided by subtitle share, which is approximate.",
+    "**Multiword items rest on SVALex alone.** Their subtitle value is missing by design and Kelly lacks most of them, so coursebook frequency decides their rank (gifta sig ≈ 180, den här ≈ 95, in i ≈ 230 may be high; ta det lugnt, göra ont, äga rum may be low). hej då and tack så mycket were placed by hand.",
+    "**Core-set lifts compress ranks ~850–1000.** About 150 words (numbers, ordinals, days, months, family, foods, colors, body parts, time words) were lifted into the top 1000 as the brief requires; teens, tens and ordinals above 'third' have little corpus support and now sit just inside 1000, pushing other words down by up to ~150 places. A second set of everyday words (gaffel, kudde, handduk, apotek, tandläkare …) was lifted into the 3000.",
+    "**News and political vocabulary.** Words with Kelly and SVALex support but no subtitle use (landsting, arbetsmarknad, riksdagsledamot, länsstyrelse, socialdemokrat) are kept; a learner focused on everyday speech may want them lower. Party names were excluded as proper nouns.",
+    "**Coursebook topic words.** Single-source SVALex words were reviewed; coursebook meta-vocabulary was excluded and some topic words were pushed down, but a few culture words (knäckebröd, semla, lingonsylt, kanelbulle, jullov) were kept deliberately.",
+    "**Folded -t adverbs.** Folding keeps the adjective as the item (plötslig, otrolig, fruktansvärd); the gloss mentions the adverb, but learners mostly meet the -t form. Kept separate because the meaning shifted: helt, väldigt, riktigt, säkert, faktiskt, särskilt, speciellt, knappt, visst, självklart, samtidigt.",
+    "**POS labels of merged function words** follow the dominant use (om = prep, så = adv, som = pron, att = subj, när = adv); the glosses cover the other uses.",
+    "**Comparatives are forms, not items** (mer/mest → mycket, fler/flest → många, bättre/bäst → bra, mindre/minst → liten), following the brief's irregular table. Learners may want 'mer' and 'fler' as separate cards; 'flera' (several), 'tidigare' and 'senare' stay separate words.",
+    "**Register labels** are judgement calls (kompis, kolla, grattis, gubbe marked colloquial; dock, samt, åter, konung marked formal). CEFR comes from SVALex where at least two books at a level contain the word; the rest are estimates.",
+    "**Glosses** for ranks 601–3350 were drafted by parallel agents from one brief and spot-checked; spelling was normalized to American English. Homographs without a sense split (e.g. back, kull, rom, våg) carry several meanings in one gloss."
+  ]
+}

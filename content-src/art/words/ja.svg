@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="142" r="104" fill="url(#g)"/>
+  <ellipse cx="124" cy="222" rx="80" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 220 Q76 174 124 166 Q172 174 168 220 Z" fill="#3DDBB0" stroke="#1E8F70" stroke-width="3"/>
+    <path d="M106 170 Q124 184 142 170" fill="none" stroke="#1E8F70" stroke-width="3"/>
+    <path d="M90 188 Q62 192 66 160" fill="none" stroke="#1E8F70" stroke-width="15"/>
+    <path d="M90 188 Q62 192 66 160" fill="none" stroke="#3DDBB0" stroke-width="9"/>
+    <rect x="60.5" y="129" width="10" height="21" rx="5" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <circle cx="66" cy="156" r="11.5" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <path d="M58 154 h11 M58 160 h11" stroke="#B5835A" stroke-width="2"/>
+    <rect x="115" y="150" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <path d="M88 132 C84 86 110 74 124 74 C142 74 166 86 160 132 L162 154 Q146 156 142 142 L106 142 Q102 156 86 154 Z" fill="#F2CF6B" stroke="#B08F2E" stroke-width="3"/>
+    <circle cx="124" cy="124" r="29" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <path d="M94 118 C96 94 114 88 128 90 C142 92 154 100 154 116 C144 106 132 104 120 106 C108 108 100 112 94 118 Z" fill="#F2CF6B" stroke="#B08F2E" stroke-width="3"/>
+    <ellipse cx="113" cy="126" rx="4" ry="5" fill="#1B1F3B"/>
+    <ellipse cx="135" cy="126" rx="4" ry="5" fill="#1B1F3B"/>
+    <path d="M114.5 124 h0 M136.5 124 h0" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M106 113 q6 -5 12 0 M130 113 q6 -5 12 0" fill="none" stroke="#B08F2E" stroke-width="2.5"/>
+    <ellipse cx="124" cy="141" rx="4.5" ry="5.5" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+    <circle cx="105" cy="135" r="4" fill="#F38BC2" opacity=".45"/>
+    <circle cx="143" cy="135" r="4" fill="#F38BC2" opacity=".45"/>
+    <path d="M168 112 L176 107 M169 126 H178 M168 140 L176 145" fill="none" stroke="#B8C0E0" stroke-width="3"/>
+  </g>
+  <text x="184" y="134" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#B8C0E0" transform="rotate(-8 206 128)">gasp!</text>
+  <g stroke-linejoin="round">
+    <path d="M34 24 H88 Q102 24 102 38 V50 Q102 64 88 64 H80 L92 80 L66 64 H34 Q20 64 20 50 V38 Q20 24 34 24 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="61" y="54" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Ja!</text>
+  </g>
+</svg>

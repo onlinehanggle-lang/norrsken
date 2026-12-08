@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="144" r="104" fill="url(#g)"/>
+  <ellipse cx="124" cy="224" rx="72" ry="9" fill="#0B1026" opacity=".45"/>
+  <g transform="rotate(-8 124 156)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M46 104 q-8 10 0 22 M36 96 q-12 18 0 38 M202 104 q8 10 0 22 M212 96 q12 18 0 38" fill="none" stroke="#FFD66B"/>
+    <path d="M98 200 L88 212 M150 200 L160 212" stroke="#B83A50" stroke-width="6"/>
+    <ellipse cx="86" cy="214" rx="10" ry="6" fill="#FF6B81" stroke="#B83A50"/>
+    <ellipse cx="162" cy="214" rx="10" ry="6" fill="#FF6B81" stroke="#B83A50"/>
+    <path d="M124 100 V86" stroke="#B83A50"/>
+    <circle cx="124" cy="82" r="5" fill="#FFD66B" stroke="#C79A2E"/>
+    <circle cx="80" cy="110" r="20" fill="#FFD66B" stroke="#C79A2E"/>
+    <circle cx="168" cy="110" r="20" fill="#FFD66B" stroke="#C79A2E"/>
+    <circle cx="124" cy="156" r="54" fill="#FF6B81" stroke="#B83A50"/>
+    <circle cx="124" cy="156" r="42" fill="#FFF4E0" stroke="#C9B48F"/>
+    <path d="M124 118 v6 M162 156 h-6 M86 156 h6" stroke="#C9B48F"/>
+    <path d="M124 156 V126" stroke="#1B1F3B"/>
+    <circle cx="124" cy="156" r="4" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+    <circle cx="106" cy="144" r="5.5" fill="#1B1F3B"/>
+    <circle cx="142" cy="144" r="5.5" fill="#1B1F3B"/>
+    <circle cx="108" cy="142" r="1.8" fill="#FFFFFF"/>
+    <circle cx="144" cy="142" r="1.8" fill="#FFFFFF"/>
+    <path d="M98 131 q8 -6 16 -2 M134 129 q8 -4 16 2" fill="none" stroke="#1B1F3B" stroke-width="2.5"/>
+    <path d="M112 168 H136 Q136 186 124 186 Q112 186 112 168 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M118 14 H226 Q240 14 240 28 V42 Q240 56 226 56 H146 L130 72 L134 56 H118 Q104 56 104 42 V28 Q104 14 118 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="172" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Nun! Now!</text>
+  </g>
+</svg>

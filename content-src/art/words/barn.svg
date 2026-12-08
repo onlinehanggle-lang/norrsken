@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="142" r="106" fill="url(#g)"/>
+<ellipse cx="136" cy="222" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M62 214V130L82 98L136 76L190 98L210 130V214Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M57 133L78 95L136 71L194 95L215 133" fill="none" stroke="#1B1F3B" stroke-width="15"/>
+<path d="M57 133L78 95L136 71L194 95L215 133" fill="none" stroke="#2A3366" stroke-width="9"/>
+<path d="M92 214V156H180V214" fill="#2A3366" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M68 156H88V212H68ZM68 156L88 212M88 156L68 212M184 156H204V212H184ZM184 156L204 212M204 156L184 212" fill="none" stroke="#FFFFFF"/>
+<rect x="110" y="99" width="52" height="38" fill="#2A3366" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M118 214Q118 194 136 192Q154 194 154 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<circle cx="136" cy="178" r="15" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M120.5 174C119 161 130 157 137 158C146 159 153 165 151.5 174C148 169 142 167 135 167C128 167 124 170 120.5 174Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M95 214Q95 206 111 205Q127 206 127 214Z" fill="#6BCB77" stroke="#3A8A45"/>
+<circle cx="111" cy="192" r="15" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M95.5 188C94 175 105 171 112 172C121 173 128 179 126.5 188C123 183 117 181 110 181C103 181 99 184 95.5 188Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M145 214Q145 206 161 205Q177 206 177 214Z" fill="#F38BC2" stroke="#B0538A"/>
+<circle cx="161" cy="192" r="15" fill="#9C6440" stroke="#5E3A22"/>
+<path d="M145.5 188C144 175 155 171 162 172C171 173 178 179 176.5 188C173 183 167 181 160 181C153 181 149 184 145.5 188Z" fill="#3B2A20" stroke="#22160F"/>
+<circle cx="121.3" cy="103.6" r="6.4" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="150.7" cy="103.6" r="6.4" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="136" cy="122" r="16.6" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M119.9 119.3C119.4 107.3 127.7 103.6 136 103.6C144.3 103.6 152.5 107.3 152.1 119.3C148.9 112.8 143.3 111 136 111C128.6 111 123.1 112.8 119.9 119.3Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M130 123v1.5M142 123v1.5M105.5 192.5v1M116.5 192.5v1M130.5 178.5v1M141.5 178.5v1M155.5 192.5v1M166.5 192.5v1" stroke="#1B1F3B" stroke-width="4.5"/>
+<path d="M131.4 130.3q4.6 4.1 9.2 0ZM106 199q5 4.5 10 0ZM131 185q5 4.5 10 0ZM156 199q5 4.5 10 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<circle cx="125" cy="128.5" r="2.4" fill="#F38BC2" opacity=".6"/>
+<circle cx="147" cy="128.5" r="2.4" fill="#F38BC2" opacity=".6"/>
+<path d="M150 135Q166 129 170 113" fill="none" stroke="#B5835A" stroke-width="11"/>
+<path d="M150 135Q166 129 170 113" fill="none" stroke="#F6CFA8" stroke-width="5"/>
+<circle cx="171" cy="109" r="5.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M36 214Q44 198 52 214M216 214Q224 198 232 214" fill="#6BCB77" stroke="#3A8A45"/>
+</g>
+<path d="M30 14H108Q122 14 122 28V40Q122 54 108 54H92L98 70L78 54H30Q16 54 16 40V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="69" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Bairns!</text>
+</svg>

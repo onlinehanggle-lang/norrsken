@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="142" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M78 210Q76 168 112 162Q148 168 146 210Z" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="80" cy="80" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="144" cy="80" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="112" cy="120" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M77 114C76 88 94 80 112 80C130 80 148 88 147 114C140 100 128 96 112 96C96 96 84 100 77 114Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M102 126h0M128 126h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M104 124h0M130 124h0" stroke="#FFFFFF" stroke-width="3.2"/>
+<path d="M103 141q9 3 17-1" fill="none" stroke="#B5835A" stroke-width="2.5"/>
+<path d="M116 141Q117 150 123 148Q126 143 121 139Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<circle cx="89" cy="134" r="4.5" fill="#F38BC2" opacity=".5"/>
+<circle cx="137" cy="134" r="4.5" fill="#F38BC2" opacity=".5"/>
+<rect x="22" y="176" width="38" height="38" rx="5" fill="#5BC8F5" stroke="#2A86B5"/>
+<rect x="64" y="176" width="38" height="38" rx="5" fill="#5BC8F5" stroke="#2A86B5"/>
+<rect x="106" y="176" width="38" height="38" rx="5" fill="#5BC8F5" stroke="#2A86B5"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="27" fill="#1B1F3B" text-anchor="middle" stroke="none"><text x="41" y="205">O</text><text x="83" y="205">F</text><text x="125" y="205">T</text>
+<g transform="rotate(10 169 189)"><rect x="150" y="170" width="38" height="38" rx="5" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/><text x="169" y="199">A</text></g></g>
+<path d="M140 178Q148 168 156 176V186Q153 192 151 186Q148 194 145 186Q142 190 140 185Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M140 172Q162 154 180 162" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M140 172Q162 154 180 162" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+<circle cx="182" cy="164" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M202 214V184Q202 180 206 180H222Q226 180 226 184V214Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M202 192H226V202H202Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M205 180L214 160L223 180Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M159 156l4-6M188 152l6-5M197 162h7" stroke="#B8C0E0" stroke-width="3"/>
+</g>
+<g stroke-linejoin="round" stroke-width="3">
+<path d="M28 14H192Q206 14 206 28V40Q206 54 192 54H112L96 70L94 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="110" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Oft + a = often!</text>
+</g>
+</svg>

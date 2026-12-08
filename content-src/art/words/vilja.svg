@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="132" cy="146" r="104" fill="url(#g)"/>
+  <ellipse cx="136" cy="222" rx="84" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 198 V210 M124 196 L130 200" fill="none" stroke="#B5835A" stroke-width="13"/>
+    <path d="M100 198 V210 M124 196 L130 200" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+    <ellipse cx="98" cy="213" rx="10" ry="5.5" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/>
+    <ellipse cx="135" cy="201" rx="10" ry="5.5" fill="#FF6B81" stroke="#B83A50" stroke-width="3" transform="rotate(-20 135 201)"/>
+    <path d="M90 184 H134 L135 199 H116 L112 193 L108 199 H89 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="3"/>
+    <path d="M92 162 L80 182 M132 162 L160 142" fill="none" stroke="#B5835A" stroke-width="13"/>
+    <path d="M92 162 L80 182 M132 162 L160 142" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+    <circle cx="79" cy="185" r="7" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <circle cx="163" cy="140" r="7" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <path d="M167 136 l8 -5" stroke="#B5835A" stroke-width="7"/>
+    <path d="M167 136 l8 -5" stroke="#F6CFA8" stroke-width="2.5"/>
+    <path d="M88 188 Q86 156 112 150 Q138 156 136 188 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="3"/>
+    <circle cx="85" cy="87" r="12" fill="#D9653B" stroke="#8F3A1C" stroke-width="3"/>
+    <circle cx="139" cy="87" r="12" fill="#D9653B" stroke="#8F3A1C" stroke-width="3"/>
+    <circle cx="112" cy="120" r="30" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <path d="M82.8 115 C82 93.3 97 86.7 112 86.7 C127 86.7 142 93.3 141.2 115 C135.3 103.3 125.3 100 112 100 C98.7 100 88.7 103.3 82.8 115 Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="3"/>
+    <path d="M96 117 l8 4 l-8 4 M128 117 l-8 4 l8 4" fill="none" stroke="#1B1F3B" stroke-width="3"/>
+    <path d="M93 107 l12 5 M131 107 l-12 5" stroke="#8F3A1C" stroke-width="3"/>
+    <path d="M100 146 Q100 131 112 131 Q124 131 124 146 Q112 141 100 146 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+    <circle cx="92" cy="133" r="4.5" fill="#FF6B81" opacity=".5"/>
+    <circle cx="132" cy="133" r="4.5" fill="#FF6B81" opacity=".5"/>
+    <path d="M0 -8 Q7 3 0 8 Q-7 3 0 -8 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2" transform="translate(72 110) rotate(-60)"/>
+    <path d="M0 -8 Q7 3 0 8 Q-7 3 0 -8 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2" transform="translate(152 110) rotate(60)"/>
+    <path d="M128 211 h12 M132 217 h9 M86 207 l-7 -4 M85 216 h-8" stroke="#B8C0E0" stroke-width="3"/>
+    <path d="M186 142 L222 142 L204 198 Z" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3"/>
+    <path d="M193 150 L211 178 M203 146 L216 165 M215 150 L197 178 M205 146 L192 165" stroke="#8A5A2A" stroke-width="2"/>
+    <circle cx="204" cy="110" r="14" fill="#FFF4E0" stroke="#C9B48F" stroke-width="3"/>
+    <path d="M184 142 C182 126 194 118 204 118 C214 118 226 126 224 142 Q220 150 216 142 Q210 148 204 142 Q198 150 192 142 Q188 148 184 142 Z" fill="#F38BC2" stroke="#B0538A" stroke-width="3"/>
+    <path d="M206 92 q1 -7 7 -9" fill="none" stroke="#3A8A45" stroke-width="2"/>
+    <circle cx="205" cy="94" r="5.5" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+    <path d="M229 102 l2.5 6 l6 2.5 l-6 2.5 l-2.5 6 l-2.5 -6 l-6 -2.5 l6 -2.5 Z M176 88 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M28 14 H132 Q146 14 146 28 V44 Q146 58 132 58 H112 L112 76 L96 58 H28 Q14 58 14 44 V28 Q14 14 28 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="80" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Ich will!</text>
+  </g>
+</svg>

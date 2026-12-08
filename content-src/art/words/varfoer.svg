@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+ <defs>
+  <radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient>
+ </defs>
+ <circle cx="128" cy="144" r="104" fill="url(#g)"/>
+ <ellipse cx="128" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+ <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+  <rect x="112" y="60" width="120" height="156" fill="#FFF4E0" stroke="#C9B48F"/>
+  <path d="M138 140V102A32 32 0 0 1 202 102V140Z" fill="#2A3366" stroke="#C9B48F"/>
+  <g transform="translate(74 17.5) scale(.75)" stroke-width="4">
+   <path d="M84 200Q80 160 128 152Q176 160 172 200Z" fill="#3DDBB0" stroke="#1E8F70"/>
+   <path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+   <circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+   <path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+   <path d="M117 111v2M139 111v2" stroke="#1B1F3B" stroke-width="7.5"/>
+   <path d="M108 102q6-7 14-4M134 98q8-3 14 4" fill="none" stroke="#B08F2E" stroke-width="3.3"/>
+   <ellipse cx="128" cy="127" rx="4.5" ry="5.5" fill="#FF6B81" stroke="#B83A50" stroke-width="3.3"/>
+   <path d="M108 122h0M148 122h0" stroke="#F38BC2" stroke-width="9" opacity=".45"/>
+  </g>
+  <path d="M144 146Q118 148 118 128M196 146Q222 148 222 128" fill="none" stroke="#1E8F70" stroke-width="13"/>
+  <path d="M144 146Q118 148 118 128M196 146Q222 148 222 128" fill="none" stroke="#3DDBB0" stroke-width="7"/>
+  <path d="M110.5 123a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0-13 0M216.5 123a6.5 6.5 0 0 0 13 0a6.5 6.5 0 0 0-13 0" fill="#F6CFA8" stroke="#B5835A"/>
+  <path d="M126 150v18M148 150v18M170 150v18M192 150v18M214 150v18" stroke="#7680A8" stroke-width="10"/>
+  <path d="M126 150v18M148 150v18M170 150v18M192 150v18M214 150v18" stroke="#B8C0E0" stroke-width="4"/>
+  <rect x="110" y="140" width="124" height="11" rx="4" fill="#B8C0E0" stroke="#7680A8"/>
+  <path d="M124 177L138 192H206L220 177Z" fill="#B8C0E0" stroke="#7680A8"/>
+  <rect x="106" y="166" width="132" height="11" rx="4" fill="#B8C0E0" stroke="#7680A8"/>
+  <g transform="translate(-40 53.5) scale(.75)" stroke-width="4">
+   <path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+   <path d="M91 114a7 7 0 0 0 14 0a7 7 0 0 0-14 0M151 114a7 7 0 0 0 14 0a7 7 0 0 0-14 0" fill="#D9A273" stroke="#9A6A40"/>
+   <circle cx="128" cy="110" r="30" fill="#D9A273" stroke="#9A6A40"/>
+   <path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+   <path d="M120 107v2M142 107v2" stroke="#1B1F3B" stroke-width="7"/>
+   <path d="M111 99q6-4 12-1M133 98q6-3 12 1" fill="none" stroke="#22160F" stroke-width="3.3"/>
+   <path d="M116 122q12 11 24 0" fill="none" stroke="#5E3A22" stroke-width="3.3"/>
+  </g>
+  <path d="M82 180Q102 176 98 146" fill="none" stroke="#5A47B8" stroke-width="13"/>
+  <path d="M82 180Q102 176 98 146" fill="none" stroke="#8E7CF0" stroke-width="7"/>
+  <path d="M98 144L102 108M100 128q-9-5-12 2q7 5 12-2" fill="#6BCB77" stroke="#3A8A45" stroke-width="2.5"/>
+  <circle cx="98" cy="143" r="6.5" fill="#D9A273" stroke="#9A6A40"/>
+  <circle cx="102" cy="102" r="8.5" fill="#FF6B81" stroke="#B83A50"/>
+  <path d="M98 101q4-4 7 1" fill="none" stroke="#B83A50" stroke-width="2"/>
+  <path d="M62 96C56 91 52 87 54 83C56 80 60 80 62 84C64 80 68 80 70 83C72 87 68 91 62 96Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+ </g>
+ <g stroke-linejoin="round">
+  <path d="M28 14H212Q226 14 226 28V36Q226 50 212 50H176L162 64L160 50H28Q14 50 14 36V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+  <text x="120" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Wherefore, Romeo?</text>
+ </g>
+</svg>

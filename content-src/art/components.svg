@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 512">
+  <!--
+    Norrsken drawing components – COPY these into word drawings (each word SVG must be self-contained,
+    viewBox 0 0 256 256). Every cast member below is drawn inside its own 256×256 cell; to reuse one,
+    copy its <g> and change the translate(). Keep proportions, palette and stroke widths.
+    Row 1: Alva · Omar · Kim · Nils · Elsa the moose
+    Row 2: speech bubble (tail left) · speech bubble (tail right) · thought bubble · effects · glow + shadow
+  -->
+  <defs>
+    <radialGradient id="glow-teal"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="512" fill="#141c45"/>
+
+  <!-- ===== ALVA: woman, blond bob, teal sweater, skin 1 ===== -->
+  <g id="alva" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84 214 Q80 160 128 152 Q176 160 172 214 Z" fill="#3DDBB0" stroke="#1E8F70" stroke-width="3"/>
+    <path d="M110 156 Q128 170 146 156" fill="none" stroke="#1E8F70" stroke-width="3"/>
+    <rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <path d="M92 118 C88 72 114 60 128 60 C146 60 170 72 164 118 L166 140 Q150 142 146 128 L110 128 Q106 142 90 140 Z" fill="#F2CF6B" stroke="#B08F2E" stroke-width="3"/>
+    <circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <path d="M98 104 C100 80 118 74 132 76 C146 78 158 86 158 102 C148 92 136 90 124 92 C112 94 104 98 98 104 Z" fill="#F2CF6B" stroke="#B08F2E" stroke-width="3"/>
+    <ellipse cx="117" cy="112" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+    <ellipse cx="139" cy="112" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+    <path d="M112 102 q5 -3 10 0 M134 102 q5 -3 10 0" fill="none" stroke="#B08F2E" stroke-width="2.5"/>
+    <path d="M119 124 q9 8 18 0" fill="none" stroke="#B5835A" stroke-width="2.5"/>
+    <circle cx="109" cy="121" r="4" fill="#F38BC2" opacity=".45"/>
+    <circle cx="147" cy="121" r="4" fill="#F38BC2" opacity=".45"/>
+  </g>
+
+  <!-- ===== OMAR: man, short dark hair, violet hoodie, skin 2 ===== -->
+  <g id="omar" transform="translate(256 0)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M82 214 Q78 160 128 152 Q178 160 174 214 Z" fill="#8E7CF0" stroke="#5A47B8" stroke-width="3"/>
+    <path d="M108 156 Q128 174 148 156" fill="none" stroke="#5A47B8" stroke-width="3"/>
+    <path d="M120 170 V188 M136 170 V188" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="119" y="136" width="18" height="20" rx="7" fill="#D9A273" stroke="#9A6A40" stroke-width="3"/>
+    <circle cx="98" cy="114" r="7" fill="#D9A273" stroke="#9A6A40" stroke-width="3"/>
+    <circle cx="158" cy="114" r="7" fill="#D9A273" stroke="#9A6A40" stroke-width="3"/>
+    <circle cx="128" cy="110" r="30" fill="#D9A273" stroke="#9A6A40" stroke-width="3"/>
+    <path d="M97 102 C94 76 116 68 130 70 C148 72 162 84 159 102 C152 92 140 88 126 88 C112 88 104 94 97 102 Z" fill="#3B2A20" stroke="#22160F" stroke-width="3"/>
+    <ellipse cx="117" cy="112" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+    <ellipse cx="139" cy="112" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+    <path d="M111 101 q6 -3 12 0 M133 101 q6 -3 12 0" fill="none" stroke="#22160F" stroke-width="2.5"/>
+    <path d="M118 125 q10 8 20 0" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
+  </g>
+
+  <!-- ===== KIM: kid, red hair in two buns, gold t-shirt, skin 1 (smaller body, bigger head) ===== -->
+  <g id="kim" transform="translate(512 0)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M94 214 Q92 172 128 166 Q164 172 162 214 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="3"/>
+    <circle cx="96" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C" stroke-width="3"/>
+    <circle cx="160" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C" stroke-width="3"/>
+    <circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <path d="M93 118 C92 92 110 84 128 84 C146 84 164 92 163 118 C156 104 144 100 128 100 C112 100 100 104 93 118 Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="3"/>
+    <circle cx="115" cy="128" r="5" fill="#1B1F3B"/>
+    <circle cx="141" cy="128" r="5" fill="#1B1F3B"/>
+    <circle cx="117" cy="126" r="1.6" fill="#FFFFFF"/>
+    <circle cx="143" cy="126" r="1.6" fill="#FFFFFF"/>
+    <path d="M118 142 q10 9 20 0" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+    <circle cx="104" cy="138" r="4.5" fill="#F38BC2" opacity=".5"/>
+    <circle cx="152" cy="138" r="4.5" fill="#F38BC2" opacity=".5"/>
+  </g>
+
+  <!-- ===== NILS: older man, grey hair and beard, sky cardigan, skin 1 ===== -->
+  <g id="nils" transform="translate(768 0)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M82 214 Q78 160 128 152 Q178 160 174 214 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="3"/>
+    <path d="M128 156 V214" stroke="#2A86B5" stroke-width="3"/>
+    <circle cx="120" cy="178" r="3" fill="#FFFFFF"/>
+    <circle cx="120" cy="196" r="3" fill="#FFFFFF"/>
+    <circle cx="98" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <circle cx="158" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <circle cx="128" cy="108" r="30" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <path d="M100 98 C100 82 112 76 118 80 M156 98 C156 82 144 76 138 80" fill="none" stroke="#B8C0E0" stroke-width="6"/>
+    <path d="M104 118 C104 150 152 150 152 118 C146 128 138 126 128 126 C118 126 110 128 104 118 Z" fill="#B8C0E0" stroke="#7680A8" stroke-width="3"/>
+    <path d="M116 124 q12 -6 24 0" fill="none" stroke="#7680A8" stroke-width="3"/>
+    <ellipse cx="117" cy="106" rx="3" ry="3.8" fill="#1B1F3B"/>
+    <ellipse cx="139" cy="106" rx="3" ry="3.8" fill="#1B1F3B"/>
+    <path d="M110 96 q7 -4 13 0 M133 96 q7 -4 13 0" fill="none" stroke="#7680A8" stroke-width="3"/>
+    <circle cx="117" cy="106" r="9" fill="none" stroke="#2A3366" stroke-width="2"/>
+    <circle cx="139" cy="106" r="9" fill="none" stroke="#2A3366" stroke-width="2"/>
+    <path d="M126 106 h4" stroke="#2A3366" stroke-width="2"/>
+  </g>
+
+  <!-- ===== ELSA THE MOOSE: the Norrsken mascot ===== -->
+  <g id="elsa" transform="translate(1024 0)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84 96 C60 92 52 70 62 56 C66 70 76 74 84 70 C80 58 84 48 92 44 C92 58 98 66 106 66 L104 84 Z" fill="#FFF4E0" stroke="#C9B48F" stroke-width="3"/>
+    <path d="M172 96 C196 92 204 70 194 56 C190 70 180 74 172 70 C176 58 172 48 164 44 C164 58 158 66 150 66 L152 84 Z" fill="#FFF4E0" stroke="#C9B48F" stroke-width="3"/>
+    <ellipse cx="92" cy="104" rx="16" ry="9" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3" transform="rotate(-25 92 104)"/>
+    <ellipse cx="164" cy="104" rx="16" ry="9" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3" transform="rotate(25 164 104)"/>
+    <path d="M100 96 C100 80 112 74 128 74 C144 74 156 80 156 96 L156 150 C156 176 144 196 128 196 C112 196 100 176 100 150 Z" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3"/>
+    <path d="M104 150 C104 136 116 132 128 132 C140 132 152 136 152 150 C152 174 142 190 128 190 C114 190 104 174 104 150 Z" fill="#8A5A2A" stroke="#5E3A22" stroke-width="3"/>
+    <ellipse cx="117" cy="164" rx="5" ry="7" fill="#1B1F3B"/>
+    <ellipse cx="139" cy="164" rx="5" ry="7" fill="#1B1F3B"/>
+    <circle cx="116" cy="108" r="5.5" fill="#1B1F3B"/>
+    <circle cx="140" cy="108" r="5.5" fill="#1B1F3B"/>
+    <circle cx="118" cy="106" r="1.8" fill="#FFFFFF"/>
+    <circle cx="142" cy="106" r="1.8" fill="#FFFFFF"/>
+    <path d="M118 180 q10 6 20 0" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
+    <path d="M120 196 C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22" stroke-width="3"/>
+  </g>
+
+  <!-- ===== Row 2: bubbles and effects ===== -->
+  <g transform="translate(0 256)">
+    <!-- speech bubble, tail bottom-left -->
+    <path d="M34 30 H190 Q204 30 204 44 V70 Q204 84 190 84 H82 L60 104 L64 84 H34 Q20 84 20 70 V44 Q20 30 34 30 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+    <text x="112" y="66" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Hej hej!</text>
+  </g>
+  <g transform="translate(256 256)">
+    <!-- speech bubble, tail bottom-right -->
+    <path d="M66 30 H222 Q236 30 236 44 V70 Q236 84 222 84 H192 L196 104 L174 84 H66 Q52 84 52 70 V44 Q52 30 66 30 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+    <text x="144" y="66" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Tack!</text>
+  </g>
+  <g transform="translate(512 256)">
+    <!-- thought bubble -->
+    <path d="M70 34 Q76 16 100 22 Q116 8 138 20 Q162 12 172 32 Q194 36 188 58 Q196 80 170 84 Q160 100 136 92 Q118 104 98 92 Q72 98 68 78 Q46 70 56 50 Q54 36 70 34 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="74" cy="112" r="9" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <circle cx="60" cy="132" r="5" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="122" y="64" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">hmm…</text>
+  </g>
+  <g transform="translate(768 256)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- effects: sparkle, heart, sweat drop, motion lines, exclamation, question mark, zzz -->
+    <path d="M40 40 L46 56 L62 62 L46 68 L40 84 L34 68 L18 62 L34 56 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+    <path d="M110 76 C96 64 82 54 88 42 C92 34 104 34 110 44 C116 34 128 34 132 42 C138 54 124 64 110 76 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+    <path d="M172 34 Q180 46 172 52 Q164 46 172 34 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+    <path d="M20 120 H60 M28 136 H72 M20 152 H56" stroke="#B8C0E0" stroke-width="4"/>
+    <text x="120" y="160" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="48" fill="#FF6B81">!</text>
+    <text x="160" y="160" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="44" fill="#FFD66B">?</text>
+    <text x="196" y="130" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#B8C0E0">z<tspan font-size="34" dy="-12">Z</tspan></text>
+  </g>
+  <g transform="translate(1024 256)">
+    <!-- glow disc + ground shadow: start every drawing with these -->
+    <circle cx="128" cy="140" r="104" fill="url(#glow-teal)"/>
+    <ellipse cx="128" cy="222" rx="80" ry="9" fill="#0B1026" opacity=".45"/>
+  </g>
+</svg>

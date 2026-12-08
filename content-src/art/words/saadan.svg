@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".32"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100 190Q66 190 42 168M156 190Q190 190 214 168" stroke="#2A86B5" stroke-width="15"/>
+<path d="M100 190Q66 190 42 168M156 190Q190 190 214 168" stroke="#5BC8F5" stroke-width="9"/>
+<g transform="translate(19.2 32) scale(.85)" stroke-width="3.5">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 156V214" stroke="#2A86B5"/>
+<path d="M120 178h0M120 196h0" stroke="#FFFFFF" stroke-width="7"/>
+<circle cx="98" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="158" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="128" cy="108" r="30" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M120 130q8 10 16 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M116 124q12-6 24 0M110 96q7-4 13 0M133 96q7-4 13 0" stroke="#7680A8"/>
+<path d="M112 108q5-6 10 0M134 108q5-6 10 0" stroke="#1B1F3B"/>
+<path d="M108 106a9 9 0 0 0 18 0a9 9 0 0 0-18 0M130 106a9 9 0 0 0 18 0a9 9 0 0 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.4"/>
+<path d="M100 84C100 50 156 50 156 84ZM78 100Q128 66 178 100Q128 80 78 100Z" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<g fill="#F6CFA8" stroke="#B5835A">
+<path d="M-8 8V-6Q-8-14 0-14Q8-14 8-6V-1L12-4Q16-5 15 0L8 9Q6 13 0 13Q-8 13-8 8Z" transform="translate(38 158) rotate(-10)"/>
+<path d="M-8 8V-6Q-8-14 0-14Q8-14 8-6V-1L12-4Q16-5 15 0L8 9Q6 13 0 13Q-8 13-8 8Z" transform="translate(218 158) scale(-1 1) rotate(-10)"/>
+</g>
+<path d="M24 144l-5-4M22 158h-6M24 172l-5 4M232 144l5-4M234 158h6M232 172l5 4" stroke="#B8C0E0" stroke-width="2.5"/>
+<ellipse cx="198" cy="207" rx="11" ry="7" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M208 207l9-7v14Z" fill="#B8C0E0" stroke="#7680A8"/>
+<circle cx="193" cy="205" r="1.8" fill="#1B1F3B"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M76 14H180Q194 14 194 28V42Q194 56 180 56H134L118 72L120 56H76Q62 56 62 42V28Q62 14 76 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="128" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">So'n Ding!</text>
+</g>
+</svg>

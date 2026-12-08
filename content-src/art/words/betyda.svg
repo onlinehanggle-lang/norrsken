@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="142" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="181" y="160" width="10" height="58" rx="3" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M186 76L240 170H132Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M186 92L226 162H146Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M178 130Q184 124 193 126L205 128Q212 130 211 138L209 145H183Q177 144 176 139L172 140H166Q160 139 161 134L170 123Q176 121 178 124ZM173 123Q170 113 176 109L178 114L181 108L183 113L188 110Q189 119 179 124Z" fill="#1B1F3B" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M182 144v12M187 144v12M202 144v12M207 143v13" stroke="#1B1F3B" stroke-width="3.5"/>
+<g transform="matrix(.75 0 0 .75 -20 38)" stroke-width="4">
+<path d="M92 240Q88 204 128 196Q168 204 164 240Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<g transform="rotate(8 128 190)">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<ellipse cx="92" cy="104" rx="16" ry="9" fill="#C98B4A" stroke="#8A5A2A" transform="rotate(-25 92 104)"/>
+<ellipse cx="164" cy="104" rx="16" ry="9" fill="#C98B4A" stroke="#8A5A2A" transform="rotate(25 164 104)"/>
+<path d="M100 96C100 80 112 74 128 74C144 74 156 80 156 96V150C156 176 144 196 128 196C112 196 100 176 100 150Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M104 150C104 136 116 132 128 132C140 132 152 136 152 150C152 174 142 190 128 190C114 190 104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 160v6M139 160v6" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M119 109h0M143 109h0" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M121 107h0M145 107h0" stroke="#FFFFFF" stroke-width="3.6"/>
+<path d="M106 93q7-7 15-2M135 97q7-2 14 0M118 180q5-5 10 0t10 0" fill="none" stroke="#5E3A22" stroke-width="3.3"/>
+<path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
+</g>
+</g>
+</g>
+<text x="140" y="120" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="30" fill="#FFD66B">?</text>
+<g stroke-linejoin="round" stroke-width="3">
+<path d="M28 14H198Q212 14 212 28V40Q212 54 198 54H96L82 72L78 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="113" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Was bedeutet das?</text>
+</g>
+</svg>

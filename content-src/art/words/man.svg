@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="146" r="104" fill="url(#g)"/>
+  <ellipse cx="128" cy="222" rx="94" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 214 Q40 176 84 168 Q128 176 126 214 Z" fill="#3DDBB0" stroke="#1E8F70" stroke-width="3"/>
+    <path d="M68 170 Q84 182 100 170" fill="none" stroke="#1E8F70" stroke-width="3"/>
+    <rect x="75" y="152" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <g transform="rotate(10 84 156)">
+      <path d="M48 138 C44 92 70 80 84 80 C102 80 126 92 120 138 L122 160 Q106 162 102 148 L66 148 Q62 162 46 160 Z" fill="#F2CF6B" stroke="#B08F2E" stroke-width="3"/>
+      <circle cx="84" cy="130" r="29" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+      <path d="M54 124 C56 100 74 94 88 96 C102 98 114 106 114 122 C104 112 92 110 80 112 C68 114 60 118 54 124 Z" fill="#F2CF6B" stroke="#B08F2E" stroke-width="3"/>
+      <ellipse cx="77" cy="132" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+      <ellipse cx="99" cy="132" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+      <path d="M70 121 q5 -3 10 0 M92 121 q5 -3 10 0" fill="none" stroke="#B08F2E" stroke-width="2.5"/>
+      <path d="M84 145 q6 4 12 -1" fill="none" stroke="#B5835A" stroke-width="2.5"/>
+      <circle cx="68" cy="141" r="4" fill="#F38BC2" opacity=".45"/>
+    </g>
+    <path d="M119 199 Q125 178 116 158" fill="none" stroke="#1E8F70" stroke-width="15"/>
+    <path d="M119 199 Q125 178 116 158" fill="none" stroke="#3DDBB0" stroke-width="9"/>
+    <path d="M130 214 Q128 176 172 168 Q216 176 214 214 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="3"/>
+    <path d="M172 172 V214" stroke="#2A86B5" stroke-width="3"/>
+    <circle cx="164" cy="190" r="3" fill="#FFFFFF"/>
+    <circle cx="164" cy="204" r="3" fill="#FFFFFF"/>
+    <rect x="163" y="152" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <circle cx="143" cy="134" r="7" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <circle cx="201" cy="134" r="7" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <circle cx="172" cy="130" r="29" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <path d="M145 120 C145 104 157 98 163 102 M199 120 C199 104 187 98 181 102" fill="none" stroke="#B8C0E0" stroke-width="6"/>
+    <path d="M149 140 C149 172 195 172 195 140 C189 150 181 148 172 148 C163 148 155 150 149 140 Z" fill="#B8C0E0" stroke="#7680A8" stroke-width="3"/>
+    <path d="M160 146 q12 -6 24 0" fill="none" stroke="#7680A8" stroke-width="3"/>
+    <ellipse cx="172" cy="155" rx="4" ry="5" fill="#2A3366"/>
+    <circle cx="160" cy="128" r="4.5" fill="#1B1F3B"/>
+    <circle cx="183" cy="128" r="4.5" fill="#1B1F3B"/>
+    <path d="M153 112 q7 -5 14 0 M177 112 q7 -5 14 0" fill="none" stroke="#7680A8" stroke-width="3"/>
+    <circle cx="161" cy="128" r="9" fill="none" stroke="#2A3366" stroke-width="2"/>
+    <circle cx="183" cy="128" r="9" fill="none" stroke="#2A3366" stroke-width="2"/>
+    <path d="M170 128 h4" stroke="#2A3366" stroke-width="2"/>
+    <ellipse cx="115" cy="149" rx="6.5" ry="9.5" fill="#F6CFA8" stroke="#B5835A" stroke-width="3" transform="rotate(-12 115 149)"/>
+    <path d="M128 140 q3 3 0 7 M133 137 q5 6 0 12" fill="none" stroke="#B8C0E0" stroke-width="2"/>
+  </g>
+  <text x="204" y="100" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="44" fill="#FF6B81">!</text>
+  <g stroke-linejoin="round">
+    <path d="M28 14 H158 Q172 14 172 28 V40 Q172 54 158 54 H104 L94 72 L86 54 H28 Q14 54 14 40 V28 Q14 14 28 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="93" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Man sagt…</text>
+  </g>
+</svg>

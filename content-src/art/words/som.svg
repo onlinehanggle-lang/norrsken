@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".35"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="136" r="104" fill="url(#g)"/>
+  <ellipse cx="128" cy="222" rx="86" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="128" cy="124" r="42" stroke="#C79A2E" stroke-width="22"/>
+    <circle cx="128" cy="124" r="42" stroke="#FFD66B" stroke-width="16"/>
+    <path d="M91.6 103 A42 42 0 0 1 113.6 84.5" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M190 74 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 Z M62 84 l2.5 6.5 l6.5 2.5 l-6.5 2.5 l-2.5 6.5 l-2.5 -6.5 l-6.5 -2.5 l6.5 -2.5 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+  </g>
+  <g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="128" y="134" font-size="28" fill="#FFFFFF">som</text>
+    <g font-size="15" fill="#1B1F3B">
+      <g transform="rotate(18 52 166)"><rect x="32" y="154" width="40" height="24" rx="8" fill="#B8C0E0" stroke="#7680A8" stroke-width="3"/><text x="52" y="171">der</text></g>
+      <g transform="rotate(8 90 204)"><rect x="71" y="192" width="38" height="24" rx="8" fill="#B8C0E0" stroke="#7680A8" stroke-width="3"/><text x="90" y="209">die</text></g>
+      <g transform="rotate(-8 166 204)"><rect x="146" y="192" width="40" height="24" rx="8" fill="#B8C0E0" stroke="#7680A8" stroke-width="3"/><text x="166" y="209">das</text></g>
+      <g transform="rotate(-18 202 166)"><rect x="170" y="154" width="64" height="24" rx="8" fill="#B8C0E0" stroke="#7680A8" stroke-width="3"/><text x="202" y="171">welche</text></g>
+    </g>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M50 14 H206 Q220 14 220 28 V40 Q220 54 206 54 H136 L120 68 L122 54 H50 Q36 54 36 40 V28 Q36 14 50 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="128" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">rule them all!</text>
+  </g>
+</svg>

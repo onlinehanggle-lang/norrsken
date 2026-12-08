@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="146" r="104" fill="url(#g)"/>
+  <ellipse cx="124" cy="224" rx="82" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 214 Q62 176 92 160 H156 Q186 176 178 214 Z" fill="#8E7CF0" stroke="#5A47B8" stroke-width="3"/>
+    <path d="M100 164 Q124 180 148 164" fill="none" stroke="#5A47B8" stroke-width="3"/>
+    <path d="M86 186 Q60 204 50 220" fill="none" stroke="#5A47B8" stroke-width="15"/>
+    <path d="M86 186 Q60 204 50 220" fill="none" stroke="#8E7CF0" stroke-width="9"/>
+    <path d="M162 186 Q188 204 198 220" fill="none" stroke="#5A47B8" stroke-width="15"/>
+    <path d="M162 186 Q188 204 198 220" fill="none" stroke="#8E7CF0" stroke-width="9"/>
+    <circle cx="46" cy="222" r="8" fill="#D9A273" stroke="#9A6A40" stroke-width="3"/>
+    <circle cx="202" cy="222" r="8" fill="#D9A273" stroke="#9A6A40" stroke-width="3"/>
+    <g transform="translate(-62 4)">
+      <path d="M150 218 H196 Q204 218 204 210 Q204 204 196 202 L176 198 Q170 190 160 192 L150 196 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/>
+      <path d="M156 210 H200" stroke="#FFFFFF" stroke-width="3"/>
+    </g>
+    <rect x="114" y="140" width="20" height="20" rx="7" fill="#D9A273" stroke="#9A6A40" stroke-width="3"/>
+    <circle cx="94" cy="118" r="7" fill="#D9A273" stroke="#9A6A40" stroke-width="3"/>
+    <circle cx="154" cy="118" r="7" fill="#D9A273" stroke="#9A6A40" stroke-width="3"/>
+    <circle cx="124" cy="114" r="31" fill="#D9A273" stroke="#9A6A40" stroke-width="3"/>
+    <path d="M93 106 C90 80 112 72 126 74 C144 76 158 88 155 106 C148 96 136 92 122 92 C108 92 100 98 93 106 Z" fill="#3B2A20" stroke="#22160F" stroke-width="3"/>
+    <path d="M106 116 Q112 121 118 116 M130 116 Q136 121 142 116" fill="none" stroke="#1B1F3B" stroke-width="3"/>
+    <path d="M114 133 Q124 128 134 133" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
+    <path d="M100 104 L114 108 M148 104 L134 108" stroke="#22160F" stroke-width="2.5"/>
+    <path d="M164 94 Q168 102 164 106 Q158 102 164 94 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+    <path d="M86 92 Q90 100 86 104 Q80 100 86 92 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+  </g>
+  <g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#B8C0E0">
+    <text x="170" y="74" font-size="22">z</text>
+    <text x="186" y="58" font-size="28">z</text>
+    <text x="206" y="38" font-size="34">Z</text>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M28 24 H112 Q126 24 126 38 V52 Q126 66 112 66 H84 L98 82 L70 66 H28 Q14 66 14 52 V38 Q14 24 28 24 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="70" y="53" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">trött…</text>
+  </g>
+</svg>

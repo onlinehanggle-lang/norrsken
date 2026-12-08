@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="142" r="104" fill="url(#g)"/>
+<ellipse cx="132" cy="222" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M146 150L136 216M212 150L222 216" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M146 150L136 216M212 150L222 216" stroke="#C98B4A" stroke-width="4"/>
+<rect x="126" y="78" width="106" height="74" fill="#3A8A45" stroke="#8A5A2A" stroke-width="12"/>
+<rect x="126" y="78" width="106" height="74" fill="none" stroke="#C98B4A" stroke-width="6"/>
+<text x="181" y="124" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#FFFFFF" text-anchor="middle">lära sig</text>
+<path d="M148 134q33 4 66 0" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M34 218Q32 176 68 170Q104 176 102 218Z" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="36" cy="88" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="100" cy="88" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="68" cy="128" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M33 122C32 96 50 88 68 88C86 88 104 96 103 122C96 108 84 104 68 104C52 104 40 108 33 122Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M57 132h0M83 132h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M59 130h0M85 130h0" stroke="#FFFFFF" stroke-width="3.2"/>
+<path d="M58 146q10 9 20 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M44 142h0M92 142h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+<path d="M120 158L150 126" stroke="#8A5A2A" stroke-width="6"/>
+<path d="M120 158L150 126" stroke="#C98B4A" stroke-width="2"/>
+<path d="M94 190Q108 176 118 162" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M94 190Q108 176 118 162" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+<circle cx="120" cy="158" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<g stroke-linejoin="round" stroke-width="3">
+<path d="M28 16H108Q122 16 122 30V44Q122 58 108 58H84L80 76L68 58H28Q14 58 14 44V30Q14 16 28 16Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="68" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">lernen!</text>
+</g>
+</svg>

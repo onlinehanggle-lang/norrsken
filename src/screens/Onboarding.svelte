@@ -1,0 +1,280 @@
+<script lang="ts">
+  import { onMount } from 'svelte';
+  import { fly } from 'svelte/transition';
+  import Icon from '../ui/Icon.svelte';
+  import { saveSettings, settings } from '../lib/settings.svelte';
+  import { loadVoices, speak, swedishVoices, ttsSupported } from '../lib/speech/tts';
+  import { asrSupported, listen } from '../lib/speech/asr';
+
+  let step = $state(0);
+  let voices = $state<SpeechSynthesisVoice[]>([]);
+  let voiceHelp = $state(false);
+  let micState = $state<'idle' | 'listening' | 'ok' | 'fail'>('idle');
+  let heard = $state('');
+  let micError = $state('');
+  let goal = $state(settings.dailyGoalMin || 20);
+
+  onMount(async () => {
+    await loadVoices();
+    voices = swedishVoices();
+  });
+
+  function hello() {
+    void speak('Hej! Välkommen till Norrsken.');
+  }
+
+  async function testMic() {
+    micState = 'listening';
+    heard = '';
+    micError = '';
+    const h = listen({ maxMs: 6000, onInterim: (t) => (heard = t) });
+    const r = await h.result;
+    if (r.ok) {
+      heard = r.alternatives[0]?.text ?? '';
+      micState = 'ok';
+    } else {
+      micState = 'fail';
+      micError =
+        r.error === 'not-allowed'
+          ? 'The microphone is blocked. Allow it for this site in Chrome, then try again.'
+          : r.error === 'network'
+            ? 'Speech recognition needs an internet connection.'
+            : r.error === 'no-speech'
+              ? 'Didn’t hear anything. Try again a bit louder.'
+              : 'Speech recognition isn’t available here.';
+    }
+  }
+
+  async function finish() {
+    await saveSettings({ dailyGoalMin: goal, onboarded: true, firstUseAt: settings.firstUseAt || Date.now() });
+  }
+
+  async function skipSpeaking() {
+    await saveSettings({ speakEnabled: false });
+    step = 3;
+  }
+</script>
+
+<div class="screen full onb">
+  <div class="dots" aria-hidden="true">
+    {#each [0, 1, 2, 3] as i (i)}<span class:on={i <= step}></span>{/each}
+  </div>
+
+  {#key step}
+    <div class="panel" in:fly={{ x: 50, duration: 320 }}>
+      {#if step === 0}
+        <div class="hero">
+          <div class="logo sv">Norrsken</div>
+          <p class="tag">Swedish, explained the way you think: through German and English.</p>
+        </div>
+        <ul class="points">
+          <li><Icon name="star" size={18} /> Pronunciation first, then grammar and the 3000 most common words</li>
+          <li><Icon name="bulb" size={18} /> A memory hook and a drawing for every word</li>
+          <li><Icon name="mic" size={18} /> Speak, listen, read and type. Never multiple choice</li>
+          <li><Icon name="clock" size={18} /> Daily training that remembers what you forget</li>
+        </ul>
+        <button class="btn btn-primary btn-block" onclick={() => (step = 1)}>Let’s set up <Icon name="arrowRight" size={18} /></button>
+      {:else if step === 1}
+        <h1>Can you hear Swedish?</h1>
+        <p class="muted">Lessons speak Swedish with your phone’s voice. Tap play.</p>
+        <div class="center big-play">
+          <button class="playbtn" onclick={hello} aria-label="Play a Swedish greeting"><Icon name="play" size={40} fill stroke={1} /></button>
+          <div class="sv muted">“Hej! Välkommen till Norrsken.”</div>
+        </div>
+        {#if !ttsSupported}
+          <p class="warn">This browser can’t speak. Open the app in Chrome.</p>
+        {:else if !voices.length || voiceHelp}
+          <div class="help glass">
+            <b>No Swedish voice yet?</b> On your Samsung:
+            <ol>
+              <li>Settings → General management → <b>Text-to-speech</b></li>
+              <li>Preferred engine: <b>Speech Services by Google</b></li>
+              <li>Tap the gear → Install voice data → <b>Svenska (Sverige)</b></li>
+              <li>Come back and tap play again</li>
+            </ol>
+          </div>
+        {/if}
+        <div class="actions">
+          <button class="btn btn-ghost" onclick={() => (voiceHelp = true)}>No sound or not Swedish</button>
+          <button class="btn btn-primary btn-block" onclick={() => (step = 2)}>Sounds Swedish <Icon name="check" size={18} /></button>
+        </div>
+      {:else if step === 2}
+        <h1>Now you speak</h1>
+        <p class="muted">Speaking exercises use the microphone. Tap and say <b class="sv">“Hej, jag lär mig svenska!”</b></p>
+        <div class="center big-play">
+          <button class="playbtn mic" class:on={micState === 'listening'} onclick={testMic} disabled={!asrSupported} aria-label="Test the microphone">
+            <Icon name={micState === 'listening' ? 'wave' : 'mic'} size={40} />
+          </button>
+          <div class="sv heard">{heard ? `“${heard}”` : micState === 'listening' ? 'Listening…' : ''}</div>
+          {#if micState === 'ok'}<div class="ok"><Icon name="check" size={18} stroke={2.6} /> Works!</div>{/if}
+          {#if micError}<div class="warn">{micError}</div>{/if}
+          {#if !asrSupported}<div class="warn">This browser can’t recognize speech. Use Chrome.</div>{/if}
+        </div>
+        <div class="actions">
+          <button class="btn btn-ghost" onclick={skipSpeaking}>Skip, I’ll type instead</button>
+          <button class="btn btn-primary btn-block" onclick={() => (step = 3)}>Continue <Icon name="arrowRight" size={18} /></button>
+        </div>
+      {:else}
+        <h1>Your daily goal</h1>
+        <p class="muted">Real study minutes per day. Only the time you’re actually learning counts.</p>
+        <div class="goals">
+          {#each [10, 15, 20, 30, 45] as g (g)}
+            <button class="goal" class:on={goal === g} onclick={() => (goal = g)}>
+              <span class="num gn">{g}</span><span class="tiny">min</span>
+            </button>
+          {/each}
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary btn-block" onclick={finish}>Start learning <Icon name="star" size={18} fill stroke={1} /></button>
+        </div>
+      {/if}
+    </div>
+  {/key}
+</div>
+
+<style>
+  .onb {
+    gap: 20px;
+  }
+  .dots {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    padding-top: 6px;
+  }
+  .dots span {
+    width: 26px;
+    height: 5px;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.12);
+    transition: background 0.3s;
+  }
+  .dots span.on {
+    background: var(--teal);
+  }
+  .panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .hero {
+    margin: 8vh 0 2vh;
+    text-align: center;
+  }
+  .logo {
+    font-size: 54px;
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    background: linear-gradient(90deg, #3ddbb0, #8e7cf0 55%, #f38bc2);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .tag {
+    margin-top: 10px;
+    font-size: 18px;
+    color: var(--text-2);
+  }
+  .points {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .points li {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 12px 14px;
+    border-radius: 16px;
+    background: var(--glass);
+    border: 1px solid var(--line);
+  }
+  .points :global(svg) {
+    color: var(--teal);
+    flex: none;
+    margin-top: 2px;
+  }
+  .big-play {
+    gap: 14px;
+    padding: 18px 0;
+  }
+  .playbtn {
+    width: 108px;
+    height: 108px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--teal-ink);
+    background: radial-gradient(circle at 35% 30%, #a8ffe6, var(--teal) 65%);
+    box-shadow: 0 18px 44px -12px rgba(61, 219, 176, 0.8);
+  }
+  .playbtn.mic {
+    color: #120a33;
+    background: radial-gradient(circle at 35% 30%, #c9c0ff, var(--violet) 65%);
+    box-shadow: 0 18px 44px -12px rgba(142, 124, 240, 0.85);
+  }
+  .playbtn.mic.on {
+    color: var(--teal-ink);
+    background: radial-gradient(circle at 35% 30%, #a8ffe6, var(--teal) 65%);
+  }
+  .heard {
+    min-height: 28px;
+    font-size: 20px;
+  }
+  .ok {
+    color: var(--teal);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .warn {
+    color: var(--amber);
+    font-size: 15px;
+    text-align: center;
+  }
+  .help {
+    padding: 14px 16px;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .help ol {
+    margin: 8px 0 0;
+    padding-left: 20px;
+  }
+  .actions {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .goals {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+  }
+  .goal {
+    aspect-ratio: 1;
+    border-radius: 18px;
+    background: var(--glass);
+    border: 1.5px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-2);
+  }
+  .goal.on {
+    border-color: var(--teal);
+    background: rgba(61, 219, 176, 0.12);
+    color: var(--text);
+    box-shadow: 0 0 22px -6px var(--teal);
+  }
+  .gn {
+    font-size: 24px;
+    font-weight: 600;
+  }
+</style>

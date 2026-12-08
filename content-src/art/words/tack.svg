@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-27.2 21.4) scale(.9)" stroke-width="3.3">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" stroke="#5A47B8"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M91 114a7 7 0 0 0 14 0a7 7 0 0 0-14 0M151 114a7 7 0 0 0 14 0a7 7 0 0 0-14 0" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="128" cy="110" r="30" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M111 112q6-6 12 0M133 112q6-6 12 0" stroke="#1B1F3B"/>
+<path d="M111 100q6-3 12 0M133 100q6-3 12 0" stroke="#22160F" stroke-width="2.8"/>
+<path d="M116 122q12 14 24 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.8"/>
+</g>
+<rect x="66" y="176" width="44" height="34" rx="3" fill="#FFD66B" stroke="#C79A2E"/>
+<rect x="62" y="167" width="52" height="11" rx="3" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M88 168V209" stroke="#B0538A" stroke-width="11"/>
+<path d="M88 168V209" stroke="#F38BC2" stroke-width="5"/>
+<path d="M88 165C78 151 67 159 76 167ZM88 165C98 151 109 159 100 167Z" fill="#F38BC2" stroke="#B0538A"/>
+<circle cx="64" cy="194" r="7.5" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="112" cy="194" r="7.5" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M176 100v14M186 94v20M196 100v14" stroke="#B8C0E0"/>
+<path d="M218 128Q224 137 218 142Q212 137 218 128Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M40 146l3 7 7 3-7 3-3 7-3-7-7-3 7-3ZM132 128l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<g transform="rotate(20 188 146)" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700">
+<rect x="171" y="129" width="34" height="34" rx="8" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="188" y="155" font-size="28" fill="#1B1F3B" text-anchor="middle">n</text>
+</g>
+<g stroke-linejoin="round">
+<path d="M126 16H224Q238 16 238 30V44Q238 58 224 58H142L122 76L128 58H126Q112 58 112 44V30Q112 16 126 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B">
+<text x="170" y="46" text-anchor="end">Tha</text>
+<text x="186" y="46">ks!</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="146" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="224" rx="78" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M82 220Q78 166 128 158Q178 166 174 220Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 162Q128 180 148 162" fill="none" stroke="#5A47B8"/>
+<path d="M120 176V194M136 176V194" stroke="#FFFFFF"/>
+<rect x="119" y="142" width="18" height="20" rx="7" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M92 176Q62 166 80 130M164 176Q192 166 174 136" fill="none" stroke="#5A47B8" stroke-width="15"/>
+<path d="M92 176Q62 166 80 130M164 176Q192 166 174 136" fill="none" stroke="#8E7CF0" stroke-width="9"/>
+<path d="M93 103C87 99 79 100 76 106q-7 4 0 8q-7 4 0 8q-7 4 0 8q-5 5 3 8C83 140 90 140 94 136C87 130 86 112 93 103Z" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M76 114h6M76 122h6M76 130h6" stroke="#9A6A40" stroke-width="2"/>
+<circle cx="98" cy="120" r="7" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="158" cy="120" r="7" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="128" cy="116" r="30" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M97 108C94 82 116 74 130 76C148 78 162 90 159 108C152 98 140 94 126 94C112 94 104 100 97 108Z" fill="#3B2A20" stroke="#22160F"/>
+<ellipse cx="120" cy="119" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+<ellipse cx="142" cy="119" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+<path d="M110 106q6-5 12-2M134 110q6-2 12 1" fill="none" stroke="#22160F" stroke-width="2.5"/>
+<path d="M117 133q5-4 10 0t10 0" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
+<rect x="152" y="100" width="18" height="38" rx="5" fill="#FF6B81" stroke="#B83A50" transform="rotate(12 161 119)"/>
+<circle cx="170" cy="130" r="8" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M182 98l6 -8l3 7l6 -8M186 116l9 -2l-2 7l9 -2" fill="none" stroke="#FFD66B"/>
+<text x="44" y="112" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="30" fill="#FFD66B">?</text>
+</g>
+<g stroke-linejoin="round">
+<path d="M34 14H222Q236 14 236 28V44Q236 58 222 58H128L116 76L112 58H34Q20 58 20 44V28Q20 14 34 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="128" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Hörst du mich?</text>
+</g>
+</svg>

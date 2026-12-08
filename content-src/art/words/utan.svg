@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="224" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="208" y="62" width="14" height="26" fill="#B8C0E0" stroke="#7680A8"/>
+<circle cx="216" cy="48" r="6" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<circle cx="226" cy="34" r="5" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<rect x="136" y="96" width="98" height="120" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M138 118H232M138 140H232M138 162H232M138 184H232M138 206H232" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M130 100L185 62L240 100Z" fill="#2A3366" stroke="#1B1F3B"/>
+<rect x="152" y="128" width="40" height="88" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M165 131V214M179 131V214" stroke="#8A5A2A" stroke-width="2"/>
+<circle cx="186" cy="172" r="3" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<rect x="200" y="120" width="28" height="28" rx="3" fill="#FFD66B" stroke="#8A5A2A"/>
+<path d="M205 125H223" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M207 125H221V143H207Z" fill="#3DDBB0" stroke="#1E8F70" stroke-width="2"/>
+<path d="M207 135h14" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M166 122q-4-5 0-10t0-10M178 122q-4-5 0-10t0-10" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M38.4 214Q35 167.6 78 160.7Q121 167.6 117.6 214Z" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M62 180q8 5 14 0M80 180q8 5 14 0" stroke="#9A6A40" stroke-width="2"/>
+<rect x="70.3" y="146.9" width="15.5" height="17.2" rx="6" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="52.2" cy="128" r="6" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="103.8" cy="128" r="6" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="78" cy="124.6" r="25.8" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M51.3 117.7C48.8 95.3 67.7 88.4 79.7 90.2C95.2 91.9 107.2 102.2 104.7 117.7C98.6 109.1 88.3 105.6 76.3 105.6C64.2 105.6 57.4 110.8 51.3 117.7Z" fill="#3B2A20" stroke="#22160F"/>
+<ellipse cx="70" cy="127" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+<ellipse cx="89" cy="127" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+<path d="M63 118L71 114M87 114L95 118" stroke="#22160F" stroke-width="2.5"/>
+<path d="M71 139q2-3 4 0t4 0t4 0t4 0" stroke="#5E3A22" stroke-width="2.5"/>
+<circle cx="61" cy="134" r="4" fill="#F38BC2" opacity=".5"/>
+<circle cx="97" cy="134" r="4" fill="#F38BC2" opacity=".5"/>
+<path d="M42 112q-5 6 0 12M114 106q5 6 0 12" stroke="#B8C0E0" stroke-width="2.5"/>
+<path d="M56 178H100L96 206H60Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M70 180V204M86 180V204" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M57.3 187H98.7M58.9 198H97.1" stroke="#7680A8"/>
+<path d="M58 179Q78 156 98 179" stroke="#7680A8"/>
+<path d="M44 178Q54 188 72 170" stroke="#9A6A40" stroke-width="14"/>
+<path d="M44 178Q54 188 72 170" stroke="#D9A273" stroke-width="8"/>
+<circle cx="77" cy="168" r="6.5" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M112 182Q134 182 142 158" stroke="#9A6A40" stroke-width="14"/>
+<path d="M112 182Q134 182 142 158" stroke="#D9A273" stroke-width="8"/>
+<circle cx="144" cy="153" r="7" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M158 142l6-5M160 153h8M158 164l6 5" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M16 214Q50 204 92 212Q150 202 240 212V218Q128 228 16 218Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g fill="#FFFFFF"><circle cx="24" cy="140" r="2.5"/><circle cx="126" cy="80" r="2"/><circle cx="124" cy="128" r="2.5"/><circle cx="26" cy="186" r="2"/></g>
+</g>
+<g stroke-linejoin="round">
+<path d="M30 14H144Q158 14 158 28V40Q158 54 144 54H96L84 72L82 54H30Q16 54 16 40V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="87" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Ut… utan!?</text>
+</g>
+</svg>

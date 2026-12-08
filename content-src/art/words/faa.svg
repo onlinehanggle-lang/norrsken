@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="106" fill="url(#g)"/>
+<ellipse cx="116" cy="224" rx="84" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-24 8)">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="96" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="160" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="117" cy="126" r="5" fill="#1B1F3B"/>
+<circle cx="143" cy="126" r="5" fill="#1B1F3B"/>
+<circle cx="119" cy="124" r="1.6" fill="#FFFFFF"/>
+<circle cx="145" cy="124" r="1.6" fill="#FFFFFF"/>
+<path d="M116 140q12 15 24 0z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<circle cx="104" cy="138" r="4.5" fill="#F38BC2" opacity=".5"/>
+<circle cx="152" cy="138" r="4.5" fill="#F38BC2" opacity=".5"/>
+</g>
+<path d="M130 194Q166 186 168 122" stroke="#B5835A" stroke-width="15"/>
+<path d="M130 194Q166 186 168 122" stroke="#F6CFA8" stroke-width="9"/>
+<circle cx="178" cy="95" r="19" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M160 90q18 12 36 0" stroke="#FFFFFF" stroke-width="4"/>
+<circle cx="171" cy="84" r="3" fill="#FFFFFF"/>
+<path d="M163 108Q164 122 178 122Q192 121 194 106Q186 114 176 113Q168 113 163 108Z" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M200 76L230 58M206 90L238 72M194 63L214 51" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M204 112l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M28 16H128Q142 16 142 30V44Q142 58 128 58H100L96 78L84 58H28Q14 58 14 44V30Q14 16 28 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="78" y="46" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="25" fill="#1B1F3B" text-anchor="middle">Fangen!</text>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="142" r="104" fill="url(#g)"/>
+  <ellipse cx="136" cy="222" rx="80" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M106 218 Q102 164 152 156 Q202 164 198 218 Z" fill="#8E7CF0" stroke="#5A47B8"/>
+    <path d="M144 176 V194 M160 176 V194" stroke="#FFFFFF"/>
+    <path d="M190 150 A3.7 3.7 0 0 1 186.2 155.2 A6.2 6.2 0 0 1 175.7 159.4 A8.2 8.2 0 0 1 160.5 161.7 A9 9 0 0 1 143.5 161.7 A8.2 8.2 0 0 1 128.3 159.4 A6.2 6.2 0 0 1 117.8 155.2 A3.7 3.7 0 0 1 114 150 A3.7 3.7 0 0 1 117.8 144.8 A6.2 6.2 0 0 1 128.3 140.6 A8.2 8.2 0 0 1 143.5 138.3 A9 9 0 0 1 160.5 138.3 A8.2 8.2 0 0 1 175.7 140.6 A6.2 6.2 0 0 1 186.2 144.8 A3.7 3.7 0 0 1 190 150Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+    <path d="M128 159 L133 151 M143.5 161.5 L146 153 M160.5 161.5 L158 153 M176 159 L171 151" stroke="#AEB6D9" stroke-width="2"/>
+    <circle cx="122" cy="118" r="7" fill="#D9A273" stroke="#9A6A40"/>
+    <circle cx="182" cy="118" r="7" fill="#D9A273" stroke="#9A6A40"/>
+    <circle cx="152" cy="114" r="30" fill="#D9A273" stroke="#9A6A40"/>
+    <path d="M121 106 C118 80 140 72 154 74 C172 76 186 88 183 106 C176 96 164 92 150 92 C136 92 128 98 121 106 Z" fill="#3B2A20" stroke="#22160F"/>
+    <ellipse cx="138" cy="117" rx="3.5" ry="4.5" fill="#1B1F3B" stroke="none"/>
+    <ellipse cx="160" cy="117" rx="3.5" ry="4.5" fill="#1B1F3B" stroke="none"/>
+    <path d="M133 104 q6 -6 12 -2 M156 106 q6 -2 12 1" fill="none" stroke="#22160F" stroke-width="2.5"/>
+    <ellipse cx="149" cy="131" rx="4" ry="3.5" fill="#5E3A22" stroke="none"/>
+    <path d="M116 192 Q86 188 78 158" fill="none" stroke="#5A47B8" stroke-width="15"/>
+    <path d="M116 192 Q86 188 78 158" fill="none" stroke="#8E7CF0" stroke-width="9"/>
+    <path d="M55.3 120 C55.3 92.4 96.7 92.4 96.7 120 C96.7 129.2 92.1 133.8 87.5 136.1 V145.3 H64.5 V136.1 C59.9 133.8 55.3 129.2 55.3 120 Z" fill="#FFF4E0" stroke="#C9B48F"/>
+    <g fill="#2A3366" stroke="none">
+      <ellipse cx="68" cy="118.9" rx="5.8" ry="6.9"/>
+      <ellipse cx="84.1" cy="118.9" rx="5.8" ry="6.9"/>
+      <path d="M76 126.4 l-3.4 6 h6.8 Z"/>
+    </g>
+    <path d="M70.3 138.4 V144.2 M76 138.4 V144.2 M81.8 138.4 V144.2" stroke="#C9B48F" stroke-width="2"/>
+    <circle cx="76" cy="153" r="8" fill="#D9A273" stroke="#9A6A40"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M114 14 H226 Q240 14 240 28 V44 Q240 58 226 58 H196 L186 76 L178 58 H114 Q100 58 100 44 V28 Q100 14 114 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="170" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Att vara…</text>
+  </g>
+</svg>

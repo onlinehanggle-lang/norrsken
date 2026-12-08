@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="226" rx="88" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M84 224Q78 162 128 158Q178 162 172 224Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 166Q128 180 146 166" stroke="#1E8F70"/>
+<path d="M98 176Q60 216 46 178M158 176Q196 216 210 178" stroke="#1E8F70" stroke-width="15"/>
+<path d="M98 176Q60 216 46 178M158 176Q196 216 210 178" stroke="#3DDBB0" stroke-width="9"/>
+<path d="M34 170q11 13 22 0q-11-6-22 0ZM200 170q11 13 22 0q-11-6-22 0Z" fill="#F6CFA8" stroke="#B5835A"/>
+<rect x="119" y="146" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 128C88 82 114 70 128 70C146 70 170 82 164 128L166 150Q150 152 146 138L110 138Q106 152 90 150Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="120" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 114C100 90 118 84 132 86C146 88 158 96 158 112C148 102 136 100 124 102C112 104 104 108 98 114Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<ellipse cx="117" cy="122" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+<ellipse cx="139" cy="122" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+<path d="M111 108q6-5 12-1M133 107q6-4 12 1" stroke="#B08F2E" stroke-width="2.5"/>
+<path d="M118 135q10 6 19-2" stroke="#B5835A" stroke-width="2.5"/>
+<circle cx="109" cy="131" r="4" fill="#F38BC2" opacity=".45"/>
+<circle cx="147" cy="131" r="4" fill="#F38BC2" opacity=".45"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#FFD66B">
+<text x="56" y="120" font-size="30">?</text>
+<text x="180" y="112" font-size="36">?</text>
+</g>
+<g stroke-linejoin="round">
+<path d="M62 14H194Q208 14 208 28V36Q208 50 194 50H138L124 63L122 50H62Q48 50 48 36V28Q48 14 62 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="128" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">weiß nicht…</text>
+</g>
+</svg>

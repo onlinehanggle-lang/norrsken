@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="142" r="104" fill="url(#g)"/>
+  <ellipse cx="128" cy="222" rx="92" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="64" y="66" width="12" height="154" rx="6" fill="#6BCB77" stroke="#3A8A45" stroke-width="3"/>
+    <rect x="34" y="94" width="72" height="10" rx="5" fill="#6BCB77" stroke="#3A8A45" stroke-width="3"/>
+    <path d="M25 118 a15 15 0 1 0 30 0 a15 15 0 1 0 -30 0 M85 118 a15 15 0 1 0 30 0 a15 15 0 1 0 -30 0" fill="none" stroke="#3A8A45" stroke-width="10"/>
+    <path d="M25 118 a15 15 0 1 0 30 0 a15 15 0 1 0 -30 0 M85 118 a15 15 0 1 0 30 0 a15 15 0 1 0 -30 0" fill="none" stroke="#6BCB77" stroke-width="5"/>
+    <circle cx="70" cy="62" r="6" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+    <path d="M70 84 h0 M70 150 h0 M70 200 h0 M27 126 h0 M100 103 h0 M108 130 h0" stroke="#F38BC2" stroke-width="8"/>
+    <path d="M70 120 h0 M70 176 h0 M40 133 h0 M88 112 h0 M50 106 h0" stroke="#FFD66B" stroke-width="8"/>
+    <g transform="translate(0 -8)">
+      <path d="M158 192 Q136 186 136 204 Q136 214 150 212 M194 192 Q216 186 216 204 Q216 214 202 212" fill="none" stroke="#3A8A45" stroke-width="13"/>
+      <path d="M158 192 Q136 186 136 204 Q136 214 150 212 M194 192 Q216 186 216 204 Q216 214 202 212" fill="none" stroke="#6BCB77" stroke-width="7"/>
+      <path d="M156 164 Q140 152 138 134 M196 164 Q212 152 214 134" fill="none" stroke="#3A8A45" stroke-width="13"/>
+      <path d="M156 164 Q140 152 138 134 M196 164 Q212 152 214 134" fill="none" stroke="#6BCB77" stroke-width="7"/>
+      <path d="M150 192 C144 162 156 146 176 146 C196 146 208 162 202 192 C196 206 156 206 150 192 Z" fill="#6BCB77" stroke="#3A8A45" stroke-width="3"/>
+      <ellipse cx="176" cy="182" rx="16" ry="14" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+      <ellipse cx="176" cy="126" rx="36" ry="25" fill="#6BCB77" stroke="#3A8A45" stroke-width="3"/>
+      <path d="M146 106 a12 12 0 1 0 24 0 a12 12 0 1 0 -24 0 M182 106 a12 12 0 1 0 24 0 a12 12 0 1 0 -24 0" fill="#6BCB77" stroke="#3A8A45" stroke-width="3"/>
+      <path d="M152 108 q6 -6 12 0 M188 108 q6 -6 12 0" fill="none" stroke="#1B1F3B" stroke-width="3"/>
+      <path d="M152 128 Q176 134 200 128 Q196 148 176 148 Q156 148 152 128 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+      <circle cx="149" cy="135" r="4.5" fill="#F38BC2" opacity=".5"/>
+      <circle cx="203" cy="135" r="4.5" fill="#F38BC2" opacity=".5"/>
+      <path d="M146 98 Q176 80 206 98" fill="none" stroke="#3A8A45" stroke-width="6"/>
+      <path d="M150 95 h0 M176 88 h0 M202 95 h0" stroke="#F38BC2" stroke-width="10"/>
+      <path d="M163 90 h0 M189 90 h0" stroke="#FFFFFF" stroke-width="10"/>
+      <path d="M176 88 h0" stroke="#FFD66B" stroke-width="4"/>
+    </g>
+    <path d="M150 216 l-8 -6 M176 218 v-8 M202 216 l8 -6" fill="none" stroke="#B8C0E0" stroke-width="3"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M48 14 H212 Q226 14 226 28 V38 Q226 52 212 52 H192 L182 68 L176 52 H48 Q34 52 34 38 V28 Q34 14 48 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="130" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Glad midsommar!</text>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="142" r="104" fill="url(#g)"/>
+  <ellipse cx="128" cy="222" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M178 208 L174 140 L226 134 L232 208 Z" fill="#B8C0E0" stroke="#7680A8" stroke-width="3"/>
+    <path d="M164 146 L196 98 L240 138 Z" fill="#8E7CF0" stroke="#5A47B8" stroke-width="3"/>
+    <path d="M182 150 L214 146 L215 170 L183 173 Z" fill="#2A3366" stroke="#1B1F3B" stroke-width="3"/>
+    <path d="M192 160 h0 M205 158.5 h0" stroke="#FFD66B" stroke-width="7"/>
+    <path d="M196 208 V190 Q196 178 208 178 Q220 178 220 190 V208 Z" fill="#2A3366" stroke="#1B1F3B" stroke-width="3"/>
+    <path d="M200 208 V194 Q200 184 208 184 Q216 184 216 194 V208 L212 204 L208 208 L204 204 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+    <path d="M205 193 h0 M211 193 h0" stroke="#1B1F3B" stroke-width="3.5"/>
+    <path d="M50 220 Q48 178 84 172 Q120 178 118 220 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="3"/>
+    <path d="M112 190 Q130 186 138 174" fill="none" stroke="#B5835A" stroke-width="13"/>
+    <path d="M112 190 Q130 186 138 174" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+    <path d="M-9 -4 Q-9 -9 -4 -9 H16 Q20 -9 20 -5.5 Q20 -2 16 -2 H8 V5 Q8 9 4 9 H-4 Q-9 9 -9 4 Z M8 2.5 H3" transform="translate(144 170) rotate(-25) scale(1.1)" fill="#F6CFA8" stroke="#B5835A" stroke-width="2.7"/>
+    <circle cx="52" cy="90" r="14" fill="#D9653B" stroke="#8F3A1C" stroke-width="3"/>
+    <circle cx="116" cy="90" r="14" fill="#D9653B" stroke="#8F3A1C" stroke-width="3"/>
+    <circle cx="84" cy="130" r="36" fill="#F6CFA8" stroke="#B5835A" stroke-width="3"/>
+    <path d="M49 124 C48 98 66 90 84 90 C102 90 120 98 119 124 C112 110 100 106 84 106 C68 106 56 110 49 124 Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="3"/>
+    <circle cx="73" cy="134" r="5" fill="#1B1F3B"/>
+    <circle cx="99" cy="134" r="5" fill="#1B1F3B"/>
+    <path d="M75 132 h0 M101 132 h0" stroke="#FFFFFF" stroke-width="3.2"/>
+    <path d="M64 119 q6 -5 13 -2 M92 123 q6 -2 13 0" fill="none" stroke="#8F3A1C" stroke-width="2.5"/>
+    <path d="M74 146 q14 12 26 -4" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+    <circle cx="60" cy="144" r="4.5" fill="#F38BC2" opacity=".5"/>
+    <circle cx="108" cy="144" r="4.5" fill="#F38BC2" opacity=".5"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M80 14 H226 Q240 14 240 28 V40 Q240 54 226 54 H130 L108 70 L114 54 H80 Q66 54 66 40 V28 Q66 14 80 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="153" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">I dare you… där!</text>
+  </g>
+</svg>

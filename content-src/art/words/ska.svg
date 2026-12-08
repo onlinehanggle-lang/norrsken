@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="132" cy="140" r="104" fill="url(#g)"/>
+  <ellipse cx="124" cy="228" rx="70" ry="8" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <g transform="translate(-16 14)">
+      <path d="M82 214 Q78 160 128 152 Q178 160 174 214 Z" fill="#5BC8F5" stroke="#2A86B5"/>
+      <path d="M128 156 V214" stroke="#2A86B5"/>
+      <circle cx="120" cy="178" r="3" fill="#FFFFFF"/>
+      <circle cx="120" cy="196" r="3" fill="#FFFFFF"/>
+      <circle cx="98" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+      <circle cx="158" cy="112" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+      <circle cx="128" cy="108" r="30" fill="#F6CFA8" stroke="#B5835A"/>
+      <path d="M100 98 C100 82 112 76 118 80 M156 98 C156 82 144 76 138 80" fill="none" stroke="#B8C0E0" stroke-width="6"/>
+      <path d="M104 118 C104 150 152 150 152 118 C146 128 138 126 128 126 C118 126 110 128 104 118 Z" fill="#B8C0E0" stroke="#7680A8"/>
+      <ellipse cx="128" cy="133" rx="6" ry="4.5" fill="#1B1F3B"/>
+      <path d="M116 124 q12 -6 24 0" fill="none" stroke="#7680A8"/>
+      <ellipse cx="117" cy="106" rx="3" ry="3.8" fill="#1B1F3B"/>
+      <ellipse cx="139" cy="106" rx="3" ry="3.8" fill="#1B1F3B"/>
+      <path d="M109 92 l13 5 M147 92 l-13 5" fill="none" stroke="#7680A8"/>
+      <circle cx="117" cy="106" r="9" fill="none" stroke="#2A3366" stroke-width="2"/>
+      <circle cx="139" cy="106" r="9" fill="none" stroke="#2A3366" stroke-width="2"/>
+      <path d="M126 106 h4" stroke="#2A3366" stroke-width="2"/>
+    </g>
+    <path d="M198 62 V50 M222 68 L230 60 M174 66 L168 60" stroke="#FFD66B"/>
+    <g transform="rotate(8 192 112)">
+      <path d="M154 150 V94 A18 18 0 0 1 190 94 V150 Z M192 150 V94 A18 18 0 0 1 228 94 V150 Z" fill="#B8C0E0" stroke="#7680A8"/>
+      <path d="M163 98 h18 M163 110 h18 M163 122 h18 M163 134 h11 M201 98 h18 M201 110 h18 M201 122 h18 M201 134 h11" stroke="#7680A8"/>
+    </g>
+    <path d="M144 188 Q168 182 172 156" fill="none" stroke="#2A86B5" stroke-width="15"/>
+    <path d="M144 188 Q168 182 172 156" fill="none" stroke="#5BC8F5" stroke-width="9"/>
+    <circle cx="172" cy="150" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M28 14 H162 Q176 14 176 28 V42 Q176 56 162 56 H122 L108 72 L104 56 H28 Q14 56 14 42 V28 Q14 14 28 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="95" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Thou shalt not!</text>
+  </g>
+</svg>

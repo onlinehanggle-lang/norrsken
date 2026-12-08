@@ -1,0 +1,18 @@
+{"id":"ha","forms":{"pres":"har","pret":"hade","sup":"haft","imp":"ha"},"cls":"irr","ipa":"hɑː","accent":1,"cognate":{"kind":"true","de":"haben","en":"have","note":"Shortened from old *hava*: **har** ≈ *hat/has*, **hade** ≈ *hatte/had*."}}
+{"id":"att","ipa":"at","accent":1,"pron":"Before a verb usually said just 'å'.","cognate":{"kind":"partial","en":"that","de":"dass","note":"As a conjunction **att** = *that/dass* (minus the th); before a verb it's *to/zu*: **att** vara = to be."}}
+{"id":"i","ipa":"iː","accent":1,"pron":"Said 'ee' – never English 'eye'.","cognate":{"kind":"true","de":"in","en":"in","note":"Same word – Swedish just dropped the n."}}
+{"id":"paa","ipa":"poː","accent":1,"cognate":{"kind":"partial","en":"upon","note":"Shortened from old *uppå* – literally *up on*, just like English *upon*."}}
+{"id":"som","ipa":"sɔm","accent":1,"pron":"Like the start of German *Sommer* – but with a hissing s.","cognate":{"kind":"false","en":"some","note":"Not English *some*! **som** means *who, which, that* – or *as, like*."}}
+{"id":"med","ipa":"meːd","accent":1,"pron":"Long e as in German *Meer*; in speech the d is dropped.","cognate":{"kind":"true","de":"mit","note":"English kept it only in *midwife* – literally the *with*-woman."}}
+{"id":"foer","ipa":"fœːr","accent":1,"pron":"Long, open ö – not the ü of German *für*.","cognate":{"kind":"true","de":"für","en":"for","note":"As a prefix it's German *ver-*: **förstå** = verstehen."}}
+{"id":"kunna","forms":{"pres":"kan","pret":"kunde","sup":"kunnat"},"cls":"irr","ipa":"ˈkɵnːa","accent":2,"pron":"Short u sits between German u and ö – nearly 'könna'.","cognate":{"kind":"true","de":"können","en":"can"}}
+{"id":"till","ipa":"tɪl","accent":1,"cognate":{"kind":"partial","en":"till","de":"Ziel","note":"English *till* (until) is the same Viking word; German *Ziel* (goal) is a cousin."}}
+{"id":"ska","forms":{"pres":"ska, skall","pret":"skulle"},"cls":"irr","ipa":"skɑː","accent":1,"cognate":{"kind":"partial","en":"shall","de":"sollen","note":"The fuller, formal **skall** = *shall* (sk ≈ sh); the past **skulle** = *should/would*."}}
+{"id":"om","ipa":"ɔm","accent":1,"cognate":{"kind":"partial","de":"um","note":"Kin of German *um*: *es geht um …* = it's *about* …"}}
+{"id":"av","ipa":"ɑːv","accent":1,"pron":"In speech often just 'ah' – the v drops.","cognate":{"kind":"true","en":"of, off","de":"ab"}}
+{"id":"men","ipa":"mɛn","accent":1,"cognate":{"kind":"false","en":"men","note":"Not English *men* – **men** means *but*, German *aber*. (For *sondern* Swedish uses **utan**, not **men**.)"}}
+{"id":"saa","ipa":"soː","accent":1,"cognate":{"kind":"true","de":"so","en":"so"}}
+{"id":"komma","forms":{"pres":"kommer","pret":"kom","sup":"kommit","imp":"kom","presPart":"kommande"},"cls":"v4","ipa":"ˈkɔmːa","accent":2,"pron":"Said like German *Komma*, plus the Swedish sing-song.","cognate":{"kind":"true","de":"kommen","en":"come"}}
+{"id":"goera","forms":{"pres":"gör","pret":"gjorde","sup":"gjort","imp":"gör","pastPart":"gjord"},"cls":"irr","ipa":"ˈjœːra","accent":2,"pron":"g before ö sounds like j: 'YÖ-ra'.","cognate":{"kind":"partial","de":"gar","note":"Kin of German *gar* (done, cooked): **göra** = to make ready, get it done."}}
+{"id":"faa","forms":{"pres":"får","pret":"fick","sup":"fått","imp":"få"},"cls":"irr","ipa":"foː","accent":1,"cognate":{"kind":"partial","de":"fangen, empfangen","note":"Same root as German *fangen* (catch) and *empfangen* (receive)."}}
+{"id":"vad","ipa":"vɑːd","accent":1,"pron":"In speech usually just 'va' – the d drops.","cognate":{"kind":"true","de":"was","en":"what"}}

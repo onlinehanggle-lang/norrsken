@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="140" r="104" fill="url(#g)"/>
+  <ellipse cx="120" cy="224" rx="84" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M68 222 Q64 168 112 160 Q160 168 156 222 Z" fill="#3DDBB0" stroke="#1E8F70"/>
+    <path d="M94 164 Q112 178 130 164" fill="none" stroke="#1E8F70"/>
+    <rect x="103" y="144" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+    <path d="M76 126 C72 80 98 68 112 68 C130 68 154 80 148 126 L150 148 Q134 150 130 136 L94 136 Q90 150 74 148 Z" fill="#F2CF6B" stroke="#B08F2E"/>
+    <circle cx="112" cy="118" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+    <path d="M82 112 C84 88 102 82 116 84 C130 86 142 94 142 110 C132 100 120 98 108 100 C96 102 88 106 82 112 Z" fill="#F2CF6B" stroke="#B08F2E"/>
+    <ellipse cx="101" cy="120" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+    <path d="M118 121 q5 -5 10 0" fill="none" stroke="#1B1F3B"/>
+    <path d="M96 110 q5 -3 10 0 M118 110 q5 -3 10 0" fill="none" stroke="#B08F2E" stroke-width="2.5"/>
+    <path d="M103 130 q9 10 18 0 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+    <circle cx="93" cy="129" r="4" fill="#F38BC2" opacity=".45"/>
+    <circle cx="131" cy="129" r="4" fill="#F38BC2" opacity=".45"/>
+    <path d="M146 178 Q168 150 178 96" fill="none" stroke="#1E8F70" stroke-width="15"/>
+    <path d="M146 178 Q168 150 178 96" fill="none" stroke="#3DDBB0" stroke-width="9"/>
+    <path d="M154 112 L178 94 M210 112 L182 94" fill="none" stroke="#B0538A"/>
+    <path d="M152 112 Q150 138 167 138 Q182 138 182 116 Q166 118 152 112 Z M182 116 Q182 138 197 138 Q214 138 212 112 Q198 118 182 116 Z" fill="#F38BC2" stroke="#B0538A"/>
+    <circle cx="182" cy="118" r="3.5" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+    <circle cx="180" cy="90" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+    <path d="M80 182 Q58 180 52 164" fill="none" stroke="#1E8F70" stroke-width="15"/>
+    <path d="M80 182 Q58 180 52 164" fill="none" stroke="#3DDBB0" stroke-width="9"/>
+    <rect x="45" y="132" width="9" height="20" rx="4.5" fill="#F6CFA8" stroke="#B5835A"/>
+    <rect x="40" y="146" width="22" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+    <path d="M44 153 h12 M44 159 h12" stroke="#B5835A" stroke-width="2"/>
+    <path d="M224 74 L226.5 80.5 L233 83 L226.5 85.5 L224 92 L221.5 85.5 L215 83 L221.5 80.5 Z M150 62 L152 67 L157 69 L152 71 L150 76 L148 71 L143 69 L148 67 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M28 14 H92 Q106 14 106 28 V42 Q106 56 92 56 H80 L76 72 L64 56 H28 Q14 56 14 42 V28 Q14 14 28 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="60" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Brav!</text>
+  </g>
+</svg>

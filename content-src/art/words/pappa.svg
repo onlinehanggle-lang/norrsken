@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="142" r="104" fill="url(#g)"/>
+<ellipse cx="136" cy="222" rx="86" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M122 214Q118.5 163 166 155Q213.5 163 210 214Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M150 158L166 180L182 158" fill="none" stroke="#AEB6D9"/>
+<path d="M159 192h.1M173 192h.1M159 205h.1M173 205h.1" stroke="#C79A2E" stroke-width="7"/>
+<path d="M159 192h.1M173 192h.1M159 205h.1M173 205h.1" stroke="#FFD66B" stroke-width="3.5"/>
+<rect x="157.5" y="140" width="17" height="19" rx="7" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="137.5" cy="119" r="6.6" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="194.5" cy="119" r="6.6" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="166" cy="115" r="28.5" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M136.5 107.6C134 83 155 75 168 77C185 79 198 90.5 195.5 107.6C189 98 177 94 164 94C151 94 143 100 136.5 107.6Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M136 92C126 80 138 64 166 64C194 64 206 80 196 92Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M137 89Q166 95 195 89V99Q166 105 137 99Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M141 101Q166 111 191 101" fill="none" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M166 72v12M162 75h8M160 80q6 6 12 0" fill="none" stroke="#C79A2E" stroke-width="2.2"/>
+<path d="M150 109q6-3 11 0M171 109q6-3 11 0" fill="none" stroke="#22160F" stroke-width="2.5"/>
+<ellipse cx="155.5" cy="117" rx="3.3" ry="4.3" fill="#1B1F3B"/>
+<ellipse cx="176.5" cy="117" rx="3.3" ry="4.3" fill="#1B1F3B"/>
+<path d="M156.5 128.5q9.5 9 19 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M66 146Q52 140 50 128" fill="none" stroke="#B5835A" stroke-width="10"/>
+<path d="M66 146Q52 140 50 128" fill="none" stroke="#F6CFA8" stroke-width="5"/>
+<circle cx="50" cy="124" r="5.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M63 168Q62 142 84 138Q106 142 105 168Z" fill="#6BCB77" stroke="#3A8A45"/>
+<rect x="88" y="151" width="9" height="8" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M132 172Q108 182 70 172" fill="none" stroke="#AEB6D9" stroke-width="15"/>
+<path d="M132 172Q108 182 70 172" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M76 172L74 194" stroke="#2A86B5" stroke-width="11"/>
+<path d="M76 172L74 194" stroke="#5BC8F5" stroke-width="6"/>
+<path d="M92 172L94 194" stroke="#B83A50" stroke-width="11"/>
+<path d="M92 172L94 194" stroke="#FF6B81" stroke-width="6"/>
+<ellipse cx="71" cy="198" rx="9" ry="5.5" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="97" cy="198" rx="9" ry="5.5" fill="#C98B4A" stroke="#8A5A2A"/>
+<circle cx="67" cy="171" r="7" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M64 104L40 95M104 104L126 97" stroke="#8F3A1C" stroke-width="11"/>
+<path d="M64 104L40 95M104 104L126 97" stroke="#D9653B" stroke-width="6"/>
+<circle cx="44" cy="96.5" r="3.5" fill="#6BCB77" stroke="#3A8A45" stroke-width="2"/>
+<circle cx="122" cy="98.3" r="3.5" fill="#6BCB77" stroke="#3A8A45" stroke-width="2"/>
+<circle cx="84" cy="112" r="22.3" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M62 108C62 92 73 87 84 87C95 87 106 92 106 108C101 99.6 94 97 84 97C74 97 66.6 99.6 62 108Z" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="76" cy="114.5" r="3.1" fill="#1B1F3B"/>
+<circle cx="92" cy="114.5" r="3.1" fill="#1B1F3B"/>
+<path d="M77 122q7 8 14 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M69 121h.1M72 124h.1M96 124h.1M99 121h.1" stroke="#D9653B" stroke-width="2.4"/>
+</g>
+<path d="M28 14H94Q108 14 108 28V42Q108 56 94 56H78L76 74L62 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="61" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Papa!</text>
+</svg>

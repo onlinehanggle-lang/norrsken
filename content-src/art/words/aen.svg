@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="146" cy="218" rx="94" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M140 216Q136 162 186 154Q236 162 232 216Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M166 158Q186 176 206 158" stroke="#5A47B8"/>
+<path d="M178 172v18M194 172v18" stroke="#FFFFFF"/>
+<rect x="177" y="138" width="18" height="20" rx="7" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="156" cy="116" r="7" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="216" cy="116" r="7" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="186" cy="112" r="30" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M155 104C152 78 174 70 188 72C206 74 220 86 217 104C210 94 198 90 184 90C170 90 162 96 155 104Z" fill="#3B2A20" stroke="#22160F"/>
+<ellipse cx="175" cy="114" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+<ellipse cx="197" cy="114" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+<path d="M169 102q6-4 12-1M191 103q6-3 12 0" stroke="#22160F" stroke-width="2.5"/>
+<path d="M177 124h18q-2 11-9 11t-9-11Z" fill="#1B1F3B" stroke="#5E3A22" stroke-width="2"/>
+<path d="M160 190Q146 174 150 156" stroke="#5A47B8" stroke-width="15"/>
+<path d="M160 190Q146 174 150 156" stroke="#8E7CF0" stroke-width="9"/>
+<rect x="118" y="172" width="66" height="36" rx="10" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="120" cy="190" rx="9" ry="18" fill="#FFF4E0" stroke="#C9B48F"/>
+<ellipse cx="120" cy="190" rx="3.5" ry="8" stroke="#C9B48F" stroke-width="2"/>
+<g transform="rotate(-28 58 104)">
+<rect x="24" y="86" width="66" height="36" rx="10" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="88" cy="104" rx="9" ry="18" fill="#FFF4E0" stroke="#C9B48F"/>
+<ellipse cx="88" cy="104" rx="3.5" ry="8" stroke="#C9B48F" stroke-width="2"/>
+</g>
+<path d="M96 158L156 150" stroke="#8A5A2A" stroke-width="10"/>
+<path d="M96 158L156 150" stroke="#C98B4A" stroke-width="4"/>
+<path d="M90 147h16v13l4 22q-16 6-30-4q8-6 10-18Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M86 178q12 6 22 2" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="152" cy="151" r="8" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M42 142v18M58 134v20M74 132v12" stroke="#B8C0E0"/>
+<path d="M62 182l7-6l3 8ZM118 140l6-6l3 7Z" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" text-anchor="middle" fill="#5E3A22" font-size="24">
+<text x="157" y="199">ÄN</text>
+<text x="52" y="113" transform="rotate(-28 58 104)">TH</text>
+</g>
+<path d="M164 14H224Q238 14 238 28V40Q238 54 224 54H204L196 68L188 54H164Q150 54 150 40V28Q150 14 164 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="194" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">than!</text>
+</svg>

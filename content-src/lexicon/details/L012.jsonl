@@ -1,0 +1,18 @@
+{"id":"liten","forms":{"neu":"litet","def":"lilla","pl":"små","comp":"mindre","sup":"minst"},"cls":"irr","ipa":"ˈliːtɛn","accent":2,"cognate":{"kind":"true","en":"little","note":"Plural **små** = *small*; **mindre, minst** = German *minder, mindest*."}}
+{"id":"alla","ipa":"ˈalːa","accent":2,"cognate":{"kind":"true","de":"alle","en":"all"}}
+{"id":"finnas","forms":{"pres":"finns","pret":"fanns","sup":"funnits"},"cls":"v4","ipa":"ˈfɪnːas","accent":2,"cognate":{"kind":"partial","de":"sich befinden","en":"find","note":"Literally 'to be found': **det finns** = *es gibt*, there is/are."}}
+{"id":"naagon","forms":{"neu":"något","pl":"några"},"ipa":"ˈnoːɡɔn","accent":2,"pron":"usually just 'nån' in speech","cognate":{"kind":"none"}}
+{"id":"naagot","ipa":"ˈnoːɡɔt","accent":2,"pron":"usually just 'nåt' in speech","cognate":{"kind":"none"}}
+{"id":"annan","forms":{"neu":"annat","pl":"andra"},"ipa":"ˈanːan","accent":2,"cognate":{"kind":"true","de":"andere","en":"other","note":"Swedish nn where German has nd: **annan** ≈ *anderer*; the plural **andra** = *andere*."}}
+{"id":"allt","ipa":"alːt","accent":1,"pron":"short a – rhymes with German 'halt'","cognate":{"kind":"true","de":"alles","en":"all","note":"Swedish neuter -t = German -es: *alles* → **allt**."}}
+{"id":"ocksaa","ipa":"ˈɔkːsɔ","accent":2,"pron":"short o as in German 'offen' – sounds like 'ox-so'","cognate":{"kind":"partial","de":"auch","note":"**ock** + **så** = German *auch* + *so* (Swedish k ≈ German ch)."}}
+{"id":"en~one","forms":{"neu":"ett","def":"ena"},"ipa":"eːn","accent":1,"pron":"stressed, long e – rhymes with German 'den'","cognate":{"kind":"true","de":"ein, eins","en":"one","note":"Neuter **ett** is also the counting word: **ett**, två, tre."}}
+{"id":"efter","ipa":"ˈɛftɛr","accent":2,"cognate":{"kind":"true","en":"after","note":"Also 'behind' – same root as German *After*, the part behind."}}
+{"id":"aar","forms":{"sgDef":"året","pl":"år","plDef":"åren"},"cls":"n5","ipa":"oːr","accent":1,"pron":"like German 'Ohr'","cognate":{"kind":"true","de":"Jahr","en":"year","note":"Swedish dropped the J: *Jahr* → **år**."}}
+{"id":"sedan","ipa":"ˈseːdan","accent":2,"pron":"usually shortened to 'sen' in speech","cognate":{"kind":"partial","de":"seit","en":"since"}}
+{"id":"stor","forms":{"neu":"stort","pl":"stora","comp":"större","sup":"störst"},"cls":"irr","ipa":"stuːr","accent":1,"pron":"o sounds like German u: 'stuur'","cognate":{"kind":"none"}}
+{"id":"tro","forms":{"pres":"tror","pret":"trodde","sup":"trott","imp":"tro"},"cls":"v3","ipa":"truː","accent":1,"pron":"o = German u: sounds like English 'true'","cognate":{"kind":"partial","de":"trauen","en":"true","note":"Family of German *trauen*, *treu* and English *true*, *trust*."}}
+{"id":"maanga","forms":{"comp":"fler","sup":"flest"},"ipa":"ˈmɔŋa","accent":2,"pron":"short å as in 'Sonne'; ng as in 'lange', no g","cognate":{"kind":"true","de":"manche","en":"many"}}
+{"id":"ingen","forms":{"neu":"inget","pl":"inga"},"ipa":"ˈɪŋɛn","accent":2,"pron":"short i; ng as in 'singer' – no hard g","cognate":{"kind":"partial","de":"kein","note":"Both mean 'not one': **ingen** hides **en**, *kein* hides *ein*."}}
+{"id":"dag","forms":{"sgDef":"dagen","pl":"dagar","plDef":"dagarna"},"cls":"n2","ipa":"dɑː(ɡ)","accent":1,"pron":"the g is often dropped: 'daa'","cognate":{"kind":"true","de":"Tag","en":"day"}}
+{"id":"lite","forms":{"comp":"mindre","sup":"minst"},"ipa":"ˈliːtɛ","accent":2,"pron":"two syllables, 'LEE-teh' – not English 'light'","cognate":{"kind":"true","en":"little","note":"Kin of **liten** (small): **lite** = a little, a bit."}}

@@ -1,0 +1,85 @@
+id: P6
+intro: |
+  You can pronounce every Swedish sound now. What's left is the **music**: where the stress falls, the famous sing-song melody, and how Swedes actually say words in everyday speech.
+
+teach:
+  - rule:
+      title: Stress the first syllable – like German
+      md: |
+        Most Swedish words are stressed on the **first syllable**, just like German: [[flicka]], [[svenska]], [[lyssna]].
+
+        The prefixes **be-** and **för-** are never stressed – exactly like German *be-* and *ver-*:
+
+        - [[betala]] (*to pay*) – {de:bezahlen}
+        - [[förstå]] (*to understand*) – {de:verstehen}
+
+        Words borrowed from French or Latin stress the **end**: [[musik]], [[station]], [[restaurang]], and verbs in **-era**: [[studera]] – {de:studieren}.
+
+  - text:
+      title: The two word accents
+      md: |
+        Swedish has a melody that no other Germanic language has (except Norwegian): **two word accents**.
+
+        - **Accent 1** is a single peak, like German or English. One-syllable words have it, and keep it when they get an ending: [[bil]] → [[bilen]].
+        - **Accent 2** is the typical Swedish **sing-song**: the pitch rises twice, *down-UP*. Most two-syllable words stressed on the first syllable have it: [[flicka]], [[gata]], [[pojke]], [[svenska]].
+
+        A few word pairs differ only in their accent – context always tells you which is meant, so don't worry. But hearing the melody is what makes you sound Swedish.
+
+  - compare:
+      title: Same letters, different melody
+      rows:
+        - { sv: "anden", en: "the duck – accent 1", note: "single peak" }
+        - { sv: "anden", en: "the spirit – accent 2", note: "sing-song (the phone's voice may not show the difference)" }
+        - { sv: "tomten", en: "the plot of land – accent 1" }
+        - { sv: "tomten", en: "Santa / the house gnome – accent 2" }
+
+  - table:
+      title: Written vs spoken Swedish
+      md: |
+        Swedes write one thing and say another for many of the most common words. You'll **write** the left column, but **hear and say** the right one. Both are always correct.
+      head: ["Written", "Spoken", "Meaning"]
+      rows:
+        - ["[[jag]]", "*ja*", "I"]
+        - ["[[mig]] · [[dig]] · [[sig]]", "*mej* · *dej* · *sej*", "me · you · oneself"]
+        - ["[[de]] · [[dem]]", "*dom*", "they · them"]
+        - ["[[det]]", "*de*", "it"]
+        - ["[[och]]", "*å*", "and"]
+        - ["[[sedan]]", "*sen*", "then, since"]
+        - ["[[något]] · [[någon]]", "*nåt* · *nån*", "something · someone"]
+        - ["[[sade]]", "*sa*", "said"]
+
+  - practice:
+      title: Read them aloud
+      items:
+        - speakAloud: { sv: "förstå", en: "to understand" }
+        - speakAloud: { sv: "betala", en: "to pay" }
+        - speakAloud: { sv: "musik", en: "music" }
+
+practice:
+  - speakAloud: { sv: "flicka", en: "girl", note: "Stress on the first syllable, accent 2 sing-song." }
+  - speakAloud: { sv: "svenska", en: "Swedish" }
+  - speakAloud: { sv: "lyssna", en: "to listen" }
+  - speakAloud: { sv: "förstå", en: "to understand", note: "Like *verstehen*: stress on -stå." }
+  - speakAloud: { sv: "betala", en: "to pay", note: "Like *bezahlen*." }
+  - speakAloud: { sv: "musik", en: "music", note: "French-style stress on the end." }
+  - speakAloud: { sv: "restaurang", en: "restaurant" }
+  - speakAloud: { sv: "studera", en: "to study", note: "-era verbs stress the -e-." }
+  - listen: { sv: "bilen", en: "the car", note: "Accent 1: one peak." }
+  - listen: { sv: "gata", en: "street", note: "Accent 2: the sing-song." }
+  - listen: { sv: "pojke", en: "boy", note: "Accent 2." }
+  - read: { sv: "jag", en: "I", note: "Usually said *ja*." }
+  - read: { sv: "mig", en: "me", note: "Said *mej*." }
+  - read: { sv: "dem", en: "them", note: "Said *dom*." }
+  - read: { sv: "och", en: "and", note: "Often just *å*." }
+  - read: { sv: "något", en: "something", note: "Said *nåt*." }
+  - speakAloud: { sv: "sedan", en: "then, since", note: "Most people say *sen*." }
+
+sounds:
+  - id: stress-prefix
+    title: Unstressed be- and för-
+    words: ["betala", "förstå", "berätta", "förklara"]
+    hint: Like German be- and ver-, these prefixes are never stressed.
+  - id: accent-2
+    title: The sing-song accent
+    words: ["flicka", "gata", "pojke", "svenska", "lyssna"]
+    hint: Two-syllable words stressed on the first syllable rise twice – the Swedish melody.

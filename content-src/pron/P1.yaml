@@ -1,0 +1,158 @@
+id: P1
+intro: |
+  Swedish has nine vowels – **a e i o u y å ä ö** – and every one of them comes in a **long** and a **short** version. Good news: the rule that decides which one you hear is the same one you already use in German.
+
+  Today: that rule, plus the six vowels German already has. Tap any Swedish word to hear it.
+
+teach:
+  - text:
+      title: Nine vowels, eighteen sounds
+      md: |
+        Swedish vowels are **pure**: they don't glide like English ones. English *say* slides from e to i; Swedish [[se]] (*to see*) stays on one clean e from start to end – just like German *See*.
+
+        Swedish also has a {de:ü}-sound and an {de:ö}-sound, written **y** and **ö**. If you speak German, half of the work is already done.
+
+  - rule:
+      title: Long or short? Count the consonants
+      md: |
+        In a stressed syllable, a vowel is **long** before a single consonant (or at the end of the word) and **short** before two consonants – usually a double letter.
+
+        It's exactly the German rule: {de:Miete – Mitte}, {de:Staat – Stadt}, {de:Ofen – offen}.
+
+        One Swedish twist: after a short vowel, the consonant itself is held **longer**, like in Italian. [[tack]] sounds like *tak-k*.
+
+  - compare:
+      title: Hear the difference
+      md: One letter changes the length – and the meaning.
+      rows:
+        - { sv: "tak", en: "roof – long a", de: "lang wie in *Tag*" }
+        - { sv: "tack", en: "thanks – short a, long k", de: "kurz wie in *Dach*" }
+        - { sv: "vit", en: "white – long i" }
+        - { sv: "vitt", en: "white (for ett-words) – short i" }
+        - { sv: "ful", en: "ugly – long u" }
+        - { sv: "full", en: "full – short u" }
+        - { sv: "glas", en: "glass – long a", note: "and [[glass]] with a short a means *ice cream*!" }
+
+  - sound:
+      title: The letter A
+      letters: "a"
+      ipa: "ɑː · a"
+      md: |
+        **Long a** is deep and dark, made far back in the mouth with the lips slightly rounded – darker than in *father*, almost leaning towards o.
+
+        **Short a** is bright and open, like in German *Mann* or *hat*.
+      de: "long: dunkler als in *Vater* · short: wie in *Mann*"
+      en: "long: like *father*, but darker · short: like *hat* said by a Scot"
+      examples: ["tak|roof", "glas|glass", "dag|day", "tack|thanks", "katt|cat", "mamma|mum"]
+
+  - sound:
+      title: The letter E
+      letters: "e"
+      ipa: "eː · ɛ · ə"
+      md: |
+        **Long e** is a pure, closed e – exactly German *See* or *geht*, never the English diphthong in *say*.
+
+        **Short e** is open, like German *Bett*. In Central Swedish it sounds the same as short ä: [[sett]] (*seen*) and [[sätt]] (*way*) are pronounced identically.
+
+        At the end of a word, an unstressed **-e** is a soft half-vowel, like German *bitte*: [[ute]], [[inne]].
+      de: "long: *See* · short: *Bett* · at the end: *bitte*"
+      en: "long: no English match – say *ay* without gliding · short: *bed*"
+      examples: ["se|to see", "veta|to know", "fem|five", "vem|who", "ute|outside", "inne|inside"]
+
+  - sound:
+      title: The letter I
+      letters: "i"
+      ipa: "iː · ɪ"
+      md: |
+        **Long i** is very tense and high – even tighter than German *Liebe*. Many Swedes add a tiny buzz at the end of it.
+
+        **Short i** is like German *Mitte* or English *bit*.
+      de: "long: *Liebe*, nur gespannter · short: *Mitte*"
+      en: "long: *see* without the glide · short: *bit*"
+      examples: ["vi|we", "fin|fine", "bil|car", "tid|time", "vill|want(s)", "fisk|fish"]
+
+  - sound:
+      title: The letter Y = German ü
+      letters: "y"
+      ipa: "yː · ʏ"
+      md: |
+        Swedish **y** is the German **ü**. Say a long *i*, then round your lips without moving your tongue.
+
+        Long y is a very tense *ü* with the lips **pushed forward**, like a pout or a kiss. (Keep that picture: the whistled Swedish *u* in the next level does the opposite and squeezes the lips flat.) Short y is like German *Glück*.
+
+        English has no such sound – if *ü* feels foreign, think *ee* with pouted lips.
+      de: "long: *über, früh*, mit vorgeschobenen Lippen · short: *Glück, Mütter*"
+      en: "say *ee* and push your lips forward into a pout"
+      examples: ["ny|new", "by|village", "fyra|four", "nytt|new (ett-words)", "mycket|much, very", "lyssna|to listen"]
+
+  - sound:
+      title: The letter Ä
+      letters: "ä"
+      ipa: "ɛː · ɛ · æː"
+      md: |
+        **Long ä** is German *Käse* or *spät*. **Short ä** is German *hätte* or *Bett*.
+
+        **Before r**, ä opens up a lot and becomes [æ] – like English *cat* or *air*. That's why [[är]] (*is*), [[här]] (*here*) and [[där]] (*there*) sound more open than [[äta]].
+      de: "long: *Käse* · short: *Bett* · before r: offener als *Bär*"
+      en: "before r: like *air* or *cat*"
+      examples: ["äta|to eat", "läsa|to read", "säng|bed", "ägg|egg", "är|is, am, are", "här|here", "där|there"]
+
+  - sound:
+      title: The letter Ö
+      letters: "ö"
+      ipa: "øː · œ"
+      md: |
+        Swedish **ö** is the German **ö**: long like *schön* or *hören*, short like *können*.
+
+        Like ä, it opens up **before r**: [[höra]] (*to hear*) and [[för]] (*for*) have a more open ö than [[söt]] (*sweet*).
+      de: "long: *schön* · short: *können*"
+      en: "say *ay* and round your lips"
+      examples: ["öga|eye", "söt|sweet", "röd|red", "bröd|bread", "kött|meat", "söndag|Sunday", "höra|to hear", "för|for"]
+
+  - practice:
+      title: Read them aloud
+      items:
+        - speakAloud: { sv: "tak", en: "roof" }
+        - speakAloud: { sv: "tack", en: "thanks" }
+        - speakAloud: { sv: "vi", en: "we" }
+        - speakAloud: { sv: "ny", en: "new" }
+        - speakAloud: { sv: "här", en: "here" }
+        - speakAloud: { sv: "söt", en: "sweet" }
+
+practice:
+  - speakAloud: { sv: "tack", en: "thanks", note: "Short a, long k: *tak-k*." }
+  - speakAloud: { sv: "tak", en: "roof", note: "Long, dark a." }
+  - listen: { sv: "glas", en: "glass", note: "Long a – one s." }
+  - listen: { sv: "glass", en: "ice cream", note: "Short a – double s." }
+  - speakAloud: { sv: "vit", en: "white" }
+  - speakAloud: { sv: "vitt", en: "white (ett-words)" }
+  - speakAloud: { sv: "fem", en: "five" }
+  - speakAloud: { sv: "vem", en: "who" }
+  - speakAloud: { sv: "bil", en: "car", note: "Tense, long i." }
+  - speakAloud: { sv: "fisk", en: "fish" }
+  - speakAloud: { sv: "ny", en: "new", note: "German *ü* with the lips pushed forward." }
+  - speakAloud: { sv: "fyra", en: "four" }
+  - listen: { sv: "mycket", en: "much, very", note: "Short y, like German *Glück*." }
+  - speakAloud: { sv: "äta", en: "to eat" }
+  - speakAloud: { sv: "är", en: "is, am, are", note: "Before r, ä opens up." }
+  - speakAloud: { sv: "där", en: "there" }
+  - speakAloud: { sv: "öga", en: "eye" }
+  - speakAloud: { sv: "röd", en: "red" }
+  - listen: { sv: "kött", en: "meat", note: "Short ö like in *können*." }
+  - speakAloud: { sv: "söndag", en: "Sunday" }
+  - read: { sv: "se", en: "to see", note: "A pure e, like German *See* – no glide." }
+  - read: { sv: "ute", en: "outside", note: "The final e is soft, like in German *bitte*." }
+
+sounds:
+  - id: vowel-length
+    title: Long and short vowels
+    words: ["tak", "tack", "vit", "vitt", "glas", "glass", "ful", "full"]
+    hint: One consonant after the vowel – long. Two – short, and the consonant is held longer.
+  - id: y-sound
+    title: Y = German ü
+    words: ["ny", "by", "fyra", "nytt", "mycket", "lyssna"]
+    hint: Say *ee* and push your lips forward into a pout.
+  - id: ae-oe-before-r
+    title: Ä and ö before r
+    words: ["är", "här", "där", "höra", "för", "äta", "söt"]
+    hint: Before r, ä and ö open up and sound brighter.

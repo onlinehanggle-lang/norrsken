@@ -1,0 +1,17 @@
+{"id":"idag","ipa":"ɪˈdɑː(ɡ)","accent":1,"pron":"stress on 'dag'; the g is often dropped: ih-DAH","cognate":{"kind":"partial","en":"today","de":"Tag","note":"**i dag** = 'in day': **dag** = *Tag*, *day*."}}
+{"id":"ofta","ipa":"ˈɔfta","accent":2,"cognate":{"kind":"true","de":"oft","en":"often"}}
+{"id":"detta","ipa":"ˈdɛtːa","accent":2,"cognate":{"kind":"partial","de":"dies","en":"this","note":"Same pointing-word family as *dies* and *this*; **det** = *das*, *that*."}}
+{"id":"liv","forms":{"sgDef":"livet","pl":"liv","plDef":"liven"},"cls":"n5","ipa":"liːv","accent":1,"pron":"like English 'leave', not 'live'","cognate":{"kind":"true","en":"life","de":"Leben"}}
+{"id":"skriva","forms":{"pres":"skriver","pret":"skrev","sup":"skrivit","imp":"skriv","pastPart":"skriven"},"cls":"v4","ipa":"ˈskriːva","accent":2,"cognate":{"kind":"true","de":"schreiben","en":"scribe"}}
+{"id":"vael","ipa":"vɛːl","accent":1,"pron":"exactly like German 'wähl' in wählen – never an f","cognate":{"kind":"true","de":"wohl","en":"well"}}
+{"id":"man~man","forms":{"sgDef":"mannen","pl":"män","plDef":"männen"},"cls":"irr","ipa":"manː","accent":1,"cognate":{"kind":"true","de":"Mann","en":"man"}}
+{"id":"foersoeka","forms":{"pres":"försöker","pret":"försökte","sup":"försökt","imp":"försök"},"cls":"v2b","ipa":"fœˈʂøːka","accent":1,"pron":"unstressed för-, like ver-; rs melts into sh: fö-SHÖ-ka","cognate":{"kind":"true","de":"versuchen","note":"**för-** = *ver-*, **söka** = *suchen* (English *seek*)."}}
+{"id":"gaang","forms":{"sgDef":"gången","pl":"gånger","plDef":"gångerna"},"cls":"n3","ipa":"ɡɔŋː","accent":1,"pron":"like English 'gong'","cognate":{"kind":"partial","de":"Gang","note":"German *Gang* (walk, corridor) – but mostly **gång** = *Mal*: **en gång** = *einmal*."}}
+{"id":"laata","forms":{"pres":"låter","pret":"lät","sup":"låtit","imp":"låt"},"cls":"v4","ipa":"ˈloːta","accent":2,"cognate":{"kind":"true","de":"lassen","en":"let","note":"Also 'to sound': **det låter bra** = *das klingt gut*."}}
+{"id":"igen","ipa":"ɪˈjɛnː","accent":1,"pron":"the g sounds like y: ih-YEN","cognate":{"kind":"true","en":"again"}}
+{"id":"staa","forms":{"pres":"står","pret":"stod","sup":"stått","imp":"stå"},"cls":"irr","ipa":"stoː","accent":1,"cognate":{"kind":"true","de":"stehen","en":"stand"}}
+{"id":"hoera","forms":{"pres":"hör","pret":"hörde","sup":"hört","imp":"hör"},"cls":"v2a","ipa":"ˈhœːra","accent":2,"cognate":{"kind":"true","de":"hören","en":"hear"}}
+{"id":"boer","forms":{"pres":"bör","pret":"borde","sup":"bort"},"cls":"irr","ipa":"bœːr","accent":1,"cognate":{"kind":"partial","de":"gebühren","note":"**som sig bör** = *wie es sich gebührt* – as is proper."}}
+{"id":"haalla","forms":{"pres":"håller","pret":"höll","sup":"hållit","imp":"håll"},"cls":"v4","ipa":"ˈhɔlːa","accent":2,"cognate":{"kind":"true","de":"halten","en":"hold"}}
+{"id":"prata","forms":{"pres":"pratar","pret":"pratade","sup":"pratat","imp":"prata"},"cls":"v1","ipa":"ˈprɑːta","accent":2,"cognate":{"kind":"partial","en":"prattle","note":"Like English *prattle* (Dutch *praten*) – but in Swedish it's neutral: just *talk*."}}
+{"id":"god","forms":{"neu":"gott","pl":"goda","comp":"bättre, godare","sup":"bäst, godast"},"cls":"irr","ipa":"ɡuːd","accent":1,"pron":"long o = 'oo': like a stretched 'good'","cognate":{"kind":"false","en":"god","de":"Gott","note":"Not *God* – that's **Gud**! **god** = *good* (German *gut*). And **gott** isn't *Gott*: **det smakar gott** = it tastes good."}}

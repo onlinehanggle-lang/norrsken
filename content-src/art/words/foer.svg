@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="134" cy="140" r="104" fill="url(#g)"/>
+  <ellipse cx="146" cy="224" rx="70" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <g transform="translate(18 8)">
+      <path d="M84 214 Q80 160 128 152 Q176 160 172 214 Z" fill="#3DDBB0" stroke="#1E8F70"/>
+      <rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+      <path d="M92 118 C88 72 114 60 128 60 C146 60 170 72 164 118 L166 140 Q150 142 146 128 L110 128 Q106 142 90 140 Z" fill="#F2CF6B" stroke="#B08F2E"/>
+      <circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+      <path d="M98 104 C100 80 118 74 132 76 C146 78 158 86 158 102 C148 92 136 90 124 92 C112 94 104 98 98 104 Z" fill="#F2CF6B" stroke="#B08F2E"/>
+      <ellipse cx="117" cy="112" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+      <ellipse cx="139" cy="112" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+      <path d="M112 102 q5 -3 10 0 M134 102 q5 -3 10 0" fill="none" stroke="#B08F2E" stroke-width="2.5"/>
+      <path d="M119 123 q9 9 18 0 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+      <circle cx="109" cy="121" r="4" fill="#F38BC2" opacity=".45"/>
+      <circle cx="147" cy="121" r="4" fill="#F38BC2" opacity=".45"/>
+    </g>
+    <rect x="114" y="182" width="64" height="40" rx="3" fill="#FF6B81" stroke="#B83A50"/>
+    <rect x="110" y="170" width="72" height="15" rx="3" fill="#FF6B81" stroke="#B83A50"/>
+    <rect x="139" y="170" width="14" height="52" fill="#FFD66B" stroke="#C79A2E"/>
+    <path d="M146 170 C120 132 100 162 146 170 C172 132 192 162 146 170 Z" fill="#FFD66B" stroke="#C79A2E"/>
+    <circle cx="146" cy="170" r="5.5" fill="#FFD66B" stroke="#C79A2E"/>
+    <path d="M110 178 Q100 196 114 206 M182 178 Q192 196 178 206" fill="none" stroke="#1E8F70" stroke-width="15"/>
+    <path d="M110 178 Q100 196 114 206 M182 178 Q192 196 178 206" fill="none" stroke="#3DDBB0" stroke-width="9"/>
+    <circle cx="114" cy="204" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+    <circle cx="178" cy="204" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+    <path d="M212 100 C204 93 196 87 199 80 C201 74 209 74 212 80 C215 74 223 74 225 80 C228 87 220 93 212 100 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M28 18 H114 Q128 18 128 32 V48 Q128 62 114 62 H110 L110 78 L90 62 H28 Q14 62 14 48 V32 Q14 18 28 18 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="71" y="48" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Für dich!</text>
+  </g>
+</svg>

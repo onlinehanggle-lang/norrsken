@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="130" cy="222" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(63.2 32.1) scale(.85)" stroke-width="3.5">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 156V214" stroke="#2A86B5"/>
+<circle cx="120" cy="178" r="3" fill="#FFFFFF"/>
+<circle cx="120" cy="196" r="3" fill="#FFFFFF"/>
+<g transform="rotate(-10 128 150)">
+<path d="M91 112a7 7 0 0 0 14 0a7 7 0 0 0-14 0M151 112a7 7 0 0 0 14 0a7 7 0 0 0-14 0" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="128" cy="108" r="30" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="7"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M119 131q9 10 18 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M116 124q12-6 24 0M110 95q7-4 13 0M133 95q7-4 13 0" stroke="#7680A8"/>
+<path d="M111 108q6-6 12 0M133 108q6-6 12 0" stroke="#1B1F3B"/>
+<path d="M108 106a9 9 0 0 0 18 0a9 9 0 0 0-18 0M130 106a9 9 0 0 0 18 0a9 9 0 0 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.4"/>
+<circle cx="108" cy="118" r="4" fill="#F38BC2" opacity=".5"/>
+<circle cx="148" cy="118" r="4" fill="#F38BC2" opacity=".5"/>
+</g>
+</g>
+<path d="M112 192Q144 188 154 152M80 194Q58 196 40 182" stroke="#B5835A" stroke-width="13"/>
+<path d="M112 192Q144 188 154 152M80 194Q58 196 40 182" stroke="#F6CFA8" stroke-width="7"/>
+<g transform="translate(-6.4 42.8) scale(.8)" stroke-width="3.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="96" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="160" cy="84" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M90 117Q128 125 166 117L165 134Q128 142 91 134Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M90 120L68 106L73 114L64 119L90 125ZM90 127L66 136L74 140L70 149L90 132Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<circle cx="90" cy="125.5" r="6" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M109 110q7-5 14 0M133 110q7-5 14 0" stroke="#8F3A1C" stroke-width="3"/>
+<path d="M114 145q14 13 28 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/>
+<circle cx="103" cy="143" r="4.5" fill="#F38BC2" opacity=".5"/>
+<circle cx="153" cy="143" r="4.5" fill="#F38BC2" opacity=".5"/>
+</g>
+<circle cx="156" cy="146" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="37" cy="179" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M28 167l-4-5M24 178h-6" stroke="#B8C0E0" stroke-width="2.5"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M30 14H176Q190 14 190 28V42Q190 56 176 56H98L86 74L82 56H30Q16 56 16 42V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="103" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Ich kenne dich!</text>
+</g>
+</svg>

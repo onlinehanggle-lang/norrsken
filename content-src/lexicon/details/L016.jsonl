@@ -1,0 +1,18 @@
+{"id":"vem","forms":{"gen":"vems"},"ipa":"vɛmː","cognate":{"kind":"partial","de":"wem","en":"whom","note":"Same old word as German *wem* and English *whom* – but **vem** is plain *who* (German *wer*)."}}
+{"id":"var~where","ipa":"vɑːr","pron":"like German 'war', but say the r","cognate":{"kind":"true","en":"where","de":"wo","note":"Also the past tense of **vara** (German *war*) – context tells which."}}
+{"id":"varfoer","ipa":"ˈvarfœr","accent":1,"cognate":{"kind":"true","en":"wherefore","de":"wofür"}}
+{"id":"den_haer","forms":{"neu":"det här","pl":"de här"},"ipa":"dɛn ˈhæːr","pron":"often 'den hä'; plural de här is said 'dom här'","cognate":{"kind":"true","de":"den hier","en":"this here"}}
+{"id":"ny","forms":{"neu":"nytt","pl":"nya","comp":"nyare","sup":"nyast"},"cls":"reg","ipa":"nyː","cognate":{"kind":"true","de":"neu","en":"new"}}
+{"id":"tid","forms":{"sgDef":"tiden","pl":"tider","plDef":"tiderna"},"cls":"n3","ipa":"tiːd","cognate":{"kind":"true","de":"Zeit","en":"tide"}}
+{"id":"kaenna","forms":{"pres":"känner","pret":"kände","sup":"känt","imp":"känn"},"cls":"v2a","ipa":"ˈɕɛnːa","accent":2,"pron":"soft k: 'chenna', with the German ich-sound","cognate":{"kind":"partial","de":"kennen","en":"ken","note":"Like German *kennen* (know a person) – but **känna** can also mean *to feel*."}}
+{"id":"vilken","forms":{"neu":"vilket","pl":"vilka"},"ipa":"ˈvɪlkɛn","accent":2,"cognate":{"kind":"true","de":"welcher","en":"which"}}
+{"id":"tack","ipa":"takː","cognate":{"kind":"true","de":"Dank","en":"thanks"}}
+{"id":"hej","ipa":"hɛj","cognate":{"kind":"true","en":"hey"}}
+{"id":"upp","ipa":"ɵpː","pron":"short u: between German ö and u","cognate":{"kind":"true","en":"up","de":"auf"}}
+{"id":"sjaelv","forms":{"neu":"självt","pl":"själva"},"ipa":"ɧɛlv","pron":"sj-sound: a breathy 'hw' with rounded lips, then 'elv'","cognate":{"kind":"true","de":"selbst","en":"self"}}
+{"id":"aldrig","ipa":"ˈaldrɪ(ɡ)","accent":2,"pron":"the g is usually silent: 'aldri'","cognate":{"kind":"none"}}
+{"id":"tycka","forms":{"pres":"tycker","pret":"tyckte","sup":"tyckt","imp":"tyck"},"cls":"v2b","ipa":"ˈtʏkːa","accent":2,"cognate":{"kind":"partial","de":"dünken","en":"methinks","note":"Opinion-thinking (German *finden*), not pondering – that's **tänka**."}}
+{"id":"under","ipa":"ˈɵndɛr","accent":1,"pron":"short u: between German ö and u","cognate":{"kind":"true","de":"unter","en":"under"}}
+{"id":"mot","ipa":"muːt","pron":"o sounds like German u: 'moot'","cognate":{"kind":"none"}}
+{"id":"in","ipa":"ɪnː","cognate":{"kind":"true","en":"in","de":"herein"}}
+{"id":"utan","ipa":"ˈʉːtan","accent":2,"pron":"long u: a whistled ü with lips pushed forward","cognate":{"kind":"partial","en":"without","de":"außen","note":"The *-out* of English with*out* (Old English *ūtan*); German *außen*."}}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".35"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="22" y="76" width="212" height="138" rx="12" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M24 100H232M24 124H232M24 148H232M24 172H232M24 196H232" stroke="#8A5A2A" stroke-width="2"/>
+<rect x="113" y="84" width="30" height="20" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M123 85.5V102.5M114.5 94H141.5" stroke="#2A3366" stroke-width="5" stroke-linecap="butt"/>
+<path d="M128 178c-7-6 7-12 0-18s7-12 0-18M34 160c-7-6 7-12 0-18s7-12 0-18M222 160c-7-6 7-12 0-18s7-12 0-18" fill="none" stroke="#FFFFFF" opacity=".75"/>
+<rect x="72.4" y="140" width="15.3" height="24" rx="6" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M41 214Q37.5 168 80 161.4Q122.5 168 119 214Z" fill="#F6CFA8" stroke="#B5835A"/><circle cx="54.5" cy="127.4" r="6" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="105.5" cy="127.4" r="6" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="80" cy="124" r="25.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M52.8 119C49.4 86.6 110.6 86.6 107.2 119C98.7 112 61.3 112 52.8 119Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M60 104Q80 97 100 104" fill="none" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M59.6 132.5C59.6 159.7 100.4 159.7 100.4 132.5C95.3 141 88.5 139.3 80 139.3S64.7 141 59.6 132.5Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M70 137.6Q80 132.5 90 137.6" fill="none" stroke="#7680A8"/>
+<circle cx="70.7" cy="122.3" r="7.7" fill="#FFFFFF" stroke="#2A3366" stroke-width="2"/>
+<circle cx="89.4" cy="122.3" r="7.7" fill="#FFFFFF" stroke="#2A3366" stroke-width="2"/>
+<path d="M78 122.3h4" stroke="#2A3366" stroke-width="2"/>
+<path d="M67 124l5-5M86 124l5-5" stroke="#AEB6D9" stroke-width="2"/>
+<rect x="168.4" y="141" width="15.3" height="23" rx="6" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M136.9 214Q133.5 168 176 161.3Q218.5 168 215 214Z" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="150.5" cy="129" r="6" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="201.5" cy="129" r="6" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="176" cy="125.6" r="25.5" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M149.7 118.8C147 96.7 165.8 90 177.7 91.6C193 93.3 205 103.5 202.4 118.8C196.4 110.3 186.2 107 174.3 107S155.6 112 149.7 118.8Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M166.7 125V129M185.4 125V129" stroke="#1B1F3B"/>
+<path d="M167.5 138.4Q176 145 184.5 138.4" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
+<circle cx="158" cy="136" r="4.3" fill="#FF6B81" opacity=".6"/>
+<circle cx="194" cy="136" r="4.3" fill="#FF6B81" opacity=".6"/>
+<path d="M141 197L160 170" stroke="#8A5A2A" stroke-width="8"/>
+<path d="M141 197L160 170" stroke="#C98B4A" stroke-width="3"/>
+<path d="M110 190H146L142 214H114Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M112 198H144M113 206H143" stroke="#7680A8" stroke-width="2"/>
+<path d="M46 104q6 9 0 13q-6-4 0-13Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M210 104q6 9 0 13q-6-4 0-13Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<path d="M40 15H216Q230 15 230 29V44Q230 58 216 58H188L180 76L164 58H40Q26 58 26 44V29Q26 15 40 15Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="44.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">det finns Finns!</text>
+</svg>

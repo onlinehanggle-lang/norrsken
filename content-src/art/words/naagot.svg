@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="104" fill="url(#g)"/>
+<ellipse cx="116" cy="221" rx="90" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M50 214Q46 166 96 158Q146 166 142 214Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M96 170V214" stroke="#B0538A"/>
+<circle cx="89" cy="186" r="3" fill="#FFFFFF"/>
+<circle cx="89" cy="202" r="3" fill="#FFFFFF"/>
+<rect x="87" y="144" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M82 160L96 172L110 160Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M128 184Q160 178 168 144" fill="none" stroke="#B0538A" stroke-width="15"/>
+<path d="M128 184Q160 178 168 144" fill="none" stroke="#F38BC2" stroke-width="9"/>
+<circle cx="96" cy="80" r="13" fill="#B8C0E0" stroke="#7680A8"/>
+<circle cx="96" cy="120" r="30" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M64 124C58 86 80 89 96 89S134 86 128 124C122 108 110 102 96 102S70 108 64 124Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M80 121q5-4 10 0" fill="none" stroke="#1B1F3B"/>
+<path d="M107 119v3" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M101 108q6-4 12-1" fill="none" stroke="#7680A8"/>
+<path d="M76 120a9 9 0 0 0 18 0a9 9 0 0 0-18 0M98 120a9 9 0 0 0 18 0a9 9 0 0 0-18 0M94 120h4" fill="none" stroke="#2A3366" stroke-width="2"/>
+<path d="M87 134q10 7 18-1" fill="none" stroke="#B5835A" stroke-width="2.5"/>
+<circle cx="76" cy="132" r="4" fill="#F38BC2" opacity=".5"/>
+<circle cx="116" cy="132" r="4" fill="#F38BC2" opacity=".5"/>
+<g transform="rotate(-25 176 126)">
+<path d="M160 126L148 116V136ZM192 126L204 116V136Z" fill="#FFD66B" stroke="#C79A2E"/>
+<ellipse cx="176" cy="126" rx="17" ry="12" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M166 122h4M178 120h3M172 130h4M183 129h3" stroke="#C98B4A" stroke-width="3"/>
+</g>
+<circle cx="168" cy="141" r="9" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M162 137q6-5 12 0" fill="none" stroke="#B5835A" stroke-width="2"/>
+<path d="M212 84L214.4 90.6L220.8 93L214.4 95.4L212 102L209.6 95.4L203.2 93L209.6 90.6Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M146 100L148 105L153 107L148 109L146 114L144 109L139 107L144 105Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M34 14H190Q204 14 204 28V42Q204 56 190 56H128L118 76L112 56H34Q20 56 20 42V28Q20 14 34 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="112" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">psst… nougat!</text>
+</svg>

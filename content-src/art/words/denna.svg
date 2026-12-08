@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="142" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="150" y="72" width="80" height="140" rx="8" fill="#FFF4E0" stroke="#C9B48F"/>
+<text x="190" y="94" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="14" fill="#B83A50" text-anchor="middle">MENY</text>
+<path d="M162 114a10 10 0 1 0 20 0a10 10 0 1 0-20 0M162 146a10 10 0 1 0 20 0a10 10 0 1 0-20 0M162 178a10 10 0 1 0 20 0a10 10 0 1 0-20 0" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M188 110h30M188 118h20M188 142h30M188 150h20M188 174h30M188 182h20" stroke="#C9B48F"/>
+<path d="M165 114q5-5 11 0q-5 5-11 0ZM176 114l4-3v6Z" fill="#5BC8F5"/>
+<path d="M168 149h0M176 149h0M172 143h0" stroke="#8A5A2A" stroke-width="8"/>
+<path d="M168 149h0M176 149h0M172 143h0" stroke="#C98B4A" stroke-width="4"/>
+<path d="M166 182l12-9v9Z" fill="#F38BC2"/>
+<path d="M20 218Q16 164 66 156Q116 164 112 218Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M66 160V218" stroke="#2A86B5"/>
+<path d="M58 182h0M58 200h0" stroke="#FFFFFF" stroke-width="6"/>
+<path d="M29 116a7 7 0 1 0 14 0a7 7 0 1 0-14 0M89 116a7 7 0 1 0 14 0a7 7 0 1 0-14 0" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="66" cy="112" r="30" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M38 102C38 86 50 80 56 84M94 102C94 86 82 80 76 84" fill="none" stroke="#B8C0E0" stroke-width="6"/>
+<path d="M42 122C42 154 90 154 90 122C84 132 76 130 66 130C56 130 48 132 42 122Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M60 133q6 6 12 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M54 128q12-6 24 0M48 99q7-5 13-1M71 98q7-4 13 1" fill="none" stroke="#7680A8"/>
+<path d="M56 109v2M78 109v2" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M46 110a9 9 0 1 0 18 0a9 9 0 1 0-18 0M68 110a9 9 0 1 0 18 0a9 9 0 1 0-18 0M64 110h4" fill="none" stroke="#2A3366" stroke-width="2"/>
+<path d="M102 186Q120 172 132 156" fill="none" stroke="#2A86B5" stroke-width="15"/>
+<path d="M102 186Q120 172 132 156" fill="none" stroke="#5BC8F5" stroke-width="9"/>
+<path d="M-9 -4Q-9 -9 -4 -9H16Q20 -9 20 -5.5Q20 -2 16 -2H8V5Q8 9 4 9H-4Q-9 9 -9 4ZM8 2.5H3" transform="translate(140 152) scale(1.1)" fill="#F6CFA8" stroke="#B5835A" stroke-width="2.7"/>
+</g>
+<g stroke-linejoin="round" stroke-width="3">
+<path d="M28 12H168Q182 12 182 26V38Q182 52 168 52H86L74 68L70 52H28Q14 52 14 38V26Q14 12 28 12Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="98" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Dinner: denna!</text>
+</g>
+</svg>

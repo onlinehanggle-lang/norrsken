@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="132" cy="146" r="104" fill="url(#g)"/>
+  <ellipse cx="124" cy="224" rx="70" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 186 C46 178 40 150 54 132" fill="none" stroke="#8A5A2A" stroke-width="15"/>
+    <path d="M70 186 C46 178 40 150 54 132" fill="none" stroke="#C98B4A" stroke-width="9"/>
+    <ellipse cx="108" cy="184" rx="48" ry="38" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3"/>
+    <ellipse cx="86" cy="214" rx="26" ry="11" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3"/>
+    <rect x="124" y="170" width="20" height="50" rx="10" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3"/>
+    <rect x="146" y="172" width="18" height="48" rx="9" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3"/>
+    <ellipse cx="116" cy="188" rx="22" ry="20" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+    <path d="M126 150 Q150 160 172 150" fill="none" stroke="#1E8F70" stroke-width="9"/>
+    <circle cx="150" cy="161" r="6" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+    <circle cx="150" cy="116" r="36" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3"/>
+    <path d="M124 92 C108 96 104 124 116 142 C126 134 130 112 124 92 Z" fill="#8A5A2A" stroke="#5E3A22" stroke-width="3"/>
+    <ellipse cx="176" cy="128" rx="20" ry="15" fill="#FFF4E0" stroke="#C9B48F" stroke-width="3"/>
+    <ellipse cx="190" cy="120" rx="7" ry="5.5" fill="#1B1F3B"/>
+    <path d="M172 136 Q180 144 190 136" fill="none" stroke="#8A5A2A" stroke-width="2"/>
+    <path d="M178 140 Q180 152 186 148 Q190 142 186 139" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+    <circle cx="156" cy="106" r="5.5" fill="#1B1F3B"/>
+    <circle cx="158" cy="104" r="1.8" fill="#FFFFFF"/>
+    <path d="M148 94 Q156 89 164 94" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M34 30 H120 Q134 30 134 44 V60 Q134 74 120 74 H92 L80 90 L78 74 H34 Q20 74 20 60 V44 Q20 30 34 30 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="77" y="60" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="25" fill="#1B1F3B" text-anchor="middle">Hund!</text>
+  </g>
+</svg>

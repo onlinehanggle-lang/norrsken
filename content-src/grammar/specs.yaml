@@ -1,0 +1,328 @@
+# The grammar roadmap. Every lesson:
+#   introduces – words taught in the lesson itself (closed sets, or what level 7 needs)
+#   needs      – words that must be taught before the lesson (pulled into earlier vocab levels if needed)
+#   unlocks    – grammatical forms that sentences may use from this lesson on
+# Form tags: nn.def nn.pl nn.pldef nn.gen · vb.pres vb.inf vb.imp vb.pret vb.sup vb.pass vb.part vb.prespart
+#            adj.agr adj.def adj.comp
+# Word ids follow content-src/lexicon/ranked.jsonl.
+
+# ---------------- Stage 1 · Foundations (A1) – alternating 1:1 with vocab
+- id: G01
+  stage: 1
+  title: "I am, you are: pronouns and är"
+  subtitle: One verb form for everyone – easier than German
+  introduces: [jag, du, han, hon, vi, ni, de, det, vara, ja, nej, och, glad, troett, haer, daer]
+  unlocks: [vb.pres]
+- id: G02
+  stage: 1
+  title: "Not: inte"
+  subtitle: Saying no – inte sits where German puts nicht
+  introduces: [inte]
+- id: G03
+  stage: 1
+  title: "Questions: verb first"
+  subtitle: "Är du trött? – like German, no do-support"
+  needs: [eller]
+- id: G04
+  stage: 1
+  title: "The present tense"
+  subtitle: "-r for every person: jag talar, du talar, hon talar"
+  needs: [ha, komma, gaa, goera]
+- id: G05
+  stage: 1
+  title: "en and ett"
+  subtitle: Two genders instead of three – der/die merged into en
+  introduces: [en, ett, den]
+  needs: [barn, mamma, pappa, vaen, hus, land, bil]
+- id: G06
+  stage: 1
+  title: "Question words"
+  subtitle: vad, vem, var, när, hur, varför
+  needs: [vad, vem, var~where, naer, hur, varfoer]
+- id: G07
+  stage: 1
+  title: "Verb second – the V2 rule"
+  subtitle: "Idag är jag … – exactly like German Heute bin ich …"
+  needs: [nu, idag, ofta]
+- id: G08
+  stage: 1
+  title: "The: an ending, not a word"
+  subtitle: "huset, bilen – the article goes on the end"
+  unlocks: [nn.def]
+- id: G09
+  stage: 1
+  title: "Plurals: five groups"
+  subtitle: "-or, -ar, -er, -n or nothing"
+  unlocks: [nn.pl]
+- id: G10
+  stage: 1
+  title: "The plural with the"
+  subtitle: "bilarna, husen, barnen"
+  unlocks: [nn.pldef]
+- id: G11
+  stage: 1
+  title: "Adjectives agree"
+  subtitle: "en stor bil, ett stort hus, stora bilar"
+  unlocks: [adj.agr]
+  needs: [stor, liten, ny, gammal, bra]
+- id: G12
+  stage: 1
+  title: "My, your, our"
+  subtitle: "min, mitt, mina – like German mein, meine"
+  introduces: [min, din, hans, hennes, vaar, er~your, deras]
+- id: G13
+  stage: 1
+  title: "Numbers, age and prices"
+  subtitle: "Hur gammal är du? Jag är tjugo år."
+  introduces: [noll, tvaa, tre, fyra, fem, sex, sju, aatta, nio, tio, elva, tolv, tjugo, trettio, hundra, tusen]
+- id: G14
+  stage: 1
+  title: "Me, you, him: object pronouns"
+  subtitle: "mig, dig, honom – like German mich, dich, ihn"
+  introduces: [mig, dig, honom, henne, oss, dem]
+- id: G15
+  stage: 1
+  title: "Can, want, must: modal verbs"
+  subtitle: "Jag kan simma – the infinitive does NOT go to the end"
+  needs: [kunna, vilja, ska, maaste]
+  unlocks: [vb.inf]
+- id: G16
+  stage: 1
+  title: "att + infinitive"
+  subtitle: "Jag gillar att läsa – att = to = zu"
+  needs: [att]
+- id: G17
+  stage: 1
+  title: "Where things are: prepositions of place"
+  subtitle: i, på, under, över, bredvid, mellan
+  needs: [i, paa, under, oever]
+- id: G18
+  stage: 1
+  title: "Telling time and days"
+  subtitle: "Vad är klockan? På måndag."
+  introduces: [maandag, tisdag, onsdag, torsdag, fredag, loerdag, soendag]
+  needs: [klocka, dag, vecka]
+- id: G19
+  stage: 1
+  title: "Commands: the imperative"
+  subtitle: "Kom! Ät! Läs!"
+  unlocks: [vb.imp]
+- id: G20
+  stage: 1
+  title: "The big car: double definiteness"
+  subtitle: "den stora bilen – Swedish marks 'the' twice"
+  unlocks: [adj.def]
+- id: G21
+  stage: 1
+  title: "Past tense I: -ade"
+  subtitle: "talade, arbetade – like German -te"
+  unlocks: [vb.pret]
+- id: G22
+  stage: 1
+  title: "Past tense II: -de, -te, -dde"
+  subtitle: "stängde, köpte, bodde"
+- id: G23
+  stage: 1
+  title: "Strong verbs"
+  subtitle: "skriva – skrev, like schreiben – schrieb"
+- id: G24
+  stage: 1
+  title: "The perfect: always har"
+  subtitle: "Jag har gått – never 'bin gegangen'"
+  unlocks: [vb.sup]
+- id: G25
+  stage: 1
+  title: "The future"
+  subtitle: "ska, kommer att – or just the present"
+- id: G26
+  stage: 1
+  title: "and, but, or, so"
+  subtitle: "och, men, eller, för, så"
+  needs: [men, eller, foer, saa]
+- id: G27
+  stage: 1
+  title: "Subordinate clauses and BIFF"
+  subtitle: "…att han inte kommer – no verb at the end!"
+  needs: [att, om, naer, eftersom]
+- id: G28
+  stage: 1
+  title: "Starting with a subordinate clause"
+  subtitle: "När jag kom hem, åt jag – inversion like German"
+- id: G29
+  stage: 1
+  title: "Who, which, that: som"
+  subtitle: "mannen som bor här"
+  needs: [som]
+- id: G30
+  stage: 1
+  title: "sig and sin"
+  subtitle: "Han tvättar sig – and whose car is sin bil?"
+  introduces: [sig, sin]
+
+# ---------------- Stage 2 · Building (A2) – one lesson every 2 vocab levels
+- id: G31
+  stage: 2
+  title: "Comparing: -are, -ast"
+  subtitle: "bra – bättre – bäst = gut – besser – best"
+  unlocks: [adj.comp]
+- id: G32
+  stage: 2
+  title: "Adverbs, home and where to"
+  subtitle: "hem/hemma, dit/där – like wohin/wo"
+  needs: [hem, hemma, dit]
+- id: G33
+  stage: 2
+  title: "Someone, no one, all"
+  subtitle: "någon, ingen, alla"
+  needs: [naagon, ingen, alla, allt]
+- id: G34
+  stage: 2
+  title: "Anna's book: the genitive"
+  subtitle: "Annas bok – like German Annas Buch"
+  unlocks: [nn.gen]
+- id: G35
+  stage: 2
+  title: "There is: det finns"
+  subtitle: "det finns = es gibt"
+  needs: [finnas]
+- id: G36
+  stage: 2
+  title: "Particle verbs"
+  subtitle: "tycka om, gå ut – the particle is stressed"
+- id: G37
+  stage: 2
+  title: "lie, lay, sit, set, stand, put"
+  subtitle: "ligga/lägga, sitta/sätta, stå/ställa = liegen/legen …"
+  needs: [ligga, laegga, sitta, saetta, staa, staella]
+- id: G38
+  stage: 2
+  title: "The pluperfect"
+  subtitle: "Jag hade ätit – ich hatte gegessen"
+- id: G39
+  stage: 2
+  title: "Would and if"
+  subtitle: "skulle + infinitive, om-clauses"
+  needs: [ska]
+- id: G40
+  stage: 2
+  title: "Time expressions"
+  subtitle: "för … sedan, om, i, på"
+- id: G41
+  stage: 2
+  title: "Sentence adverbs"
+  subtitle: "aldrig, alltid, kanske, också – and where they go"
+  needs: [aldrig, alltid, kanske, ocksaa]
+- id: G42
+  stage: 2
+  title: "Irregular adjectives"
+  subtitle: "liten, lilla, små – gammal, gamla"
+- id: G43
+  stage: 2
+  title: "Jobs and body parts"
+  subtitle: "Hon är läkare · Jag har ont i huvudet"
+- id: G44
+  stage: 2
+  title: "Spoken vs written Swedish"
+  subtitle: "dom, mej, nåt, sen"
+- id: G45
+  stage: 2
+  title: "Dates and ordinals"
+  subtitle: "första, andra, tredje – den tredje maj"
+- id: G46
+  stage: 2
+  title: "Polite requests"
+  subtitle: "Skulle du kunna …? Får jag …?"
+- id: G47
+  stage: 2
+  title: "Short answers"
+  subtitle: "Ja, det gör jag – like 'Yes, I do'"
+- id: G48
+  stage: 2
+  title: "ju, väl, nog, då"
+  subtitle: "The little words – like German ja, doch, wohl"
+
+# ---------------- Stage 3 · Expanding (B1) – one lesson every 4 vocab levels
+- id: G49
+  stage: 3
+  title: "Verbs ending in -s"
+  subtitle: "hoppas, finnas, träffas, ses"
+- id: G50
+  stage: 3
+  title: "The s-passive"
+  subtitle: "Huset byggs – the house is being built"
+  unlocks: [vb.pass]
+- id: G51
+  stage: 3
+  title: "The passive with bli and vara"
+  subtitle: "blir byggt = wird gebaut"
+- id: G52
+  stage: 3
+  title: "Participles"
+  subtitle: "en målad vägg, ett leende barn"
+  unlocks: [vb.part, vb.prespart]
+- id: G53
+  stage: 3
+  title: "Compound words"
+  subtitle: "Like German – with a linking -s"
+- id: G54
+  stage: 3
+  title: "Building words"
+  subtitle: "o-, -het, -lig, -bar, -ning = un-, -heit, -lich, -bar, -ung"
+- id: G55
+  stage: 3
+  title: "Indirect questions"
+  subtitle: "Han frågade om … – om = ob"
+- id: G56
+  stage: 3
+  title: "för att, utan att"
+  subtitle: "um zu, ohne zu"
+- id: G57
+  stage: 3
+  title: "själv, egen, varandra"
+  subtitle: "selbst, eigen, einander"
+- id: G58
+  stage: 3
+  title: "vilken and vars"
+  subtitle: "which and whose"
+- id: G59
+  stage: 3
+  title: "It was she who …"
+  subtitle: "Det var hon som – cleft sentences"
+- id: G60
+  stage: 3
+  title: "Preposition idioms"
+  subtitle: "på jobbet, i skolan, om en vecka"
+
+# ---------------- Stage 4 · Mastery (B2–C1) – one lesson every ~7 vocab levels
+- id: G61
+  stage: 4
+  title: "Old subjunctives"
+  subtitle: "vore, leve, må"
+- id: G62
+  stage: 4
+  title: "Advanced passive and få"
+  subtitle: "Jag fick veta …"
+- id: G63
+  stage: 4
+  title: "Formal written style"
+  subtitle: Nouns instead of verbs
+- id: G64
+  stage: 4
+  title: "Advanced word order"
+  subtitle: Long subjects, moved elements
+- id: G65
+  stage: 4
+  title: "Register"
+  subtitle: Emails, letters, formal and casual
+- id: G66
+  stage: 4
+  title: "Idioms"
+  subtitle: "Ingen fara! Det är lugnt."
+- id: G67
+  stage: 4
+  title: "Connecting ideas"
+  subtitle: "dessutom, däremot, alltså, nämligen"
+- id: G68
+  stage: 4
+  title: "Telling stories"
+  subtitle: "Tenses in narration, if only I had known"

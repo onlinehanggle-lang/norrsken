@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="142" r="104" fill="url(#g)"/>
+  <ellipse cx="128" cy="222" rx="90" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M134.5 168 L122.5 100 H133.5 L145.5 168 Z M148.5 168 L146.5 86 H157.5 L159.5 168 Z M162.5 168 L174.5 90 H185.5 L173.5 168 Z M176.5 168 L198.5 104 H209.5 L187.5 168 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="3"/>
+    <path d="M142.5 170 L134.5 106 H145.5 L153.5 170 Z M156.5 170 L160.5 96 H171.5 L167.5 170 Z M170.5 170 L186.5 108 H197.5 L181.5 170 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="3"/>
+    <path d="M66 150 C70 128 108 122 140 126 C166 130 184 140 196 150 C184 160 166 170 140 174 C108 178 70 172 66 150 Z" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3"/>
+    <path d="M192 150 L224 126 L216 150 L224 174 Z" fill="#C98B4A" stroke="#8A5A2A" stroke-width="3"/>
+    <path d="M100 136 Q94 150 100 164 M116 140 q5 -4 10 0 M140 152 q5 -4 10 0 M122 162 q5 -4 10 0 M160 142 q5 -4 10 0 M168 158 q5 -4 10 0" fill="none" stroke="#8A5A2A" stroke-width="2"/>
+    <circle cx="84" cy="143" r="5.5" fill="#1B1F3B"/>
+    <circle cx="86" cy="141" r="1.8" fill="#FFFFFF"/>
+    <path d="M67 154 Q76 169 93 158 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+    <path d="M111 134 V78" stroke="#C9B48F" stroke-width="3"/>
+    <rect x="80" y="78" width="30" height="20" rx="2" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+    <path d="M100 79.5 V96.5 M81.5 88 H108.5" stroke="#FFD66B" stroke-width="5" stroke-linecap="butt"/>
+    <path d="M38 170 H218 L206 208 H50 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <path d="M44 183 H212 M48 195 H208" stroke="#5BC8F5" stroke-width="4"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M30 16 H188 Q202 16 202 30 V44 Q202 58 188 58 H72 L52 76 L56 58 H30 Q16 58 16 44 V30 Q16 16 30 16 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="109" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Fish och chips!</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="146" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="108" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M146 178Q132 168 130 150Q146 156 158 166Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M162 206l-7 10h15ZM186 206l-7 10h15Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="2.5"/>
+<path d="M190 178Q186 156 199 140" fill="none" stroke="#AEB6D9" stroke-width="26"/>
+<path d="M190 178Q186 156 199 140" fill="none" stroke="#FFFFFF" stroke-width="20"/>
+<ellipse cx="174" cy="186" rx="38" ry="25" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M152 182Q174 170 196 184Q178 202 156 196Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2.5"/>
+<circle cx="203" cy="134" r="20" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M219 128Q239 126 239 135Q237 142 219 142Z" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="209" cy="128" r="4.5" fill="#1B1F3B"/>
+<circle cx="210.5" cy="126.5" r="1.6" fill="#FFFFFF"/>
+<path d="M104 211l-4 6h9ZM116 211l-4 6h9ZM66 213l-4 6h9ZM78 213l-4 6h9ZM28 215l-4 6h9ZM40 215l-4 6h9Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="2"/>
+<ellipse cx="112" cy="200" rx="16" ry="12.5" fill="#FFD66B" stroke="#C79A2E"/>
+<ellipse cx="74" cy="202" rx="16" ry="12.5" fill="#FFD66B" stroke="#C79A2E"/>
+<ellipse cx="36" cy="204" rx="16" ry="12.5" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="123" cy="184" r="10.5" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="85" cy="186" r="10.5" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="47" cy="188" r="10.5" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M100 200q8 -6 15 1M62 202q8 -6 15 1M24 204q8 -6 15 1M120 174q1 -6 6 -6M82 176q1 -6 6 -6M44 178q1 -6 6 -6" fill="none" stroke="#C79A2E" stroke-width="2"/>
+<path d="M132 181l9 2.5l-9 3ZM94 183l9 2.5l-9 3ZM56 185l9 2.5l-9 3Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="2"/>
+<path d="M127 181h0M89 183h0M51 185h0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M30 168q6 8 0 12q-6 -4 0 -12Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M118 34H222Q236 34 236 48V62Q236 76 222 76H208L204 98L192 76H118Q104 76 104 62V48Q104 34 118 34Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="170" y="64" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">After me!</text>
+</g>
+</svg>

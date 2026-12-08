@@ -1,0 +1,538 @@
+// Curator decisions, one JSON object per line. "id" is either a final item id (e.g. "lag~team")
+// or an item key "lemma|pos[|sense]" (needed for items that are merged away or split).
+// Rule-based merges (pronoun/determiner, adjective/adverb, particle/adverb, -t adverb folding)
+// are applied in code and listed in the report; the decisions below are on top of those rules.
+//
+// ---- merges: same word, POS split in the sources ----
+{"action":"merge","id":"en|pron","into":"en|det","reason":"generic pronoun 'en' (one) folded into the article item"}
+{"action":"merge","id":"ett|pron","into":"ett|det","reason":"stray pronoun tag of the article 'ett'"}
+{"action":"merge","id":"ett|num","into":"en|num","reason":"numeral 'one' is one item covering en/ett"}
+{"action":"merge","id":"ena|pron","into":"en|num","reason":"'den ena' is the numeral one"}
+{"action":"merge","id":"så|conj","into":"så|adv","reason":"så (so/then/so that) is one learner word"}
+{"action":"merge","id":"som|conj","into":"som|pron","reason":"som (who/which/that; as/like) is one learner word"}
+{"action":"merge","id":"som|adv","into":"som|pron","reason":"SVALex tags relative som as HA"}
+{"action":"merge","id":"om|subj","into":"om|prep","reason":"om (about/if/whether) is one learner word with identical display"}
+{"action":"merge","id":"än|adv","into":"än|conj","reason":"än (than; yet) is one learner word"}
+{"action":"merge","id":"sedan|prep","into":"sedan|adv","reason":"sedan (then/since/ago) is one learner word"}
+{"action":"merge","id":"sedan|subj","into":"sedan|adv","reason":"sedan (then/since/ago) is one learner word"}
+{"action":"merge","id":"innan|prep","into":"innan|subj","reason":"innan (before) is one learner word"}
+{"action":"merge","id":"utan|conj","into":"utan|prep","reason":"utan (without; but rather) is one learner word"}
+{"action":"merge","id":"ju|conj","into":"ju|adv","reason":"ju ... desto belongs to ju"}
+{"action":"merge","id":"bara|subj","into":"bara|adv","reason":"bara (only; if only) is one learner word"}
+{"action":"merge","id":"vad|adv","into":"vad|pron","reason":"SVALex HA tag of vad"}
+{"action":"merge","id":"vad|interj","into":"vad|pron","reason":"'va?/vad?' interjection use of vad"}
+{"action":"merge","id":"mycket|adj","into":"mycket|adv","reason":"mycket (much, very) is one learner word"}
+{"action":"merge","id":"mycket|pron","into":"mycket|adv","reason":"mycket (much, very) is one learner word"}
+{"action":"merge","id":"mer|adv","into":"mycket|adv","reason":"comparative of mycket (irregular table)"}
+{"action":"merge","id":"mera|adv","into":"mycket|adv","reason":"comparative of mycket (irregular table)"}
+{"action":"merge","id":"mest|adv","into":"mycket|adv","reason":"superlative of mycket (irregular table)"}
+{"action":"merge","id":"många|adj","into":"många|pron","reason":"SVALex 'mången' (adj tag) = många"}
+{"action":"merge","id":"fler|adj","into":"många|pron","reason":"comparative of många (irregular table)"}
+{"action":"merge","id":"flest|adj","into":"många|pron","reason":"superlative of många (irregular table)"}
+{"action":"merge","id":"bättre|adj","into":"bra|adj","reason":"comparative of bra (irregular table)"}
+{"action":"merge","id":"bättre|adv","into":"bra|adj","reason":"comparative of bra (irregular table)"}
+{"action":"merge","id":"bäst|adj","into":"bra|adj","reason":"superlative of bra (irregular table)"}
+{"action":"merge","id":"bäst|adv","into":"bra|adj","reason":"superlative of bra (irregular table)"}
+{"action":"merge","id":"sämre|adj","into":"dålig|adj","reason":"comparative of dålig (irregular table)"}
+{"action":"merge","id":"värre|adj","into":"dålig|adj","reason":"comparative of dålig/ond (irregular table)"}
+{"action":"merge","id":"äldre|adj","into":"gammal|adj","reason":"comparative of gammal (irregular table)"}
+{"action":"merge","id":"yngre|adj","into":"ung|adj","reason":"comparative of ung (irregular table)"}
+{"action":"merge","id":"större|adj","into":"stor|adj","reason":"comparative of stor (irregular table)"}
+{"action":"merge","id":"mindre|adj","into":"liten|adj","reason":"comparative of liten (irregular table)"}
+{"action":"merge","id":"mindre|adv","into":"liten|adj","reason":"comparative of liten (irregular table)"}
+{"action":"merge","id":"minst|adv","into":"liten|adj","reason":"superlative of liten (irregular table)"}
+{"action":"merge","id":"högre|adj","into":"hög|adj","reason":"comparative of hög (irregular table)"}
+{"action":"merge","id":"själv|adj","into":"själv|pron","reason":"SVALex adjective tag of själv"}
+{"action":"merge","id":"tack|noun","into":"tack|interj","reason":"'ett tack' and 'tack!' are one learner word"}
+{"action":"merge","id":"ja|noun","into":"ja|interj","reason":"noun use 'ett ja' of ja"}
+{"action":"merge","id":"nej|noun","into":"nej|interj","reason":"noun use 'ett nej' of nej"}
+{"action":"merge","id":"hallå|noun","into":"hallå|interj","reason":"stray noun tag"}
+{"action":"merge","id":"adjö|noun","into":"adjö|interj","reason":"stray noun tag"}
+{"action":"merge","id":"nu|noun","into":"nu|adv","reason":"'nuet' is rare; same word"}
+{"action":"merge","id":"måste|noun","into":"måste|verb","reason":"'ett måste' is rare; same word"}
+{"action":"merge","id":"okej|adj","into":"okej|interj","reason":"okej is one learner word"}
+{"action":"merge","id":"okej|noun","into":"okej|interj","reason":"okej is one learner word"}
+{"action":"merge","id":"visst|interj","into":"visst|adv","reason":"visst (certainly; sure!) is one learner word"}
+{"action":"merge","id":"gud|interj","into":"gud|noun","reason":"exclamation 'Gud!' belongs to gud"}
+{"action":"merge","id":"helvete|interj","into":"helvete|noun","reason":"swear-word use of helvete"}
+{"action":"merge","id":"välkommen|interj","into":"välkommen|adj","reason":"välkommen is one learner word"}
+{"action":"merge","id":"slut|particle","into":"slut|noun","reason":"slut (end; over, finished) is one learner word"}
+{"action":"merge","id":"slut|adj","into":"slut|noun","reason":"slut (end; over, finished) is one learner word"}
+{"action":"merge","id":"lära|noun","into":"lära|verb","reason":"Kelly noun 'lära' is a mis-tag of lära sig"}
+{"action":"merge","id":"lär|verb","into":"lära|verb","reason":"modal 'lär' is a form of lära"}
+{"action":"merge","id":"rätta|noun","into":"rätta|verb","reason":"'inför rätta' is rare; keep one item"}
+{"action":"merge","id":"trots|noun","into":"trots|prep","reason":"noun 'trots' (defiance) is rare"}
+{"action":"merge","id":"lugn|noun","into":"lugn|adj","reason":"calm (adj) and calm (noun) taught together"}
+{"action":"merge","id":"djup|noun","into":"djup|adj","reason":"depth taught with deep"}
+{"action":"merge","id":"vila|noun","into":"vila|verb","reason":"rest (noun) taught with rest (verb)"}
+{"action":"merge","id":"ända|noun","into":"ända|adv","reason":"rare noun sense"}
+{"action":"merge","id":"synd|adv","into":"synd|noun","reason":"'det är synd' and 'en synd' are one word"}
+{"action":"merge","id":"alternativ|adj","into":"alternativ|noun","reason":"rare adjective use"}
+{"action":"merge","id":"smärta|verb","into":"smärta|noun","reason":"rare verb use"}
+{"action":"merge","id":"ära|verb","into":"ära|noun","reason":"rare verb use"}
+{"action":"merge","id":"militär|noun","into":"militär|adj","reason":"noun and adjective taught together"}
+{"action":"merge","id":"svensk|noun","into":"svensk|adj","reason":"nationality noun (a Swede) taught with the adjective"}
+{"action":"merge","id":"tysk|noun","into":"tysk|adj","reason":"nationality noun taught with the adjective"}
+{"action":"merge","id":"dansk|noun","into":"dansk|adj","reason":"nationality noun taught with the adjective"}
+{"action":"merge","id":"norsk|noun","into":"norsk|adj","reason":"nationality noun taught with the adjective"}
+{"action":"merge","id":"finsk|noun","into":"finsk|adj","reason":"nationality noun taught with the adjective"}
+{"action":"merge","id":"lik|adj","into":"lika|adv","reason":"Kelly 'lik' is mostly the adverb lika"}
+{"action":"merge","id":"dess|adv","into":"dess|pron","reason":"'sedan dess/innan dess' belong to dess"}
+{"action":"merge","id":"fader|noun","into":"far|noun","reason":"formal spelling of far"}
+{"action":"merge","id":"ned|particle","into":"ner|particle","reason":"formal spelling of ner (variants.json)"}
+{"action":"merge","id":"eget|adj","into":"egen|adj","reason":"SVALex lists the neuter form as a lemma"}
+{"action":"merge","id":"dumt|adj","into":"dum|adj","reason":"SVALex lists the neuter form as a lemma"}
+{"action":"merge","id":"första|adj","into":"första|num","reason":"ordinal"}
+{"action":"merge","id":"andra|adj","into":"andra|num","reason":"ordinal (second)"}
+{"action":"merge","id":"tredje|adj","into":"tredje|num","reason":"ordinal"}
+{"action":"merge","id":"fjärde|adj","into":"fjärde|num","reason":"ordinal"}
+{"action":"merge","id":"femte|adj","into":"femte|num","reason":"ordinal"}
+{"action":"merge","id":"mitt|noun","into":"mitt|adv","reason":"mitt (middle; mitt i) is one learner word"}
+{"action":"merge","id":"miljon|num","into":"miljon|noun","reason":"miljon is a noun in Swedish"}
+{"action":"merge","id":"miljard|num","into":"miljard|noun","reason":"miljard is a noun in Swedish"}
+{"action":"merge","id":"all|pron","into":"alla|pron","reason":"lemma all is split into alla and allt (see split)"}
+{"action":"merge","id":"allt|adv","into":"allt|pron","reason":"allt (everything; allt mer) is one learner word"}
+{"action":"merge","id":"något|adv","into":"något|pron","reason":"'något bättre' (somewhat) belongs to något"}
+{"action":"merge","id":"jävlig|adj","into":"jävla|adj","reason":"jävlig/jävligt taught with jävla"}
+{"action":"merge","id":"bry|verb","into":"bry sig|verb","reason":"bry is only used reflexively"}
+{"action":"merge","id":"ihåg|particle","into":"komma ihåg|verb","reason":"ihåg only occurs in komma ihåg"}
+{"action":"merge","id":"så länge|subj","into":"så länge|adv","reason":"one multiword item"}
+{"action":"merge","id":"vad som helst|adv","into":"vad som helst|pron","reason":"one multiword item"}
+{"action":"merge","id":"ont|noun","into":"ha ont|verb","reason":"ont is used in 'ha ont' / 'göra ont'"}
+{"action":"merge","id":"ont|adv","into":"ha ont|verb","reason":"ont is used in 'ha ont' / 'göra ont'"}
+{"action":"merge","id":"toppen|adj","into":"toppen|interj","reason":"'Toppen!' (great) is an interjection"}
+{"action":"merge","id":"fast|particle","into":"fast|adj","reason":"fast (stuck, fixed, firm) is one learner word"}
+{"action":"merge","id":"lugnt|adj","into":"lugn|adj","reason":"SVALex lists the neuter form as a lemma"}
+{"action":"merge","id":"längre|adv","into":"länge|adv","reason":"'inte längre' (no longer) belongs to länge"}
+//
+// ---- source splits: one source lemma covers several learner items ----
+{"action":"split","id":"den|pron","source":"svalex","into":["den|pron","det|pron"],"by":"subs","reason":"SVALex lemmatizes det as den"}
+{"action":"split","id":"en|det","source":"svalex","into":["en|det","ett|det"],"by":"subs","reason":"SVALex lemmatizes the article ett as en"}
+{"action":"split","id":"någon|pron","into":["någon|pron","något|pron"],"by":"subs","reason":"något (something) is its own item"}
+{"action":"split","id":"ingen|pron","into":["ingen|pron","inget|pron"],"by":"subs","reason":"inget (nothing) is its own item"}
+{"action":"split","id":"alla|pron","into":["alla|pron","allt|pron"],"by":"subs","reason":"allt (everything) is its own item"}
+{"action":"split","id":"denna|pron","source":"svalex","into":["denna|pron","detta|pron"],"by":"subs","reason":"SVALex lemmatizes detta as denna"}
+{"action":"split","id":"er|pron","source":"kelly","into":["er|pron","er|pron|poss"],"by":"subs","reason":"object pronoun er and possessive er are separate items"}
+{"action":"split","id":"jag|pron","source":"svalex","into":["jag|pron"],"drop":["mig|pron","min|pron"],"by":"subs","reason":"SVALex merges mig/min into jag; their SVALex value is missing by design"}
+{"action":"split","id":"du|pron","source":"svalex","into":["du|pron"],"drop":["dig|pron","din|pron"],"by":"subs","reason":"SVALex merges dig/din into du"}
+{"action":"split","id":"han|pron","source":"svalex","into":["han|pron"],"drop":["honom|pron","hans|pron"],"by":"subs","reason":"SVALex merges honom/hans into han"}
+{"action":"split","id":"hon|pron","source":"svalex","into":["hon|pron"],"drop":["henne|pron","hennes|pron"],"by":"subs","reason":"SVALex merges henne/hennes into hon"}
+{"action":"split","id":"vi|pron","source":"svalex","into":["vi|pron"],"drop":["oss|pron","vår|pron"],"by":"subs","reason":"SVALex merges oss/vår into vi"}
+{"action":"split","id":"ni|pron","source":"svalex","into":["ni|pron"],"drop":["er|pron","er|pron|poss"],"by":"subs","reason":"SVALex merges er into ni"}
+{"action":"split","id":"de|pron","source":"svalex","into":["de|pron"],"drop":["dem|pron","deras|pron"],"by":"subs","reason":"SVALex merges dem/deras into de"}
+{"action":"split","id":"sig|pron","source":"svalex","into":["sig|pron"],"drop":["sin|pron"],"by":"subs","reason":"SVALex merges sin into sig"}
+//
+// ---- includes: spoken or everyday lemmas missing from (or ranked low in) both lists ----
+{"action":"include","id":"snälla|interj","reason":"spoken 'please', missing from Kelly/SVALex as an interjection"}
+{"action":"include","id":"tjena|interj","reason":"spoken greeting, missing from Kelly/SVALex"}
+{"action":"include","id":"jaha|interj","reason":"spoken 'I see', missing from Kelly/SVALex"}
+{"action":"include","id":"förlåt|interj","reason":"spoken 'sorry', Kelly rank > 6000"}
+{"action":"include","id":"vadå|interj","reason":"spoken 'what do you mean?', Kelly rank > 6000"}
+{"action":"include","id":"toppen|interj","reason":"spoken 'great!'"}
+{"action":"include","id":"varsågod|interj","reason":"spoken 'here you are / you're welcome'"}
+{"action":"include","id":"tvungen|adj","reason":"everyday spoken adjective ('jag är tvungen'), missing from both lists"}
+{"action":"include","id":"käft|noun","gender":"en","reason":"colloquial 'håll käften', frequent in speech"}
+{"action":"include","id":"född|adj","reason":"everyday word (born)"}
+{"action":"include","id":"dess|pron","reason":"its; sedan dess / innan dess"}
+{"action":"include","id":"badrum|noun","gender":"ett","reason":"everyday home vocabulary"}
+{"action":"include","id":"sovrum|noun","gender":"ett","reason":"everyday home vocabulary"}
+{"action":"include","id":"vardagsrum|noun","gender":"ett","reason":"everyday home vocabulary"}
+{"action":"include","id":"axel|noun","gender":"en","reason":"body part (shoulder)"}
+{"action":"include","id":"rättvis|adj","reason":"everyday adjective (fair)"}
+{"action":"include","id":"skämmas|verb","reason":"everyday verb (be ashamed)"}
+{"action":"include","id":"sugen|adj","reason":"everyday spoken adjective (in the mood for)"}
+{"action":"include","id":"finna|verb","reason":"find (formal); its forms fann/funnit are frequent in subtitles"}
+{"action":"include","id":"inatt|adv","reason":"tonight/last night, set with idag/igår/imorgon/ikväll"}
+{"action":"include","id":"tredje|num","reason":"ordinal number"}
+{"action":"include","id":"fjärde|num","reason":"ordinal number"}
+{"action":"include","id":"femte|num","reason":"ordinal number"}
+{"action":"include","id":"sjätte|num","reason":"ordinal number"}
+{"action":"include","id":"sjunde|num","reason":"ordinal number"}
+{"action":"include","id":"åttonde|num","reason":"ordinal number"}
+{"action":"include","id":"nionde|num","reason":"ordinal number"}
+{"action":"include","id":"tionde|num","reason":"ordinal number"}
+{"action":"include","id":"fjorton|num","reason":"number word"}
+{"action":"include","id":"nitton|num","reason":"number word"}
+{"action":"include","id":"sjuttio|num","reason":"number word"}
+{"action":"include","id":"åttio|num","reason":"number word"}
+{"action":"include","id":"nittio|num","reason":"number word"}
+{"action":"include","id":"morbror|noun","gender":"en","reason":"family word"}
+//
+// ---- excludes ----
+{"action":"exclude","id":"jag|noun","reason":"'jaget' (the self): not everyday vocabulary"}
+{"action":"exclude","id":"en|noun","reason":"en (juniper): rare homograph of the article"}
+{"action":"exclude","id":"för|noun","reason":"för (bow of a ship): rare homograph"}
+{"action":"exclude","id":"reda|noun","reason":"only in the fixed phrases ta/få reda på (kept as multiword items)"}
+//
+// ---- merges: remaining same-word POS splits found in the pool (batch 2) ----
+{"action":"merge","id":"så|subj","into":"så|adv","reason":"så (so/then/so that) is one learner word"}
+{"action":"merge","id":"för|conj","into":"för|prep","reason":"för (for; because) is one learner word; 'too' kept apart"}
+{"action":"merge","id":"liksom|subj","into":"liksom|adv","reason":"one learner word"}
+{"action":"merge","id":"tills|prep","into":"tills|subj","reason":"one learner word"}
+{"action":"merge","id":"vika|adv","into":"vika|verb","reason":"stray tag"}
+{"action":"merge","id":"vänster|noun","into":"vänster|adj","reason":"left (noun/adj) taught together"}
+{"action":"merge","id":"höger|noun","into":"höger|adj","reason":"right (noun/adj) taught together"}
+{"action":"merge","id":"respektive|adv","into":"respektive|conj","reason":"one word"}
+{"action":"merge","id":"liberal|noun","into":"liberal|adj","reason":"noun and adjective taught together"}
+{"action":"merge","id":"anställd|adj","into":"anställd|noun","reason":"employee / employed taught together"}
+{"action":"merge","id":"vare sig|adv","into":"vare sig|conj","reason":"one multiword item"}
+{"action":"merge","id":"mer eller mindre|pron","into":"mer eller mindre|adv","reason":"one multiword item"}
+{"action":"merge","id":"revolutionär|noun","into":"revolutionär|adj","reason":"noun and adjective taught together"}
+{"action":"merge","id":"plus|noun","into":"plus|prep","reason":"one word"}
+{"action":"merge","id":"kollektiv|adj","into":"kollektiv|noun","reason":"one word"}
+{"action":"merge","id":"miljontals|num","into":"miljontals|adv","reason":"one word"}
+{"action":"merge","id":"somlig|adj","into":"somlig|pron","reason":"one word"}
+{"action":"merge","id":"parallell|noun","into":"parallell|adj","reason":"one word"}
+{"action":"merge","id":"salt|adj","into":"salt|noun","reason":"salt / salty taught together"}
+{"action":"merge","id":"övervägande|adj","into":"övervägande|noun","reason":"one word"}
+{"action":"merge","id":"uppväxt|adj","into":"uppväxt|noun","reason":"one word"}
+{"action":"merge","id":"offensiv|adj","into":"offensiv|noun","reason":"one word"}
+{"action":"merge","id":"fika|verb","into":"fika|noun","reason":"fika (noun and verb) is one learner word"}
+{"action":"merge","id":"plåga|noun","into":"plåga|verb","reason":"one word"}
+{"action":"merge","id":"smitta|noun","into":"smitta|verb","reason":"one word"}
+{"action":"merge","id":"spricka|noun","into":"spricka|verb","reason":"crack (noun/verb) taught together"}
+{"action":"merge","id":"klick|interj","into":"klick|noun","reason":"one word"}
+{"action":"merge","id":"krydda|verb","into":"krydda|noun","reason":"one word"}
+{"action":"merge","id":"skoj|noun","into":"skoj|adj","reason":"one word"}
+{"action":"merge","id":"hosta|noun","into":"hosta|verb","reason":"cough (noun/verb) taught together"}
+{"action":"merge","id":"å|prep","into":"å|interj","reason":"SVALex 'å' preposition = colloquial och/att"}
+{"action":"merge","id":"bölja|noun","into":"bölja|verb","reason":"one word"}
+{"action":"merge","id":"yra|noun","into":"yra|verb","reason":"one word"}
+{"action":"merge","id":"förlåt|noun","into":"förlåt|interj","reason":"one word"}
+{"action":"exclude","id":"nia|noun","reason":"'en nia' (the figure nine): not needed beside the numeral"}
+{"action":"exclude","id":"nia|verb","reason":"nia (to address with ni): archaic"}
+//
+// ---- merges batch 3 (spelling variants of multiword items, colloquial verbs) ----
+{"action":"merge","id":"funka|verb","into":"fungera|verb","reason":"colloquial variant of fungera (variants.json)"}
+{"action":"merge","id":"sådär|adv","into":"så där|adj","reason":"one-word spelling of the multiword item"}
+{"action":"merge","id":"imorse|adv","into":"i morse|adv","reason":"one-word spelling of the multiword item"}
+{"action":"merge","id":"såklart|adv","into":"så klart|adv","reason":"one-word spelling of the multiword item"}
+{"action":"merge","id":"bägge|pron","into":"båda|pron","reason":"colloquial synonym listed by Kelly as variant of båda"}
+//
+// ---- batch 4: coursebook/web artifacts, fillers, variants (from the top-3400 scan) ----
+{"action":"exclude","id":"ar|noun","reason":"'ar' (unit of area): junk at this rank, mostly mis-tokenised"}
+{"action":"exclude","id":"x-årig|adj","reason":"SVALex number placeholder (x-årig)"}
+{"action":"exclude","id":"x-årsåldern|noun","reason":"SVALex number placeholder"}
+{"action":"exclude","id":"x-åring|noun","reason":"SVALex number placeholder"}
+{"action":"exclude","id":"medlemsstat|noun","reason":"web/EU bias, single source"}
+{"action":"exclude","id":"ordlista|noun","reason":"coursebook meta-vocabulary, single source"}
+{"action":"exclude","id":"talspråk|noun","reason":"coursebook meta-vocabulary, single source"}
+{"action":"exclude","id":"skriftspråk|noun","reason":"coursebook meta-vocabulary, single source"}
+{"action":"exclude","id":"lånord|noun","reason":"coursebook meta-vocabulary, single source"}
+{"action":"exclude","id":"suffix|noun","reason":"coursebook meta-vocabulary, single source"}
+{"action":"exclude","id":"språkfamilj|noun","reason":"coursebook meta-vocabulary, single source"}
+{"action":"exclude","id":"tvåspråkig|adj","reason":"coursebook meta-vocabulary, single source"}
+{"action":"exclude","id":"minoritetsspråk|noun","reason":"coursebook meta-vocabulary, single source"}
+{"action":"exclude","id":"indoeuropeisk|adj","reason":"coursebook topic leak, single source"}
+{"action":"exclude","id":"kvällstidning|noun","reason":"coursebook topic leak, single source"}
+{"action":"exclude","id":"debutera|verb","reason":"coursebook topic leak, single source"}
+{"action":"exclude","id":"folkskola|noun","reason":"coursebook history topic, single source"}
+{"action":"exclude","id":"vikingatid|noun","reason":"coursebook history topic, single source"}
+{"action":"exclude","id":"statare|noun","reason":"coursebook history topic, single source"}
+{"action":"exclude","id":"ishotell|noun","reason":"coursebook topic leak, single source"}
+{"action":"exclude","id":"högertrafik|noun","reason":"coursebook topic leak, single source"}
+{"action":"exclude","id":"stortorg|noun","reason":"place name (Stortorget), single source"}
+{"action":"exclude","id":"piratparti|noun","reason":"party name, web bias"}
+{"action":"exclude","id":"upphovsrätt|noun","reason":"web bias (file-sharing debate), single source"}
+{"action":"exclude","id":"fildelning|noun","reason":"web bias (file-sharing debate), single source"}
+{"action":"exclude","id":"penningpolitik|noun","reason":"web/news bias, single source"}
+{"action":"exclude","id":"blogginlägg|noun","reason":"web bias, single source"}
+{"action":"exclude","id":"hmm|interj","reason":"non-lexical filler sound"}
+{"action":"exclude","id":"hm|interj","reason":"non-lexical filler sound"}
+{"action":"exclude","id":"ah|interj","reason":"non-lexical filler sound"}
+{"action":"exclude","id":"äh|interj","reason":"non-lexical filler sound"}
+{"action":"merge","id":"teve|noun","into":"tv|noun","reason":"spelling variant of tv"}
+{"action":"merge","id":"å|interj","into":"åh|interj","reason":"spelling variant of åh"}
+{"action":"merge","id":"oh|interj","into":"åh|interj","reason":"English spelling of åh"}
+{"action":"merge","id":"låtsa|verb","into":"låtsas|verb","reason":"variant of the deponent låtsas"}
+{"action":"merge","id":"moder|noun","into":"mor|noun","reason":"formal spelling of mor"}
+{"action":"merge","id":"broder|noun","into":"bror|noun","reason":"formal spelling of bror"}
+{"action":"merge","id":"kafe|noun","into":"kafé|noun","reason":"spelling variant"}
+{"action":"merge","id":"café|noun","into":"kafé|noun","reason":"spelling variant"}
+{"action":"merge","id":"ende|adj","into":"enda|adj","reason":"masculine form of enda"}
+{"action":"merge","id":"byxa|noun","into":"byxor|noun","reason":"plural-only in normal use (ett par byxor)"}
+{"action":"split","id":"förlåta|verb","into":["förlåta|verb","förlåt|interj"],"by":"subs","reason":"Kelly/SVALex count 'förlåt!' (sorry) under the verb förlåta"}
+//
+// ---- plural-only nouns ----
+{"action":"setGender","id":"pengar|noun","gender":null,"pluraliaTantum":true,"reason":"plural-only noun"}
+{"action":"setGender","id":"kläder|noun","gender":null,"pluraliaTantum":true,"reason":"plural-only noun"}
+{"action":"setGender","id":"byxor|noun","gender":null,"pluraliaTantum":true,"reason":"plural-only noun"}
+{"action":"setGender","id":"glasögon|noun","gender":null,"pluraliaTantum":true,"reason":"plural-only noun"}
+{"action":"setGender","id":"böter|noun","gender":null,"pluraliaTantum":true,"reason":"plural-only noun"}
+{"action":"setGender","id":"jeans|noun","gender":null,"pluraliaTantum":true,"reason":"plural-only noun"}
+{"action":"setGender","id":"kontanter|noun","gender":null,"pluraliaTantum":true,"reason":"plural-only noun"}
+//
+// ---- includes: everyday words missing from the pool ----
+{"action":"include","id":"orange|adj","reason":"basic colour"}
+{"action":"include","id":"kudde|noun","gender":"en","reason":"everyday household word"}
+{"action":"include","id":"handduk|noun","gender":"en","reason":"everyday household word"}
+{"action":"include","id":"päron|noun","gender":"ett","reason":"basic food"}
+{"action":"include","id":"gaffel|noun","gender":"en","reason":"everyday household word (cutlery)"}
+{"action":"include","id":"handske|noun","gender":"en","reason":"everyday clothing word"}
+//
+// ---- reranks: core sets (top 1000) and everyday words (top 3000), see curation/sanity_sets.json ----
+{"action":"rerank","id":"tack","maxRank":100,"reason":"core spoken word expected in the top 100"}
+{"action":"rerank","id":"hej","maxRank":100,"reason":"core spoken word expected in the top 100"}
+{"action":"rerank","id":"noll","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"en~one","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tvaa","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tre","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"fyra","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"fem","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sex","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sju","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"aatta","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"nio","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tio","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"elva","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tolv","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tretton","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"fjorton","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"femton","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sexton","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sjutton","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"arton","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"nitton","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tjugo","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"trettio","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"fyrtio","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"femtio","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sextio","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sjuttio","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"aattio","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"nittio","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"hundra","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tusen","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"miljon","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"foersta","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"andra","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tredje","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"fjaerde","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"femte","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sjaette","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sjunde","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"aattonde","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"nionde","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tionde","maxRank":1000,"reason":"core set 'numbers' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"maandag","maxRank":1000,"reason":"core set 'days' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tisdag","maxRank":1000,"reason":"core set 'days' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"onsdag","maxRank":1000,"reason":"core set 'days' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"torsdag","maxRank":1000,"reason":"core set 'days' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"fredag","maxRank":1000,"reason":"core set 'days' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"loerdag","maxRank":1000,"reason":"core set 'days' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"soendag","maxRank":1000,"reason":"core set 'days' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"januari","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"februari","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"mars","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"april","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"maj","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"juni","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"juli","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"augusti","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"september","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"oktober","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"november","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"december","maxRank":1000,"reason":"core set 'months' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"familj","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"mamma","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"pappa","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"mor","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"far","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"foeraelder","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"barn","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"son","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"dotter","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"bror","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"syster","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"syskon","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"mormor","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"morfar","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"farmor","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"farfar","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"moster","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"faster","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"morbror","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"farbror","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"kusin","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"barnbarn","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"fru","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"make","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"slaekt","maxRank":1000,"reason":"core set 'family' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"mat","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"frukost","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"lunch","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"middag","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"broed","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"smoer","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"ost","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"mjoelk","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"aegg","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"koett","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"fisk","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"kyckling","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"korv","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"potatis","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"ris","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"pasta","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"groensak","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sallad","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"frukt","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"aepple","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"banan","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"socker","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"salt","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"soppa","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"kaka","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"taarta","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"glass","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"godis","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"choklad","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"kaffe","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"te","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"vatten","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"juice","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"oel","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"vin","maxRank":1000,"reason":"core set 'foods' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"faerg","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"roed","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"blaa","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"groen","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"gul","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"svart","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"vit","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"brun","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"graa","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"rosa","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"orange","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"lila","maxRank":1000,"reason":"core set 'colors' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"kropp","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"huvud","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"haar","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"ansikte","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"oega","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"oera","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"naesa","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"mun","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tand","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"hals","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"axel","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"arm","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"hand","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"finger","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"broest","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"mage","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"rygg","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"ben","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"knae","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"fot","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"hjaerta","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"blod","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"hud","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"tunga","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"laepp","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"nacke","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"taa","maxRank":1000,"reason":"core set 'body' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"idag","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"igaar","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"imorgon","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"ikvaell","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"dag","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"natt","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"morgon","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"kvaell","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"eftermiddag","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"foermiddag","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"vecka","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"maanad","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"aar","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"timme","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"minut","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sekund","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"helg","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sommar","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"vinter","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"vaar~spring","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"hoest","maxRank":1000,"reason":"core set 'time' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"aeta","maxRank":1000,"reason":"core set 'common_verbs' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"dricka","maxRank":1000,"reason":"core set 'common_verbs' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"sova","maxRank":1000,"reason":"core set 'common_verbs' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"arbeta","maxRank":1000,"reason":"core set 'common_verbs' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"bo","maxRank":1000,"reason":"core set 'common_verbs' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"koepa","maxRank":1000,"reason":"core set 'common_verbs' is taught together and must be in the top 1000"}
+{"action":"rerank","id":"kudde","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"handduk","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"hylla","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"kylskaap","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"spis","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"ugn","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"skinka","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"tomat","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"gurka","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"loek","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"morot","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"apelsin","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"paeron","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"jordgubbe","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"baer","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"peppar","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"saas","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"gaffel","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"sked","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"kjol","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"moessa","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"handske","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"halsduk","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"jeans","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"feber","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"foerkyld","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"huvudvaerk","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"apotek","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"tandlaekare","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"sjukskoeterska","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"bebis","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"paask","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"midsommar","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"tunnelbana","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"snoea","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"mus","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"duscha","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"maett","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+{"action":"rerank","id":"strumpa","maxRank":3000,"reason":"ordinary everyday word that the 3000 must contain"}
+//
+// ---- batch 5: decisions from the flagged-row review ----
+{"action":"exclude","id":"etikett|noun","reason":"web bias: blog 'Etiketter' (tags) inflates Kelly"}
+{"action":"exclude","id":"mån|noun","reason":"only in the formal fixed phrase 'i mån av'"}
+{"action":"exclude","id":"like|noun","reason":"only in the fixed phrase 'utan dess like'"}
+{"action":"merge","id":"gifta|verb","into":"gifta sig|verb","reason":"gifta is used reflexively (gifta sig); one item"}
+{"action":"setGender","id":"fokus|noun","gender":"ett","reason":"Kelly lacks gender; ett fokus"}
+{"action":"setGender","id":"åratal|noun","gender":"ett","reason":"Kelly lacks gender; ett åratal (i åratal)"}
+{"action":"setGender","id":"media|noun","gender":null,"pluraliaTantum":true,"reason":"plural-only noun"}
+{"action":"rerank","id":"hej då|interj","maxRank":400,"reason":"core A1 greeting; multiword item has no subtitle value by design"}
+{"action":"rerank","id":"tack så mycket|interj","maxRank":600,"reason":"core A1 phrase with no source frequency (multiword, not in Kelly/SVALex)"}
+{"action":"rerank","id":"borgare|noun","delta":-0.6,"reason":"Kelly spike from political blogs; no subtitle support"}
+{"action":"rerank","id":"bilist|noun","delta":-0.5,"reason":"coursebook topic word (traffic), SVALex only"}
+{"action":"rerank","id":"pappaledig|adj","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"idrottsförening|noun","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"korvkiosk|noun","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"kärnfamilj|noun","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"svenne|noun","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"katolicism|noun","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"naturvetenskaplig|adj","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"biltrafik|noun","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"älgko|noun","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"träsko|noun","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"diktsamling|noun","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"folkhem|noun","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"humoristisk|adj","delta":-0.5,"reason":"coursebook topic word, SVALex only"}
+{"action":"rerank","id":"jullov|noun","delta":-0.3,"reason":"coursebook topic word, SVALex only"}
+{"action":"exclude","id":"vänsterparti|noun","reason":"party name (Vänsterpartiet): proper noun"}
+{"action":"exclude","id":"folkparti|noun","reason":"party name (Folkpartiet): proper noun"}
+{"action":"exclude","id":"miljöparti|noun","reason":"party name (Miljöpartiet): proper noun"}
+{"action":"exclude","id":"centerparti|noun","reason":"party name (Centerpartiet): proper noun"}
+{"action":"exclude","id":"israel|noun","reason":"proper noun (Israel)"}
+{"action":"exclude","id":"vd|noun","reason":"abbreviation (VD)"}
+{"action":"rerank","id":"socialdemokrat|noun","delta":-0.4,"reason":"news/blog political bias, no subtitle support"}
+{"action":"rerank","id":"kristdemokrat|noun","delta":-0.4,"reason":"news/blog political bias, no subtitle support"}
+{"action":"rerank","id":"moderat~member","delta":-0.4,"reason":"news/blog political bias, no subtitle support"}
+{"action":"setPos","id":"skull|noun","pos":"phrase","reason":"only used in the frame 'för … skull' (for the sake of); shown as a phrase"}
+{"action":"rerank","id":"svenska","maxRank":200,"reason":"the language being learned; subtitle counts of the form svenska went to the adjective svensk"}

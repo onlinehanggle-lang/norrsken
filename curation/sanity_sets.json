@@ -1,0 +1,31 @@
+{
+  "_doc": "Sanity-check sets (step 7). top100: must rank <= 100. coreSets: sets taught together that must rank <= maxRank (enforced by maxRank reranks in overrides.jsonl). everyday: ordinary everyday words that must be inside the 3000. Checked by scripts/rank/check-sanity.mjs.",
+  "top100": ["jag", "vara", "det", "inte", "ha", "och", "att", "du", "en", "som", "på", "i", "med", "för", "han", "kunna", "vi", "de", "den", "så", "om", "ska", "vad", "här", "bara", "nu", "man", "vilja", "hon", "gå", "komma", "få", "göra", "säga", "ja", "nej", "tack", "hej", "bra", "veta", "se"],
+  "coreSets": {
+    "numbers": { "maxRank": 1000, "words": ["noll", "en", "två", "tre", "fyra", "fem", "sex", "sju", "åtta", "nio", "tio", "elva", "tolv", "tretton", "fjorton", "femton", "sexton", "sjutton", "arton", "nitton", "tjugo", "trettio", "fyrtio", "femtio", "sextio", "sjuttio", "åttio", "nittio", "hundra", "tusen", "miljon", "första", "andra", "tredje", "fjärde", "femte", "sjätte", "sjunde", "åttonde", "nionde", "tionde"] },
+    "days": { "maxRank": 1000, "words": ["måndag", "tisdag", "onsdag", "torsdag", "fredag", "lördag", "söndag"] },
+    "months": { "maxRank": 1000, "words": ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti", "september", "oktober", "november", "december"] },
+    "family": { "maxRank": 1000, "words": ["familj", "mamma", "pappa", "mor", "far", "förälder", "barn", "son", "dotter", "bror", "syster", "syskon", "mormor", "morfar", "farmor", "farfar", "moster", "faster", "morbror", "farbror", "kusin", "barnbarn", "fru", "make", "släkt"] },
+    "foods": { "maxRank": 1000, "words": ["mat", "frukost", "lunch", "middag", "bröd", "smör", "ost", "mjölk", "ägg", "kött", "fisk", "kyckling", "korv", "potatis", "ris", "pasta", "grönsak", "sallad", "frukt", "äpple", "banan", "socker", "salt", "soppa", "kaka", "tårta", "glass", "godis", "choklad", "kaffe", "te", "vatten", "juice", "öl", "vin"] },
+    "colors": { "maxRank": 1000, "words": ["färg", "röd", "blå", "grön", "gul", "svart", "vit", "brun", "grå", "rosa", "orange", "lila"] },
+    "body": { "maxRank": 1000, "words": ["kropp", "huvud", "hår", "ansikte", "öga", "öra", "näsa", "mun", "tand", "hals", "axel", "arm", "hand", "finger", "bröst", "mage", "rygg", "ben", "knä", "fot", "hjärta", "blod", "hud", "tunga", "läpp", "nacke", "tå"] },
+    "time": { "maxRank": 1000, "words": ["idag", "igår", "imorgon", "ikväll", "dag", "natt", "morgon", "kväll", "eftermiddag", "förmiddag", "vecka", "månad", "år", "timme", "minut", "sekund", "helg", "sommar", "vinter", "vår~spring", "höst"] },
+    "common_verbs": { "maxRank": 1000, "words": ["äta", "dricka", "sova", "arbeta", "bo", "köpa"] }
+  },
+  "everyday": [
+    "hus", "lägenhet", "rum", "kök", "badrum", "sovrum", "vardagsrum", "dörr", "fönster", "golv", "tak", "vägg", "trappa", "nyckel", "säng", "stol", "bord", "soffa", "lampa", "matta", "kudde", "handduk", "skåp", "garderob", "hylla", "spegel", "dusch", "toalett", "kylskåp", "spis", "ugn", "tv", "dator", "telefon", "mobil", "klocka", "papper", "penna", "bok", "tidning", "brev", "väska", "plånbok", "pengar", "biljett",
+    "skinka", "tomat", "gurka", "lök", "morot", "apelsin", "päron", "jordgubbe", "bär", "peppar", "pizza", "sås", "flaska", "glas", "kopp", "tallrik", "kniv", "gaffel", "sked", "skål~bowl",
+    "kläder", "tröja", "byxor", "jacka", "skjorta", "klänning", "kjol", "sko", "strumpa", "mössa", "handske", "halsduk", "jeans", "glasögon",
+    "sjuk", "frisk", "feber", "förkyld", "huvudvärk", "läkare", "doktor", "sjukhus", "apotek", "medicin", "tandläkare", "sjuksköterska",
+    "människa", "person", "kvinna", "pojke", "flicka", "kille", "tjej", "bebis", "vän", "kompis", "granne", "pojkvän", "flickvän", "gift", "skild",
+    "tid", "påsk", "midsommar", "jul", "födelsedag", "semester", "ledig",
+    "stad", "by", "land", "gata", "väg", "torg", "park", "affär", "butik", "restaurang", "kafé", "bank", "post", "skola", "universitet", "kyrka", "station", "flygplats", "hotell", "bibliotek", "museum", "bio", "teater", "centrum", "kontor", "fabrik",
+    "bil", "buss", "tåg", "cykel", "båt", "flygplan", "tunnelbana", "taxi", "resa", "cykla", "flyga",
+    "natur", "skog", "träd", "blomma", "gräs", "sjö", "hav", "berg", "strand", "ö", "himmel", "sol", "måne", "stjärna", "moln", "regn", "snö", "vind", "väder", "regna", "snöa",
+    "djur", "hund", "katt", "häst", "ko", "fågel", "gris", "mus", "björn",
+    "arbete", "jobb", "jobba", "chef", "kollega", "lön", "möte", "lärare", "elev", "student", "lektion", "läxa", "prov", "utbildning",
+    "sälja", "betala", "kosta", "läsa", "skriva", "prata", "tala", "fråga", "svara", "lyssna", "höra", "titta", "tänka", "tro", "tycka", "förstå", "lära sig", "glömma", "komma ihåg", "minnas", "hjälpa", "behöva", "vänta", "leta", "hitta", "söka", "öppna", "stänga", "börja", "sluta", "fortsätta", "spela", "sjunga", "dansa", "simma", "springa", "stå", "sitta", "ligga", "lägga", "ställa", "sätta", "bära", "hämta", "lämna", "skicka", "ringa", "träffa", "besöka", "åka", "köra", "laga", "tvätta", "städa", "diska", "duscha", "vakna", "somna", "gilla", "älska", "hata", "skratta", "gråta", "le", "visa", "låna", "flytta", "hyra", "kosta", "kyssa", "krama", "baka", "koka", "steka", "handla", "promenera", "vila", "träna", "byta",
+    "stor", "liten", "lång", "kort", "hög", "låg", "ny", "gammal", "ung", "dålig", "god", "fin", "vacker", "snygg", "ful", "glad", "ledsen", "arg", "trött", "rädd", "varm", "kall", "het", "svår", "lätt", "enkel", "viktig", "rolig", "tråkig", "trevlig", "snäll", "elak", "dum", "smart", "klok", "rik", "fattig", "dyr", "billig", "tung", "snabb", "långsam", "tidig", "sen", "nära", "öppen", "stängd", "full", "tom", "ren", "smutsig", "ljus~bright", "mörk", "hungrig", "törstig", "mätt", "nöjd", "lycklig", "kär", "ensam", "söt", "sur", "salt", "bred", "smal", "tjock", "tunn", "rätt", "fel", "säker", "farlig", "lugn", "nervös", "orolig", "stolt", "duktig", "lat", "konstig", "underbar", "fantastisk", "härlig", "skön", "mysig", "kul",
+    "hej då", "förlåt", "snälla", "ursäkta", "välkommen", "grattis", "okej", "javisst", "varsågod", "tjena", "hallå"
+  ]
+}

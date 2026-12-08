@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="146" r="104" fill="url(#g)"/>
+  <ellipse cx="124" cy="224" rx="76" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M104 172 L94 212 Q100 220 108 212 L118 176 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/>
+    <path d="M116 176 L114 214 Q121 220 126 212 L128 176 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="3"/>
+    <path d="M36 184 Q120 172 210 180" fill="none" stroke="#8A5A2A" stroke-width="14"/>
+    <path d="M36 184 Q120 172 210 180" fill="none" stroke="#C98B4A" stroke-width="8"/>
+    <path d="M186 178 Q196 162 212 164" fill="none" stroke="#8A5A2A" stroke-width="4"/>
+    <path d="M210 164 Q222 152 232 160 Q222 172 210 164 Z" fill="#6BCB77" stroke="#3A8A45" stroke-width="2"/>
+    <path d="M106 92 C106 70 124 64 136 66 C152 68 160 82 156 100 C153 112 150 118 150 134 C150 162 138 182 116 182 C94 182 86 164 88 144 C90 124 104 112 106 92 Z" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/>
+    <path d="M98 122 C84 138 86 168 104 186 C114 172 120 154 118 132 C114 122 106 118 98 122 Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="3"/>
+    <path d="M98 122 C92 130 90 138 92 146 C102 144 112 140 118 132 C114 122 106 118 98 122 Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="3"/>
+    <path d="M97 160 l9 -7 M101 172 l8 -7" stroke="#2A86B5" stroke-width="2"/>
+    <ellipse cx="141" cy="92" rx="11" ry="9.5" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+    <circle cx="143" cy="91" r="4.5" fill="#1B1F3B"/>
+    <circle cx="144.5" cy="89.5" r="1.5" fill="#FFFFFF"/>
+    <path d="M134 78 q8 -5 15 0" fill="none" stroke="#B83A50" stroke-width="2.5"/>
+    <path d="M154 108 C162 108 168 112 166 122 C160 124 154 120 152 114 Z" fill="#2A3366" stroke="#1B1F3B" stroke-width="2.5"/>
+    <path d="M155 110 Q162 106 166 111 Q160 115 155 110 Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+    <path d="M152 84 C168 80 180 92 176 112 C172 106 164 102 154 104 Z" fill="#FFF4E0" stroke="#C9B48F" stroke-width="3"/>
+    <path d="M108 174 q-3 8 1 11 M114 175 q-2 8 2 10 M124 174 q-3 8 1 11 M130 175 q-2 8 2 10" fill="none" stroke="#7680A8" stroke-width="7"/>
+    <path d="M108 174 q-3 8 1 11 M114 175 q-2 8 2 10 M124 174 q-3 8 1 11 M130 175 q-2 8 2 10" fill="none" stroke="#B8C0E0" stroke-width="3"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M122 14 H224 Q238 14 238 28 V44 Q238 58 224 58 H170 L158 76 L154 58 H122 Q108 58 108 44 V28 Q108 14 122 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="173" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Say-ya!</text>
+  </g>
+</svg>

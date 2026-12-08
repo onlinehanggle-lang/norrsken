@@ -1,0 +1,18 @@
+{"id":"barn","forms":{"sgDef":"barnet","pl":"barn","plDef":"barnen"},"cls":"n5","ipa":"bɑːɳ","pron":"long a as in 'father'; rn melts into one curled-back n","cognate":{"kind":"false","en":"barn","note":"Looks like English *barn* – but **barn** means *child*: Scots *bairn*, kin to *born* and German *gebären*."}}
+{"id":"mamma","forms":{"sgDef":"mamman","pl":"mammor","plDef":"mammorna"},"cls":"n1","ipa":"ˈmamːa","accent":2,"cognate":{"kind":"true","de":"Mama","en":"mama"}}
+{"id":"pappa","forms":{"sgDef":"pappan","pl":"pappor","plDef":"papporna"},"cls":"n1","ipa":"ˈpapːa","accent":2,"cognate":{"kind":"true","de":"Papa","en":"papa"}}
+{"id":"vaen","forms":{"sgDef":"vännen","pl":"vänner","plDef":"vännerna"},"cls":"n3","ipa":"vɛnː","pron":"short ä – sounds just like German 'wenn'","cognate":{"kind":"partial","de":"Erwin, Winfried","en":"Edwin, Baldwin","note":"Old Germanic *wini* (friend) lives on in names like Erwin and Edwin."}}
+{"id":"hus","forms":{"sgDef":"huset","pl":"hus","plDef":"husen"},"cls":"n5","ipa":"hʉːs","pron":"long u: pursed lips, between German u and ü","cognate":{"kind":"true","de":"Haus","en":"house"}}
+{"id":"land","forms":{"sgDef":"landet","pl":"länder","plDef":"länderna"},"cls":"n3","ipa":"land","cognate":{"kind":"true","de":"Land","en":"land","note":"Even the plural umlauts like German: **länder** = *Länder*."}}
+{"id":"bil","forms":{"sgDef":"bilen","pl":"bilar","plDef":"bilarna"},"cls":"n2","ipa":"biːl","cognate":{"kind":"partial","de":"Automobil","en":"automobile","note":"Short for *automobil* – only the tail survived."}}
+{"id":"aen","ipa":"ɛnː","pron":"short ä – rhymes with German 'denn'","cognate":{"kind":"partial","de":"denn","en":"than","note":"As *than* it's the same old word as English *than* and German *denn* (*mehr denn je*), minus the th/d."}}
+{"id":"ut","ipa":"ʉːt","pron":"long Swedish u: pursed lips, like Scottish 'oot'","cognate":{"kind":"true","de":"aus","en":"out"}}
+{"id":"ge","forms":{"pres":"ger","pret":"gav","sup":"gett, givit","imp":"ge","pastPart":"given"},"cls":"irr","ipa":"jeː","pron":"g before e is a y-sound: just like German 'je'","cognate":{"kind":"true","de":"geben","en":"give"}}
+{"id":"oever","ipa":"ˈøːvɛr","accent":1,"pron":"long ö as in German 'Öl'","cognate":{"kind":"true","de":"über","en":"over"}}
+{"id":"kanske","ipa":"ˈkanːɧɛ","accent":2,"pron":"sk before e sounds like sh: 'kan-sheh'","cognate":{"kind":"partial","de":"kann geschehen","en":"can (happen)","note":"Literally *kan ske* = *kann geschehen*: it can happen."}}
+{"id":"vid","ipa":"viːd","pron":"long i: 'veed'","cognate":{"kind":"none"}}
+{"id":"taenka","forms":{"pres":"tänker","pret":"tänkte","sup":"tänkt","imp":"tänk"},"cls":"v2b","ipa":"ˈtɛŋka","accent":2,"pron":"nk as in English 'think'","cognate":{"kind":"true","de":"denken","en":"think","note":"**Tänka** is pondering or planning (*jag tänker gå* = I intend to go); an opinion is **tycka**, a belief **tro**."}}
+{"id":"hel","forms":{"neu":"helt","pl":"hela"},"cls":"reg","ipa":"heːl","pron":"long e as in German 'Mehl' – not 'hell'","cognate":{"kind":"true","de":"heil","en":"whole, hale"}}
+{"id":"behoeva","forms":{"pres":"behöver","pret":"behövde","sup":"behövt"},"cls":"v2a","ipa":"bɛˈhøːva","accent":1,"pron":"stress on the second syllable: be-HÖ-va","cognate":{"kind":"partial","de":"Behuf","en":"behoove","note":"English *it behooves you* = you need to."}}
+{"id":"ju","ipa":"jʉː","pron":"like 'you' with rounded, pursed lips","cognate":{"kind":"partial","de":"je","note":"**ju** … desto = *je … desto*; as a softener it works like German *ja*."}}
+{"id":"boerja","forms":{"pres":"börjar","pret":"började","sup":"börjat","imp":"börja"},"cls":"v1","ipa":"ˈbœrja","accent":2,"pron":"ö opens before r: 'bör' as in German 'Börse'","cognate":{"kind":"none"}}

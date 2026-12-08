@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="128" cy="140" r="106" fill="url(#g)"/>
+  <ellipse cx="128" cy="226" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M56 204 Q52 172 100 166 Q148 172 144 204 Z" fill="#8E7CF0" stroke="#5A47B8"/>
+    <circle cx="70" cy="128" r="7" fill="#D9A273" stroke="#9A6A40"/>
+    <circle cx="130" cy="128" r="7" fill="#D9A273" stroke="#9A6A40"/>
+    <circle cx="100" cy="124" r="30" fill="#D9A273" stroke="#9A6A40"/>
+    <path d="M69 116 C66 90 88 82 102 84 C120 86 134 98 131 116 C124 106 112 102 98 102 C84 102 76 108 69 116 Z" fill="#3B2A20" stroke="#22160F"/>
+    <ellipse cx="92" cy="126" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+    <ellipse cx="114" cy="126" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+    <path d="M84 115 L96 119 M120 115 L108 119" stroke="#22160F" stroke-width="2.5"/>
+    <path d="M93 142 q10 -6 20 0" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
+    <path d="M43 91 Q49 91 49 85 M55 85 Q55 91 61 91 M61 97 Q55 97 55 103 M49 103 Q49 97 43 97" fill="none" stroke="#FF6B81"/>
+    <path d="M152 206 Q150 164 186 158 Q222 164 220 206 Z" fill="#FFD66B" stroke="#C79A2E"/>
+    <circle cx="154" cy="76" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+    <circle cx="218" cy="76" r="14" fill="#D9653B" stroke="#8F3A1C"/>
+    <circle cx="186" cy="116" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+    <path d="M151 110 C150 84 168 76 186 76 C204 76 222 84 221 110 C214 96 202 92 186 92 C170 92 158 96 151 110 Z" fill="#D9653B" stroke="#8F3A1C"/>
+    <circle cx="170" cy="120" r="5" fill="#1B1F3B"/>
+    <circle cx="196" cy="120" r="5" fill="#1B1F3B"/>
+    <circle cx="172" cy="118" r="1.6" fill="#FFFFFF"/>
+    <circle cx="198" cy="118" r="1.6" fill="#FFFFFF"/>
+    <path d="M162 108 L174 104 M200 108 L188 104" stroke="#8F3A1C" stroke-width="2.5"/>
+    <ellipse cx="181" cy="140" rx="7" ry="8.5" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+    <circle cx="160" cy="131" r="4.5" fill="#F38BC2" opacity=".5"/>
+    <circle cx="208" cy="131" r="4.5" fill="#F38BC2" opacity=".5"/>
+    <path d="M100 178 Q86 168 74 158" fill="none" stroke="#5A47B8" stroke-width="13"/>
+    <path d="M100 178 Q86 168 74 158" fill="none" stroke="#8E7CF0" stroke-width="7"/>
+    <ellipse cx="66" cy="164" rx="4.5" ry="12" transform="rotate(-15 66 164)" fill="none" stroke="#7680A8" stroke-width="4"/>
+    <circle cx="71" cy="155" r="6" fill="#D9A273" stroke="#9A6A40"/>
+    <path d="M16 202 Q16 188 30 186 L58 184 Q64 176 76 176 H224 Q240 176 240 192 V200 Q240 212 228 212 H28 Q16 212 16 202 Z" fill="#5BC8F5" stroke="#2A86B5"/>
+    <path d="M38 186 L48 150 H55 L47 186 Z" fill="#FFFFFF" fill-opacity=".4" stroke="#AEB6D9"/>
+    <path d="M128 182 V206" stroke="#2A86B5" stroke-width="2"/>
+    <path d="M136 189 h10" stroke="#2A86B5"/>
+    <ellipse cx="24" cy="193" rx="4" ry="5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+    <rect x="233" y="184" width="6" height="10" rx="2" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+    <circle cx="66" cy="212" r="16" fill="#2A3366" stroke="#1B1F3B"/>
+    <circle cx="192" cy="212" r="16" fill="#2A3366" stroke="#1B1F3B"/>
+    <circle cx="66" cy="212" r="6" fill="#B8C0E0" stroke="#7680A8" stroke-width="2"/>
+    <circle cx="192" cy="212" r="6" fill="#B8C0E0" stroke="#7680A8" stroke-width="2"/>
+  </g>
+  <g stroke-linejoin="round">
+    <path d="M114 14 H226 Q240 14 240 28 V42 Q240 56 226 56 H186 L176 72 L170 56 H114 Q100 56 100 42 V28 Q100 14 114 14 Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+    <text x="170" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">När? När?!</text>
+  </g>
+</svg>

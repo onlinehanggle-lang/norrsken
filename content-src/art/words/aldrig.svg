@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".38"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="142" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="226" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<g fill="#FFFFFF"><circle cx="30" cy="86" r="2"/><circle cx="124" cy="80" r="2"/><circle cx="232" cy="148" r="2.5"/><circle cx="196" cy="130" r="1.8"/></g>
+<path d="M26 126l2.5 6l6 2.5l-6 2.5l-2.5 6l-2.5-6l-6-2.5l6-2.5Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<circle cx="214" cy="100" r="14" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M205 96q5-6 11-2q2 7-5 9q-6-1-6-7Z" fill="#6BCB77" stroke="#3A8A45" stroke-width="2"/>
+<ellipse cx="128" cy="214" rx="110" ry="12" fill="#B8C0E0" stroke="#7680A8"/>
+<ellipse cx="30" cy="214" rx="7" ry="2.5" fill="#AEB6D9" stroke="#7680A8" stroke-width="2"/>
+<ellipse cx="206" cy="217" rx="12" ry="3.5" fill="#AEB6D9" stroke="#7680A8" stroke-width="2"/>
+<path d="M156 140V76" stroke="#7680A8"/>
+<path d="M156 76H194Q188 87 194 98H156Z" fill="#FF6B81" stroke="#B83A50"/>
+<rect x="40" y="172" width="68" height="42" rx="3" fill="#5BC8F5" stroke="#2A86B5"/>
+<rect x="108" y="140" width="64" height="74" rx="3" fill="#FFD66B" stroke="#C79A2E"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" text-anchor="middle"><text x="74" y="204" font-size="28" fill="#FFFFFF">2</text><text x="140" y="190" font-size="34" fill="#C79A2E">1</text></g>
+<rect x="61" y="144" width="13" height="22" rx="5" fill="#FFFFFF" stroke="#AEB6D9"/>
+<rect x="78" y="144" width="13" height="22" rx="5" fill="#FFFFFF" stroke="#AEB6D9"/>
+<rect x="57" y="162" width="19" height="10" rx="4" fill="#B8C0E0" stroke="#7680A8"/>
+<rect x="76" y="162" width="19" height="10" rx="4" fill="#B8C0E0" stroke="#7680A8"/>
+<rect x="56" y="112" width="40" height="38" rx="12" fill="#FFFFFF" stroke="#AEB6D9"/>
+<rect x="68" y="124" width="16" height="10" rx="2" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M60 122Q48 134 52 152M92 122Q104 134 100 152" fill="none" stroke="#AEB6D9" stroke-width="15"/>
+<path d="M60 122Q48 134 52 152M92 122Q104 134 100 152" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<circle cx="52" cy="154" r="6" fill="#B8C0E0" stroke="#7680A8"/>
+<circle cx="100" cy="154" r="6" fill="#B8C0E0" stroke="#7680A8"/>
+<circle cx="76" cy="92" r="27" fill="#FFFFFF" stroke="#AEB6D9"/>
+<ellipse cx="76" cy="94" rx="20" ry="17" fill="#F6CFA8" stroke="#7680A8"/>
+<ellipse cx="69" cy="95" rx="2.8" ry="3.6" fill="#1B1F3B"/>
+<ellipse cx="83" cy="95" rx="2.8" ry="3.6" fill="#1B1F3B"/>
+<path d="M63 89L71 85M81 85L89 89M71 105q5-4 10 0" fill="none" stroke="#B5835A" stroke-width="2.5"/>
+<path d="M87 81q5 3 6 9" fill="none" stroke="#FFFFFF"/>
+<path d="M88 99q3 5 0 7q-3-2 0-7Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M30 14H204Q218 14 218 28V40Q218 54 204 54H98L86 67L82 54H30Q16 54 16 40V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="117" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Aldrin… never 1st</text>
+</g>
+</svg>

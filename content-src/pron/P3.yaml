@@ -1,0 +1,113 @@
+id: P3
+intro: |
+  Most Swedish consonants work exactly like in German or English. But German speakers carry three habits into Swedish that give them away instantly. Today you'll drop them – and meet **r**, **ng** and the strange **gn**.
+
+teach:
+  - text:
+      title: The easy ones
+      md: |
+        **b, d, f, h, l, m, n, p, t** sound just like in German and English. At the start of a stressed syllable, **p, t, k** get a little puff of air, as in both languages.
+
+        **v** is German **w**: [[vi]] (*we*) sounds like German *wie*.
+        **j** is German **j** (English *y*): [[ja]], [[jag]].
+        **w** only appears in names and loanwords and sounds like **v**: [[webb]].
+
+  - rule:
+      title: Three German habits to drop
+      md: |
+        1. **s is never voiced.** German *Sonne* starts with a buzzing z-sound; Swedish [[sol]] starts with a sharp, hissing s. Always.
+        2. **sp and st are never "schp" and "scht".** German *Stein* – Swedish [[sten]] is a plain *s-t*. Same for [[spela]] (German *spielen*) and [[stad]] (German *Stadt*).
+        3. **No final devoicing.** German *Hund* ends in a t-sound. Swedish [[hund]] ends in a real, voiced **d**. Same with [[röd]] and [[god]].
+
+  - compare:
+      title: German vs Swedish
+      rows:
+        - { sv: "sol", de: "Sonne – stimmhaftes s", en: "sun", note: "Swedish s: sharp, never z." }
+        - { sv: "sten", de: "Stein – scht", en: "stone", note: "Swedish: plain s-t." }
+        - { sv: "spela", de: "spielen – schp", en: "to play" }
+        - { sv: "stad", de: "Stadt", en: "city" }
+        - { sv: "hund", de: "Hund – endet auf t", en: "dog", note: "Swedish: a real d at the end." }
+
+  - sound:
+      title: The Swedish r
+      letters: "r"
+      ipa: "r · ɾ"
+      md: |
+        Standard Swedish **r** is made with the **tip of the tongue**: a quick tap or a short roll, like in Italian or Bavarian.
+
+        In the south (Skåne) people use a throat r like in German – so if your tip-of-tongue r won't come yet, your German r is fine. You'll just sound like you're from Malmö.
+      de: "Zungenspitzen-r wie im Bairischen; das Gaumen-r klingt nach Südschweden"
+      en: "like a Scottish or Spanish r"
+      examples: ["rätt|right, correct", "röd|red", "bra|good", "tre|three", "fråga|to ask, question"]
+
+  - sound:
+      title: Letters that borrow sounds
+      letters: "c · x · z · q · ck"
+      md: |
+        - **c** is **s** before e, i, y ([[cykel]] = *bike*) and **k** elsewhere – it's rare.
+        - **x** is **ks**: [[sex]], [[text]].
+        - **z** is a plain **s**: [[zon]].
+        - **q** is **k** and almost never used.
+        - **ck** is just a **k** after a short vowel: [[tack]], [[flicka]], [[dricka]].
+      examples: ["sex|six", "cykel|bike", "flicka|girl", "dricka|to drink"]
+
+  - sound:
+      title: ng, nk and the odd one, gn
+      letters: "ng · nk · gn"
+      ipa: "ŋ · ŋk · ŋn"
+      md: |
+        **ng** is one sound, as in German *singen* or English *sing* – never *n-g*: [[ung]], [[lång]], [[många]].
+
+        **nk** is **ng + k**, as in German *denken*: [[tänka]], [[bank]].
+
+        **gn** is the surprise: it's said **ng-n**. [[regn]] (*rain*) sounds like *reng-n*, and [[lugn]] (*calm*) like *lung-n*.
+      de: "*ng* wie in *singen* · *gn* = *ng* + *n*"
+      en: "*ng* as in *sing* · *gn* = *ng* + *n*"
+      examples: ["ung|young", "lång|long, tall", "många|many", "tänka|to think", "regn|rain", "lugn|calm"]
+
+  - sound:
+      title: Double consonants
+      letters: "tt · mm · ll · ss"
+      md: |
+        A double consonant isn't just spelling: you **hold** it longer, as in Italian *mamma*. Compare [[vit]] and [[vitt]] – the short vowel is followed by a long t.
+      examples: ["titta|to look", "komma|to come", "mamma|mum", "visst|sure, certainly"]
+
+  - practice:
+      title: Read them aloud
+      items:
+        - speakAloud: { sv: "sol", en: "sun" }
+        - speakAloud: { sv: "stad", en: "city" }
+        - speakAloud: { sv: "hund", en: "dog" }
+        - speakAloud: { sv: "regn", en: "rain" }
+
+practice:
+  - speakAloud: { sv: "vi", en: "we", note: "v = German w." }
+  - speakAloud: { sv: "ja", en: "yes" }
+  - speakAloud: { sv: "sol", en: "sun", note: "A sharp s – never German *Sonne*." }
+  - speakAloud: { sv: "sova", en: "to sleep" }
+  - speakAloud: { sv: "sten", en: "stone", note: "s-t, not *scht*." }
+  - speakAloud: { sv: "spela", en: "to play", note: "s-p, not *schp*." }
+  - speakAloud: { sv: "stor", en: "big" }
+  - listen: { sv: "röd", en: "red", note: "A voiced d at the very end." }
+  - speakAloud: { sv: "god", en: "good" }
+  - speakAloud: { sv: "bra", en: "good", note: "Tap the r with your tongue tip." }
+  - speakAloud: { sv: "tre", en: "three" }
+  - speakAloud: { sv: "sex", en: "six" }
+  - speakAloud: { sv: "lång", en: "long, tall", note: "ng is one sound." }
+  - listen: { sv: "många", en: "many" }
+  - speakAloud: { sv: "tänka", en: "to think" }
+  - speakAloud: { sv: "regn", en: "rain", note: "gn = ng-n." }
+  - listen: { sv: "lugn", en: "calm", note: "lung-n" }
+  - speakAloud: { sv: "titta", en: "to look", note: "Hold the double t." }
+  - read: { sv: "flicka", en: "girl", note: "ck = k after a short vowel." }
+  - read: { sv: "stad", en: "city", note: "Like German *Stadt*, but s-t, and a real d." }
+
+sounds:
+  - id: s-sp-st
+    title: Sharp s, plain sp and st
+    words: ["sol", "sten", "spela", "stad", "stor", "sova"]
+    hint: Swedish s is never voiced, and sp/st never become schp/scht.
+  - id: ng-gn
+    title: ng and gn
+    words: ["ung", "lång", "många", "regn", "lugn"]
+    hint: ng is one sound; gn is ng + n.
