@@ -1,17 +1,8 @@
 id: G01
 introduces: [jag, du, han, hon, vi, ni, de, det, vara, ja, nej, och, glad, troett, haer, daer]
-intro: |
-  Your first grammar lesson brings great news: **Swedish verbs don't change with the person.** Where German juggles *bin, bist, ist, sind, seid* and English *am, are, is*, Swedish just says **är** – for everyone, always.
-
-  You'll learn the words for *I, you, he, she…*, the verb *to be*, and a handful of words to build your first sentences.
+intro: "Say *I am, you are, she is* – all with one word: [[är]]."
 
 teach:
-  - text:
-      title: Who's who
-      md: |
-        Personal pronouns are among the most frequent words in any language – [[jag]] (*I*) is the single most common word in Swedish film and TV dialogue.
-
-        Here come the first four. Listen to each one, and look at its memory hook.
   - words: [jag, du, han, hon]
   - practice:
       title: Quick check
@@ -23,8 +14,8 @@ teach:
   - words: [vi, ni, de, det]
   - table:
       title: All the pronouns
-      md: |
-        Notice: [[ni]] is *you* for **several** people, like German {de:ihr}. And Sweden basically never uses a polite *Sie*: everyone – your boss, the king's guard, a stranger – is [[du]].
+      big: "[[du]] = one person. [[ni]] = several – {de:ihr}."
+      md: "No polite *Sie* – everyone is [[du]]."
       head: ["Swedish", "German", "English"]
       rows:
         - ["[[jag]]", "ich", "I"]
@@ -43,45 +34,50 @@ teach:
         - speak: { en: "it", sv: "det" }
         - listen: { sv: "ni", en: "you (several people)" }
   - words: [vara]
-  - rule:
-      title: One form for everyone
-      md: |
-        The present tense of [[vara]] (*to be*) is [[är]] – and it's the same for **every** person.
-
-        This isn't a special trick of *vara*: **no** Swedish verb changes with the person. Learn one form, use it with everyone. Compared with German, that's a whole table you never have to memorise.
   - compare:
-      title: German juggles, Swedish relaxes
+      title: One form for everyone
+      big: "[[är]] for **everyone**. No {de:bin, bist, ist}."
+      md: "**No** Swedish verb changes with the person."
       rows:
-        - { sv: "jag är", de: "ich bin", en: "I am" }
-        - { sv: "du är", de: "du bist", en: "you are" }
-        - { sv: "han är · hon är", de: "er ist · sie ist", en: "he is · she is" }
-        - { sv: "vi är", de: "wir sind", en: "we are" }
-        - { sv: "ni är", de: "ihr seid", en: "you are (several people)" }
-        - { sv: "de är", de: "sie sind", en: "they are" }
+        - { sv: "jag är", de: "ich **bin**", en: "I am" }
+        - { sv: "du är", de: "du **bist**", en: "you are" }
+        - { sv: "han är · hon är", de: "er **ist** · sie **ist**", en: "he is · she is" }
+        - { sv: "vi är", de: "wir **sind**", en: "we are" }
+        - { sv: "ni är", de: "ihr **seid**", en: "you are (several people)" }
+        - { sv: "de är", de: "sie **sind**", en: "they are" }
   - words: [glad, troett, haer, daer, ja, nej, och]
   - examples:
-      title: Your first sentences
-      md: Tap a sentence to hear it. The word order is the same as in English and German.
+      title: First sentences
+      big: "Same word order as English and German."
       items:
         - { sv: "Jag är glad.", en: "I am happy.", de: "Ich bin froh." }
         - { sv: "Du är trött.", en: "You are tired.", de: "Du bist müde." }
         - { sv: "Hon är här.", en: "She is here.", de: "Sie ist hier." }
         - { sv: "Vi är där.", en: "We are there.", de: "Wir sind dort." }
+        - { sv: "Jag är här och du är där.", en: "I'm here and you're there.", de: "Ich bin hier und du bist dort." }
+  - examples:
+      title: "It's me"
+      big: "*It's me* = [[Det är jag]] – {de:Das bin ich}."
+      items:
+        - { sv: "Det är jag.", en: "It's me.", de: "Das bin ich." }
         - { sv: "Ja, det är han.", en: "Yes, it's him.", de: "Ja, das ist er." }
-        - { sv: "Jag är här och du är där.", en: "I'm here and you're there.", accept: ["Jag är här och ni är där."] }
-  - rule:
-      title: Three spoken shortcuts
-      md: |
-        - [[jag]] is usually said **ja** – the g disappears.
-        - [[de]] (*they*) is said **dom**.
-        - [[det]] (*it*) is usually said **de** – the t disappears.
-
-        You write *jag*, *de* and *det*, but you'll hear *ja*, *dom* and *de* all the time. So the *de* you hear is usually **det**.
+        - { sv: "Nej, det är hon.", en: "No, it's her.", de: "Nein, das ist sie." }
+        - { sv: "Ja, det är vi.", en: "Yes, it's us.", de: "Ja, das sind wir." }
+  - table:
+      title: Spoken shortcuts
+      big: "Write [[de]], say *dom*."
+      md: "So a *de* you hear is usually [[det]]."
+      head: ["Write", "Say", "Meaning"]
+      rows:
+        - ["[[jag]]", "*ja*", "I"]
+        - ["[[de]]", "*dom*", "they"]
+        - ["[[det]]", "*de*", "it"]
   - practice:
       title: Build a sentence
       items:
         - type: { en: "I am tired.", sv: "Jag är trött." }
         - speak: { en: "She is happy.", sv: "Hon är glad." }
+        - type: { en: "It's me.", sv: "Det är jag.", note: "Like *Das bin ich* – **jag**, not *me*." }
         - read: { sv: "De är här.", en: "They are here." }
         - type: { en: "We are there.", sv: "Vi är där." }
 

@@ -1,84 +1,80 @@
 id: P4
-intro: |
-  Here's the rule that makes Swedish spelling look stranger than it is: **g, k and sk change their sound before the soft vowels e, i, y, ä, ö**. Once you know it, words like [[göra]], [[köpa]] and [[sked]] read themselves.
-
-  You'll also meet the letters Swedish writes but never says.
+intro: "**g**, **k** and **sk** go soft before **e i y ä ö**. Plus silent letters."
 
 teach:
-  - rule:
-      title: Hard vowels and soft vowels
-      md: |
-        Swedish splits its vowels into two teams:
-
-        - **hard:** a, o, u, å
-        - **soft:** e, i, y, ä, ö
-
-        Before a **hard** vowel, g, k and sk sound normal. Before a **soft** vowel – at the start of a stressed syllable – they soften.
-
-        English does something similar with *c* and *g*: *cat* vs *city*, *game* vs *gem*. Swedish just does it more consistently.
+  - compare:
+      title: Two vowel teams
+      big: "**e i y ä ö** soften g, k and sk."
+      md: "**a o u å** don't – like English {en:game} vs {en:gem}."
+      rows:
+        - { sv: "gå", en: "to go – hard g" }
+        - { sv: "ge", en: "to give – soft: *je*" }
+        - { sv: "katt", en: "cat – hard k" }
+        - { sv: "köpa", en: "to buy – soft k" }
+        - { sv: "skola", en: "school – hard sk" }
+        - { sv: "sked", en: "spoon – soft sk" }
 
   - sound:
-      title: G before soft vowels = j
+      title: Soft g
       letters: "g + e i y ä ö"
       ipa: "j"
-      md: |
-        Before a soft vowel, **g sounds like j** (German j, English y): [[ge]] (*to give*) sounds like German *je*.
-
-        Before a hard vowel it stays a normal g: [[gå]], [[god]], [[gul]].
+      big: "Soft **g** sounds like **j**."
       de: "*ge* klingt wie *je*"
-      en: "*ge* sounds like *yay*, without the glide"
+      en: "*ge* = *yay*, no glide"
       examples: ["ge|to give", "göra|to do, make", "gärna|gladly", "gilla|to like", "gå|to go (hard g)", "god|good (hard g)"]
 
   - sound:
-      title: K before soft vowels = the tj-sound
+      title: Soft k
       letters: "k + e i y ä ö"
       ipa: "ɕ"
-      md: |
-        Before a soft vowel, **k** becomes a soft hissing sound – almost exactly the **German ich-Laut** (*ich, Milch*). Swedes call it the *tj-ljud*.
-
-        [[köpa]] (*to buy*) starts like German *ch* in *ich*, followed by ö.
-      de: "fast genau der *ich*-Laut"
-      en: "like the *h* in *huge*, said with more air"
+      big: "Soft **k** = the German **ich**-sound."
+      md: "Swedes call it the *tj*-sound."
+      de: "*ich*, *Milch*"
+      en: "the *h* in *huge*, with more air"
       examples: ["köpa|to buy", "kär|in love", "kyrka|church", "kök|kitchen", "känna|to know, to feel", "katt|cat (hard k)"]
-
-  - sound:
-      title: SK before soft vowels = the sj-sound
-      letters: "sk + e i y ä ö"
-      ipa: "ɧ"
-      md: |
-        Before a soft vowel, **sk** turns into the famous **sj-sound** – you'll practise it properly in the next level. For now: a breathy *hw* with rounded lips, close to German *ach* said with pouted lips.
-
-        Before a hard vowel, sk stays s + k: [[skola]].
-      de: "*sk* vor weichem Vokal: wie *ach* mit gerundeten Lippen"
-      en: "like *wh* with rounded lips and lots of air"
-      examples: ["sked|spoon", "skön|comfortable, nice", "skina|to shine", "skola|school (hard sk)", "sko|shoe (hard sk)"]
-
-  - rule:
-      title: When the rule doesn't apply
-      md: |
-        - In **unstressed endings** k and g stay hard: [[pojke]] (*boy*), [[mage]] (*stomach*).
-        - Some **loanwords** keep a hard k or g: [[kilo]], [[gitarr]]. So does one everyday word you'll hear all the time: [[kille]] (*guy*) has a plain k.
-        - After **l** or **r** at the end of a word, **g sounds like j**: [[berg]] (*mountain*) is *ber-j*, [[helg]] (*weekend*) is *hel-j*, [[arg]] (*angry*) is *ar-j*.
-
-  - sound:
-      title: Silent letters before j
-      letters: "dj · gj · hj · lj"
-      ipa: "j"
-      md: |
-        In these four combinations at the start of a word, the first letter is **silent** and you just say **j**:
-
-        [[djur]] (*animal*) = *jur*, [[gjorde]] (*did*) = *jorde*, [[hjälp]] (*help*) = *jälp*, [[ljus]] (*light*) = *jus*.
-      de: "*hjälp* klingt wie *jelp*"
-      en: "*hjälp* sounds like *yelp*"
-      examples: ["djur|animal", "gjorde|did", "hjälpa|to help", "hjärta|heart", "ljus|light"]
 
   - sound:
       title: tj and kj
       letters: "tj · kj"
       ipa: "ɕ"
-      md: |
-        **tj** and **kj** are two more spellings of the soft **tj-sound** (the German ich-Laut): [[tjugo]] (*twenty*), [[tjej]] (*girl*), [[kjol]] (*skirt*).
+      big: "**tj**, **kj**: the same *ich*-sound."
       examples: ["tjugo|twenty", "tjej|girl", "tjänst|service, favour", "kjol|skirt"]
+
+  - sound:
+      title: Soft sk
+      letters: "sk + e i y ä ö"
+      ipa: "ɧ"
+      big: "Soft **sk** = the **sj**-sound."
+      de: "wie *ach*, mit runden Lippen"
+      en: "*wh* with round lips and lots of air"
+      examples: ["sked|spoon", "skön|comfortable, nice", "skina|to shine", "skola|school (hard sk)", "sko|shoe (hard sk)"]
+
+  - compare:
+      title: Stays hard
+      big: "Unstressed ending? **k** and **g** stay hard."
+      rows:
+        - { sv: "pojke", en: "boy" }
+        - { sv: "mage", en: "stomach" }
+        - { sv: "boken", en: "the book" }
+        - { sv: "kille", en: "guy – hard k: the big exception!" }
+
+  - compare:
+      title: rg and lg
+      big: "Final **rg**, **lg**: the g says **j**."
+      rows:
+        - { sv: "berg", de: "*Berg*", en: "mountain – *ber-j*" }
+        - { sv: "helg", en: "weekend – *hel-j*" }
+        - { sv: "arg", en: "angry – *ar-j*" }
+
+  - compare:
+      title: Silent letters
+      big: "**dj**, **gj**, **hj**, **lj** at the start: just **j**."
+      rows:
+        - { sv: "djur", de: "*Tier*", en: "animal – *jur*" }
+        - { sv: "gjorde", en: "did – *jorde*" }
+        - { sv: "hjälp", de: "*Hilfe*", en: "help – sounds like *yelp*" }
+        - { sv: "hjärta", de: "*Herz*", en: "heart" }
+        - { sv: "ljus", de: "*Licht*", en: "light – *jus*" }
 
   - practice:
       title: Hard or soft?
@@ -116,7 +112,7 @@ sounds:
   - id: soft-g
     title: Soft g = j
     words: ["ge", "göra", "gärna", "gilla", "berg", "helg"]
-    hint: Before e, i, y, ä, ö – and after l or r at the end – g sounds like j.
+    hint: "g = j before soft vowels – and in *berg*, *helg*."
   - id: tj-sound
     title: The tj-sound
     words: ["köpa", "kyrka", "kök", "tjugo", "tjej", "kjol"]
@@ -124,4 +120,4 @@ sounds:
   - id: silent-letters
     title: Silent letters before j
     words: ["djur", "gjorde", "hjälp", "hjärta", "ljus"]
-    hint: In dj, gj, hj and lj you only say the j.
+    hint: "dj, gj, hj, lj: say only the j."

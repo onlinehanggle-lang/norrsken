@@ -11,12 +11,14 @@
 
 <article class="tc glass enter k-{step.k}">
   {#if step.k === 'rule'}
-    <div class="rulehead"><Icon name="bulb" size={20} /> <span class="label">Rule</span></div>
+    <div class="rulehead"><Icon name="bulb" size={18} /> <h2 class="title">{step.title ?? 'Rule'}</h2></div>
+  {:else if step.title}
+    <h2 class="title">{step.title}</h2>
   {/if}
-  {#if step.title}<h2 class="title">{step.title}</h2>{/if}
+  {#if step.big && step.k !== 'sound'}<p class="big"><Md text={step.big} inline /></p>{/if}
 
   {#if step.k === 'text' || step.k === 'rule'}
-    <Md text={step.md} />
+    {#if step.md}<Md text={step.md} />{/if}
   {:else if step.k === 'compare'}
     {#if step.md}<Md text={step.md} />{/if}
     <div class="rows">
@@ -59,7 +61,8 @@
       <div class="letters sv">{step.letters}</div>
       {#if step.ipa}<div class="ipa num">[{step.ipa}]</div>{/if}
     </div>
-    <Md text={step.md} />
+    {#if step.big}<p class="big"><Md text={step.big} inline /></p>{/if}
+    {#if step.md}<Md text={step.md} />{/if}
     {#if step.de && settings.showGerman}<div class="line"><span class="badge de">DE</span><Md text={step.de} inline /></div>{/if}
     {#if step.en}<div class="line"><span class="badge en">EN</span><Md text={step.en} inline /></div>{/if}
     <div class="soundwords">
@@ -91,32 +94,58 @@
     gap: 8px;
     color: var(--violet);
   }
-  .rulehead .label {
+  .rulehead .title {
     color: var(--violet);
   }
   .title {
-    font-size: 24px;
+    font-size: 15px;
+    font-weight: 650;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-2);
+  }
+  .big {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: #fff;
+  }
+  .big :global(.md) {
+    font-size: inherit;
+    line-height: inherit;
+    color: inherit;
+  }
+  .big :global(strong) {
+    font-weight: 700;
+    color: var(--teal);
+  }
+  .tc > :global(.md) {
+    font-size: 19px;
+    line-height: 1.45;
   }
   .rows {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
   }
   .crow {
-    padding: 12px 14px;
+    padding: 10px 14px;
     border-radius: 18px;
     background: var(--glass);
     border: 1px solid var(--line);
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 3px;
   }
   .svline {
     display: flex;
     align-items: center;
     gap: 8px;
-    font-size: 20px;
-    font-weight: 600;
+    font-size: 22px;
+    font-weight: 650;
     text-align: left;
     color: #fff;
   }
@@ -136,7 +165,7 @@
     color: var(--text-2);
   }
   .cnote {
-    font-size: 14.5px;
+    font-size: 15px;
     color: var(--text-3);
   }
   .tablewrap {
@@ -151,7 +180,7 @@
   }
   th {
     text-align: left;
-    padding: 10px 12px;
+    padding: 9px 10px;
     background: rgba(142, 124, 240, 0.12);
     color: var(--text-2);
     font-weight: 600;
@@ -159,8 +188,11 @@
     white-space: nowrap;
   }
   td {
-    padding: 10px 12px;
+    padding: 9px 10px;
     border-top: 1px solid var(--line);
+  }
+  /* The Swedish column stays on one line; German and English wrap on narrow phones. */
+  td:first-child {
     white-space: nowrap;
   }
   .ex {
@@ -175,13 +207,13 @@
     text-align: left;
   }
   .exsv {
-    font-size: 19px;
-    font-weight: 600;
+    font-size: 21px;
+    font-weight: 650;
     color: #fff;
   }
   .de {
     color: var(--amber);
-    font-size: 14.5px;
+    font-size: 15.5px;
   }
   .sound {
     display: flex;
@@ -223,7 +255,7 @@
     min-width: 0;
   }
   .swt .sv {
-    font-size: 18px;
+    font-size: 20px;
     font-weight: 600;
   }
 </style>

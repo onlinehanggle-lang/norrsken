@@ -1,43 +1,29 @@
 id: G05
 introduces: [en, ett, den]
-intro: |
-  Every Swedish noun is either an **en**-word or an **ett**-word. German has three genders – *der, die, das*. Swedish had three as well, but merged its *der* and *die* into **en** and kept its *das* as **ett**.
-
-  Even better: the articles never change. Where German shuffles *ein, einen, einem, eines*, Swedish just says **en** or **ett** – every time.
+intro: "Two genders, not three: **en** and **ett**. German *das* hints at **ett**."
 
 teach:
-  - text:
-      title: Two genders instead of three
-      md: |
-        Swedish once had three genders, just like German. Then masculine and feminine melted into one **common gender** – the **en**-words. The neuter survived as the **ett**-words.
-
-        So *a/an* comes in two flavours: [[en]] for about three nouns in four, [[ett]] for the rest.
   - words: [en, ett]
   - table:
-      title: Your nouns so far
-      md: |
-        Here are all the nouns you know, side by side with German. See how {de:das} keeps pointing to [[ett]] – and spot the rebel.
+      title: "der, die → en"
+      big: "{de:der} or {de:die}? Usually **en**."
+      md: "People: almost always **en**. Unsure? Guess **en**."
       head: ["Swedish", "German", "English"]
       rows:
         - ["[[en dag]]", "der Tag", "a day"]
         - ["[[en vän]]", "der Freund", "a friend"]
         - ["[[en pappa]]", "der Papa", "a dad"]
         - ["[[en mamma]]", "die Mama", "a mom"]
-        - ["[[en bil]]", "**das** Auto (!)", "a car"]
+  - table:
+      title: The das-hint
+      big: "{de:das}? Often **ett**. Not always!"
+      head: ["Swedish", "German", "English"]
+      rows:
         - ["[[ett hus]]", "das Haus", "a house"]
-        - ["[[ett barn]]", "das Kind", "a child"]
         - ["[[ett land]]", "das Land", "a country"]
         - ["[[ett år]]", "das Jahr", "a year"]
-  - rule:
-      title: The das-hint
-      md: |
-        - German {de:der} or {de:die} → usually [[en]]: *der Tag* → [[en dag]], *die Mama* → [[en mamma]].
-        - German {de:das} → often [[ett]]: *das Haus* → [[ett hus]], *das Jahr* → [[ett år]].
-        - It's a hint, not a law – and it works best when the words are related, like *Haus – hus*. *Auto* and *bil* aren't: *das Auto*, but [[en bil]].
-
-        **People are almost always en-words:** [[en mamma]], [[en pappa]], [[en vän]]. The famous exception is [[ett barn]] – neuter, just like *das Kind*.
-
-        Since no rule is perfect, learn every noun **with** its article: not *bil* but [[en bil]]. That's why the app asks for *a car*, never just *car*. Stuck? Guess **en** – you'll be right three times out of four.
+        - ["[[ett barn]]", "das Kind", "a child"]
+        - ["[[en bil]]", "**das** Auto (!)", "a car"]
   - practice:
       title: en or ett?
       items:
@@ -47,30 +33,22 @@ teach:
         - read: { sv: "en vän", en: "a friend", note: "People are almost always en-words." }
         - listen: { sv: "ett år", en: "a year" }
   - compare:
-      title: No einen, no einem
-      md: German bends *ein* for every case. Swedish doesn't bother – [[en]] stays [[en]], whatever the sentence does with it.
+      title: en never changes
+      big: "No {de:einen}, no {de:einem}. Always [[en]]."
       rows:
         - { sv: "Det är en vän.", de: "Das ist **ein** Freund.", en: "That's a friend." }
         - { sv: "Jag har en vän.", de: "Ich habe **einen** Freund.", en: "I have a friend." }
         - { sv: "Hon är här med en vän.", de: "Sie ist mit **einem** Freund hier.", en: "She's here with a friend." }
-  - rule:
-      title: a = one
-      md: |
-        You've already met [[en]] as *one* – it's the very same word as *a*. Like German *ein*, [[en]] and [[ett]] mean both. English is the odd one out with two words.
-
-        When it means *one*, you stress it (and the **e** of *en* gets long): [[Vi har bara en bil.]] – *We only have one car.*
-
-        And when Swedes count, they start with [[ett]] – like German *eins*.
-  - examples:
-      title: a or one?
-      md: "Tap a sentence to hear it. After [[bara]] (*only*), **en** or **ett** usually means *one*. And where German needs *einen Tag*, Swedish stays put."
-      items:
-        - { sv: "Jag har en bil.", en: "I have a car.", de: "Ich habe ein Auto." }
-        - { sv: "Vi har ett hus.", en: "We have a house.", de: "Wir haben ein Haus." }
-        - { sv: "Hon har ett barn.", en: "She has a child.", de: "Sie hat ein Kind." }
-        - { sv: "Det tar en dag.", en: "It takes a day.", de: "Das dauert einen Tag." }
-        - { sv: "Det tar bara ett år.", en: "It only takes one year.", de: "Das dauert nur ein Jahr." }
-        - { sv: "Han har bara ett barn.", en: "He only has one child.", de: "Er hat nur ein Kind." }
+        - { sv: "Det tar en dag.", de: "Das dauert **einen** Tag.", en: "It takes a day." }
+  - compare:
+      title: "a = one"
+      big: "[[en]], [[ett]] = *a* and *one* – like {de:ein}."
+      md: "Meaning *one*? Just stress it."
+      rows:
+        - { sv: "Jag har en bil.", de: "Ich habe **ein** Auto.", en: "I have **a** car." }
+        - { sv: "Vi har bara en bil.", de: "Wir haben nur **ein** Auto.", en: "We only have **one** car." }
+        - { sv: "Hon har ett barn.", de: "Sie hat **ein** Kind.", en: "She has **a** child." }
+        - { sv: "Han har bara ett barn.", de: "Er hat nur **ein** Kind.", en: "He only has **one** child." }
   - practice:
       title: Build a sentence
       items:
@@ -80,22 +58,15 @@ teach:
         - read: { sv: "Jag kommer med en vän.", en: "I'm coming with a friend.", de: "Ich komme mit einem Freund.", note: "German *mit einem* – Swedish just **med en**." }
         - listen: { sv: "Hon har bara en vän.", en: "She only has one friend.", de: "Sie hat nur einen Freund." }
   - words: [den]
-  - rule:
-      title: "it: den or det"
-      md: |
-        German picks *er, sie* or *es* to match the noun. Swedish does the same – with just two words:
-
-        - an **en**-word becomes [[den]]: [[Har du en bil? – Ja, den är här.]]
-        - an **ett**-word becomes [[det]]: [[Har du ett hus? – Ja, det är där.]]
-
-        English says *it* for everything. So think German – but with the **Swedish** gender: *das Auto → es*, but [[en bil]] → [[den]].
   - compare:
-      title: Three languages, one idea
-      md: "German and Swedish both let the noun choose – English just says *it*. Watch the middle row: that's where German and Swedish part ways."
+      title: den or det
+      big: "*it*: **en**-word → [[den]]. **ett**-word → [[det]]."
+      md: "Like {de:er, sie, es} – but by the **Swedish** gender."
       rows:
-        - { sv: "Jag har en bil. Den är stor.", de: "Ich habe einen Wagen. **Er** ist groß.", en: "I have a car. **It**'s big.", note: "*der Wagen* is masculine, so German says **er** – and Swedish **den**, because it's **en** bil." }
-        - { sv: "Hon har en bil, men den är liten.", de: "Sie hat ein Auto, aber **es** ist klein.", en: "She has a car, but **it**'s small.", note: "German says **es** for *das Auto* – Swedish follows **en bil**: **den**." }
-        - { sv: "Vi har ett hus, men det är i ett annat land.", de: "Wir haben ein Haus, aber **es** ist in einem anderen Land.", en: "We have a house, but **it**'s in another country.", note: "**ett** hus → **det**. And **annat**, not *annan*: an ett-word puts a **t** on it – more on that in a moment." }
+        - { sv: "Jag har en bil. Den är stor.", de: "Ich habe ein Auto. **Es** ist groß.", en: "I have a car. **It**'s big.", note: "**en** bil → **den**" }
+        - { sv: "Hon har en bil, men den är liten.", de: "Sie hat ein Auto, aber **es** ist klein.", en: "She has a car, but **it**'s small." }
+        - { sv: "Har du ett hus? – Ja, det är där.", de: "Hast du ein Haus? – Ja, **es** ist dort.", en: "Do you have a house? – Yes, **it**'s there.", note: "**ett** hus → **det**" }
+        - { sv: "Jag har en vän. Hon är här.", de: "Ich habe eine Freundin. **Sie** ist hier.", en: "I have a friend. **She**'s here.", note: "People: **han** or **hon** – never **den**." }
   - practice:
       title: den or det?
       items:
@@ -103,40 +74,36 @@ teach:
         - speak: { en: "We have a house, but it isn't here.", sv: "Vi har ett hus, men det är inte här.", note: "**ett** hus → **det** – and **inte** right after the verb." }
         - read: { sv: "Har du en bil? – Ja, men den är liten.", en: "Do you have a car? – Yes, but it's small.", de: "Hast du ein Auto? – Ja, aber es ist klein.", note: "German **es** for *das Auto* – Swedish **den** for **en bil**." }
         - listen: { sv: "Har du ett hus här? – Nej, det är i ett annat land.", en: "Do you have a house here? – No, it's in another country.", de: "Hast du hier ein Haus? – Nein, es ist in einem anderen Land." }
-  - rule:
-      title: Pointing? Always det
-      md: |
-        To **point at** or **introduce** something, Swedish says [[det är]] – whatever the gender. German does exactly the same with *das ist*:
-
-        - [[Det är en bil.]] – *Das ist ein Auto.*
-        - [[Det är ett hus.]] – *Das ist ein Haus.*
-        - [[Det är en vän.]] – *Das ist ein Freund.*
-
-        Talk **about** it afterwards, and the gender kicks in: [[Det är en bil. Den är stor.]]
-
-        And an *it* that stands for no noun at all is always [[det]], like German *es*: [[Det tar en dag.]] – *Es dauert einen Tag.*
-
-        People are [[han]] or [[hon]], not [[den]]: [[Har du en vän här? – Ja, han är där.]]
+  - compare:
+      title: Always det
+      big: "Pointing, or no noun? Always [[det]]."
+      rows:
+        - { sv: "Det är en bil.", de: "**Das** ist ein Auto.", en: "**That**'s a car." }
+        - { sv: "Det är ett hus.", de: "**Das** ist ein Haus.", en: "**That**'s a house." }
+        - { sv: "Det är en bil. Den är liten.", de: "Das ist ein Auto. Es ist klein.", en: "It's a car. It's small.", note: "**det** points – **den** talks about it." }
+        - { sv: "Det tar bara ett år.", de: "**Es** dauert nur ein Jahr.", en: "**It** only takes one year.", note: "No noun behind this *it* → **det**." }
   - table:
       title: Spot the t
-      md: |
-        Ett-words leave a **t**-trail: [[ett]] · [[det]] · [[inget]] · [[annat]].
-
-        German neuter leaves an *s* instead – no coincidence, since Swedish **t** often matches German **s**: *das* → [[det]], *eins* → [[ett]], *ein anderes Jahr* → [[ett annat år]]. But *ein anderer Tag* → [[en annan dag]]: no t.
-
-        And [[ingen]] works like German *kein*: [[Jag har ingen bil.]] – *Ich habe kein Auto.*
-
-        Adjectives join the t-club in a later lesson. For now, just spot it.
+      big: "**ett**-words leave a **t**-trail."
       head: ["English", "en-word", "ett-word"]
       rows:
         - ["a …", "[[en bil]]", "[[ett hus]]"]
         - ["it", "[[den]]", "[[det]]"]
         - ["no …", "[[ingen bil]]", "[[inget hus]]"]
         - ["another …", "[[en annan bil]]", "[[ett annat hus]]"]
+  - compare:
+      title: ingen, annan
+      big: "[[ingen]] = {de:kein}. [[annan]] = {de:andere}."
+      rows:
+        - { sv: "Jag har ingen bil.", de: "Ich habe **kein** Auto.", en: "I have **no** car." }
+        - { sv: "Vi har inget hus.", de: "Wir haben **kein** Haus.", en: "We have **no** house.", note: "**ett** hus → **inget**" }
+        - { sv: "Vi kommer en annan dag.", de: "Wir kommen an einem **anderen** Tag.", en: "We'll come **another** day." }
+        - { sv: "Hon kommer från ett annat land.", de: "Sie kommt aus einem **anderen** Land.", en: "She comes from **another** country.", note: "**ett** land → **annat**" }
+        - { sv: "Det är en annan bil.", de: "Das ist ein **anderes** Auto.", en: "That's a **different** car.", note: "*anderes* – but **en** bil: no **t**." }
   - practice:
       title: Follow the gender
       items:
-        - type: { en: "That's a car.", sv: "Det är en bil.", accept: ["Det där är en bil."], note: "Pointing: always **det är** – even for an **en**-word, just like German *das ist*." }
+        - type: { en: "That's a car.", sv: "Det är en bil.", accept: ["Det där är en bil."], note: "Pointing: always **det är** – even for **en**-words, like *das ist*." }
         - type: { en: "I have no car.", sv: "Jag har ingen bil.", accept: ["Jag har inte någon bil."], note: "**ingen** = *kein*: *Ich habe kein Auto.*" }
         - speak: { en: "We have no house.", sv: "Vi har inget hus.", accept: ["Vi har inte något hus."], note: "**ett** hus → **inget**. There's the t!" }
         - read: { sv: "Det är en bil. Den är liten.", en: "It's a car. It's small.", note: "**Det** points at it, **den** talks about it." }
@@ -154,7 +121,7 @@ practice:
   - speak: { en: "We have a house.", sv: "Vi har ett hus." }
   - type: { en: "They need a house.", sv: "De behöver ett hus.", note: "**de** – said *dom*." }
   - listen: { sv: "Han har bara ett barn.", en: "He only has one child.", de: "Er hat nur ein Kind." }
-  - type: { en: "It only takes a day.", sv: "Det tar bara en dag.", note: "No noun behind this *it* – so **det**, never *den*. German says *es dauert*." }
+  - type: { en: "It only takes a day.", sv: "Det tar bara en dag.", note: "No noun behind this *it* → **det**, like *es dauert*." }
   - speak: { en: "We only have one car.", sv: "Vi har bara en bil.", note: "*one* = **en**, just stressed." }
   - type: { en: "I need a friend.", sv: "Jag behöver en vän." }
   - read: { sv: "Vi är här i ett år.", en: "We're here for a year.", de: "Wir sind ein Jahr lang hier.", note: "**i ett år** = *for a year* – German *ein Jahr lang*." }
@@ -165,7 +132,7 @@ practice:
   - read: { sv: "Har du en bil? – Ja, den är här.", en: "Do you have a car? – Yes, it's here.", de: "Hast du ein Auto? – Ja, es ist hier.", note: "German **es** for *das Auto* – Swedish **den** for **en bil**." }
   - speak: { en: "It's a car. It's small.", sv: "Det är en bil. Den är liten.", note: "**Det** points, then **den** refers back to *en bil*." }
   - type: { en: "Do you have a house? – Yes, it's there.", sv: "Har du ett hus? – Ja, det är där.", accept: ["Har ni ett hus? – Ja, det är där."], note: "**ett** hus → **det**." }
-  - speak: { en: "I have a friend. She's here.", sv: "Jag har en vän. Hon är här.", note: "**en** vän – but a friend is a person: **hon** or **han**, never **den**." }
+  - speak: { en: "I have a friend. She's here.", sv: "Jag har en vän. Hon är här.", note: "A friend is a person: **hon** or **han**, never **den**." }
   - read: { sv: "Vi har inget hus.", en: "We don't have a house.", de: "Wir haben kein Haus.", note: "**ett** hus → **inget**." }
   - type: { en: "He has no car.", sv: "Han har ingen bil.", accept: ["Han har inte någon bil."], note: "Like German *Er hat kein Auto*." }
   - listen: { sv: "Har ni ett hus? – Ja, men det är i ett annat land.", en: "Do you (all) have a house? – Yes, but it's in another country.", de: "Habt ihr ein Haus? – Ja, aber es ist in einem anderen Land." }
@@ -177,7 +144,7 @@ practice:
 patterns:
   - id: en-ett
     title: "en or ett"
-    md: "Every noun is an en-word or an ett-word – and the choice carries on: den/det, ingen/inget, annan/annat."
+    md: "en-word or ett-word – and it carries on: den/det, ingen/inget, annan/annat."
     sentences:
       - { sv: "Jag har en bil.", en: "I have a car." }
       - { sv: "Vi har ett hus.", en: "We have a house." }

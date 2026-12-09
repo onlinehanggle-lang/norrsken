@@ -1,158 +1,115 @@
 id: G07
 introduces: []
-intro: |
-  Great news for your German brain: Swedish keeps the verb in **second place**, exactly like German. Start a sentence with **idag** and the subject has to step behind the verb – **Idag är jag trött** is word for word *Heute bin ich müde*.
-
-  English doesn't play along (*Today I am tired*), so for this lesson, let German do the thinking.
+intro: "Start with [[idag]] or [[nu]] – verb **second**, subject after. Like German."
 
 teach:
-  - text:
-      title: Seat number two
-      md: |
-        Picture a Swedish statement as a row of seats. Seat **2** belongs to the verb – [[är]], [[kommer]], [[har]] … – and the verb never gives it up.
-
-        Usually the subject sits in seat 1, so you haven't noticed a thing: [[Jag är trött.]]
-
-        But seat 1 can go to something else – a time like [[idag]] or [[nu]], a place like [[här]] or [[där]]. The verb stays put, so the subject takes the next free seat, **behind** the verb: [[Idag är jag trött.]]
   - compare:
       title: German's twin
-      md: |
-        Same seats as German, word for word. English keeps the subject up front – apart from a few fossils like *Here comes the bus*, and even those flip only with nouns (*here **he** comes*). Swedish flips every time: [[Här kommer han!]]
+      big: "Start with [[idag]]? **Verb, then subject.**"
+      md: "English rarely flips. German and Swedish do."
       rows:
-        - { sv: "Idag är jag trött.", de: "Heute bin ich müde.", en: "Today I'm tired." }
-        - { sv: "Nu kommer hon.", de: "Jetzt kommt sie.", en: "Now she's coming." }
-        - { sv: "Här är vi.", de: "Hier sind wir.", en: "Here we are." }
-        - { sv: "Där är han!", de: "Da ist er!", en: "There he is!" }
-        - { sv: "Idag har jag tid.", de: "Heute habe ich Zeit.", en: "Today I have time." }
-        - { sv: "Sedan går vi.", de: "Dann gehen wir.", en: "Then we leave.", note: "**sedan** – usually said *sen*." }
+        - { sv: "Jag är trött idag.", de: "Ich bin heute müde.", en: "I'm tired today." }
+        - { sv: "Idag är jag trött.", de: "Heute **bin ich** müde.", en: "Today I'm tired." }
+        - { sv: "Nu kommer hon.", de: "Jetzt **kommt sie**.", en: "Now she's coming." }
+        - { sv: "Här kommer han!", de: "Hier **kommt er**!", en: "Here he comes!" }
+        - { sv: "Där är han!", de: "Da **ist er**!", en: "There he is!" }
+        - { sv: "Idag har jag tid.", de: "Heute **habe ich** Zeit.", en: "Today I have time." }
   - table:
-      title: The four seats
-      md: |
-        Seat 1 can hold almost anything, seat 2 is always the verb, and the subject sits right behind it. When the subject starts the sentence itself, seat 3 simply stays empty.
-
-        Seat 1 can even hold several words: [[en dag]] (*one day*) counts as one piece.
-      head: ["1 · first", "2 · verb", "3 · subject", "rest"]
+      title: The seats
+      big: "Seat **2** is always the verb."
+      md: "[[En dag]] = one piece, one seat."
+      head: ["1", "2 · verb", "3 · subject", "rest"]
       rows:
         - ["[[Jag]]", "[[är]]", "–", "[[trött idag]]"]
         - ["[[Idag]]", "[[är]]", "[[jag]]", "[[trött]]"]
-        - ["[[Nu]]", "[[kommer]]", "[[hon]]", ""]
-        - ["[[Här]]", "[[är]]", "[[vi]]", ""]
         - ["[[Ofta]]", "[[är]]", "[[det]]", "[[så]]"]
         - ["[[Sedan]]", "[[går]]", "[[de]]", "[[ut]]"]
         - ["[[En dag]]", "[[har]]", "[[vi]]", "[[ett hus]]"]
   - practice:
       title: Seat one, seat two
       items:
-        - type: { en: "Today she's tired.", cue: "Start with **idag**.", sv: "Idag är hon trött.", accept: ["I dag är hon trött."], note: "Seat 1 **idag**, seat 2 **är**, then **hon** – *Heute ist sie müde*. (You'll also see it written **i dag**.)" }
+        - type: { en: "Today she's tired.", cue: "Start with **idag**.", sv: "Idag är hon trött.", accept: ["I dag är hon trött."], note: "*Heute ist sie müde.* Also written **i dag**." }
         - listen: { sv: "Nu kommer hon.", en: "Now she's coming.", de: "Jetzt kommt sie." }
         - speak: { en: "Here she comes!", sv: "Här kommer hon!", note: "English keeps *she* up front – Swedish flips, just like *Hier kommt sie!*" }
         - read: { sv: "Där är han!", en: "There he is!", de: "Da ist er!" }
         - type: { en: "Now I know!", sv: "Nu vet jag!", accept: ["Nu vet jag det!"], note: "{de:Jetzt weiß ich's!} – same seats." }
 
-  - rule:
+  - compare:
       title: And inte?
-      md: |
-        In the *inte* lesson, [[inte]] went straight after the verb. Now that the subject can sit behind the verb, here's the full rule: **verb – subject – inte**.
-
-        - [[Jag kommer inte.]] – subject in seat 1, so inte follows the verb.
-        - [[Idag kommer jag inte.]] – subject behind the verb, so inte follows the subject.
-
-        German does exactly the same: {de:Heute komme ich nicht.} And you've met the second order before, in questions: [[Är du inte trött?]] The little words [[ofta]] (*often*), [[aldrig]] (*never*) and [[också]] (*also*) use the very same seat.
-  - table:
-      title: The inte seat
-      md: Seat 1 changes – the order behind it doesn't.
-      head: ["1", "2 · verb", "3 · subject", "inte & co.", "rest"]
+      big: "Verb – subject – [[inte]]. Like German."
+      md: "Same seat: [[ofta]], [[aldrig]], [[också]]."
       rows:
-        - ["[[Jag]]", "[[är]]", "–", "[[inte]]", "[[trött]]"]
-        - ["[[Idag]]", "[[är]]", "[[jag]]", "[[inte]]", "[[trött]]"]
-        - ["[[Idag]]", "[[kommer]]", "[[hon]]", "[[inte]]", ""]
-        - ["[[Nu]]", "[[har]]", "[[vi]]", "[[inte]]", "[[tid]]"]
-        - ["[[Där]]", "[[är]]", "[[vi]]", "[[ofta]]", ""]
-        - ["[[Här]]", "[[är]]", "[[hon]]", "[[aldrig]]", ""]
-        - ["[[Idag]]", "[[är]]", "[[han]]", "[[också]]", "[[här]]"]
+        - { sv: "Idag kommer jag inte.", de: "Heute komme ich **nicht**.", en: "Today I'm not coming." }
+        - { sv: "Idag är hon inte här.", de: "Heute ist sie **nicht** hier.", en: "Today she isn't here." }
+        - { sv: "Nu har vi inte tid.", de: "Jetzt haben wir **keine** Zeit.", en: "Now we don't have time.", note: "*keine Zeit* = **inte tid** (or **ingen tid**)." }
+        - { sv: "Där är vi ofta.", de: "Da sind wir **oft**.", en: "We're often there." }
+        - { sv: "Här är hon aldrig.", de: "Hier ist sie **nie**.", en: "She's never here." }
   - compare:
       title: Careful, German brain
-      md: |
-        One trap: when the subject comes first, German lets *nicht* drift behind *heute*. Swedish doesn't – **inte** stays right behind the verb. Put [[idag]] first, though, and the two languages match perfectly again.
+      big: "Subject first? [[inte]] right after the verb."
       rows:
-        - { sv: "Jag kommer inte idag.", de: "Ich komme heute nicht.", en: "I'm not coming today.", note: "**inte** before **idag** – *jag kommer idag inte* sounds German, not Swedish." }
-        - { sv: "Idag kommer jag inte.", de: "Heute komme ich nicht.", en: "Today I'm not coming." }
-        - { sv: "Hon är inte här idag.", de: "Sie ist heute nicht hier.", en: "She isn't here today." }
-        - { sv: "Idag är hon inte här.", de: "Heute ist sie nicht hier.", en: "Today she isn't here." }
-        - { sv: "Idag har jag inte tid.", de: "Heute habe ich keine Zeit.", en: "Today I don't have time.", note: "German says *keine Zeit* – Swedish is happy with **inte tid** (**ingen tid** works too)." }
+        - { sv: "Jag kommer inte idag.", de: "Ich komme **heute nicht**.", en: "I'm not coming today.", note: "Not *jag kommer idag inte*!" }
+        - { sv: "Hon är inte här idag.", de: "Sie ist **heute nicht** hier.", en: "She isn't here today." }
+        - { sv: "Vi kommer inte idag.", de: "Wir kommen **heute nicht**.", en: "We aren't coming today." }
   - practice:
       title: Verb – subject – inte
       items:
         - type: { en: "She isn't coming today.", cue: "Start with **idag**.", sv: "Idag kommer hon inte.", accept: ["I dag kommer hon inte."], note: "Verb – subject – **inte**, just like *Heute kommt sie nicht*." }
-        - speak: { en: "Today he doesn't have time.", cue: "Start with **idag**.", sv: "Idag har han inte tid.", accept: ["I dag har han inte tid.", "Idag har han ingen tid.", "I dag har han ingen tid."], note: "*Heute hat er keine Zeit* – Swedish is happy with **inte tid** (**ingen tid** works too)." }
+        - speak: { en: "Today he doesn't have time.", cue: "Start with **idag**.", sv: "Idag har han inte tid.", accept: ["I dag har han inte tid.", "Idag har han ingen tid.", "I dag har han ingen tid."], note: "*keine Zeit* = **inte tid** (or **ingen tid**)." }
         - read: { sv: "Där är vi ofta.", en: "We're often there.", de: "Da sind wir oft." }
         - listen: { sv: "Här är hon aldrig.", en: "She's never here.", de: "Hier ist sie nie." }
-        - type: { en: "We aren't coming today.", sv: "Vi kommer inte idag.", accept: ["Idag kommer vi inte.", "Vi kommer inte i dag.", "I dag kommer vi inte."], note: "Subject first? Then **inte** sits right behind the verb, before **idag** – German would say *Wir kommen heute nicht*. Starting with **idag** works too: *Idag kommer vi inte*." }
+        - type: { en: "We aren't coming today.", sv: "Vi kommer inte idag.", accept: ["Idag kommer vi inte.", "Vi kommer inte i dag.", "I dag kommer vi inte."], note: "Subject first: **inte** right after the verb, before **idag**." }
 
-  - rule:
+  - compare:
       title: Start with det
-      md: |
-        Seat 1 isn't only for times and places. Remember [[Jag tror inte det]] and [[Vi gör så]] from the present-tense lesson? Swedes love to flip them: [[det]] or [[så]] goes into seat 1, pointing back at what was just said. The verb keeps seat 2, so the subject moves behind it:
-
-        - [[Det tror jag inte.]] – {de:Das glaube ich nicht.}
-        - [[Så gör vi!]] – {de:So machen wir's!}
-
-        Both orders are correct, and the flipped one is completely everyday – no special emphasis. German flips exactly the same way; in English, *That I don't believe* sounds dramatic.
+      big: "[[det]] or [[så]] first – Swedes love it."
+      rows:
+        - { sv: "Jag tror inte det.", de: "Ich glaube das nicht.", en: "I don't think so." }
+        - { sv: "Det tror jag inte.", de: "**Das** glaube ich nicht.", en: "I don't think so." }
+        - { sv: "Vi gör så.", de: "Wir machen es so.", en: "Let's do that." }
+        - { sv: "Så gör vi!", de: "**So** machen wir's!", en: "Let's do that!" }
   - examples:
       title: Everyday one-liners
-      md: You'll hear these every single day. Tap one to listen – and notice the subject behind the verb every time.
+      big: "Hear them daily. Pure German order."
       items:
         - { sv: "Det vet jag.", en: "I know.", de: "Das weiß ich." }
         - { sv: "Det vet jag inte.", en: "I don't know.", de: "Das weiß ich nicht." }
         - { sv: "Det tycker jag också.", en: "I think so too.", de: "Das finde ich auch." }
         - { sv: "Det säger du!", en: "That's what you say!", de: "Das sagst du!" }
         - { sv: "Det gör jag aldrig.", en: "I never do that.", de: "Das mache ich nie." }
-        - { sv: "Det får du inte.", en: "You're not allowed to.", de: "Das darfst du nicht." }
-        - { sv: "Det behöver du inte.", en: "You don't need to.", de: "Das brauchst du nicht." }
         - { sv: "Så är det.", en: "That's how it is.", de: "So ist es." }
-  - rule:
-      title: Words that don't take a seat
-      md: |
-        A few little words stand **in front of** seat 1 and don't count – just like German *und, aber, oder, denn*:
-
-        - [[och]], [[men]], [[eller]] and [[för]] (*because* – German *denn*)
-        - [[ja]], [[nej]] and [[hej]]
-
-        After them, you start counting from 1 again:
-
-        - [[Nej, det vet jag inte.]] – {de:Nein, das weiß ich nicht.}
-        - [[Jag kommer inte, för idag har jag inte tid.]] – {de:Ich komme nicht, denn heute habe ich keine Zeit.}
+  - compare:
+      title: Words that don't count
+      big: "[[och]], [[men]], [[för]], [[nej]]: **no** seat."
+      md: "Also [[eller]], [[ja]], [[hej]]. Like {de:und, aber, denn}."
+      rows:
+        - { sv: "Nej, det får du inte!", de: "Nein, das darfst du nicht!", en: "No, you're not allowed to!" }
+        - { sv: "Nej, det behöver du inte.", de: "Nein, das brauchst du nicht.", en: "No, you don't need to." }
+        - { sv: "Jag är trött, men idag kommer jag.", de: "Ich bin müde, aber heute komme ich.", en: "I'm tired, but today I'm coming." }
+        - { sv: "Jag kommer inte, för idag har jag inte tid.", de: "Ich komme nicht, denn heute habe ich keine Zeit.", en: "I'm not coming, because today I don't have time.", note: "**för** = *denn*." }
   - practice:
       title: Det, så and friends
       items:
-        - type: { en: "I don't know.", cue: "Start with **det**.", sv: "Det vet jag inte.", note: "{de:Das weiß ich nicht.} – *Jag vet inte* is fine too, but Swedes love starting with **det**." }
+        - type: { en: "I don't know.", cue: "Start with **det**.", sv: "Det vet jag inte.", note: "{de:Das weiß ich nicht.} *Jag vet inte* works too." }
         - listen: { sv: "Det säger du!", en: "That's what you say!", de: "Das sagst du!" }
         - speak: { en: "That's how it is.", cue: "Start with **så**.", sv: "Så är det." }
         - read: { sv: "Nej, det får du inte!", en: "No, you're not allowed to!", de: "Nein, das darfst du nicht!", note: "**nej** doesn't take a seat, so **det** is seat 1." }
-        - type: { en: "I'm tired, but today I'm coming.", sv: "Jag är trött, men idag kommer jag.", accept: ["Jag är trött, men jag kommer idag.", "Jag är trött, men i dag kommer jag.", "Jag är trött, men jag kommer i dag."], note: "**men** doesn't take a seat – after it, **idag** is seat 1 and the verb comes next." }
-  - text:
-      title: The big picture
-      md: |
-        You've been using this rule for a while already. In [[Var är du?]] the question word takes seat 1 and the verb seat 2 – same rule!
-
-        Yes/no questions simply leave seat 1 empty, so the verb moves to the very front: [[Är du trött?]]
-
-        So: **statements and question-word questions – verb in seat 2. Yes/no questions – verb in seat 1.** And one German headache you'll never have: Swedish has no rule that sends the verb to the end (*…, weil ich müde bin*).
+        - type: { en: "I'm tired, but today I'm coming.", sv: "Jag är trött, men idag kommer jag.", accept: ["Jag är trött, men jag kommer idag.", "Jag är trött, men i dag kommer jag.", "Jag är trött, men jag kommer i dag."], note: "**men** takes no seat – **idag** is seat 1." }
 
 practice:
   - type: { en: "Today I'm happy.", cue: "Start with **idag**.", sv: "Idag är jag glad.", accept: ["I dag är jag glad."] }
   - type: { en: "Now I have time.", cue: "Start with **nu**.", sv: "Nu har jag tid.", note: "{de:Jetzt habe ich Zeit.}" }
-  - type: { en: "Here I am!", sv: "Här är jag!", note: "**här** takes seat 1, so **jag** moves behind the verb – *Hier bin ich!*" }
+  - type: { en: "Here I am!", sv: "Här är jag!", note: "**här** in seat 1, **jag** after the verb – *Hier bin ich!*" }
   - type: { en: "There she is!", sv: "Där är hon!" }
   - type: { en: "He isn't coming today.", cue: "Start with **idag**.", sv: "Idag kommer han inte.", accept: ["I dag kommer han inte."], note: "Verb – subject – **inte**: *Heute kommt er nicht*." }
-  - type: { en: "We don't have time now.", cue: "Start with **nu**.", sv: "Nu har vi inte tid.", accept: ["Nu har vi ingen tid."], note: "*Jetzt haben wir keine Zeit* – Swedish is happy with **inte tid** (**ingen tid** works too)." }
+  - type: { en: "We don't have time now.", cue: "Start with **nu**.", sv: "Nu har vi inte tid.", accept: ["Nu har vi ingen tid."], note: "*keine Zeit* = **inte tid** (or **ingen tid**)." }
   - type: { en: "I don't think so.", cue: "Start with **det**.", sv: "Det tror jag inte.", note: "The flipped *jag tror inte det* – German *Das glaube ich nicht*." }
   - type: { en: "Let's do that!", cue: "Start with **så**.", sv: "Så gör vi!", accept: ["Så gör vi det!"], note: "The flipped *vi gör så* – German *So machen wir's!*" }
-  - type: { en: "Here comes Dad!", sv: "Här kommer pappa!", note: "**pappa** and **mamma** work like names – no article. English flips here too, but only because *Dad* is a noun." }
-  - type: { en: "I'm not tired today.", sv: "Jag är inte trött idag.", accept: ["Idag är jag inte trött.", "Jag är inte trött i dag.", "I dag är jag inte trött."], note: "Subject first: **inte** right behind the verb, before **idag** (German would say *heute nicht*). Starting with **idag** works too." }
-  - type: { en: "One day we'll have a house.", sv: "En dag har vi ett hus.", note: "**En dag** is one piece in seat 1. And the present tense happily covers the future." }
+  - type: { en: "Here comes Dad!", sv: "Här kommer pappa!", note: "**pappa** works like a name. English flips here too!" }
+  - type: { en: "I'm not tired today.", sv: "Jag är inte trött idag.", accept: ["Idag är jag inte trött.", "Jag är inte trött i dag.", "I dag är jag inte trött."], note: "Subject first: **inte** right after the verb, before **idag**." }
+  - type: { en: "One day we'll have a house.", sv: "En dag har vi ett hus.", note: "**En dag** = one piece in seat 1. No *will* needed." }
   - type: { en: "We're here, but today they aren't coming.", sv: "Vi är här, men idag kommer de inte.", accept: ["Vi är här, men de kommer inte idag.", "Vi är här, men i dag kommer de inte.", "Vi är här, men de kommer inte i dag."], note: "**men** doesn't take a seat. (And **de** is said *dom*.)" }
-  - speak: { en: "I'm leaving now.", cue: "Start with **nu**.", sv: "Nu går jag.", note: "A classic as you head out the door – the flipped *jag går nu*." }
+  - speak: { en: "I'm leaving now.", cue: "Start with **nu**.", sv: "Nu går jag.", note: "The classic goodbye – the flipped *jag går nu*." }
   - speak: { en: "Today everyone is here.", cue: "Start with **idag**.", sv: "Idag är alla här.", accept: ["I dag är alla här."], note: "**alla** is the subject – so it goes behind the verb, too." }
   - speak: { en: "Nobody is coming today.", cue: "Start with **idag**.", sv: "Idag kommer ingen.", accept: ["I dag kommer ingen.", "Idag kommer det ingen.", "I dag kommer det ingen."], note: "{de:Heute kommt niemand.}" }
   - speak: { en: "I know!", cue: "Start with **det**.", sv: "Det vet jag!", note: "{de:Das weiß ich!}" }
@@ -173,7 +130,7 @@ practice:
 patterns:
   - id: v2-inversion
     title: "Verb second: Idag är jag …"
-    md: "Something else in seat 1 – **idag, nu, här, det** – and the subject moves behind the verb: *Idag är jag trött*, just like *Heute bin ich müde*."
+    md: "Something else in seat 1? Verb, then subject: *Idag är jag trött*."
     sentences:
       - { sv: "Idag är jag trött.", en: "Today I'm tired.", accept: ["I dag är jag trött."] }
       - { sv: "Nu kommer hon.", en: "Now she's coming." }

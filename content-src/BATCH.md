@@ -89,3 +89,25 @@ See `content-src/grammar/G01.yaml` for the format. Rules:
 - `patterns`: 1–3 SRS patterns per lesson, each with 10–20 sentences that force the pattern. Later
   lessons may add sentences to earlier patterns with `addSentences: { <patternId>: [...] }`.
 - Accept common alternatives with `accept: [...]` and variant syntax: `(att) springa`, `dig|dej`.
+
+---------------------------------------------------------------------------------------------
+## 5. Lesson style – show, don't tell (grammar and pronunciation)
+
+The learner wants **short, big, bold, example-first** lessons. Long text is the one thing to avoid.
+`npm run validate` warns about every card that breaks these limits; a finished lesson has no style warnings.
+
+- **One idea per card.** Split rather than add text.
+- Every teaching card starts with a **`big:` line**: the rule in at most 10 words, shown large and bold.
+  Write it like a slogan: `big: "Verb first. No helpers."`, `big: "**ett** words: **-et**. **en** words: **-en**."`
+- Then **examples do the teaching**: `compare` rows, `examples` items, a small `table`, or sound
+  `examples`. 3–6 examples per card; tap-to-hear Swedish first.
+- `md` is optional: at most 1–2 short lines that the examples can't say. No paragraphs.
+- Limits (checked): `big` ≤ 10 words · title + big + md ≤ 30 words · sentences ≤ 14 words ·
+  `intro` ≤ 20 words · notes ≤ 12 words.
+- Comparisons as tiny chips, not sentences: `= {de:Bist du müde?}`, `like {en:I can}`. German first
+  where German is closer, English where English is closer.
+- Titles: 1–4 words. Intros: one line saying what you'll be able to do (`"Ask yes/no questions. Verb first – like German."`).
+- Cut: history, trivia, frequency claims, "you'll learn later", "great news", repetition of what a
+  previous card said, and anything the practice doesn't need.
+- Keep every teaching point the practice depends on – shorter, not thinner.
+- See `content-src/grammar/G03.yaml` and `content-src/pron/P1.yaml` for the model.

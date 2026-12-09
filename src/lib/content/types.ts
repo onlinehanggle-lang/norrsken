@@ -76,24 +76,27 @@ export interface ExampleSv {
   de?: string;
 }
 
+/** Teaching cards. `big` is the card's one-line rule, shown large and bold above the examples. */
 export type TeachStep =
-  | { k: 'text'; title?: string; md: string }
-  | { k: 'rule'; title?: string; md: string }
+  | { k: 'text'; title?: string; big?: string; md?: string }
+  | { k: 'rule'; title?: string; big?: string; md?: string }
   | {
       k: 'compare';
       title?: string;
+      big?: string;
       md?: string;
       rows: { sv: string; de?: string; en?: string; note?: string }[];
     }
-  | { k: 'table'; title?: string; md?: string; head: string[]; rows: string[][] }
-  | { k: 'examples'; title?: string; md?: string; items: ExampleSv[] }
+  | { k: 'table'; title?: string; big?: string; md?: string; head: string[]; rows: string[][] }
+  | { k: 'examples'; title?: string; big?: string; md?: string; items: ExampleSv[] }
   | {
       k: 'sound';
       title: string;
       /** The spelling(s) being taught, e.g. "sj · skj · stj". */
       letters: string;
       ipa?: string;
-      md: string;
+      big?: string;
+      md?: string;
       de?: string;
       en?: string;
       /** Swedish example words (plain text). */

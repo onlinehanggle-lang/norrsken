@@ -1,73 +1,72 @@
 id: P2
-intro: |
-  Three vowels make Swedish sound Swedish: **å**, **o** and **u**. They're the ones a German speaker gets wrong first – because the letters look familiar but sound different.
-
-  The trick in one line: **å sounds like German o**, **o usually sounds like German u**, and **u** is a brand-new sound.
+intro: "Say **å**, **o** and the whistled **u** like a Swede."
 
 teach:
-  - text:
-      title: The great vowel shift
-      md: |
-        Centuries ago, Swedish long vowels moved one step up in the mouth. Old *a* became **å**, old *o* became the sound of German **u**, and old *u* moved forward into a whistled sound.
-
-        The spelling of o and u stayed (only the new å-sound got a letter of its own). That's why [[bok]] (*book*) is said like German *Buch*, and [[båt]] (*boat*) just like German *Boot*.
-
   - sound:
-      title: The letter Å = German o
+      title: The letter Å
       letters: "å"
       ipa: "oː · ɔ"
-      md: |
-        **Long å** is German *Boot* or *Sohn* – a pure, rounded o. Don't let it glide into *oh-oo* like English *go*.
-
-        **Short å** is German *Sonne* or *offen*.
-      de: "long: *Boot, Sohn* · short: *Sonne, offen*"
-      en: "long: *saw* with rounded lips · short: *hot* (British)"
-      examples: ["två|two", "gå|to go", "år|year", "båt|boat", "på|on", "åtta|eight", "måste|must"]
+      big: "**å** = German **o**. Pure – no glide."
+      de: "*Boot*, *Sohn* · kurz: *Sonne*"
+      en: "*saw* with round lips – not *go* · short: British *hot*"
+      examples: ["två|two", "gå|to go", "år|year", "båt|boat", "på|on", "åtta|eight"]
 
   - sound:
-      title: The letter O – usually German u
+      title: The letter O
       letters: "o"
       ipa: "uː · ʊ · oː · ɔ"
-      md: |
-        Most of the time, Swedish **o** is pronounced like German **u**: long in [[bo]] (*to live*), [[stor]] (*big*), [[bok]] (*book*), [[sol]] (*sun*); short in [[ost]] (*cheese*).
-
-        But in some very common words, **o sounds like å** instead: [[och]], [[komma]], [[sova]], [[son]].
-
-        The spelling doesn't tell you which – so the app always shows the pronunciation, and you learn each word with its sound.
-      de: "meistens wie *u* in *Buch*; manchmal wie *o* in *Sohn* oder *Sonne*"
-      en: "usually like *food*; sometimes like *law*"
-      examples: ["bo|to live", "stor|big", "bok|book", "sol|sun", "ost|cheese", "och|and", "komma|to come", "sova|to sleep"]
-
-  - sound:
-      title: The letter U – the whistled one
-      letters: "u"
-      ipa: "ʉː · ɵ"
-      md: |
-        Long Swedish **u** has no German or English equivalent. Start with German **ü**, then **squeeze your lips together** – a tight, flat little opening, *not* pushed forward like for y – and let a little air hiss through. It sounds almost like a whistle.
-
-        **Short u** is a quick, relaxed sound between German *ö* and *u*: [[hund]] (*dog*), [[ung]] (*young*).
-      de: "wie *ü*, aber mit zusammengepressten Lippen – fast ein Pfeifen"
-      en: "no match – start from *ee*, then press your lips tightly together"
-      examples: ["hus|house", "du|you", "ut|out", "nu|now", "hund|dog", "ung|young", "kunna|can, to be able"]
+      big: "**o** mostly = German **u**."
+      de: "*Buch* · kurz: *Mutter*"
+      en: "*food* · short: *put*"
+      examples: ["bo|to live", "stor|big", "bok|book", "sol|sun", "ost|cheese"]
 
   - compare:
-      title: Three vowels side by side
-      md: Same consonants, different vowel – listen to how far apart they are.
+      title: German twins
+      big: "German **u** → Swedish **o**. Same sound!"
       rows:
-        - { sv: "mor", en: "mother (o = German u)" }
-        - { sv: "mur", en: "wall (the whistled u)" }
-        - { sv: "mår", en: "feel(s), as in *hur mår du?* (å = German o)" }
-        - { sv: "ful", en: "ugly (long u)" }
-        - { sv: "full", en: "full (short u)" }
+        - { sv: "bok", de: "*Buch*", en: "book" }
+        - { sv: "god", de: "*gut*", en: "good" }
+        - { sv: "ko", de: "*Kuh*", en: "cow" }
+        - { sv: "sko", de: "*Schuh*", en: "shoe" }
+        - { sv: "stol", de: "*Stuhl*", en: "chair" }
+
+  - compare:
+      title: Sneaky o
+      big: "Some **o**'s sound like **å**."
+      md: "Spelling won't tell you – learn them by ear."
+      rows:
+        - { sv: "och", en: "and" }
+        - { sv: "komma", de: "*kommen*", en: "to come" }
+        - { sv: "sova", en: "to sleep" }
+        - { sv: "son", de: "*Sohn*", en: "son" }
+
+  - sound:
+      title: The whistled U
+      letters: "u"
+      ipa: "ʉː · ɵ"
+      big: "Say *ü* – then squeeze your lips together."
+      md: "Short **u**: between *ö* and *u*."
+      de: "*ü*, Lippen fest zusammengepresst"
+      en: "*ee* through squeezed lips – no pout"
+      examples: ["hus|house", "du|you", "nu|now", "ut|out", "hund|dog", "ung|young"]
+
+  - compare:
+      title: Side by side
+      big: "Change the vowel, change the word."
+      rows:
+        - { sv: "mor", en: "mother – o = German u" }
+        - { sv: "mur", en: "wall – the whistled u" }
+        - { sv: "mår", en: "feel(s) – å = German o" }
+        - { sv: "ful", en: "ugly – long u" }
+        - { sv: "full", en: "full – short u" }
 
   - sound:
       title: Vowel + j
       letters: "ej · aj · oj"
       ipa: "ɛj · aj · ɔj"
-      md: |
-        Swedish has no real diphthongs, but a vowel followed by **j** sounds like one – exactly like German or English: [[hej]] = German *hey*.
-      de: "*hej* = *hey*, *aj* = *ei*, *oj* = *eu* in *heute*"
-      en: "*hej* = *hey*, *aj* = *eye*, *oj* = *boy*"
+      big: "Vowel + **j** = a glide: **hej** = *hey*."
+      de: "*aj* wie *Ei* · *oj* wie *heute*"
+      en: "*aj* = *eye* · *oj* = *boy*"
       examples: ["hej|hello", "nej|no", "aj|ouch", "maj|May", "oj|oops, wow", "pojke|boy"]
 
   - practice:
@@ -87,7 +86,7 @@ practice:
   - speakAloud: { sv: "stor", en: "big", note: "o = German *u*." }
   - speakAloud: { sv: "sol", en: "sun" }
   - listen: { sv: "bok", en: "book", note: "Like German *Buch*." }
-  - speakAloud: { sv: "ost", en: "cheese", note: "Not German *Ost*: this short o is a German *u*, as in *Mutter*." }
+  - speakAloud: { sv: "ost", en: "cheese", note: "Not German *Ost*: short o = the *u* in *Mutter*." }
   - speakAloud: { sv: "komma", en: "to come", note: "This o sounds like å." }
   - listen: { sv: "sova", en: "to sleep", note: "Another o that sounds like å." }
   - speakAloud: { sv: "du", en: "you", note: "Whistled u: ü with the lips squeezed tight." }
@@ -105,12 +104,12 @@ sounds:
   - id: aa-sound
     title: Å = German o
     words: ["två", "gå", "år", "båt", "på", "åtta"]
-    hint: A pure, rounded o like German *Boot* – no glide.
+    hint: "German *Boot* – pure, no glide."
   - id: o-as-u
     title: O sounds like German u
     words: ["bo", "stor", "bok", "sol", "ost"]
-    hint: Usually o = German *u*. Exceptions like *och* and *komma* sound like å.
+    hint: "Mostly German *u* – but *och*, *komma* sound like å."
   - id: u-sound
     title: The whistled u
     words: ["du", "nu", "ut", "hus", "ful"]
-    hint: Start from ü and squeeze your lips tight, almost whistling.
+    hint: "*ü* with lips squeezed tight – almost a whistle."

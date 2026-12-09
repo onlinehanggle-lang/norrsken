@@ -1,36 +1,18 @@
 id: G02
 introduces: [inte]
-intro: |
-  Time to say no! Swedish has one little word for *not*: **inte** – German *nicht*. In a simple sentence it sits exactly where German puts *nicht*: right after the verb.
-
-  And there's no English *do* to juggle: *I don't come* is simply **jag kommer inte**.
+intro: "Say *not*: **inte** = German *nicht*. Right after the verb – no *do*."
 
 teach:
-  - text:
-      title: You've met it before
-      md: |
-        It hid in two of your memory hooks: Hamlet's *to be or not to be* on the [[att]] card, and Moses' tablets on the [[ska]] card – [[Du skall inte …|Du skall inte]], *thou shalt not*.
-
-        [[inte]] is one of the ten most common words in Swedish. Time to make it yours.
   - words: [inte]
-  - rule:
-      title: Right behind the verb
-      md: |
-        In a statement, [[inte]] goes **straight after the verb**:
-
-        [[Jag är inte trött.]] – {de:Ich bin nicht müde.}
-
-        That's exactly where German puts *nicht* in a sentence like this – and where English puts *not* after *am, is, are*. Nothing new for you so far.
-
-        One heads-up for later: German *nicht* likes to drift towards the end (*Ich komme heute nicht*). Swedish **inte** doesn't drift – it stays up front, close behind the verb. For now, just think **verb + inte**.
   - compare:
-      title: nicht = inte
+      title: inte = nicht
+      big: "[[inte]] = {de:nicht}. Right after the verb."
       rows:
-        - { sv: "Jag är inte trött.", de: "Ich bin nicht müde.", en: "I'm not tired." }
-        - { sv: "Du är inte glad.", de: "Du bist nicht froh.", en: "You're not happy." }
-        - { sv: "Han är inte här.", de: "Er ist nicht hier.", en: "He isn't here." }
-        - { sv: "De är inte där.", de: "Sie sind nicht dort.", en: "They aren't there." }
-        - { sv: "Det är inte jag.", de: "Das bin nicht ich.", en: "It's not me." }
+        - { sv: "Jag är inte trött.", de: "Ich bin **nicht** müde.", en: "I'm **not** tired." }
+        - { sv: "Du är inte glad.", de: "Du bist **nicht** froh.", en: "You're **not** happy." }
+        - { sv: "Han är inte här.", de: "Er ist **nicht** hier.", en: "He **isn't** here." }
+        - { sv: "De är inte där.", de: "Sie sind **nicht** dort.", en: "They **aren't** there.", note: "**de** – said *dom*." }
+        - { sv: "Det är inte du, det är jag.", de: "Das bist **nicht** du, das bin ich.", en: "It's **not** you, it's me." }
   - practice:
       title: Quick check
       items:
@@ -38,40 +20,28 @@ teach:
         - read: { sv: "Hon är inte trött.", en: "She isn't tired.", de: "Sie ist nicht müde." }
         - speak: { en: "He isn't there.", sv: "Han är inte där." }
         - listen: { sv: "Det är inte här.", en: "It isn't here.", de: "Es ist nicht hier." }
-  - rule:
-      title: No do. Ever.
-      md: |
-        English can only put *not* straight after *be* or a helper verb like *can*: *I am not, I can't*. Every other verb needs *do*: *I **don't** come, she **doesn't** come*.
-
-        Swedish never calls in a helper. Whatever the verb, it's just **verb + inte**:
-
-        - [[Jag kommer inte.]] – {de:Ich komme nicht.} – *I don't come / I'm not coming.*
-        - [[Jag kan inte.]] – {de:Ich kann nicht.} – *I can't.*
-
-        Thinking in German? You're already right. Thinking in English? Drop the *do*. (Shakespeare would feel at home: *I know not* is the Swedish pattern exactly.)
-
-        And no contractions: *can't* is always two words, [[kan inte]].
   - compare:
-      title: Who needs do?
-      md: |
-        One verb, one **inte**. Look at the extra work English does – it even says *does … do*, where Swedish makes do with one [[gör]].
+      title: No do
+      big: "No *do*. Just verb + [[inte]]."
       rows:
-        - { sv: "Hon kommer inte.", de: "Sie kommt nicht.", en: "She doesn't come · She isn't coming." }
-        - { sv: "Vi kan inte.", de: "Wir können nicht.", en: "We can't." }
-        - { sv: "Du får inte.", de: "Du darfst nicht.", en: "You're not allowed to.", note: "**får** = *darf*" }
-        - { sv: "Han gör inte så.", de: "Er macht das nicht so.", en: "He doesn't do it like that." }
-  - table:
-      title: The seat of inte
-      md: |
-        Whatever the verb, **inte** takes the seat right behind it.
-      head: ["Who", "Verb", "Not", "Rest"]
+        - { sv: "Hon kommer inte.", de: "Sie kommt nicht.", en: "She **doesn't** come. · She **isn't** coming." }
+        - { sv: "Vi kan inte.", de: "Wir können nicht.", en: "We **can't**.", note: "Two words, no apostrophe: **kan inte**." }
+        - { sv: "Du får inte.", de: "Du darfst nicht.", en: "You're **not allowed** to.", note: "**får** = *darf*" }
+        - { sv: "Han gör inte så.", de: "Er macht das nicht so.", en: "He **doesn't do** it like that.", note: "One **gör** – English needs *does … do*." }
+  - compare:
+      title: inte så
+      big: "[[så]] = {de:so}. [[inte så]] = {de:nicht so}."
       rows:
-        - ["[[Jag]]", "[[är]]", "[[inte]]", "[[trött]]"]
-        - ["[[Det]]", "[[är]]", "[[inte]]", "[[jag]]"]
-        - ["[[Hon]]", "[[kommer]]", "[[inte]]", ""]
-        - ["[[Vi]]", "[[kan]]", "[[inte]]", ""]
-        - ["[[Du]]", "[[får]]", "[[inte]]", ""]
-        - ["[[Han]]", "[[gör]]", "[[inte]]", "[[så]]"]
+        - { sv: "Det är inte så.", de: "Das ist nicht so.", en: "It's not **like that**." }
+        - { sv: "Hon är inte så glad.", de: "Sie ist nicht **so** froh.", en: "She isn't **that** happy." }
+        - { sv: "Jag kommer inte, jag är så trött.", de: "Ich komme nicht, ich bin **so** müde.", en: "I'm not coming, I'm **so** tired." }
+  - compare:
+      title: för = denn
+      big: "[[för]] = {de:denn}. Normal word order."
+      rows:
+        - { sv: "Jag kommer inte, för jag är trött.", de: "Ich komme nicht, **denn** ich bin müde.", en: "I'm not coming, **because** I'm tired." }
+        - { sv: "Hon kommer inte, för hon får inte.", de: "Sie kommt nicht, **denn** sie darf nicht.", en: "She isn't coming, **because** she isn't allowed to." }
+        - { sv: "Jag är glad, för du är här.", de: "Ich bin froh, **denn** du bist hier.", en: "I'm happy, **because** you're here." }
   - practice:
       title: Verb + inte
       items:
@@ -80,37 +50,21 @@ teach:
         - read: { sv: "Ni får inte!", en: "You (several people) aren't allowed to!", de: "Ihr dürft nicht!" }
         - listen: { sv: "Jag gör inte så.", en: "I don't do it like that.", de: "Ich mache das nicht so." }
         - type: { en: "We aren't coming.", sv: "Vi kommer inte." }
-  - rule:
-      title: "nej or inte?"
-      md: |
-        Two words, two jobs – just like German *nein* and *nicht*, English *no* and *not*:
-
-        - [[nej]] answers a question. It stands alone or at the very front: {de:nein}, *no*.
-        - [[inte]] lives **inside** the sentence, right after the verb: {de:nicht}, *not*.
-
-        Very often you need both: [[Nej, jag är inte glad.]] – {de:Nein, ich bin nicht froh.}
-  - rule:
-      title: "No verb? Then inte goes first"
-      md: |
-        Short answers often have no verb at all. Then [[inte]] simply stands **in front of** the word it denies – just like English *not*:
-
-        - [[Inte här.]] – *Not here.* – {de:Nicht hier.}
-        - [[Nej, inte så!]] – *No, not like that!* – {de:Nein, nicht so!}
-        - [[Inte jag!]] – *Not me!* – German turns this one round: {de:Ich nicht!}
-
-        It works inside longer sentences too: [[Hon kommer, men inte han.]] – *She's coming, but not him.* Notice [[han]]: Swedish thinks *…but not **he** (is coming)*. German agrees on *er* – it just puts *nicht* last again: {de:Sie kommt, aber er nicht.}
-  - examples:
-      title: Saying no in real life
-      md: |
-        Tap a sentence to hear it. In the last one, [[för]] means *because* – German {de:denn} – and just like after *denn*, the word order stays the same.
-      items:
-        - { sv: "Nej, det är inte jag.", en: "No, it's not me.", de: "Nein, das bin nicht ich." }
-        - { sv: "Det är inte så.", en: "It's not like that.", de: "Das ist nicht so." }
-        - { sv: "Hon är inte så glad.", en: "She isn't that happy.", de: "Sie ist nicht so froh." }
-        - { sv: "Jag kan inte, men hon kan.", en: "I can't, but she can.", de: "Ich kann nicht, aber sie kann." }
-        - { sv: "Det är inte du, det är jag.", en: "It's not you, it's me.", de: "Es liegt nicht an dir, es liegt an mir." }
-        - { sv: "Jag kommer inte, jag är så trött.", en: "I'm not coming, I'm so tired.", de: "Ich komme nicht, ich bin so müde." }
-        - { sv: "Jag kommer inte, för jag är trött.", en: "I'm not coming, because I'm tired.", de: "Ich komme nicht, denn ich bin müde." }
+  - compare:
+      title: nej + inte
+      big: "[[nej]] = {de:nein}. [[inte]] = {de:nicht}."
+      rows:
+        - { sv: "Nej, jag är inte glad.", de: "**Nein**, ich bin **nicht** froh.", en: "**No**, I'm **not** happy." }
+        - { sv: "Nej, han kommer inte.", de: "**Nein**, er kommt **nicht**.", en: "**No**, he **isn't** coming." }
+        - { sv: "Nej, det är inte jag.", de: "**Nein**, das bin **nicht** ich.", en: "**No**, it's **not** me." }
+  - compare:
+      title: No verb?
+      big: "No verb? Then [[inte]] goes first."
+      rows:
+        - { sv: "Inte här.", de: "Nicht hier.", en: "Not here." }
+        - { sv: "Nej, inte så!", de: "Nein, nicht so!", en: "No, not like that!" }
+        - { sv: "Inte jag!", de: "Ich **nicht**!", en: "**Not** me!", note: "English order – but **jag**, like *ich*." }
+        - { sv: "Hon kommer, men inte han.", de: "Sie kommt, aber **er** nicht.", en: "She's coming, but not **him**.", note: "**han** – like *er*, not *him*." }
   - practice:
       title: Mix it up
       items:
@@ -118,7 +72,7 @@ teach:
         - speak: { en: "No, I can't.", sv: "Nej, jag kan inte." }
         - listen: { sv: "Inte där!", en: "Not there!", de: "Nicht da!" }
         - read: { sv: "Vi kommer, men inte de.", en: "We're coming, but not them.", de: "Wir kommen, aber sie nicht.", note: "**de** – said *dom*." }
-        - type: { en: "Not me!", sv: "Inte jag!", note: "No verb, so **inte** goes first – like English *not me*, unlike German *ich nicht*." }
+        - type: { en: "Not me!", sv: "Inte jag!", note: "No verb, so **inte** goes first – like English *not me*." }
 
 practice:
   - type: { en: "I'm not tired.", sv: "Jag är inte trött." }
@@ -131,7 +85,7 @@ practice:
   - read: { sv: "Hon gör inte så.", en: "She doesn't do it like that.", de: "Sie macht das nicht so.", note: "One **gör** – English needs *does … do*." }
   - type: { en: "I can't.", sv: "Jag kan inte.", note: "Two words, no apostrophe: **kan inte**." }
   - speak: { en: "You're not allowed to.", sv: "Du får inte.", accept: ["Ni får inte."], note: "**får** = *darf*: **du får inte** = *du darfst nicht*." }
-  - type: { en: "I don't do it like that.", sv: "Jag gör inte så.", accept: ["Så gör jag inte."], note: "*don't do* is just **gör inte** – one verb, no helper. And **så** = *like that*." }
+  - type: { en: "I don't do it like that.", sv: "Jag gör inte så.", accept: ["Så gör jag inte."], note: "*don't do* = just **gör inte**. And **så** = *like that*." }
   - listen: { sv: "Hon är inte så trött.", en: "She isn't that tired.", de: "Sie ist nicht so müde." }
   - type: { en: "It's not me.", sv: "Det är inte jag.", note: "Swedish says *it is not I*: **det är inte jag**." }
   - read: { sv: "Det är inte så.", en: "It's not like that.", de: "Das ist nicht so." }
@@ -139,7 +93,7 @@ practice:
   - speak: { en: "No, I'm not happy.", sv: "Nej, jag är inte glad." }
   - type: { en: "I'm not that tired.", sv: "Jag är inte så trött.", note: "**inte så** = *not that, not so* – German *nicht so*." }
   - read: { sv: "Nej, inte här!", en: "No, not here!", de: "Nein, nicht hier!" }
-  - type: { en: "Not her!", sv: "Inte hon!", note: "No verb, so **inte** goes first – like English *not her*, unlike German *sie nicht*. And it's **hon**, as in **det är hon** (*it's her*)." }
+  - type: { en: "Not her!", sv: "Inte hon!", note: "No verb: **inte** first. And **hon**, as in **det är hon**." }
   - speak: { en: "It isn't there.", sv: "Det är inte där." }
   - listen: { sv: "Det är inte han, det är hon.", en: "It's not him, it's her.", de: "Das ist nicht er, das ist sie." }
   - type: { en: "It's not you, it's me.", sv: "Det är inte du, det är jag.", accept: ["Det är inte ni, det är jag."] }
@@ -147,14 +101,14 @@ practice:
   - type: { en: "He's here, but not her.", sv: "Han är här, men inte hon.", accept: ["Han är här, men hon är inte här."], note: "Swedish keeps **hon** – it thinks *…but not she (is here)*." }
   - listen: { sv: "Hon kommer, men han kommer inte.", en: "She's coming, but he isn't.", de: "Sie kommt, aber er nicht." }
   - speak: { en: "I'm not coming, I'm tired.", sv: "Jag kommer inte, jag är trött.", accept: ["Jag kommer inte, för jag är trött."] }
-  - listen: { sv: "Jag kommer inte, för jag är trött.", en: "I'm not coming, because I'm tired.", de: "Ich komme nicht, denn ich bin müde.", note: "**för** = *denn* – and, just like after *denn*, the word order stays the same." }
+  - listen: { sv: "Jag kommer inte, för jag är trött.", en: "I'm not coming, because I'm tired.", de: "Ich komme nicht, denn ich bin müde.", note: "**för** = *denn*: normal word order." }
   - speak: { en: "She isn't happy, she's tired.", sv: "Hon är inte glad, hon är trött." }
   - listen: { sv: "Han kan inte, han är så trött.", en: "He can't, he's so tired.", de: "Er kann nicht, er ist so müde." }
 
 patterns:
   - id: neg-inte
     title: "Verb + inte"
-    md: "**inte** goes right after the verb – and no *do*: jag är inte, hon kommer inte, vi kan inte …"
+    md: "Verb + **inte**, no *do*: hon kommer inte, vi kan inte."
     sentences:
       - { sv: "Jag är inte trött.", en: "I'm not tired." }
       - { sv: "Du är inte glad.", en: "You (one person) aren't happy." }

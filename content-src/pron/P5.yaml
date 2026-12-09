@@ -1,78 +1,101 @@
 id: P5
-intro: |
-  Two sounds every learner remembers: the **sj-sound**, which exists in no other major language, and the **r-blends**, where r melts into the next consonant. Master these and you'll sound properly Swedish.
+intro: "Say [[sju]] and [[barn]] like a Swede: the **sj-sound** and the **r-blends**."
 
 teach:
-  - text:
+  - sound:
       title: The sj-sound
-      md: |
-        Swedes say the sj-sound in many ways, and all of them are fine. The easiest way for a German speaker:
-
-        1. Say the German **ach**-sound (as in *Bach*).
-        2. Now **round your lips and push them forward**, as for German *u* in *gut* (not the squeezed Swedish u).
-        3. Let lots of air through, softly – no scraping, no voice.
-
-        English speakers can start from **sh** and round the lips more. Either way you land in the right place: [[sju]] (*seven*).
+      letters: "sj"
+      ipa: "ɧ"
+      big: "German **ach** – lips round and pushed forward."
+      md: "Soft and breathy. No scraping, no voice."
+      de: "*ach* + Lippen rund wie bei *gut*"
+      en: "a rounder, breathier *sh*"
+      examples: ["sju|seven", "sjuk|sick", "sjö|lake", "sjunga|to sing"]
 
   - sound:
-      title: The many spellings of the sj-sound
-      letters: "sj · skj · stj · sk + soft vowel · sch · ch · -tion · -sion"
+      title: Swedish spellings
+      letters: "sj · skj · stj · sk"
       ipa: "ɧ"
-      md: |
-        One sound, lots of spellings – some Swedish, some borrowed:
-
-        - **sj** [[sju]], [[sjuk]], [[sjö]]
-        - **skj** [[skjorta]] (*shirt*)
-        - **stj** [[stjärna]] (*star*)
-        - **sk** + soft vowel [[sked]], [[skön]]
-        - **sch** [[dusch]] (*shower*)
-        - **ch** in French loans [[choklad]], [[chef]] (*boss*)
-        - **-tion / -sion** [[station]] (*sta-sjoon*), [[information]], [[diskussion]]
-      de: "*ach* mit gerundeten Lippen"
-      en: "a rounded, breathy *sh*"
-      examples: ["sju|seven", "sjuk|sick", "sjö|lake", "skjorta|shirt", "stjärna|star", "dusch|shower", "choklad|chocolate", "station|station"]
+      big: "Four spellings. **One** sound."
+      md: "**sk** only when soft – before **e i y ä ö**."
+      examples: ["sju|seven", "skjorta|shirt", "stjärna|star", "sked|spoon", "skön|comfortable, nice"]
 
   - compare:
-      title: sj-sound vs tj-sound
-      md: The sj-sound is deep and rounded; the tj-sound (from the last level) is high and flat, like the German *ich*. Swedes hear the difference clearly.
+      title: Loanwords
+      big: "**sch** and French **ch**: the sj-sound."
+      rows:
+        - { sv: "dusch", de: "Du**sch**e", en: "shower" }
+        - { sv: "chef", de: "**Ch**ef", en: "boss" }
+        - { sv: "choklad", de: "**Sch**okolade", en: "chocolate" }
+
+  - compare:
+      title: "-tion and -sion"
+      big: "**-tion**, **-sion** = *sjoon*."
+      md: "Not *-tsion* like German!"
+      rows:
+        - { sv: "station", en: "station – *sta-sjoon*" }
+        - { sv: "information", en: "information – *in-for-ma-sjoon*" }
+        - { sv: "diskussion", en: "discussion – *dis-ku-sjoon*" }
+
+  - compare:
+      title: "sj or tj?"
+      big: "**sj**: deep, round lips. **tj**: high, flat – {de:ich}."
       rows:
         - { sv: "sju", en: "seven – sj-sound" }
         - { sv: "tjugo", en: "twenty – tj-sound" }
-        - { sv: "sjuk", en: "sick – sj-sound" }
-        - { sv: "kök", en: "kitchen – tj-sound" }
+        - { sv: "sjö", en: "lake – sj-sound" }
+        - { sv: "kö", en: "queue – tj-sound" }
+        - { sv: "chock", en: "shock – sj-sound" }
+        - { sv: "tjock", en: "thick – tj-sound" }
+
+  - practice:
+      title: Your turn
+      items:
+        - speakAloud: { sv: "sju", en: "seven" }
+        - speakAloud: { sv: "stjärna", en: "star" }
+        - speakAloud: { sv: "station", en: "station" }
+        - speakAloud: { sv: "tjugo", en: "twenty" }
 
   - sound:
       title: The r-blends
-      letters: "rd · rt · rn · rl · rs"
-      ipa: "ɖ · ʈ · ɳ · ɭ · ʂ"
-      md: |
-        When **r** meets **d, t, n, l** or **s**, the two letters melt into **one** sound, made with the tongue tip curled back – like the *rd* in American *card*.
+      letters: "rd · rt · rn · rl"
+      ipa: "ɖ · ʈ · ɳ · ɭ"
+      big: "**r** + d, t, n, l = **one** curled sound."
+      md: "Drop the r. Curl your tongue tip back."
+      en: "like American *card*, *art*"
+      examples: ["bord|table", "gård|farm, yard", "kort|short", "svart|black", "barn|child", "kärlek|love"]
 
-        - **rd** [[bord]] (*table*), [[gård]] (*farm, yard*)
-        - **rt** [[kort]] (*short, card*), [[svart]] (*black*)
-        - **rn** [[barn]] (*child*)
-        - **rl** [[kärlek]] (*love*)
-        - **rs** sounds like English **sh**: [[först]] (*first*), [[kurs]] (*course*)
+  - sound:
+      title: "rs = sh"
+      letters: "rs"
+      ipa: "ʂ"
+      big: "**rs** sounds like **sh** – {de:sch}."
+      examples: ["först|first", "kurs|course", "mars|March", "person|person"]
 
-        Watch the vowel: before **rd, rn** and **rl** it's often **long**, even though two consonants follow – [[barn]], [[bord]], [[gård]]. Before **rt** and **rs** it's usually short: [[kort]], [[kurs]].
+  - compare:
+      title: Long or short?
+      big: "**rd, rn, rl**: often long. **rt, rs**: usually short."
+      md: "Two consonants – and still long!"
+      rows:
+        - { sv: "barn", en: "child – long a" }
+        - { sv: "bord", en: "table – long o" }
+        - { sv: "gård", en: "farm – long å" }
+        - { sv: "svart", en: "black – short a" }
+        - { sv: "kurs", en: "course – short u" }
 
-        The blends belong to the **tongue-tip r**. A back r – your German one, or the one they use in Skåne – doesn't melt: southern Swedes simply say r and d one after the other. So even if you keep your German r elsewhere, try the curled sound here: drop the r and curl your tongue tip back for the d, t, n, l or s.
-      de: "das r verschmilzt mit dem nächsten Laut – kein eigenes r mehr"
-      en: "like American *card*, *art*; *rs* = *sh*"
-      examples: ["bord|table", "kort|short, card", "svart|black", "barn|child", "kärlek|love", "först|first"]
-
-  - rule:
-      title: It happens across words too
-      md: |
-        The blend also happens between words in normal speech: [[har du]] sounds like *ha-du* with a curled d, and in [[var så god]] (*here you go*) the r and s melt into one *sh* – Swedes say it as one word: *va-shå-god*.
-
-        You don't have to do this to be understood – but listen for it, and it will come by itself.
+  - compare:
+      title: Across words
+      big: "**r** melts across words too."
+      md: "Optional – but listen for it."
+      rows:
+        - { sv: "har du", en: "do you have – *ha-du*, curled d" }
+        - { sv: "är du", en: "are you – *ä-du*, curled d" }
+        - { sv: "var så god", en: "here you go – *va-shå-god*" }
 
   - practice:
       title: Read them aloud
       items:
-        - speakAloud: { sv: "sju", en: "seven" }
-        - speakAloud: { sv: "stjärna", en: "star" }
+        - speakAloud: { sv: "bord", en: "table" }
         - speakAloud: { sv: "barn", en: "child" }
         - speakAloud: { sv: "först", en: "first" }
 
@@ -100,8 +123,8 @@ sounds:
   - id: sj-sound
     title: The sj-sound
     words: ["sju", "sjuk", "sjö", "skjorta", "stjärna", "station"]
-    hint: The German ach-sound with rounded lips and lots of air.
+    hint: German *ach*, lips rounded, lots of air.
   - id: retroflex
     title: The r-blends
     words: ["bord", "kort", "svart", "barn", "först", "kurs"]
-    hint: r melts into d, t, n, l or s – one sound, tongue tip curled back.
+    hint: r + d, t, n, l or s = one curled sound.

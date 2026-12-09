@@ -1,130 +1,111 @@
 id: G10
 introduces: []
-intro: |
-  You can already say *the car* – [[bilen]] – and *cars* – [[bilar]]. Now put the two together: *the cars* is [[bilarna]].
-
-  Once again Swedish glues *the* onto the end, where German puts {de:die} in front. And for all your nouns there are just two endings to learn: **-na** and **-en**.
+intro: "Say *the cars*, *the houses*. Just two endings: **-na** and **-en**."
 
 teach:
-  - text:
-      title: Two endings in a row
-      md: |
-        You know both halves already:
-
-        - the plural: [[bil]] → [[bil==ar==|bilar]] (*cars*)
-        - *the*: [[bil]] → [[bil==en==|bilen]] (*the car*)
-
-        For *the cars*, Swedish simply stacks them: noun + plural + *the*. Only the *the* looks a little different in the plural – usually **-na**: [[bil]] + **ar** + **na** = [[bil==arna==|bilarna]].
-
-        German puts {de:die} in front – {de:die Autos, die Häuser, die Kinder}. Swedish hangs it on the end, just as it did with [[bilen]] and [[huset]].
-  - rule:
-      title: "-or, -ar, -er: add -na"
-      md: |
-        Did the plural get the ending **-or**, **-ar** or **-er**? Then just add **-na**:
-
-        - [[kvinnor]] → [[kvinnor==na==|kvinnorna]] – {de:die Frauen}
-        - [[bilar]] → [[bilar==na==|bilarna]] – {de:die Autos}
-        - [[saker]] → [[saker==na==|sakerna]] – {de:die Sachen}
-
-        The plural itself stays exactly as it is – umlaut and all: [[länder]] → [[länder==na==|länderna]], {de:die Länder}. That's groups 1, 2 and 3 – most of your nouns.
-
-        Say it right: in **-rna** the r and the n melt into one curled-back n – the sound you know from [[barn]].
-  - table:
-      title: Plural + na
-      md: "Tap to hear them. The plural is the one you already know – German's {de:die} has simply moved to the end."
-      head: ["Plural", "the + plural", "German"]
+  - compare:
+      title: Stack them
+      big: "*the cars* = [[bil]] + **ar** + **na**."
       rows:
-        - ["[[mammor]]", "[[mammor==na==|mammorna]]", "die Mamas"]
-        - ["[[frågor]]", "[[frågor==na==|frågorna]]", "die Fragen"]
-        - ["[[dagar]]", "[[dagar==na==|dagarna]]", "die Tage"]
-        - ["[[vägar]]", "[[vägar==na==|vägarna]]", "die Wege"]
-        - ["[[vänner]]", "[[vänner==na==|vännerna]]", "die Freunde"]
-        - ["[[länder]]", "[[länder==na==|länderna]]", "die Länder"]
+        - { sv: "en bil", de: "ein Auto", en: "a car" }
+        - { sv: "bilen", de: "**das** Auto", en: "**the** car" }
+        - { sv: "bilar", de: "Autos", en: "cars" }
+        - { sv: "bilarna", de: "**die** Autos", en: "**the** cars" }
+  - table:
+      title: "-or, -ar, -er: + na"
+      big: "Plural in **-or**, **-ar**, **-er**? Add **-na**."
+      md: "Say **-rna** like the **rn** in [[barn]]."
+      head: ["plural", "the …s"]
+      rows:
+        - ["[[mammor]]", "[[mammor==na==|mammorna]]"]
+        - ["[[frågor]]", "[[frågor==na==|frågorna]]"]
+        - ["[[bilar]]", "[[bilar==na==|bilarna]]"]
+        - ["[[vägar]]", "[[vägar==na==|vägarna]]"]
+        - ["[[vänner]]", "[[vänner==na==|vännerna]]"]
+        - ["[[länder]]", "[[länder==na==|länderna]]"]
   - practice:
       title: Add -na
       items:
         - type: { en: "the cars", sv: "bilarna", note: "**bilar** + **na**. German needs *die* in front – Swedish glues it on." }
         - type: { en: "the moms", sv: "mammorna", note: "**mammor** + **na** – the -or stays." }
         - speak: { en: "the things", sv: "sakerna" }
-        - read: { sv: "vännerna", en: "the friends", de: "die Freunde", note: "As soon as **vän** gets an ending, its n doubles – and stays doubled: *vännen, vänner, vännerna*." }
-        - listen: { sv: "länderna", en: "the countries", de: "die Länder", note: "**land** is an ett-word, but its plural ends in **-er** – so it takes **-na**. The plural decides, not en/ett." }
-  - rule:
-      title: "No plural ending? Add -en"
-      md: |
-        Most ett-words ending in a consonant don't change in the plural: [[ett hus]] – [[hus]], [[ett barn]] – [[barn]]. For *the* with several, they add **-en**:
-
-        - [[hus]] → [[hus==en==|husen]] – {de:die Häuser}
-        - [[barn]] → [[barn==en==|barnen]] – {de:die Kinder}
-        - [[år]] → [[år==en==|åren]] – {de:die Jahre}
-
-        [[man]] joins this club: like {de:Mann → Männer} it changes its vowel – [[män]] – and then adds **-en**, doubling the n just as in [[mannen]]: [[männ==en==|männen]], *the men*.
-
-        And group 4 – the plurals in **-n** you'll meet soon – just adds **-a**. So almost every *the*-plural ends in **-na** or **-en**.
+        - read: { sv: "vännerna", en: "the friends", de: "die Freunde", note: "The n stays double: *vännen, vänner, vännerna*." }
+        - listen: { sv: "länderna", en: "the countries", de: "die Länder", note: "ett-word, but plural in **-er** – so **-na**. The plural decides." }
+  - table:
+      title: The lazy ones
+      big: "No plural ending? Add **-en**."
+      md: "[[män]] → [[männen]]: double n, like [[mannen]]."
+      head: ["plural", "the …s", "German"]
+      rows:
+        - ["[[hus]]", "[[hus==en==|husen]]", "die Häuser"]
+        - ["[[barn]]", "[[barn==en==|barnen]]", "die Kinder"]
+        - ["[[år]]", "[[år==en==|åren]]", "die Jahre"]
+        - ["[[män]]", "[[männ==en==|männen]]", "die Männer"]
   - compare:
       title: One letter, big difference
-      md: "For [[hus]] and [[barn]], one and several look the same – so the ending does all the work: **-et** is one, **-en** is several. With [[man]], listen for the vowel: [[mannen]] – [[männen]]. And while German switches {de:liegt} to {de:liegen} and {de:ist} to {de:sind}, Swedish verbs don't even blink: [[ligger]] stays [[ligger]], [[är]] stays [[är]]."
+      big: "[[huset]]: one. [[husen]]: several."
+      md: "No {de:ist → sind} – verbs don't change."
       rows:
-        - { sv: "Huset ligger här.", de: "Das Haus **liegt** hier.", en: "The house is here.", note: "Buildings *lie* in Swedish – **ligger**, like German *liegen*." }
+        - { sv: "Huset ligger här.", de: "Das Haus **liegt** hier.", en: "The house is here." }
         - { sv: "Husen ligger här.", de: "Die Häuser **liegen** hier.", en: "The houses are here." }
         - { sv: "Barnet är här.", de: "Das Kind **ist** hier.", en: "The child is here." }
         - { sv: "Barnen är här.", de: "Die Kinder **sind** hier.", en: "The children are here." }
         - { sv: "Mannen väntar.", de: "Der Mann **wartet**.", en: "The man is waiting." }
-        - { sv: "Männen väntar.", de: "Die Männer **warten**.", en: "The men are waiting." }
+        - { sv: "Männen väntar.", de: "Die Männer **warten**.", en: "The men are waiting.", note: "Listen for the vowel: **a** or **ä**." }
   - table:
-      title: The whole family
-      md: |
-        Four forms per noun – read each row from left to right. Spot the trap: on an en-word, **-en** is *the* + one ([[bilen]], *the car*); on an ett-word, it's *the* + several ([[husen]], *the houses*). So always ask: en or ett – and one or several? (The odd one out is [[männen]], *the men* – but its ä gives it away.)
-      head: ["a …", "the …", "plural", "the … (plural)"]
+      title: Side by side
+      big: "Trap: [[bilen]] = *the car*. [[husen]] = *the houses*."
+      md: "So always ask: **en** or **ett**?"
+      head: ["the …", "plural", "the …s"]
       rows:
-        - ["[[en kvinna]]", "[[kvinnan]]", "[[kvinnor]]", "[[kvinnor==na==|kvinnorna]]"]
-        - ["[[en bil]]", "[[bilen]]", "[[bilar]]", "[[bilar==na==|bilarna]]"]
-        - ["[[en vän]]", "[[vännen]]", "[[vänner]]", "[[vänner==na==|vännerna]]"]
-        - ["[[ett land]]", "[[landet]]", "[[länder]]", "[[länder==na==|länderna]]"]
-        - ["[[ett hus]]", "[[huset]]", "[[hus]]", "[[hus==en==|husen]]"]
-        - ["[[ett barn]]", "[[barnet]]", "[[barn]]", "[[barn==en==|barnen]]"]
-        - ["[[en man]]", "[[mannen]]", "[[män]]", "[[männ==en==|männen]]"]
+        - ["[[kvinnan]]", "[[kvinnor]]", "[[kvinnor==na==|kvinnorna]]"]
+        - ["[[bil==en==|bilen]]", "[[bilar]]", "[[bilar==na==|bilarna]]"]
+        - ["[[landet]]", "[[länder]]", "[[länder==na==|länderna]]"]
+        - ["[[huset]]", "[[hus]]", "[[hus==en==|husen]]"]
+        - ["[[barnet]]", "[[barn]]", "[[barn==en==|barnen]]"]
+        - ["[[mannen]]", "[[män]]", "[[männ==en==|männen]]"]
   - practice:
       title: "-et or -en?"
       items:
         - type: { en: "the houses", sv: "husen", note: "**huset** is *the house*. Several houses: **husen**." }
         - type: { en: "the child", sv: "barnet", note: "One child: **barnet**. Several: **barnen**." }
         - speak: { en: "the children", sv: "barnen", note: "*die Kinder* → **barn** + **en**." }
-        - read: { sv: "männen", en: "the men", de: "die Männer", note: "Vowel change like *Mann – Männer*, then a double n and **-en**. (**mannen** is *the man*.)" }
+        - read: { sv: "männen", en: "the men", de: "die Männer", note: "Like *Männer*, then double n + **-en**. **mannen** = *the man*." }
         - type: { en: "a car, the car, cars, the cars", sv: "en bil, bilen, bilar, bilarna", note: "**bil** + **ar** + **na**: plural first, then *the*." }
   - examples:
       title: Out in the world
-      md: "Tap a sentence to hear it. Notice the verbs: houses *lie* and cars *stand* – exactly as in German."
+      big: "Houses *lie*, cars *stand* – like German."
       items:
         - { sv: "Var@var~where är barnen?", en: "Where are the children?", de: "Wo sind die Kinder?" }
-        - { sv: "Bilarna står där.", en: "The cars are over there.", de: "Die Autos stehen da." }
-        - { sv: "Husen ligger vid vägen.", en: "The houses are by the road.", de: "Die Häuser liegen an der Straße." }
+        - { sv: "Bilarna står där.", en: "The cars are over there.", de: "Die Autos **stehen** da." }
+        - { sv: "Husen ligger vid vägen.", en: "The houses are by the road.", de: "Die Häuser **liegen** an der Straße." }
         - { sv: "Jag förstår inte frågorna.", en: "I don't understand the questions.", de: "Ich verstehe die Fragen nicht." }
         - { sv: "Mamma läser för barnen.", en: "Mom reads to the children.", de: "Mama liest den Kindern vor." }
         - { sv: "Åren går.", en: "The years go by.", de: "Die Jahre vergehen." }
-  - text:
-      title: "Watch out: money"
-      md: |
-        Remember: [[pengar]] is always plural – your *pennies*. So *the money* is [[pengar==na==|pengarna]], and to refer back to it you say [[de]] – *they*:
-
-        [[Var är pengarna? – De är här.]]
-
-        {de:das Geld} and *money* are singular, so this one trips up everybody. At least [[är]] stays [[är]].
-  - rule:
-      title: "these … and all the …"
-      md: |
-        Remember [[den här bilen]] – {de:das Auto hier}, with *the* marked twice? The plural works the same way: [[de här]] (said *dom här*) plus the *the*-plural. [[de här bilarna]] – {de:die Autos hier}, [[de här husen]] – {de:die Häuser hier}.
-
-        [[alla]] works like English: *all **the** children* (a particular group) is [[alla barnen]]; *all children* (in general) is [[alla barn]] – as in [[Alla människor behöver vänner.]] German usually says {de:alle Kinder} for both, but it knows the Swedish way too: {de:all die Jahre} – [[alla åren]].
-
-        The written [[dessa]] (*these*) is the exception – no end article after it: [[dessa frågor]]. In speech you'll mostly hear [[de här frågorna]].
   - compare:
-      title: "this, these, all the"
+      title: "Watch out: money"
+      big: "Money is plural: [[pengarna]]. *It* = [[de]]."
+      rows:
+        - { sv: "Var@var~where är pengarna? – De är här.", de: "Wo ist **das Geld**? – **Es** ist hier.", en: "Where's the money? – It's here.", note: "Literally: *they* are here." }
+        - { sv: "Vem har pengarna?", de: "Wer hat das Geld?", en: "Who has the money?" }
+        - { sv: "Jag hittar inte pengarna.", de: "Ich finde das Geld nicht.", en: "I can't find the money." }
+  - compare:
+      title: "these …"
+      big: "[[de här bilarna]] = *these cars*."
+      md: "Like {de:die Autos hier}. Said *dom här*."
       rows:
         - { sv: "Jag tar den här saken.", de: "Ich nehme diese Sache.", en: "I'll take this thing." }
         - { sv: "Jag tar de här sakerna.", de: "Ich nehme diese Sachen.", en: "I'll take these things.", note: "**de här** + **sakerna**: *the* in front and at the end." }
         - { sv: "De här husen ligger vid vägen.", de: "Diese Häuser liegen an der Straße.", en: "These houses are by the road." }
+        - { sv: "dessa frågor", de: "diese Fragen", en: "these questions", note: "Written **dessa**: no *the*-ending." }
+  - compare:
+      title: "all the …"
+      big: "[[alla barnen]] = *all **the** children*."
+      md: "German: {de:alle Kinder} for both. Follow English!"
+      rows:
         - { sv: "Alla barn behöver tid.", de: "Alle Kinder brauchen Zeit.", en: "All children need time.", note: "Children in general – no end article." }
-        - { sv: "Alla barnen är här.", de: "Alle Kinder sind da.", en: "All the children are here.", note: "This particular group: **barnen** – English *the* is the better guide here." }
+        - { sv: "Alla barnen är här.", de: "Alle Kinder sind da.", en: "All **the** children are here.", note: "This group here: **barnen**." }
+        - { sv: "alla åren", de: "all **die** Jahre", en: "all **the** years" }
   - practice:
       title: "Money, these, all the"
       items:
@@ -147,17 +128,17 @@ practice:
   - speak: { en: "Where are the cars?", sv: "Var@var~where är bilarna?", accept: ["Var@var~where står bilarna?"] }
   - read: { sv: "Bilarna står där.", en: "The cars are over there.", de: "Die Autos stehen da.", note: "Cars *stand* in Swedish, just like in German: **står** = *stehen*." }
   - listen: { sv: "Husen ligger vid vägen.", en: "The houses are by the road.", de: "Die Häuser liegen an der Straße.", note: "Buildings *lie* – **ligger** = *liegen*." }
-  - type: { en: "I don't understand the questions.", sv: "Jag förstår inte frågorna.", note: "**inte** goes right after the verb – German *Ich verstehe die Fragen nicht* saves *nicht* for the end." }
+  - type: { en: "I don't understand the questions.", sv: "Jag förstår inte frågorna.", note: "**inte** right after the verb – not at the end like *nicht*." }
   - speak: { en: "The men are waiting.", sv: "Männen väntar." }
   - type: { en: "The women are talking.", sv: "Kvinnorna pratar.", accept: ["Kvinnorna talar."] }
   - read: { sv: "Mamma läser för barnen.", en: "Mom reads to the children.", de: "Mama liest den Kindern vor.", note: "**läsa för** someone = to read *to* them – German *vorlesen*." }
   - listen: { sv: "Vad gör barnen?", en: "What are the children doing?", de: "Was machen die Kinder?" }
   - speak: { en: "Who has the money?", sv: "Vem har pengarna?", note: "Money is plural: **pengarna**." }
-  - type: { en: "I can't find the money.", sv: "Jag hittar inte pengarna.", note: "Swedish says *I don't find*: **hittar inte** – just like German *Ich finde das Geld nicht*." }
-  - type: { en: "these cars", sv: "de här bilarna", accept: ["dessa bilar"], note: "Written **de här**, said *dom här* – and **bilarna** keeps its end article. Only after written **dessa** does it drop: *dessa bilar*." }
+  - type: { en: "I can't find the money.", sv: "Jag hittar inte pengarna.", note: "**hittar inte** – like *Ich finde das Geld nicht*." }
+  - type: { en: "these cars", sv: "de här bilarna", accept: ["dessa bilar"], note: "Said *dom här*. **bilarna** keeps its ending – unlike *dessa bilar*." }
   - speak: { en: "I understand all the questions.", sv: "Jag förstår alla frågorna.", note: "*all **the** questions* → **alla frågorna**." }
   - read: { sv: "Vägarna går genom landet.", en: "The roads go through the country.", de: "Die Straßen führen durch das Land." }
-  - listen: { sv: "Pappa hjälper barnen.", en: "Dad is helping the children.", de: "Papa hilft den Kindern.", note: "German needs the dative *den Kindern* – Swedish just says **barnen**, whatever its job in the sentence." }
+  - listen: { sv: "Pappa hjälper barnen.", en: "Dad is helping the children.", de: "Papa hilft den Kindern.", note: "No dative: *den Kindern* is just **barnen**." }
   - speak: { en: "Do you see the cars?", sv: "Ser du bilarna?", accept: ["Ser ni bilarna?"] }
   - listen: { sv: "Åren går.", en: "The years go by.", de: "Die Jahre vergehen." }
   - read: { sv: "Hon visar barnen huset.", en: "She shows the children the house.", de: "Sie zeigt den Kindern das Haus.", note: "Several children (**barnen**), one house (**huset**)." }
@@ -168,7 +149,7 @@ practice:
 patterns:
   - id: definite-plural
     title: "the + plural: -na or -en"
-    md: "Plurals in -or, -ar, -er add **-na** (bilarna, kvinnorna, sakerna); ett-words with no plural ending add **-en** (husen, barnen, åren) – and so does män: **männen**. Money is always plural: pengarna."
+    md: "**-or/-ar/-er** + **-na** (bilarna, pengarna) · no ending + **-en** (husen, männen)."
     sentences:
       - { sv: "Barnen är här.", en: "The children are here." }
       - { sv: "Var@var~where är bilarna?", en: "Where are the cars?", accept: ["Var@var~where står bilarna?"] }

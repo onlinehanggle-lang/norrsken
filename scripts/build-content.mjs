@@ -95,6 +95,37 @@ function checkMd(where, md, level, ctx) {
   }
 }
 
+// ---------------------------------------------------------------- style
+// Lessons teach by showing: every card leads with one big, short line, then examples.
+// Explanations stay tiny; anything longer belongs in examples or practice.
+const STYLE = { cardWords: 30, bigWords: 10, sentenceWords: 14, introWords: 20, noteWords: 12 };
+const visible = (s) =>
+  String(s ?? '')
+    .replace(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g, '$1')
+    .replace(/\{(?:de|en):([^}]+)\}/g, '$1');
+const countWords = (s) =>
+  visible(s)
+    .split(/\s+/)
+    .filter((w) => /[\p{L}\d]/u.test(w)).length;
+function longSentences(s) {
+  // Punctuation inside a Swedish span doesn't end the English sentence around it.
+  const flat = String(s ?? '').replace(/\[\[[^\]]*\]\]/g, (m) => m.replace(/[.!?:;]/g, ''));
+  return flat
+    .split(/(?<=[.!?:;])\s+|\n+/)
+    .map((x) => x.replace(/^\s*(?:[-•]|\d+\.)\s+/, ''))
+    .filter((x) => countWords(x) > STYLE.sentenceWords);
+}
+function styleCheck(at, kind, b) {
+  const prose = [b.title, b.big, b.md, ...(kind === 'sound' ? [b.de, b.en] : [])];
+  const n = prose.reduce((sum, p) => sum + countWords(p), 0);
+  if (!b.big) warn(at, 'card has no big line');
+  else if (countWords(b.big) > STYLE.bigWords) warn(at, `big line has ${countWords(b.big)} words (max ${STYLE.bigWords})`);
+  if (n > STYLE.cardWords) warn(at, `${n} words of explanation (max ${STYLE.cardWords}) – show it with examples instead`);
+  for (const p of [b.big, b.md]) for (const x of longSentences(p)) warn(at, `long sentence (${countWords(x)} words, max ${STYLE.sentenceWords}): “${visible(x).trim().slice(0, 60)}…”`);
+  for (const r of b.rows ?? []) if (r?.note && countWords(r.note) > STYLE.noteWords) warn(at, `row note too long: “${visible(r.note).slice(0, 50)}…”`);
+  for (const r of b.items ?? []) if (r?.note && countWords(r.note) > STYLE.noteWords) warn(at, `example note too long: “${visible(r.note).slice(0, 50)}…”`);
+}
+
 function wordReady(w) {
   if (!w) return false;
   const inflects = w.pos === 'noun' || w.pos === 'verb' || w.pos === 'adj';
@@ -120,6 +151,7 @@ function toItem(raw, id, where, level, ctx) {
   else bankCheck(where, b.sv);
   if (b.promptSv && !ctx.pron) checkSv(where, b.promptSv, level);
   for (const f of ['note', 'cue']) if (b[f]) checkMd(`${where} ${f}`, b[f], level, ctx);
+  if (b.note && countWords(b.note) > STYLE.noteWords) warn(where, `note has ${countWords(b.note)} words (max ${STYLE.noteWords})`);
   const plain = stripAnnotations(b.sv);
   const isSentence = plain.trim().split(/\s+/).length > 2;
   const item = {
@@ -160,11 +192,13 @@ function toSteps(teach, where, level, ctx) {
     const b = raw[kind];
     const mdCheck = (md) => checkMd(at, md, level, ctx);
     if (b?.title) mdCheck(b.title);
+    if (b?.big) mdCheck(b.big);
+    if (kind !== 'words' && kind !== 'practice') styleCheck(at, kind, b);
     switch (kind) {
       case 'text':
       case 'rule':
         mdCheck(b.md);
-        steps.push({ k: kind, title: b.title, md: b.md });
+        steps.push({ k: kind, title: b.title, big: b.big, md: b.md });
         break;
       case 'compare':
         mdCheck(b.md);
@@ -173,12 +207,12 @@ function toSteps(teach, where, level, ctx) {
           else checkSv(at, r.sv, level);
           if (r.note) mdCheck(r.note);
         }
-        steps.push({ k: 'compare', title: b.title, md: b.md, rows: b.rows.map((r) => ({ ...r, sv: stripAnnotations(r.sv) })) });
+        steps.push({ k: 'compare', title: b.title, big: b.big, md: b.md, rows: b.rows.map((r) => ({ ...r, sv: stripAnnotations(r.sv) })) });
         break;
       case 'table':
         mdCheck(b.md);
         for (const row of b.rows) for (const cell of row) mdCheck(cell);
-        steps.push({ k: 'table', title: b.title, md: b.md, head: b.head, rows: b.rows });
+        steps.push({ k: 'table', title: b.title, big: b.big, md: b.md, head: b.head, rows: b.rows });
         break;
       case 'examples':
         mdCheck(b.md);
@@ -187,7 +221,7 @@ function toSteps(teach, where, level, ctx) {
           else checkSv(at, ex.sv, level);
           if (ex.note) mdCheck(ex.note);
         }
-        steps.push({ k: 'examples', title: b.title, md: b.md, items: b.items.map((x) => ({ ...x, sv: stripAnnotations(x.sv) })) });
+        steps.push({ k: 'examples', title: b.title, big: b.big, md: b.md, items: b.items.map((x) => ({ ...x, sv: stripAnnotations(x.sv) })) });
         break;
       case 'sound': {
         mdCheck(b.md);
@@ -198,7 +232,7 @@ function toSteps(teach, where, level, ctx) {
           if (!en && !gloss) warn(at, `example “${sv}” has no meaning (add one with |)`);
           return { sv, en: gloss ?? '' };
         });
-        steps.push({ k: 'sound', title: b.title, letters: b.letters, ipa: b.ipa, md: b.md, de: b.de, en: b.en, examples });
+        steps.push({ k: 'sound', title: b.title, letters: b.letters, ipa: b.ipa, big: b.big, md: b.md, de: b.de, en: b.en, examples });
         break;
       }
       case 'words':
@@ -289,6 +323,8 @@ for (const L of curriculum.levels) {
       for (const id of y.introduces ?? []) if (!L.words.includes(id)) err(where, `introduces "${id}" but the curriculum doesn't place it here`);
       content.intro = y.intro;
       if (y.intro) checkMd(`${where} intro`, y.intro, L.n, ctx);
+      if (countWords(y.intro) > STYLE.introWords) warn(`${where} intro`, `${countWords(y.intro)} words (max ${STYLE.introWords})`);
+      for (const x of longSentences(y.intro)) warn(`${where} intro`, `long sentence (${countWords(x)} words): “${visible(x).trim().slice(0, 60)}…”`);
       content.teach = toSteps(y.teach ?? [], where, L.n, ctx);
       content.practice = (y.practice ?? []).map((it, j) => toItem(it, `${L.id}:p${j}`, `${where} practice[${j}]`, L.n, ctx)).filter(Boolean);
       if (content.practice.length < (ctx.pron ? 12 : 20)) warn(where, `only ${content.practice.length} practice items`);
