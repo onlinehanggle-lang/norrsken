@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="80" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M42 96v-8M42 124v8M28 110h-8M56 110h8M32 100l-6-6M52 100l6-6M32 120l-6 6M52 120l6 6" stroke="#F38BC2"/>
+<path d="M214 84v-6M214 108v6M202 96h-6M226 96h6M205.5 87.5l-4-4M222.5 87.5l4-4M205.5 104.5l-4 4M222.5 104.5l4 4" stroke="#3DDBB0"/>
+<path d="M216 158v-6M216 182v6M204 170h-6M228 170h6M207.5 161.5l-4-4M224.5 161.5l4-4M207.5 178.5l-4 4M224.5 178.5l4 4" stroke="#FFD66B"/>
+<path d="M36 170v-5M36 190v5M26 180h-5M46 180h5" stroke="#5BC8F5"/>
+<path d="M42 110h0M214 96h0M216 170h0M36 180h0" stroke="#FFFFFF" stroke-width="6"/>
+<path d="M94 196L82 214M154 196L166 214" stroke="#B83A50" stroke-width="10"/>
+<path d="M94 196L82 214M154 196L166 214" stroke="#FF6B81" stroke-width="4"/>
+<path d="M112 92Q124 80 136 92" fill="none" stroke="#C79A2E" stroke-width="6"/>
+<g fill="#FFD66B" stroke="#C79A2E"><path d="M72 108A20 20 0 0 1 104 84Z"/><path d="M144 84A20 20 0 0 1 176 108Z"/><circle cx="124" cy="84" r="5"/></g>
+<circle cx="124" cy="148" r="54" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="124" cy="148" r="43" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M124 186v-6M162 148h-6M86 148h6" stroke="#AEB6D9"/>
+<path d="M124 148V138" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M124 148V131" stroke="#1B1F3B" stroke-width="3.5"/>
+<circle cx="124" cy="148" r="4" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M66 96l-8-4M70 84l-6-8M182 96l8-4M178 84l6-8" stroke="#FFFFFF"/>
+</g>
+<g stroke-width="3" stroke-linejoin="round">
+<path d="M28 14H114Q128 14 128 28V40Q128 54 114 54H84L96 70L70 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="219" cy="38" r="23" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="71" y="43" font-size="24">Zwölf!</text>
+<text x="219" y="47" font-size="25">12</text>
+<text x="124" y="126" font-size="20">12</text>
+</g>
+</svg>

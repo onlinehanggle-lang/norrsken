@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M48 206V96" stroke="#8A5A2A" stroke-width="11"/>
+<path d="M48 206V96" stroke="#C98B4A" stroke-width="5"/>
+<rect x="14" y="74" width="98" height="34" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M14 80Q14 68 30 68H98Q112 68 112 80Q100 76 90 80Q76 74 62 80Q46 74 34 80Q24 76 14 80Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M14 216Q24 194 72 196Q128 190 184 196Q232 194 242 216Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g transform="rotate(10 140 126) translate(44 43.5) scale(.75)" stroke-width="4">
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M96 100Q94 62 128 62Q162 62 160 100Z" fill="#FFD66B" stroke="#C79A2E"/>
+<rect x="92" y="92" width="72" height="14" rx="7" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M110 116q6-6 12 0M134 116q6-6 12 0M119 126q9 8 18 0" fill="none" stroke="#1B1F3B"/>
+<circle cx="108" cy="126" r="5" fill="#FF6B81" stroke="none" opacity=".6"/>
+<circle cx="148" cy="126" r="5" fill="#FF6B81" stroke="none" opacity=".6"/>
+</g>
+<g transform="rotate(-10 186 128) translate(90 45.5) scale(.75)" stroke-width="4">
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M96 98Q94 60 128 60Q162 60 160 98Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<rect x="92" y="90" width="72" height="14" rx="7" fill="#5BC8F5" stroke="#2A86B5"/>
+<circle cx="128" cy="56" r="9" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M110 116q6-6 12 0M134 116q6-6 12 0M119 126q9 8 18 0" fill="none" stroke="#1B1F3B"/>
+<circle cx="108" cy="126" r="5" fill="#FF6B81" stroke="none" opacity=".6"/>
+<circle cx="148" cy="126" r="5" fill="#FF6B81" stroke="none" opacity=".6"/>
+</g>
+<path d="M104 214Q96 160 140 152Q164 148 188 152Q236 160 228 214Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M116 170Q164 158 216 170M106 196Q164 184 226 196" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+<path d="M164 92C154 84 148 78 152 72C155 67 162 68 164 74C166 68 173 67 176 72C180 78 174 84 164 92Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M188 70C182 66 179 62 181 59C183 56 187 57 188 60C189 57 193 56 195 59C197 62 194 66 188 70Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M140 37v14M133.9 40.5l12.1 7M133.9 47.5l12.1 -7M216 90v12M210.8 93l10.4 6M210.8 99l10.4 -6M92 130v12M86.8 133l10.4 6M86.8 139l10.4 -6M234 139v10M229.7 141.5l8.7 5M229.7 146.5l8.7 -5M70 27v10M65.7 29.5l8.7 5M65.7 34.5l8.7 -5M30 135v10M25.6 137.5l8.7 5M25.6 142.5l8.7 -5" stroke="#FFFFFF" stroke-width="2.5"/>
+</g>
+<text x="63" y="100" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#FFFFFF" text-anchor="middle">ALASKA</text>
+</svg>

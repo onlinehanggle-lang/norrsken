@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient>
+<g id="p">
+<path d="M-17-9L-19-31L-2-19ZM17-9L19-31L2-19Z" fill="#F38BC2" stroke="#B0538A"/>
+<circle r="19" fill="#F38BC2" stroke="#B0538A"/>
+<ellipse cy="6" rx="10" ry="7" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M-4 6h0M4 6h0" stroke="#B0538A" stroke-width="4"/>
+<path d="M-8-6h0M8-6h0" stroke="#1B1F3B" stroke-width="5.5"/>
+</g></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="180" y="86" width="20" height="36" fill="#FF6B81" stroke="#B83A50"/>
+<rect x="36" y="124" width="184" height="90" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M42 138h10M46 152h10M42 166h8M44 186h10M48 200h10M204 138h10M200 152h10M206 166h8M200 186h10M204 200h10M86 208h14M122 204h14M156 208h14" stroke="#B83A50" stroke-width="2"/>
+<path d="M22 128L128 76L234 128Z" fill="#2A3366" stroke="#1B1F3B"/>
+<rect x="58" y="138" width="140" height="52" rx="4" fill="#2A3366" stroke="#1B1F3B"/>
+<use href="#p" transform="translate(88 168) rotate(-10)"/>
+<use href="#p" transform="translate(128 165)"/>
+<use href="#p" transform="translate(168 168) rotate(10)"/>
+<rect x="50" y="186" width="156" height="10" rx="3" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M78 188v3M94 188v3M120 188v3M136 188v3M162 188v3M178 188v3" stroke="#B0538A" stroke-width="10"/>
+<path d="M78 188v3M94 188v3M120 188v3M136 188v3M162 188v3M178 188v3" stroke="#F38BC2" stroke-width="4"/>
+</g>
+<g stroke-width="3" stroke-linejoin="round">
+<path d="M28 14H158Q172 14 172 28V52Q172 66 158 66H122L114 80L104 66H28Q14 66 14 52V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="219" cy="38" r="23" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="93" y="36" font-size="20">drei</text>
+<text x="93" y="58" font-size="20">Schweinchen</text>
+<text x="219" y="48" font-size="28">3</text>
+</g>
+</svg>

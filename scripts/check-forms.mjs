@@ -26,6 +26,14 @@ const split = (v) =>
     .map((s) => s.trim().toLowerCase())
     .filter(Boolean);
 
+// Checked by hand against a dictionary: correct, just too rare for the 50k subtitle list.
+const RARE_BUT_RIGHT = new Set([
+  'svenskan', 'svenskor', 'svenskorna', 'kronorna', 'brukat', 'arbetena', 'turerna', 'rätterna',
+  'måndagarna', 'tisdagarna', 'onsdagarna', 'torsdagarna', 'fredagarna', 'kvartar', 'kvartarna',
+]);
+// Adjectives that never take -t or -a.
+const INDECLINABLE = new Set(['bra', 'udda', 'extra', 'olika', 'nära', 'enda', 'nästa', 'sista', 'fel']);
+
 let issues = 0;
 for (const L of levels) {
   for (const id of L.words) {
@@ -39,20 +47,24 @@ for (const L of levels) {
       if (key === 'presPart' || key === 'pastPart') continue;
       for (const f of split(value)) {
         if (f.includes(' ')) continue;
-        if (attested.size && w.rank < 2500 && !attested.has(f)) problems.push(`${key} "${f}" not attested in subtitles`);
+        if (attested.size && w.rank < 2500 && !attested.has(f) && !RARE_BUT_RIGHT.has(f)) problems.push(`${key} "${f}" not attested in subtitles`);
       }
     }
     const f = w.forms ?? {};
     const lemma = w.lemma.toLowerCase();
     if (w.pos === 'verb' && w.cls === 'v1') {
-      const stem = lemma.replace(/a$/, '');
-      if (f.pres && f.pres !== `${lemma}r`) problems.push(`v1 present should be ${lemma}r, got ${f.pres}`);
-      if (f.pret && f.pret !== `${stem}ade`) problems.push(`v1 past should be ${stem}ade, got ${f.pret}`);
-      if (f.sup && f.sup !== `${stem}at`) problems.push(`v1 supine should be ${stem}at, got ${f.sup}`);
+      // -s verbs (hoppas – hoppades – hoppats) keep the -s in every form.
+      const s = /as$/.test(lemma) ? 's' : '';
+      const base = s ? lemma.slice(0, -1) : lemma;
+      const stem = base.replace(/a$/, '');
+      const pres = s ? lemma : `${lemma}r`;
+      if (f.pres && f.pres !== pres) problems.push(`v1 present should be ${pres}, got ${f.pres}`);
+      if (f.pret && f.pret !== `${stem}ade${s}`) problems.push(`v1 past should be ${stem}ade${s}, got ${f.pret}`);
+      if (f.sup && f.sup !== `${stem}at${s}`) problems.push(`v1 supine should be ${stem}at${s}, got ${f.sup}`);
     }
     if (w.pos === 'noun' && w.gender === 'ett' && f.sgDef && !/t$/.test(split(f.sgDef)[0])) problems.push(`ett-noun definite "${f.sgDef}" should end in -t`);
     if (w.pos === 'noun' && w.gender === 'en' && f.sgDef && !/n$/.test(split(f.sgDef)[0])) problems.push(`en-noun definite "${f.sgDef}" should end in -n`);
-    if (w.pos === 'adj' && f.neu && !/t$/.test(split(f.neu)[0]) && !['bra', 'udda', 'extra'].includes(lemma)) problems.push(`adjective neuter "${f.neu}" usually ends in -t`);
+    if (w.pos === 'adj' && f.neu && !/t$/.test(split(f.neu)[0]) && !INDECLINABLE.has(lemma)) problems.push(`adjective neuter "${f.neu}" usually ends in -t`);
     if (!w.ipa) problems.push('no IPA');
     if (!w.mnemonic?.text) problems.push('no mnemonic');
     if (problems.length) {

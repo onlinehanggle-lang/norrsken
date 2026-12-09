@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M98 158Q104 104 128 100Q152 104 158 158" fill="none" stroke="#FFFFFF" stroke-dasharray="1 9"/>
+<g transform="translate(-30 53.5) scale(.75)" stroke-width="4">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" fill="none" stroke="#5A47B8"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<ellipse cx="124" cy="116" rx="4" ry="5" fill="#1B1F3B" stroke="none"/>
+<ellipse cx="146" cy="116" rx="4" ry="5" fill="#1B1F3B" stroke="none"/>
+<path d="M115 102q7-4 14 0M138 101q7-4 14 1" fill="none" stroke="#22160F" stroke-width="3.3"/>
+<path d="M122 128q10 10 22 0Z" fill="#FF6B81" stroke="#5E3A22" stroke-width="3.3"/>
+</g>
+<g transform="translate(94 53.5) scale(.75)" stroke-width="4">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" fill="none" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M112 119l-7-8a4 4 0 0 1 7-4a4 4 0 0 1 7 4ZM134 119l-7-8a4 4 0 0 1 7-4a4 4 0 0 1 7 4Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.7"/>
+<path d="M110 125q9 12 20 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="3.3"/>
+<circle cx="146" cy="121" r="5" fill="#F38BC2" stroke="none" opacity=".5"/>
+</g>
+<path d="M84 208Q104 200 100 176M172 208Q152 200 156 176" fill="none" stroke-width="13" stroke="#5A47B8"/>
+<path d="M84 208Q104 200 100 176" fill="none" stroke="#8E7CF0" stroke-width="7"/>
+<path d="M172 208Q152 200 156 176" fill="none" stroke="#1E8F70" stroke-width="13"/>
+<path d="M172 208Q152 200 156 176" fill="none" stroke="#3DDBB0" stroke-width="7"/>
+<g fill="#2A3366" stroke="#1B1F3B"><rect x="92" y="150" width="16" height="26" rx="4"/><rect x="148" y="150" width="16" height="26" rx="4"/></g>
+<g fill="#5BC8F5" stroke="none"><rect x="96" y="154" width="8" height="16" rx="1"/><rect x="152" y="154" width="8" height="16" rx="1"/></g>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="100" cy="176" r="7"/></g>
+<circle cx="156" cy="176" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M116 92Q100 78 92 88Q100 94 116 96ZM140 92Q156 78 164 88Q156 94 140 96Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M128 112C116 102 110 96 113 89C116 83 124 84 128 90C132 84 140 83 143 89C146 96 140 102 128 112Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M120 90q2-3 5-3" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M28 14H158Q172 14 172 28V40Q172 54 158 54H70L56 72L56 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="93" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Schicken!</text>
+</g>
+</svg>

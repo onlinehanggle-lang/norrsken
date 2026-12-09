@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M76 154V214" stroke="#7680A8" stroke-width="8"/>
+<path d="M76 154V214" stroke="#B8C0E0" stroke-width="3"/>
+<path d="M76 24L132 120H20Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M76 46L114 111H38Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<g fill="#1B1F3B" stroke="#1B1F3B">
+<circle cx="64" cy="74" r="4.5"/>
+<path d="M82 106Q90 94 102 106Z"/>
+<path d="M66 81L72 94M72 94L66 106M72 94L80 104M68 85L80 88" stroke-width="4"/>
+<path d="M76 80L90 102" stroke-width="2.5"/>
+</g>
+<rect x="13" y="126" width="126" height="28" rx="4" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M190 220Q200 196 218 194Q236 196 240 220Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M200 204h0M226 206h0M214 212h0" stroke="#8A5A2A" stroke-width="4"/>
+<path d="M110 218L118 190L126 218Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M113.5 206H122.5" stroke="#FFFFFF" stroke-width="3.5"/>
+<g transform="translate(86.2 51.1) scale(.78)" stroke-width="3.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M88 176Q90 160 108 155V214H84ZM168 176Q166 160 148 155V214H172Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M88 190H106M150 190H168" stroke="#FFFFFF" stroke-width="5"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M96 96Q96 62 128 62Q160 62 160 96Z" fill="#FFD66B" stroke="#C79A2E"/>
+<rect x="88" y="92" width="80" height="9" rx="4" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M128 64V92" stroke="#C79A2E"/>
+<g fill="#1B1F3B"><ellipse cx="117" cy="113" rx="3.5" ry="4.5"/><ellipse cx="139" cy="113" rx="3.5" ry="4.5"/></g>
+<path d="M118 125q10 9 20 0Z" fill="#FF6B81" stroke="#5E3A22" stroke-width="3"/>
+<path d="M168 92q6 9 0 13q-6-4 0-13Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.6"/>
+</g>
+<path d="M156 150L222 206" stroke="#8A5A2A" stroke-width="8"/>
+<path d="M156 150L222 206" stroke="#C98B4A" stroke-width="3.5"/>
+<path d="M150 156L162 144" stroke="#8A5A2A" stroke-width="7"/>
+<path d="M214 199L232 213L224 222L207 208Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M160 186Q166 174 170 168M222 186Q210 186 202 188" stroke="#5A47B8" stroke-width="12"/>
+<path d="M160 186Q166 174 170 168M222 186Q210 186 202 188" stroke="#8E7CF0" stroke-width="7"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="171" cy="164" r="7"/><circle cx="199" cy="189" r="7"/></g>
+</g>
+<text x="76" y="147" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Vägarbete</text>
+</svg>

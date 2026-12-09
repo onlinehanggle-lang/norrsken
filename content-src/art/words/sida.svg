@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="136" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M224 176q10-2 12-12" stroke="#8A5A2A" stroke-width="7"/>
+<path d="M94 152Q98 174 120 180" stroke="#8A5A2A" stroke-width="30"/>
+<ellipse cx="164" cy="188" rx="66" ry="26" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M94 152Q98 174 120 180" stroke="#C98B4A" stroke-width="24"/>
+<ellipse cx="206" cy="194" rx="20" ry="15" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="226" cy="208" rx="9" ry="6" fill="#8A5A2A" stroke="#5E3A22"/>
+<g transform="rotate(-12 90 169) translate(10.6 34.3) scale(.62)" stroke-width="4.8">
+<g fill="#FFF4E0" stroke="#C9B48F"><path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84Z"/><path d="M172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z"/></g>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74C144 74 156 80 156 96L156 150C156 176 144 196 128 196C112 196 100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132C140 132 152 136 152 150C152 174 142 190 128 190C114 190 104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 162v4M139 162v4" stroke="#1B1F3B" stroke-width="10"/>
+<g fill="#1B1F3B" stroke="none"><circle cx="120" cy="113" r="5.5"/><circle cx="144" cy="113" r="5.5"/></g>
+<path d="M126 108h4M106 108a10 10 0 1 0 20 0a10 10 0 1 0-20 0M130 108a10 10 0 1 0 20 0a10 10 0 1 0-20 0" stroke="#2A3366" stroke-width="4"/>
+<path d="M118 180q10 6 20 0" stroke="#5E3A22" stroke-width="4"/>
+<path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
+</g>
+<path d="M110 204L74 208L65 168" stroke="#8A5A2A" stroke-width="15"/>
+<path d="M110 204L74 208L65 168" stroke="#C98B4A" stroke-width="9"/>
+<ellipse cx="64" cy="160" rx="9" ry="7" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M96 194L146 204L196 194V200L146 210L96 200Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M98 182L146 192V204L98 194ZM194 182L146 192V204L194 194Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M102 187l40 8.5M102 191l40 8.5M190 187l-40 8.5M190 191l-40 8.5" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M100 176Q123 168 146 180Q169 168 192 176L194 182L146 192L98 182Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M112 177l24 5M156 182l24-5" stroke="#B8C0E0" stroke-width="2"/>
+</g>
+<path d="M54 14H210Q224 14 224 28V40Q224 54 210 54H86L82 72L70 54H54Q40 54 40 40V28Q40 14 54 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="132" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Sidan 1000!</text>
+</svg>

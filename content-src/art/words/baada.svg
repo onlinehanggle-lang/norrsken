@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="90" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M228 72l2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5ZM226 178l2 5 5 2-5 2-2 5-2-5-5-2 5-2ZM30 186l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M106 190Q72 190 60 150M150 190Q184 190 196 150" fill="none" stroke="#B5835A" stroke-width="15"/>
+<path d="M106 190Q72 190 60 150M150 190Q184 190 196 150" fill="none" stroke="#F6CFA8" stroke-width="9"/>
+<g transform="translate(12.8 22.4) scale(.9)" stroke-width="3.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="115" cy="126" r="5.5" fill="#1B1F3B" stroke="none"/>
+<circle cx="141" cy="126" r="5.5" fill="#1B1F3B" stroke="none"/>
+<circle cx="117" cy="124" r="1.8" fill="#FFFFFF" stroke="none"/>
+<circle cx="143" cy="124" r="1.8" fill="#FFFFFF" stroke="none"/>
+<path d="M108 114q6-5 12-2M136 112q6-3 12 2" fill="none" stroke="#8F3A1C"/>
+<path d="M112 139q16 20 32 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="102" cy="138" r="5" fill="#F38BC2" stroke="none" opacity=".5"/>
+<circle cx="154" cy="138" r="5" fill="#F38BC2" stroke="none" opacity=".5"/>
+</g>
+<g fill="#FFD66B" stroke="#C79A2E"><path d="M45 128H75L60 176Z"/><path d="M181 128H211L196 176Z"/></g>
+<path d="M50 140l16 14M55 132l14 12M70 140l-16 14M186 140l16 14M191 132l14 12M206 140l-16 14" stroke="#C79A2E" stroke-width="2"/>
+<path d="M42 126C38 106 48 96 60 96S82 106 78 126Q73 132 68 127Q64 134 59 128Q54 134 50 127Q46 132 42 126Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M178 126C174 106 184 96 196 96S218 106 214 126Q209 132 204 127Q200 134 195 128Q190 134 186 127Q182 132 178 126Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<circle cx="64" cy="94" r="5" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M190 106h0M200 104h0M196 114h0M206 116h0M186 117h0" stroke="#F38BC2" stroke-width="4"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="60" cy="150" r="8"/><circle cx="196" cy="150" r="8"/></g>
+</g>
+<g stroke-linejoin="round">
+<path d="M82 14H174Q188 14 188 28V40Q188 54 174 54H138L128 70L118 54H82Q68 54 68 40V28Q68 14 82 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="128" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Beide!</text>
+</g>
+</svg>

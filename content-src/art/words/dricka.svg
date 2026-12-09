@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-30 2)">
+<path d="M80 180Q78 160 128 152Q178 160 176 180Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" stroke="#5A47B8"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M111 112q6-5 12 0" stroke="#1B1F3B"/>
+<path d="M139 110v3" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M110 101q6-3 12 0M133 99q6-4 12-1" stroke="#22160F" stroke-width="2.5"/>
+<path d="M116 124q12 12 24 0Z" fill="#FF6B81" stroke="#5E3A22" stroke-width="2.5"/>
+<circle cx="107" cy="122" r="6" fill="#FF6B81" opacity=".55"/>
+<circle cx="150" cy="122" r="6" fill="#FF6B81" opacity=".55"/>
+</g>
+<path d="M134 182Q160 170 160 132" stroke="#5A47B8" stroke-width="15"/>
+<path d="M134 182Q160 170 160 132" stroke="#8E7CF0" stroke-width="9"/>
+<path d="M144 92H176L172 140H148Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M141 96Q140 84 150 86Q154 78 162 82Q170 78 174 86Q182 86 179 96Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M152 104v26" stroke="#FFFFFF" stroke-width="3"/>
+<circle cx="160" cy="130" r="9" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M184 72l6-6M190 86l9-1M172 66l-1-8" stroke="#FFD66B"/>
+<path d="M188 136H214L211 174H191ZM210 136H236L233 174H213Z" fill="#FFFFFF" fill-opacity=".25" stroke="#AEB6D9"/>
+<path d="M191 164h20M213 160h20" stroke="#FFFFFF" stroke-width="2.5"/>
+<rect x="14" y="174" width="228" height="12" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M22 186H234V212H22Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M80 188V210M140 188V210M200 188V210" stroke="#5E3A22" stroke-width="2"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M28 14H200Q214 14 214 28V40Q214 54 200 54H112L98 72L98 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="114" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">drink, drank…</text>
+</g>
+</svg>

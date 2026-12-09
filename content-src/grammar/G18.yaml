@@ -1,0 +1,219 @@
+id: G18
+introduces: [maandag, tisdag, onsdag, torsdag, fredag, loerdag, soendag, halv, kvart, imorgon]
+intro: "Tell the time and name the days. [[halv tre]] = *halb drei* – you're ahead!"
+
+teach:
+  - compare:
+      title: "What's the time?"
+      big: "[[Vad är klockan?]] – literally *what is the clock?*"
+      rows:
+        - { sv: "Vad är klockan?", de: "Wie spät ist es?", en: "What time is it?" }
+        - { sv: "Hur mycket är klockan?", de: "Wie viel Uhr ist es?", en: "What time is it?", note: "Also common – like *wie viel Uhr*." }
+        - { sv: "Klockan är tre.", de: "Es ist drei Uhr.", en: "It's three o'clock." }
+        - { sv: "Den är tre.", de: "Es ist drei.", en: "It's three.", note: "**klockan** is an en-word → **den**." }
+        - { sv: "Klockan är ett.", de: "Es ist eins.", en: "It's one o'clock.", note: "One o'clock: **ett** – like *eins*." }
+
+  - words: [halv]
+  - compare:
+      title: halv tre
+      big: "[[halv tre]] = 2:30. Exactly {de:halb drei}."
+      md: "Careful: British *half three* means 3:30."
+      rows:
+        - { sv: "halv tre", de: "halb drei", en: "2:30" }
+        - { sv: "halv sju", de: "halb sieben", en: "6:30" }
+        - { sv: "halv ett", de: "halb eins", en: "12:30" }
+        - { sv: "Klockan är halv nio.", de: "Es ist halb neun.", en: "It's 8:30." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "It's 2:30.", sv: "Klockan är halv tre.", accept: ["Den är halv tre."], note: "Think *halb drei*." }
+        - listen: { sv: "Klockan är halv sju.", en: "It's 6:30.", de: "Es ist halb sieben." }
+        - speak: { en: "What time is it?", sv: "Vad är klockan?", accept: ["Hur mycket är klockan?"] }
+        - read: { sv: "Den är halv tolv.", en: "It's 11:30.", de: "Es ist halb zwölf.", note: "**den** = **klockan**." }
+
+  - words: [kvart]
+  - compare:
+      title: Past and to
+      big: "[[över]] = {de:nach}. [[i]] = {de:vor}."
+      rows:
+        - { sv: "kvart över tre", de: "Viertel nach drei", en: "3:15" }
+        - { sv: "kvart i tre", de: "Viertel vor drei", en: "2:45" }
+        - { sv: "fem över tre", de: "fünf nach drei", en: "3:05" }
+        - { sv: "tio i tre", de: "zehn vor drei", en: "2:50" }
+        - { sv: "fem i halv tre", de: "fünf vor halb drei", en: "2:25", note: "Even this works like German." }
+        - { sv: "fem över halv tre", de: "fünf nach halb drei", en: "2:35" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "It's 3:15.", sv: "Klockan är kvart över tre.", accept: ["Den är kvart över tre."], note: "**över** = *nach*." }
+        - speak: { en: "It's 2:45.", sv: "Klockan är kvart i tre.", accept: ["Den är kvart i tre."], note: "**i** = *vor*: *Viertel vor drei*." }
+        - listen: { sv: "Klockan är tio i sju.", en: "It's 6:50.", de: "Es ist zehn vor sieben." }
+        - read: { sv: "Den är fem över åtta.", en: "It's 8:05.", de: "Es ist fünf nach acht." }
+
+  - compare:
+      title: At three
+      big: "{de:um drei} = [[klockan tre]]. No preposition."
+      rows:
+        - { sv: "Jag kommer klockan tre.", de: "Ich komme um drei.", en: "I'm coming at three." }
+        - { sv: "Skolan börjar klockan åtta.", de: "Die Schule fängt um acht an.", en: "School starts at eight." }
+        - { sv: "Vi äter klockan sex.", de: "Wir essen um sechs.", en: "We eat at six." }
+        - { sv: "Hon slutar halv fem.", de: "Sie hat um halb fünf Schluss.", en: "She finishes at 4:30.", note: "Not on the hour? [[klockan]] is often dropped." }
+        - { sv: "Vilken tid kommer du? – Kvart över sju.", de: "Um wie viel Uhr kommst du? – Um Viertel nach sieben.", en: "What time are you coming? – At 7:15." }
+  - compare:
+      title: A quarter, an hour
+      big: "[[en kvart]] = {de:eine Viertelstunde}."
+      rows:
+        - { sv: "Det tar en kvart.", de: "Das dauert eine Viertelstunde.", en: "It takes fifteen minutes." }
+        - { sv: "Det tar en halv timme.", de: "Das dauert eine halbe Stunde.", en: "It takes half an hour." }
+        - { sv: "Det tar ett halvt år.", de: "Das dauert ein halbes Jahr.", en: "It takes half a year.", note: "**ett** word: **halvt** – like *halbes*." }
+        - { sv: "Jag kommer om en kvart.", de: "Ich komme in einer Viertelstunde.", en: "I'll be there in fifteen minutes.", note: "**om** = *in*, counting from now." }
+  - practice:
+      title: When?
+      items:
+        - type: { en: "I'm coming at three.", sv: "Jag kommer klockan tre.", note: "No *at*: **klockan tre** = *um drei*." }
+        - speak: { en: "School starts at eight.", sv: "Skolan börjar klockan åtta." }
+        - read: { sv: "Vi äter halv sju.", en: "We eat at 6:30.", de: "Wir essen um halb sieben." }
+        - type: { en: "It takes fifteen minutes.", sv: "Det tar en kvart.", note: "**en kvart** = *eine Viertelstunde*." }
+        - listen: { sv: "Jag kommer om en halv timme.", en: "I'll be there in half an hour.", de: "Ich komme in einer halben Stunde." }
+
+  - words: [maandag, tisdag, onsdag, torsdag]
+  - words: [fredag, loerdag, soendag]
+  - table:
+      title: The week
+      big: "All end in [[dag]]. All lowercase."
+      md: "Said *-da*: [[måndag]] sounds like *månda*."
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[måndag]]", "Montag", "Monday"]
+        - ["[[tisdag]]", "Dienstag", "Tuesday"]
+        - ["[[onsdag]]", "Mittwoch", "Wednesday"]
+        - ["[[torsdag]]", "Donnerstag", "Thursday"]
+        - ["[[fredag]]", "Freitag", "Friday"]
+        - ["[[lördag]]", "Samstag", "Saturday"]
+        - ["[[söndag]]", "Sonntag", "Sunday"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "Friday", sv: "fredag", note: "Lowercase – unlike *Freitag*." }
+        - listen: { sv: "lördag", en: "Saturday", de: "Samstag" }
+        - speak: { en: "Sunday", sv: "söndag" }
+        - read: { sv: "onsdag", en: "Wednesday", de: "Mittwoch", note: "Oden's day – English *Wednesday*." }
+        - type: { en: "Thursday", sv: "torsdag", note: "Thor's day – *Donnerstag*." }
+
+  - compare:
+      title: On Monday(s)
+      big: "[[på måndag]]: this Monday. [[på måndagar]]: every Monday."
+      md: "Just like {en:on Monday, on Mondays}."
+      rows:
+        - { sv: "Jag kommer på måndag.", de: "Ich komme am Montag.", en: "I'm coming on Monday." }
+        - { sv: "Jag jobbar på måndagar.", de: "Ich arbeite montags.", en: "I work on Mondays.", note: "Also [[på måndagarna]] – same meaning." }
+        - { sv: "Vad gör du på lördag?", de: "Was machst du am Samstag?", en: "What are you doing on Saturday?" }
+        - { sv: "På söndagar sover jag länge.", de: "Sonntags schlafe ich aus.", en: "On Sundays I sleep in." }
+  - words: [imorgon]
+  - compare:
+      title: Today is Friday
+      big: "{de:Heute ist Freitag} → [[Idag är det fredag]]."
+      md: "Swedish adds [[det]]."
+      rows:
+        - { sv: "Idag är det fredag.", de: "Heute ist Freitag.", en: "Today is Friday." }
+        - { sv: "Imorgon är det lördag.", de: "Morgen ist Samstag.", en: "Tomorrow is Saturday." }
+        - { sv: "Vilken dag är det idag?", de: "Welcher Tag ist heute?", en: "What day is it today?" }
+        - { sv: "Det är måndag igen.", de: "Es ist wieder Montag.", en: "It's Monday again." }
+  - compare:
+      title: Tonight, next week
+      big: "[[imorgon]] = {de:morgen}. [[i kväll]] = {de:heute Abend}."
+      rows:
+        - { sv: "Jag jobbar imorgon.", de: "Ich arbeite morgen.", en: "I'm working tomorrow." }
+        - { sv: "Vad gör du i kväll?", de: "Was machst du heute Abend?", en: "What are you doing tonight?" }
+        - { sv: "Jag kan inte sova i natt.", de: "Ich kann heute Nacht nicht schlafen.", en: "I can't sleep tonight." }
+        - { sv: "Vi åker nästa vecka.", de: "Wir fahren nächste Woche weg.", en: "We're leaving next week." }
+        - { sv: "Hon ringer varje dag.", de: "Sie ruft jeden Tag an.", en: "She calls every day." }
+        - { sv: "Imorgon börjar skolan.", de: "Morgen fängt die Schule an.", en: "School starts tomorrow.", note: "Time word first? Verb second." }
+  - practice:
+      title: Make plans
+      items:
+        - type: { en: "I'm coming on Friday.", sv: "Jag kommer på fredag." }
+        - speak: { en: "On Sundays I sleep in.", sv: "På söndagar sover jag länge.", accept: ["Jag sover länge på söndagar.", "På söndagarna sover jag länge.", "Jag sover länge på söndagarna."], note: "Every Sunday: plural **söndagar**." }
+        - read: { sv: "Imorgon är det lördag.", en: "Tomorrow is Saturday.", de: "Morgen ist Samstag." }
+        - listen: { sv: "Vad gör du i kväll?", en: "What are you doing tonight?", de: "Was machst du heute Abend?" }
+        - type: { en: "What day is it today?", sv: "Vilken dag är det idag?", accept: ["Vilken dag är det i dag?", "Vad är det för dag idag?", "Vad är det för dag i dag?"] }
+
+practice:
+  - type: { en: "What time is it?", sv: "Vad är klockan?", accept: ["Hur mycket är klockan?"], note: "Literally *what is the clock?*" }
+  - type: { en: "It's 4:30.", sv: "Klockan är halv fem.", accept: ["Den är halv fem."], note: "*halb fünf* – half **to** five." }
+  - speak: { en: "It's 12:30.", sv: "Klockan är halv ett.", accept: ["Den är halv ett."], note: "One o'clock is **ett**: *halb eins*." }
+  - type: { en: "It's 7:15.", sv: "Klockan är kvart över sju.", accept: ["Den är kvart över sju."], note: "**över** = *nach*." }
+  - speak: { en: "It's 9:45.", sv: "Klockan är kvart i tio.", accept: ["Den är kvart i tio."], note: "**i** = *vor*: *Viertel vor zehn*." }
+  - listen: { sv: "Klockan är fem över tolv.", en: "It's 12:05.", de: "Es ist fünf nach zwölf." }
+  - read: { sv: "Den är tio i elva.", en: "It's 10:50.", de: "Es ist zehn vor elf.", note: "**den** = **klockan**, an en-word." }
+  - listen: { sv: "Klockan är fem över halv tre.", en: "It's 2:35.", de: "Es ist fünf nach halb drei." }
+  - type: { en: "We eat at six.", sv: "Vi äter klockan sex.", note: "*um sechs* = **klockan sex**." }
+  - speak: { en: "I finish at five.", sv: "Jag slutar klockan fem.", note: "**sluta** = to finish – work, school." }
+  - read: { sv: "Skolan börjar kvart över åtta.", en: "School starts at 8:15.", de: "Die Schule fängt um Viertel nach acht an." }
+  - listen: { sv: "Vilken tid kommer du? – Halv sju.", en: "What time are you coming? – At 6:30.", de: "Um wie viel Uhr kommst du? – Um halb sieben." }
+  - type: { en: "It takes half an hour.", sv: "Det tar en halv timme.", note: "*eine halbe Stunde* = **en halv timme**." }
+  - speak: { en: "I'll be there in fifteen minutes.", sv: "Jag kommer om en kvart.", accept: ["Jag är där om en kvart."], note: "**om** = *in*, from now. **en kvart** = 15 minutes." }
+  - type: { en: "Monday", sv: "måndag", note: "Lowercase – unlike *Montag*." }
+  - listen: { sv: "tisdag", en: "Tuesday", de: "Dienstag" }
+  - type: { en: "I'm coming on Thursday.", sv: "Jag kommer på torsdag." }
+  - speak: { en: "I work on Saturdays.", sv: "Jag jobbar på lördagar.", accept: ["Jag arbetar på lördagar.", "Jag jobbar på lördagarna.", "Jag arbetar på lördagarna."], note: "Every Saturday: plural **lördagar** – *samstags*." }
+  - read: { sv: "Vad gör du på söndag?", en: "What are you doing on Sunday?", de: "Was machst du am Sonntag?" }
+  - type: { en: "Today is Wednesday.", sv: "Idag är det onsdag.", accept: ["I dag är det onsdag.", "Det är onsdag idag.", "Det är onsdag i dag."], note: "German has no *es* here – Swedish adds **det**." }
+  - speak: { en: "Tomorrow is Friday.", sv: "Imorgon är det fredag.", accept: ["Det är fredag imorgon."] }
+  - listen: { sv: "Jag kan inte komma på fredag.", en: "I can't come on Friday.", de: "Ich kann am Freitag nicht kommen." }
+  - read: { sv: "Hon ringer varje söndag.", en: "She calls every Sunday.", de: "Sie ruft jeden Sonntag an." }
+  - type: { en: "We're leaving next week.", sv: "Vi åker nästa vecka.", accept: ["Nästa vecka åker vi."], note: "No article – like *nächste Woche*." }
+  - speak: { en: "What are you doing tonight?", sv: "Vad gör du i kväll?", accept: ["Vad gör ni i kväll?", "Vad gör du i+kväll?", "Vad gör ni i+kväll?"], note: "**i kväll** = *heute Abend*." }
+  - listen: { sv: "På måndagar börjar jag klockan åtta.", en: "On Mondays I start at eight.", de: "Montags fange ich um acht an." }
+  - type: { en: "I can't sleep tonight.", sv: "Jag kan inte sova i natt.", accept: ["I natt kan jag inte sova.", "Jag kan inte sova i+natt.", "I+natt kan jag inte sova."], note: "**i natt** = *heute Nacht*." }
+  - read: { sv: "Imorgon börjar jag halv åtta.", en: "Tomorrow I start at 7:30.", de: "Morgen fange ich um halb acht an." }
+
+patterns:
+  - id: clock
+    title: "Telling the time"
+    md: "Vad är klockan? – halv tre (2:30, halb drei) · kvart över tre (3:15) · kvart i tre (2:45). At three: klockan tre."
+    sentences:
+      - { sv: "Vad är klockan?", en: "What time is it?", accept: ["Hur mycket är klockan?"] }
+      - { sv: "Klockan är tre.", en: "It's three o'clock.", accept: ["Den är tre."] }
+      - { sv: "Klockan är halv tre.", en: "It's 2:30.", accept: ["Den är halv tre."] }
+      - { sv: "Klockan är halv ett.", en: "It's 12:30.", accept: ["Den är halv ett."] }
+      - { sv: "Klockan är kvart över fyra.", en: "It's 4:15.", accept: ["Den är kvart över fyra."] }
+      - { sv: "Klockan är kvart i sju.", en: "It's 6:45.", accept: ["Den är kvart i sju."] }
+      - { sv: "Klockan är fem över åtta.", en: "It's 8:05.", accept: ["Den är fem över åtta."] }
+      - { sv: "Klockan är tio i tolv.", en: "It's 11:50.", accept: ["Den är tio i tolv."] }
+      - { sv: "Jag kommer klockan tre.", en: "I'm coming at three." }
+      - { sv: "Vi äter klockan sex.", en: "We eat at six." }
+      - { sv: "Skolan börjar klockan åtta.", en: "School starts at eight." }
+      - { sv: "Jag slutar halv fem.", en: "I finish at 4:30.", accept: ["Jag slutar klockan halv fem."] }
+      - { sv: "Han kommer hem kvart över sex.", en: "He comes home at 6:15.", accept: ["Han kommer hem klockan kvart över sex."] }
+      - { sv: "Vilken tid kommer du?", en: "What time are you coming?", accept: ["Vilken tid kommer ni?"] }
+      - { sv: "Det tar en kvart.", en: "It takes fifteen minutes." }
+      - { sv: "Det tar en halv timme.", en: "It takes half an hour." }
+      - { sv: "Jag kommer om en kvart.", en: "I'll be there in fifteen minutes.", accept: ["Jag är där om en kvart."] }
+  - id: days
+    title: "Days and plans"
+    md: "på måndag = this Monday · på måndagar = every Monday · Idag är det fredag."
+    sentences:
+      - { sv: "Idag är det måndag.", en: "Today is Monday.", accept: ["I dag är det måndag.", "Det är måndag idag.", "Det är måndag i dag."] }
+      - { sv: "Imorgon är det tisdag.", en: "Tomorrow is Tuesday.", accept: ["Det är tisdag imorgon."] }
+      - { sv: "Vilken dag är det idag?", en: "What day is it today?", accept: ["Vilken dag är det i dag?", "Vad är det för dag idag?", "Vad är det för dag i dag?"] }
+      - { sv: "Jag kommer på onsdag.", en: "I'm coming on Wednesday." }
+      - { sv: "Vad gör du på lördag?", en: "What are you doing on Saturday?", accept: ["Vad gör ni på lördag?"] }
+      - { sv: "Jag jobbar på torsdagar.", en: "I work on Thursdays.", accept: ["Jag arbetar på torsdagar.", "Jag jobbar på torsdagarna.", "Jag arbetar på torsdagarna."] }
+      - { sv: "På söndagar sover jag länge.", en: "On Sundays I sleep in.", accept: ["Jag sover länge på söndagar.", "På söndagarna sover jag länge.", "Jag sover länge på söndagarna."] }
+      - { sv: "Hon ringer på fredag.", en: "She'll call on Friday." }
+      - { sv: "Kan du komma på fredag?", en: "Can you come on Friday?", accept: ["Kan ni komma på fredag?"] }
+      - { sv: "Vi träffar dem på söndag.", en: "We're meeting them on Sunday." }
+      - { sv: "På måndagar börjar jag klockan åtta.", en: "On Mondays I start at eight.", accept: ["Jag börjar klockan åtta på måndagar.", "På måndagarna börjar jag klockan åtta.", "Jag börjar klockan åtta på måndagarna."] }
+      - { sv: "Jag jobbar imorgon.", en: "I'm working tomorrow.", accept: ["Jag arbetar imorgon.", "Imorgon jobbar jag.", "Imorgon arbetar jag."] }
+      - { sv: "Imorgon börjar skolan.", en: "School starts tomorrow.", accept: ["Skolan börjar imorgon."] }
+      - { sv: "Vad gör du i kväll?", en: "What are you doing tonight?", accept: ["Vad gör ni i kväll?", "Vad gör du i+kväll?", "Vad gör ni i+kväll?"] }
+      - { sv: "Jag kan inte sova i natt.", en: "I can't sleep tonight.", accept: ["I natt kan jag inte sova.", "Jag kan inte sova i+natt.", "I+natt kan jag inte sova."] }
+      - { sv: "Vi åker nästa vecka.", en: "We're leaving next week.", accept: ["Nästa vecka åker vi."] }
+      - { sv: "Han ringer varje dag.", en: "He calls every day." }
+
+addSentences:
+  v2-inversion:
+    - { sv: "På fredag åker vi hem.", en: "On Friday we're going home." }
+    - { sv: "Imorgon jobbar jag inte.", en: "Tomorrow I'm not working.", accept: ["Imorgon arbetar jag inte."] }
+    - { sv: "Klockan sex äter vi.", en: "At six we eat." }

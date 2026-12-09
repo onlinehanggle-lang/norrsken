@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="110" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="34" y="62" width="188" height="112" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M34 174H222L240 214H16Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M82 174L76 214M128 174V214M174 174L180 214" stroke="#8A5A2A" stroke-width="2"/>
+<rect x="46" y="76" width="46" height="46" fill="#2A3366" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M69 76V122M46 99H92" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M82 82A8 8 0 1 0 88 94A6 6 0 1 1 82 82Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<rect x="172" y="126" width="12" height="80" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M232 170V204" stroke="#8A5A2A" stroke-width="6"/>
+<rect x="180" y="162" width="56" height="16" rx="4" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M200 156H236V184Q236 188 232 188H196Q198 172 200 156Z" fill="#FF6B81" stroke="#B83A50"/>
+<ellipse cx="197" cy="156" rx="14" ry="9" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g transform="translate(18.2 38.2) scale(.78)" stroke-width="3.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" fill="none" stroke="#5A47B8"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M76 96Q86 56 128 56Q170 56 180 96Q128 80 76 96Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M84 90Q128 76 172 90" fill="none" stroke="#FFD66B" stroke-width="3.8"/>
+<circle cx="128" cy="70" r="6" fill="#FFFFFF"/>
+<path d="M100 100L156 108" stroke="#1B1F3B" stroke-width="3"/>
+<ellipse cx="116" cy="110" rx="9" ry="8" fill="#1B1F3B"/>
+<ellipse cx="143" cy="111" rx="3.5" ry="4.5" fill="#1B1F3B"/>
+<path d="M136 100q7-6 14-1" fill="none" stroke="#22160F" stroke-width="3.2"/>
+<path d="M114 126q14 8 26-4" fill="none" stroke="#5E3A22" stroke-width="3.2"/>
+</g>
+<path d="M112 156H124V168Q136 172 136 182V204Q136 210 130 210H106Q100 210 100 204V182Q100 172 112 168Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="111" y="150" width="14" height="8" rx="2" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<rect x="103" y="182" width="30" height="18" rx="2" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<text x="118" y="196" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="13" fill="#1B1F3B" text-anchor="middle">RUM</text>
+<path d="M74 168Q76 196 96 202M162 168Q160 196 140 202" fill="none" stroke="#5A47B8" stroke-width="13"/>
+<path d="M74 168Q76 196 96 202M162 168Q160 196 140 202" fill="none" stroke="#8E7CF0" stroke-width="7"/>
+<circle cx="99" cy="202" r="7" fill="#D9A273" stroke="#9A6A40"/>
+<circle cx="137" cy="202" r="7" fill="#D9A273" stroke="#9A6A40"/>
+</g>
+<path d="M28 14H184Q198 14 198 28V40Q198 54 184 54H118L106 70L102 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="106" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Rum im Raum!</text>
+</svg>

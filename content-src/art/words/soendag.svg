@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M32 102V214M224 102V214" stroke="#8A5A2A" stroke-width="11"/>
+<path d="M32 102V214M224 102V214" stroke="#C98B4A" stroke-width="5"/>
+<path d="M18 214Q24 200 30 214Q36 196 42 214Q46 204 50 214M206 214Q210 204 214 214Q220 196 226 214Q232 200 238 214" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M33 108L48 126M223 108L208 126" stroke="#C9B48F" stroke-width="2.5"/>
+<path d="M89 136H79M94.2 116.5L85.6 111.5M108.5 102.2L103.5 93.6M128 97V87M147.5 102.2L152.5 93.6M161.8 116.5L170.4 111.5M167 136H177" stroke="#C79A2E" stroke-width="8"/>
+<path d="M89 136H79M94.2 116.5L85.6 111.5M108.5 102.2L103.5 93.6M128 97V87M147.5 102.2L152.5 93.6M161.8 116.5L170.4 111.5M167 136H177" stroke="#FFD66B" stroke-width="4"/>
+<circle cx="128" cy="136" r="30" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M114 140h28q-2 13-14 13t-14-13Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<g fill="#F38BC2" opacity=".6"><circle cx="106" cy="140" r="4.5"/><circle cx="150" cy="140" r="4.5"/></g>
+<path d="M104 120H152" stroke="#1B1F3B" stroke-width="2.5"/>
+<rect x="105" y="119" width="20" height="14" rx="6" fill="#2A3366" stroke="#1B1F3B" stroke-width="2.5"/>
+<rect x="131" y="119" width="20" height="14" rx="6" fill="#2A3366" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M110 126l4-4M136 126l4-4" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M46 124Q128 222 210 124Q128 188 46 124Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M64 140Q128 198 192 140" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="186" y="20" width="56" height="50" rx="6" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M186 36V26Q186 20 192 20H236Q242 20 242 26V36Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M200 15v9M228 15v9" stroke="#7680A8" stroke-width="4"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" text-anchor="middle" fill="#1B1F3B">
+<text x="214" y="61" font-size="18" fill="#FF6B81">SÖN</text>
+<path d="M28 14H140Q154 14 154 28V40Q154 54 140 54H110L106 72L92 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="84" y="42" font-size="24">Sonntag!</text>
+</g>
+</svg>

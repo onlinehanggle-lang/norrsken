@@ -1,0 +1,161 @@
+id: G14
+introduces: [mig, dig, honom, henne, oss, dem]
+intro: "Say *me, him, us* – one word for German *mich* **and** *mir*."
+
+teach:
+  - words: [mig, dig]
+  - compare:
+      title: "mig, dig"
+      big: "*me* = [[mig]]. *you* = [[dig]]. Like {de:mich, dich}."
+      rows:
+        - { sv: "Du ser mig.", de: "Du siehst **mich**.", en: "You see **me**." }
+        - { sv: "Jag ser dig.", de: "Ich sehe **dich**.", en: "I see **you**." }
+        - { sv: "Hör du mig?", de: "Hörst du **mich**?", en: "Can you hear **me**?" }
+        - { sv: "Jag älskar dig.", de: "Ich liebe **dich**.", en: "I love **you**." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "You see me.", sv: "Du ser mig.", accept: ["Ni ser mig."] }
+        - speak: { en: "She sees you.", sv: "Hon ser dig.", accept: ["Hon ser er."] }
+        - read: { sv: "Förstår du mig?", en: "Do you understand me?", de: "Verstehst du mich?" }
+        - listen: { sv: "Jag älskar dig.", en: "I love you.", de: "Ich liebe dich.", note: "**dig** – said *dej*." }
+
+  - words: [honom, henne, oss, dem]
+  - table:
+      title: "him, her, us, them"
+      big: "Subject → object. Learn them as pairs."
+      md: "Things don't change: [[den]], [[det]]."
+      head: ["Subject", "Object", "German"]
+      rows:
+        - ["[[han]]", "[[honom]]", "ihn · ihm"]
+        - ["[[hon]]", "[[henne]]", "sie · ihr"]
+        - ["[[vi]]", "[[oss]]", "uns"]
+        - ["[[ni]]", "[[er]]", "euch"]
+        - ["[[de]]", "[[dem]]", "sie · ihnen"]
+  - table:
+      title: Spoken shortcuts
+      big: "Write [[mig]], [[dig]], [[dem]]. Say *mej*, *dej*, *dom*."
+      md: "So *dom* is both [[de]] and [[dem]]."
+      head: ["Write", "Say", "Meaning"]
+      rows:
+        - ["[[mig]]", "*mej*", "me"]
+        - ["[[dig]]", "*dej*", "you"]
+        - ["[[dem]]", "*dom*", "them"]
+        - ["[[de]]", "*dom*", "they"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I see him.", sv: "Jag ser honom." }
+        - speak: { en: "She sees us.", sv: "Hon ser oss." }
+        - listen: { sv: "Vi ser dem.", en: "We see them.", de: "Wir sehen sie.", note: "**dem** – said *dom*, just like **de**." }
+        - read: { sv: "Jag älskar henne.", en: "I love her.", de: "Ich liebe sie." }
+        - type: { en: "They know us.", sv: "De känner oss.", note: "**känner** = *kennen*." }
+
+  - compare:
+      title: Two cases, one word
+      big: "{de:mich} or {de:mir}? Both [[mig]] – like {en:me}."
+      rows:
+        - { sv: "Hon ser mig.", de: "Sie sieht **mich**.", en: "She sees me." }
+        - { sv: "Hon ger mig boken.", de: "Sie gibt **mir** das Buch.", en: "She gives me the book." }
+        - { sv: "Jag frågar honom.", de: "Ich frage **ihn**.", en: "I'm asking him." }
+        - { sv: "Jag hjälper honom.", de: "Ich helfe **ihm**.", en: "I'm helping him." }
+        - { sv: "Vi ringer henne.", de: "Wir rufen **sie** an.", en: "We're calling her." }
+        - { sv: "Vi visar henne huset.", de: "Wir zeigen **ihr** das Haus.", en: "We're showing her the house." }
+  - compare:
+      title: "her: two words"
+      big: "*her* alone: [[henne]]. *her* + noun: [[hennes]]."
+      rows:
+        - { sv: "Jag ser henne.", de: "Ich sehe **sie**.", en: "I see **her**." }
+        - { sv: "Jag ser hennes bil.", de: "Ich sehe **ihr** Auto.", en: "I see **her** car." }
+        - { sv: "Jag hjälper henne.", de: "Ich helfe **ihr**.", en: "I'm helping **her**." }
+        - { sv: "Jag hjälper hennes mamma.", de: "Ich helfe **ihrer** Mutter.", en: "I'm helping **her** mom." }
+  - practice:
+      title: "mir or mich?"
+      items:
+        - type: { en: "I'm helping him.", sv: "Jag hjälper honom.", note: "*Ich helfe **ihm*** – Swedish: just **honom**." }
+        - speak: { en: "She gives me the book.", sv: "Hon ger mig boken.", accept: ["Hon ger boken till mig."], note: "*mir* or *mich*? Always **mig**." }
+        - type: { en: "I see her car.", sv: "Jag ser hennes bil.", note: "*her* + noun: **hennes**." }
+        - read: { sv: "Han hjälper mig.", en: "He's helping me.", de: "Er hilft mir.", note: "German dative *mir* – Swedish **mig**." }
+        - listen: { sv: "Vi ringer henne.", en: "We're calling her.", de: "Wir rufen sie an." }
+
+  - compare:
+      title: After med, till, hos
+      big: "After a preposition: object form – like {de:mit mir}."
+      rows:
+        - { sv: "Kommer du med oss?", de: "Kommst du **mit uns**?", en: "Are you coming with us?" }
+        - { sv: "Hon bor hos oss.", de: "Sie wohnt **bei uns**.", en: "She lives with us.", note: "**hos** = *bei*: at someone's place." }
+        - { sv: "Det är till dig.", de: "Das ist **für dich**.", en: "It's for you.", note: "A present? **till dig** – not *för dig*." }
+        - { sv: "Jag tänker på dig.", de: "Ich denke **an dich**.", en: "I'm thinking of you." }
+        - { sv: "Vi åker utan dem.", de: "Wir fahren **ohne sie**.", en: "We're going without them." }
+  - compare:
+      title: Pronoun before inte
+      big: "Short pronoun? **Before** [[inte]] – like German."
+      rows:
+        - { sv: "Jag ser honom inte.", de: "Ich sehe **ihn nicht**.", en: "I don't see him." }
+        - { sv: "Jag känner henne inte.", de: "Ich kenne **sie nicht**.", en: "I don't know her." }
+        - { sv: "Hon hör dig inte.", de: "Sie hört **dich nicht**.", en: "She can't hear you." }
+        - { sv: "Jag förstår dem inte.", de: "Ich verstehe **sie nicht**.", en: "I don't understand them." }
+        - { sv: "Jag förstår inte frågan.", de: "Ich verstehe die Frage **nicht**.", en: "I don't understand the question.", note: "A noun? **inte** comes first, as before." }
+  - practice:
+      title: With, without, not
+      items:
+        - type: { en: "I don't see him.", sv: "Jag ser honom inte.", note: "Like *Ich sehe ihn nicht*: **honom** before **inte**." }
+        - speak: { en: "Are you coming with us?", sv: "Kommer du med oss?", accept: ["Kommer ni med oss?", "Följer du med oss?", "Följer ni med oss?"] }
+        - listen: { sv: "Hon bor hos oss.", en: "She lives with us.", de: "Sie wohnt bei uns." }
+        - read: { sv: "Jag förstår inte frågan.", en: "I don't understand the question.", de: "Ich verstehe die Frage nicht.", note: "A noun: **inte** first. A pronoun: **inte** after." }
+
+practice:
+  - type: { en: "She sees me.", sv: "Hon ser mig." }
+  - speak: { en: "Do you understand me?", sv: "Förstår du mig?", accept: ["Förstår ni mig?"], note: "Written **mig**, said *mej*." }
+  - read: { sv: "Han ringer oss.", en: "He's calling us.", de: "Er ruft uns an." }
+  - listen: { sv: "Vi ringer dem.", en: "We're calling them.", de: "Wir rufen sie an.", note: "**dem** – said *dom*." }
+  - type: { en: "I'm helping her.", sv: "Jag hjälper henne.", note: "*Ich helfe **ihr*** – Swedish: **henne**." }
+  - speak: { en: "He gives her a book.", sv: "Han ger henne en bok.", accept: ["Han ger en bok till henne."], note: "*ihr* or *sie*? Just **henne**." }
+  - type: { en: "I believe you.", sv: "Jag tror dig.", accept: ["Jag tror er."], note: "*Ich glaube **dir*** – Swedish: **dig**." }
+  - read: { sv: "Hon visar oss staden.", en: "She's showing us the city.", de: "Sie zeigt uns die Stadt." }
+  - type: { en: "We're waiting for you.", sv: "Vi väntar på dig.", accept: ["Vi väntar på er."], note: "**vänta på** = *warten auf*." }
+  - listen: { sv: "Kommer ni med oss?", en: "Are you (all) coming with us?", de: "Kommt ihr mit uns?" }
+  - speak: { en: "It's for you. (a present)", sv: "Det är till dig.", accept: ["Det är till er."], note: "Presents go **till** someone – not *för*." }
+  - type: { en: "We're going without them.", sv: "Vi åker utan dem.", accept: ["Vi går utan dem."] }
+  - read: { sv: "Jag tänker på dig.", en: "I'm thinking of you.", de: "Ich denke an dich.", note: "**tänka på** = *denken an*." }
+  - type: { en: "I don't know her.", sv: "Jag känner henne inte.", note: "**känna** = *kennen*. **henne** before **inte**." }
+  - speak: { en: "I don't understand them.", sv: "Jag förstår dem inte.", note: "Like *Ich verstehe sie nicht*." }
+  - listen: { sv: "Hon hör dig inte.", en: "She can't hear you.", de: "Sie hört dich nicht." }
+  - type: { en: "I don't see the car.", sv: "Jag ser inte bilen.", note: "A noun: **inte** first – as before." }
+  - read: { sv: "Var@var~where är bilen? – Jag ser den inte.", en: "Where's the car? – I can't see it.", de: "Wo ist das Auto? – Ich sehe es nicht.", note: "**den** never changes – and goes before **inte**, too." }
+  - speak: { en: "I see her.", sv: "Jag ser henne.", note: "*her* alone: **henne**." }
+  - read: { sv: "Jag hjälper hennes mamma.", en: "I'm helping her mom.", de: "Ich helfe ihrer Mutter.", note: "*her* + noun: **hennes**." }
+  - listen: { sv: "Jag ringer dig sedan.", en: "I'll call you later.", de: "Ich rufe dich später an." }
+  - type: { en: "It's me.", sv: "Det är jag.", note: "After **är**: **jag** – *Das bin ich*." }
+  - speak: { en: "Do you know him?", sv: "Känner du honom?", accept: ["Känner ni honom?"], note: "*Kennst du ihn?* – word for word." }
+  - listen: { sv: "Vi visar er@er~you staden.", en: "We'll show you (all) the city.", de: "Wir zeigen euch die Stadt.", note: "**er** = *euch* here." }
+  - type: { en: "Will you help me?", sv: "Hjälper du mig?", accept: ["Hjälper ni mig?"], note: "Like *Hilfst du mir?* – verb first." }
+  - speak: { en: "She's talking to him.", sv: "Hon pratar med honom.", accept: ["Hon talar med honom."], note: "*talk to* = **prata med** – like *sprechen mit*." }
+  - type: { en: "Do you see them?", sv: "Ser du dem?", accept: ["Ser ni dem?"], note: "Written **dem**, said *dom*." }
+  - listen: { sv: "Han väntar på oss.", en: "He's waiting for us.", de: "Er wartet auf uns." }
+
+patterns:
+  - id: object-pronoun
+    title: "Object pronouns: mig, honom, oss …"
+    md: "mig, dig, honom, henne, oss, er, dem – for *mich* and *mir* alike. Short pronoun **before** inte."
+    sentences:
+      - { sv: "Jag älskar dig.", en: "I love you.", accept: ["Jag älskar er."] }
+      - { sv: "Hon ser mig.", en: "She sees me." }
+      - { sv: "Hör du mig?", en: "Can you hear me?", accept: ["Hör ni mig?"] }
+      - { sv: "Förstår du mig?", en: "Do you understand me?", accept: ["Förstår ni mig?"] }
+      - { sv: "Jag hjälper honom.", en: "I'm helping him." }
+      - { sv: "Hon ger mig boken.", en: "She gives me the book.", accept: ["Hon ger boken till mig."] }
+      - { sv: "Han ger henne en bok.", en: "He gives her a book.", accept: ["Han ger en bok till henne."] }
+      - { sv: "Jag tror dig.", en: "I believe you.", accept: ["Jag tror er."] }
+      - { sv: "Vi väntar på dig.", en: "We're waiting for you.", accept: ["Vi väntar på er."] }
+      - { sv: "Kommer du med oss?", en: "Are you coming with us?", accept: ["Kommer ni med oss?", "Följer du med oss?", "Följer ni med oss?"] }
+      - { sv: "Hon bor hos oss.", en: "She lives with us." }
+      - { sv: "Det är till dig.", en: "It's for you. (a present)", accept: ["Det är till er."] }
+      - { sv: "Vi åker utan dem.", en: "We're going without them.", accept: ["Vi går utan dem."] }
+      - { sv: "Jag tänker på dig.", en: "I'm thinking of you.", accept: ["Jag tänker på er."] }
+      - { sv: "Jag ser honom inte.", en: "I don't see him." }
+      - { sv: "Jag känner henne inte.", en: "I don't know her." }
+      - { sv: "Jag förstår dem inte.", en: "I don't understand them." }
+      - { sv: "Känner du honom?", en: "Do you know him?", accept: ["Känner ni honom?"] }
+      - { sv: "Jag ringer dig sedan.", en: "I'll call you later.", accept: ["Jag ringer dig sen.", "Jag ringer er sedan.", "Jag ringer er sen."] }
+      - { sv: "Vi visar er@er~you staden.", en: "We'll show you the city.", accept: ["Vi visar dig staden."] }

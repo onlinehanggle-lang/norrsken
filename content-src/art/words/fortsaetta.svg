@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M128 38L108 20M128 38L150 22" stroke="#7680A8"/>
+<g fill="#B8C0E0" stroke="#7680A8"><circle cx="107" cy="19" r="4"/><circle cx="151" cy="21" r="4"/></g>
+<path d="M62 136l-6 12M194 136l6 12" stroke="#8A5A2A" stroke-width="6"/>
+<rect x="30" y="38" width="196" height="100" rx="14" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="40" y="50" width="160" height="76" rx="10" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g fill="#FFF4E0" stroke="#C9B48F"><circle cx="212" cy="70" r="7"/><circle cx="212" cy="96" r="7"/></g>
+<path d="M166 104l8 5-8 5zM176 104l8 5-8 5z" fill="#8E7CF0" stroke="#5A47B8" stroke-width="2"/>
+<path d="M44 204Q44 170 78 166Q112 170 112 204Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M144 204Q144 170 178 166Q212 170 212 204Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="56" cy="150" r="6"/><circle cx="100" cy="150" r="6"/></g>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="60" cy="126" r="9"/><circle cx="96" cy="126" r="9"/><circle cx="78" cy="146" r="22"/></g>
+<path d="M78 126v14" stroke="#8F3A1C" stroke-width="2"/>
+<path d="M152 168C148 130 160 124 178 124C196 124 208 130 204 168Q178 162 152 168Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M166 134q12 6 24 0" stroke="#B08F2E" stroke-width="2"/>
+<path d="M114 150h28l-4 28h-20z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M123 152l1 25M133 152l-1 25" stroke="#FFFFFF"/>
+<path d="M114 150a6 6 0 0 1 8-8a6 6 0 0 1 11-1a6 6 0 0 1 9 9z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M102 180Q112 168 114 150" stroke="#B5835A" stroke-width="13"/>
+<path d="M102 180Q112 168 114 150" stroke="#F6CFA8" stroke-width="7"/>
+<circle cx="115" cy="147" r="6" fill="#F6CFA8" stroke="#B5835A"/>
+<rect x="16" y="174" width="28" height="40" rx="12" fill="#8E7CF0" stroke="#5A47B8"/>
+<rect x="212" y="174" width="28" height="40" rx="12" fill="#8E7CF0" stroke="#5A47B8"/>
+<rect x="34" y="180" width="188" height="34" rx="12" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M128 188v18" stroke="#5A47B8" stroke-width="2"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">
+<text x="120" y="84">Fortsetzung</text>
+<text x="120" y="112">folgt…</text>
+</g>
+</svg>

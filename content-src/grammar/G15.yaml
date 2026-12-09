@@ -1,0 +1,190 @@
+id: G15
+introduces: []
+intro: "Say what you **can**, **want** and **have to** do. Second verb right after – not at the end!"
+
+teach:
+  - compare:
+      title: Not at the end
+      big: "Second verb **right after**. Not at the end!"
+      md: "English order: {en:I can speak Swedish}."
+      rows:
+        - { sv: "Jag kan prata svenska.", de: "Ich kann Schwedisch **sprechen**.", en: "I can **speak** Swedish." }
+        - { sv: "Jag vill köpa en bil.", de: "Ich will ein Auto **kaufen**.", en: "I want to **buy** a car." }
+        - { sv: "Jag vill [lära mig]@laera_sig svenska.", de: "Ich will Schwedisch **lernen**.", en: "I want to **learn** Swedish.", note: "**lära sig** with *jag*: **lära mig** – like *sich → mich*." }
+        - { sv: "Hon måste jobba idag.", de: "Sie muss heute **arbeiten**.", en: "She has to **work** today." }
+        - { sv: "Kan du hjälpa mig?", de: "Kannst du mir **helfen**?", en: "Can you **help** me?" }
+        - { sv: "Jag vill kunna prata svenska.", de: "Ich will Schwedisch sprechen **können**.", en: "I want to **be able to** speak Swedish.", note: "Two verbs? Still in a row – no pile-up at the end." }
+  - table:
+      title: The helpers
+      big: "No *to*, no {de:zu} – just the verb."
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[Jag kan gå.]]", "Ich kann gehen.", "I can go."]
+        - ["[[Jag vill gå.]]", "Ich will gehen.", "I want **to** go."]
+        - ["[[Jag måste gå.]]", "Ich muss gehen.", "I have **to** go."]
+        - ["[[Jag behöver gå.]]", "Ich muss gehen.", "I need **to** go."]
+        - ["[[Får jag gå?]]", "Darf ich gehen?", "May I go?"]
+        - ["[[Jag bör gå.]]", "Ich sollte gehen.", "I should go."]
+  - table:
+      title: Dictionary form
+      big: "Second verb: the form on your word card."
+      md: "Mostly **-a**: [[prata]], [[läsa]]. Short: [[gå]], [[se]]. And [[är]] → [[vara]]!"
+      head: ["Present", "After a helper"]
+      rows:
+        - ["[[hon pratar]]", "[[hon kan prat==a==|hon kan prata]]"]
+        - ["[[hon läser]]", "[[hon kan läs==a==|hon kan läsa]]"]
+        - ["[[hon går]]", "[[hon kan gå]]"]
+        - ["[[hon gör]]", "[[hon kan gör==a==|hon kan göra]]"]
+        - ["[[hon är]]", "[[hon kan ==vara==|hon kan vara]]"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I can speak Swedish.", sv: "Jag kan prata svenska.", accept: ["Jag kan tala svenska."], note: "**prata** right after **kan** – not at the end." }
+        - speak: { en: "I want to buy a car.", sv: "Jag vill köpa en bil.", note: "No *to*: just **vill köpa**." }
+        - read: { sv: "Hon måste jobba idag.", en: "She has to work today.", de: "Sie muss heute arbeiten." }
+        - listen: { sv: "Kan du hjälpa mig?", en: "Can you help me?", de: "Kannst du mir helfen?", note: "**mig** – said *mej*." }
+        - type: { en: "I want to be with you.", sv: "Jag vill vara med dig.", accept: ["Jag vill vara med er."], note: "**är** becomes **vara** after a helper." }
+
+  - compare:
+      title: inte and questions
+      big: "[[inte]] after the helper. Questions: helper before the subject."
+      rows:
+        - { sv: "Jag kan inte komma.", de: "Ich kann **nicht** kommen.", en: "I **can't** come." }
+        - { sv: "Hon vill inte äta.", de: "Sie will **nicht** essen.", en: "She **doesn't** want to eat." }
+        - { sv: "Jag kan inte se honom.", de: "Ich kann **ihn nicht** sehen.", en: "I **can't** see him.", note: "With a helper, **honom** can't jump before **inte**." }
+        - { sv: "Vill du komma med?", de: "**Willst** du mitkommen?", en: "Do you **want** to come along?" }
+        - { sv: "Måste vi gå nu?", de: "**Müssen** wir jetzt gehen?", en: "Do we **have** to go now?" }
+        - { sv: "Vad vill du göra?", de: "Was **willst** du machen?", en: "What do you **want** to do?" }
+  - compare:
+      title: "Mustn't or needn't?"
+      big: "*mustn't* = [[får inte]]. *don't have to* = [[behöver inte]]."
+      md: "Like {de:darf nicht} and {de:brauchst nicht zu}."
+      rows:
+        - { sv: "Du får inte köra bilen.", de: "Du **darfst** das Auto nicht fahren.", en: "You **mustn't** drive the car." }
+        - { sv: "Man får inte prata här.", de: "Hier **darf** man nicht reden.", en: "You're **not allowed** to talk here." }
+        - { sv: "Du behöver inte betala.", de: "Du **musst** nicht bezahlen.", en: "You **don't have to** pay.", note: "**måste inte** works too – but can sound like *mustn't*." }
+        - { sv: "Vi behöver inte gå nu.", de: "Wir **müssen** jetzt nicht gehen.", en: "We **don't have to** go now." }
+  - compare:
+      title: vill ha
+      big: "Want a **thing**? [[vill ha]] – never skip [[ha]]."
+      rows:
+        - { sv: "Jag vill ha en bok.", de: "Ich **möchte** ein Buch.", en: "I **want** a book." }
+        - { sv: "Vad vill du ha?", de: "Was **möchtest** du?", en: "What would you like?" }
+        - { sv: "Vill du ha något?", de: "**Möchtest** du etwas?", en: "Would you like something?" }
+        - { sv: "Hon vill ha en ny bil.", de: "Sie **will** ein neues Auto.", en: "She **wants** a new car." }
+        - { sv: "Jag vill inte ha det.", de: "Ich **will** das nicht.", en: "I don't **want** it." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "I can't come.", sv: "Jag kan inte komma.", note: "**inte** right after **kan** – like *kann nicht*." }
+        - speak: { en: "You don't have to pay.", sv: "Du behöver inte betala.", accept: ["Ni behöver inte betala.", "Du måste inte betala.", "Ni måste inte betala."], note: "*don't have to* = **behöver inte**." }
+        - read: { sv: "Det får du inte säga!", en: "You can't say that!", de: "Das darfst du nicht sagen!", note: "**får inte** = *darf nicht*." }
+        - type: { en: "I want a book.", sv: "Jag vill ha en bok.", note: "A thing? **vill ha** – German skips the *haben*." }
+        - listen: { sv: "Vad vill ni ha?", en: "What would you (all) like?", de: "Was möchtet ihr?" }
+
+  - compare:
+      title: "Plans: ska"
+      big: "[[ska]] + verb = a plan: *I'm going to …*"
+      md: "In questions often {de:soll}."
+      rows:
+        - { sv: "Jag ska köpa en bil.", de: "Ich **werde** ein Auto kaufen.", en: "I'm **going to** buy a car." }
+        - { sv: "Vi ska gå ut i kväll.", de: "Wir gehen heute Abend aus.", en: "We're going out tonight." }
+        - { sv: "Vad ska du göra idag?", de: "Was hast du heute vor?", en: "What are you doing today?" }
+        - { sv: "Ska vi gå?", de: "**Sollen** wir gehen?", en: "**Shall** we go?" }
+        - { sv: "Vad ska jag säga?", de: "Was **soll** ich sagen?", en: "What **should** I say?" }
+  - compare:
+      title: "Usually: brukar"
+      big: "[[brukar]] + verb = *usually*."
+      md: "Not {de:brauchen} – that's [[behöver]]."
+      rows:
+        - { sv: "Jag brukar läsa på kvällarna.", de: "Ich lese abends **meistens**.", en: "I **usually** read in the evenings." }
+        - { sv: "Vi brukar äta tillsammans.", de: "Wir essen **normalerweise** zusammen.", en: "We **usually** eat together." }
+        - { sv: "Hon brukar ta bilen.", de: "Sie nimmt **meistens** das Auto.", en: "She **usually** takes the car." }
+        - { sv: "Vad brukar du göra?", de: "Was machst du **normalerweise**?", en: "What do you **usually** do?" }
+        - { sv: "Det brukar gå bra.", de: "Das geht **meistens** gut.", en: "It **usually** works out." }
+  - examples:
+      title: Ready-made lines
+      big: "Six handy lines. Steal them whole."
+      md: "[[får gärna]] = {de:darfst gern} – *you're welcome to*."
+      items:
+        - { sv: "Får jag fråga en sak?", en: "May I ask something?", de: "Darf ich etwas fragen?" }
+        - { sv: "Kan du säga det igen?", en: "Can you say that again?", de: "Kannst du das nochmal sagen?" }
+        - { sv: "Det kan hända.", en: "That can happen.", de: "Das kann passieren." }
+        - { sv: "Man kan aldrig veta.", en: "You never know.", de: "Man kann nie wissen." }
+        - { sv: "Du får gärna stanna.", en: "You're welcome to stay.", de: "Du darfst gern bleiben." }
+        - { sv: "Jag måste gå nu.", en: "I have to go now.", de: "Ich muss jetzt gehen." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "We're going out tonight.", sv: "Vi ska gå ut i kväll.", accept: ["Vi går ut i kväll.", "I kväll ska vi gå ut.", "I kväll går vi ut.", "Vi ska gå ut i+kväll.", "Vi går ut i+kväll.", "I+kväll ska vi gå ut.", "I+kväll går vi ut."], note: "A plan: **ska** + verb." }
+        - speak: { en: "What do you usually do?", sv: "Vad brukar du göra?", accept: ["Vad brukar ni göra?"], note: "*usually* = **brukar** + verb." }
+        - read: { sv: "Vad ska vi göra?", en: "What shall we do?", de: "Was sollen wir machen?", note: "In questions, **ska** is often *soll*." }
+        - listen: { sv: "Det brukar jag inte göra.", en: "I don't usually do that.", de: "Das mache ich normalerweise nicht." }
+        - speak: { en: "May I ask something?", sv: "Får jag fråga en sak?", accept: ["Får jag fråga något?", "Får jag fråga dig en sak?", "Får jag fråga dig något?"], note: "= *Darf ich etwas fragen?*" }
+
+practice:
+  - type: { en: "We can speak Swedish.", sv: "Vi kan prata svenska.", accept: ["Vi kan tala svenska."], note: "Not *Schwedisch sprechen*: **prata svenska**." }
+  - type: { en: "The children have to go to school.", sv: "Barnen måste gå i skolan.", accept: ["Barnen måste gå till skolan."], note: "Like *in die Schule gehen* – but **gå** comes first." }
+  - type: { en: "I want to learn Swedish.", sv: "Jag vill [lära mig]@laera_sig svenska.", note: "**lära sig** with *jag*: **lära mig**." }
+  - type: { en: "Can you drive?", sv: "Kan du köra bil?", accept: ["Kan du köra?", "Kan ni köra bil?", "Kan ni köra?"], note: "*Auto fahren* = **köra bil** – no article." }
+  - type: { en: "I can't help you.", sv: "Jag kan inte hjälpa dig.", accept: ["Jag kan inte hjälpa er."], note: "*dir nicht helfen* – but Swedish: **inte hjälpa dig**." }
+  - type: { en: "You mustn't drive the car.", sv: "Du får inte köra bilen.", accept: ["Ni får inte köra bilen."], note: "*mustn't* = **får inte** – *darfst nicht*." }
+  - type: { en: "We don't have to go now.", sv: "Vi behöver inte gå nu.", accept: ["Vi måste inte gå nu.", "Nu behöver vi inte gå.", "Nu måste vi inte gå."], note: "*müssen nicht* = **behöver inte**." }
+  - type: { en: "What would you like?", sv: "Vad vill du ha?", accept: ["Vad vill ni ha?"], note: "*Was möchtest du?* – Swedish needs **ha**." }
+  - type: { en: "I'm going to buy a car.", sv: "Jag ska köpa en bil.", note: "A plan: **ska** + verb." }
+  - type: { en: "I usually read in the evenings.", sv: "Jag brukar läsa på kvällarna.", accept: ["Jag brukar läsa på kvällen.", "På kvällarna brukar jag läsa.", "På kvällen brukar jag läsa."], note: "*usually* = **brukar** + verb." }
+  - type: { en: "Today I have to work.", cue: "Start with **idag**.", sv: "Idag måste jag jobba.", accept: ["I dag måste jag jobba."], note: "Helper in seat 2: *Heute muss ich arbeiten*." }
+  - speak: { en: "I have to go now.", sv: "Jag måste gå nu.", accept: ["Nu måste jag gå."] }
+  - speak: { en: "Do you want to come along?", sv: "Vill du komma med?", accept: ["Vill ni komma med?", "Vill du följa med?", "Vill ni följa med?", "Vill du med?", "Vill ni med?"], note: "= *Willst du mitkommen?*" }
+  - speak: { en: "She doesn't want to eat.", sv: "Hon vill inte äta.", note: "No *does*: **vill inte** + verb." }
+  - speak: { en: "Can you say that again?", sv: "Kan du säga det igen?", accept: ["Kan ni säga det igen?"], note: "**igen** = *nochmal*." }
+  - speak: { en: "What are you doing today?", sv: "Vad ska du göra idag?", accept: ["Vad ska du göra i dag?", "Vad gör du idag?", "Vad gör du i dag?", "Vad ska ni göra idag?", "Vad ska ni göra i dag?", "Vad gör ni idag?", "Vad gör ni i dag?"], note: "Plans: **ska** – *Was hast du heute vor?*" }
+  - speak: { en: "You should read this book.", sv: "Du bör läsa [den här]@den_haer boken.", accept: ["Ni bör läsa [den här]@den_haer boken."], note: "**bör** = *sollte* – a bit formal." }
+  - speak: { en: "We usually eat together.", sv: "Vi brukar äta tillsammans." }
+  - speak: { en: "Shall we go?", sv: "Ska vi gå?", accept: ["Skall vi gå?"], note: "= *Sollen wir gehen?*" }
+  - read: { sv: "Jag vill kunna prata svenska.", en: "I want to be able to speak Swedish.", de: "Ich will Schwedisch sprechen können.", note: "German piles verbs at the end. Swedish doesn't." }
+  - read: { sv: "Du får gärna stanna.", en: "You're welcome to stay.", de: "Du darfst gern bleiben.", note: "**får gärna** = *you're welcome to*." }
+  - read: { sv: "Man får inte prata här.", en: "You're not allowed to talk here.", de: "Hier darf man nicht reden." }
+  - read: { sv: "Det brukar gå bra.", en: "It usually works out.", de: "Das geht meistens gut." }
+  - read: { sv: "Får jag se?", en: "May I see?", de: "Darf ich mal sehen?" }
+  - listen: { sv: "Det kan hända.", en: "That can happen.", de: "Das kann passieren." }
+  - listen: { sv: "Måste vi gå nu?", en: "Do we have to go now?", de: "Müssen wir jetzt gehen?" }
+  - listen: { sv: "Jag vill inte ha det.", en: "I don't want it.", de: "Ich will das nicht." }
+  - listen: { sv: "Vi ska träffa några vänner.", en: "We're going to meet some friends.", de: "Wir treffen ein paar Freunde." }
+  - listen: { sv: "Du behöver inte komma.", en: "You don't have to come.", de: "Du musst nicht kommen." }
+
+patterns:
+  - id: modal-inf
+    title: "Helper + verb: kan prata, vill köpa"
+    md: "Second verb right after the helper – no *to*, nothing at the end: Jag **kan prata** svenska. Du **får inte** köra. Jag **vill ha** en bok."
+    sentences:
+      - { sv: "Jag kan prata svenska.", en: "I can speak Swedish.", accept: ["Jag kan tala svenska."] }
+      - { sv: "Jag vill köpa en bil.", en: "I want to buy a car." }
+      - { sv: "Hon måste jobba idag.", en: "She has to work today.", accept: ["Hon måste jobba i dag.", "Idag måste hon jobba.", "I dag måste hon jobba."] }
+      - { sv: "Kan du hjälpa mig?", en: "Can you help me?", accept: ["Kan ni hjälpa mig?"] }
+      - { sv: "Jag kan inte komma.", en: "I can't come." }
+      - { sv: "Hon vill inte äta.", en: "She doesn't want to eat." }
+      - { sv: "Vill du komma med?", en: "Do you want to come along?", accept: ["Vill ni komma med?", "Vill du följa med?", "Vill ni följa med?", "Vill du med?", "Vill ni med?"] }
+      - { sv: "Vad vill du göra?", en: "What do you want to do?", accept: ["Vad vill ni göra?"] }
+      - { sv: "Jag kan inte hjälpa dig.", en: "I can't help you.", accept: ["Jag kan inte hjälpa er."] }
+      - { sv: "Du får inte köra bilen.", en: "You mustn't drive the car.", accept: ["Ni får inte köra bilen."] }
+      - { sv: "Du behöver inte betala.", en: "You don't have to pay.", accept: ["Ni behöver inte betala.", "Du måste inte betala.", "Ni måste inte betala."] }
+      - { sv: "Jag vill ha en bok.", en: "I want a book." }
+      - { sv: "Vad vill du ha?", en: "What would you like?", accept: ["Vad vill ni ha?"] }
+      - { sv: "Jag ska ringa mamma.", en: "I'm going to call Mom.", accept: ["Jag ska ringa till mamma."] }
+      - { sv: "Vi ska gå ut i kväll.", en: "We're going out tonight.", accept: ["Vi går ut i kväll.", "I kväll ska vi gå ut.", "I kväll går vi ut.", "Vi ska gå ut i+kväll.", "Vi går ut i+kväll.", "I+kväll ska vi gå ut.", "I+kväll går vi ut."] }
+      - { sv: "Ska vi gå?", en: "Shall we go?", accept: ["Skall vi gå?"] }
+      - { sv: "Jag brukar läsa på kvällarna.", en: "I usually read in the evenings.", accept: ["Jag brukar läsa på kvällen.", "På kvällarna brukar jag läsa.", "På kvällen brukar jag läsa."] }
+      - { sv: "Idag måste jag jobba.", en: "Today I have to work.", accept: ["I dag måste jag jobba.", "Jag måste jobba idag.", "Jag måste jobba i dag."] }
+      - { sv: "Får jag fråga en sak?", en: "May I ask something?", accept: ["Får jag fråga något?", "Får jag fråga dig en sak?", "Får jag fråga dig något?"] }
+      - { sv: "Jag vill [lära mig]@laera_sig svenska.", en: "I want to learn Swedish." }
+
+addSentences:
+  yn-question:
+    - { sv: "Kan du köra bil?", en: "Can you drive?", accept: ["Kan du köra?", "Kan ni köra bil?", "Kan ni köra?"] }
+    - { sv: "Vill du ha något?", en: "Would you like something?", accept: ["Vill ni ha något?"] }
+    - { sv: "Får jag se?", en: "May I see?", accept: ["Får jag titta?"] }
+  v2-inversion:
+    - { sv: "Idag kan jag inte komma.", en: "Today I can't come.", accept: ["I dag kan jag inte komma."] }
+    - { sv: "Nu måste jag gå.", en: "Now I have to go." }
+    - { sv: "I kväll ska vi gå ut.", en: "Tonight we're going out.", accept: ["I kväll går vi ut.", "I+kväll ska vi gå ut.", "I+kväll går vi ut."] }

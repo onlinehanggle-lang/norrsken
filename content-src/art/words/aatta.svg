@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient>
+<path id="t" d="M104 148C80 156 50 146 44 118C42 106 54 102 58 110M104 156C84 166 52 170 38 158C32 152 36 144 44 148M112 160C102 182 82 196 64 196C56 196 54 188 60 186M122 162C120 186 112 202 100 208M134 162C136 186 144 202 156 208M144 160C154 182 174 196 192 196C200 196 202 188 196 186M152 156C172 166 204 170 218 158C224 152 220 144 212 148M152 148C176 156 206 146 212 118C214 106 202 102 198 110" fill="none"/></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<use href="#t" stroke="#B83A50" stroke-width="17"/>
+<use href="#t" stroke="#FF6B81" stroke-width="11"/>
+<ellipse cx="128" cy="118" rx="46" ry="46" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M100 92q6-10 16-12" fill="none" stroke="#FFFFFF" stroke-width="4" opacity=".6"/>
+<path d="M112 122h0M144 122h0" stroke="#1B1F3B" stroke-width="13"/>
+<path d="M114 119h0M146 119h0" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M116 140q12 12 24 0" fill="#B83A50" stroke="#B83A50"/>
+<g fill="#F38BC2" opacity=".6"><circle cx="100" cy="138" r="6"/><circle cx="156" cy="138" r="6"/></g>
+<path d="M30 102l-8-6M34 92l-4-10M226 102l8-6M222 92l4-10" stroke="#FFD66B"/>
+</g>
+<g stroke-width="3" stroke-linejoin="round">
+<path d="M28 14H98Q112 14 112 28V42Q112 56 98 56H84L96 80L68 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="219" cy="38" r="23" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="63" y="44" font-size="24">Otto!</text>
+<text x="219" y="48" font-size="28">8</text>
+</g>
+</svg>

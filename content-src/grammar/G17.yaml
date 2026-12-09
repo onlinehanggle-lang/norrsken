@@ -1,0 +1,173 @@
+id: G17
+introduces: [bredvid, framfoer, bakom]
+intro: "Say where things are: *in, on, behind, next to*. German twins – minus the cases."
+
+teach:
+  - table:
+      title: German twins
+      big: "[[i]], [[under]], [[över]] = {de:in, unter, über}."
+      md: "[[på]] = {de:auf}. [[mellan]] = {de:zwischen}."
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[i bilen]]", "im Auto", "in the car"]
+        - ["[[på vägen]]", "auf der Straße", "on the road"]
+        - ["[[under bilen]]", "unter dem Auto", "under the car"]
+        - ["[[över vägen]]", "über die Straße", "across the road"]
+        - ["[[mellan husen]]", "zwischen den Häusern", "between the houses"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "in the car", sv: "i bilen" }
+        - read: { sv: "under bilen", en: "under the car", de: "unter dem Auto", note: "No *dem* needed: **bilen** stays **bilen**." }
+        - speak: { en: "between the houses", sv: "mellan husen", note: "**mellan** = *zwischen*." }
+        - listen: { sv: "Hon går över vägen.", en: "She's crossing the road.", de: "Sie geht über die Straße." }
+
+  - words: [bakom, framfoer, bredvid]
+  - compare:
+      title: Behind, in front, beside
+      big: "[[bakom]] = {de:hinter}. [[framför]] = {de:vor}. [[bredvid]] = {de:neben}."
+      rows:
+        - { sv: "Bilen står framför huset.", de: "Das Auto steht **vor** dem Haus.", en: "The car is in front of the house." }
+        - { sv: "Polisen står bakom bilen.", de: "Der Polizist steht **hinter** dem Auto.", en: "The police officer is behind the car." }
+        - { sv: "Jag sitter bredvid henne.", de: "Ich sitze **neben** ihr.", en: "I'm sitting next to her." }
+        - { sv: "Han står bakom mig.", de: "Er steht **hinter** mir.", en: "He's standing behind me.", note: "After a preposition: **mig, dig, henne** – like *mir, dir, ihr*." }
+        - { sv: "Vem sitter bredvid dig?", de: "Wer sitzt **neben** dir?", en: "Who's sitting next to you?" }
+  - compare:
+      title: vid or hos?
+      big: "By a thing: [[vid]]. At someone's place: [[hos]]."
+      md: "[[hos]] = {de:bei}: [[hos oss]] = {de:bei uns}."
+      rows:
+        - { sv: "Han står vid bilen.", de: "Er steht **am** Auto.", en: "He's standing by the car." }
+        - { sv: "Huset ligger vid vägen.", de: "Das Haus liegt **an** der Straße.", en: "The house is by the road." }
+        - { sv: "Hon bor hos oss.", de: "Sie wohnt **bei** uns.", en: "She lives at our place." }
+        - { sv: "Barnen är hos pappa idag.", de: "Die Kinder sind heute **bei** Papa.", en: "The kids are at Dad's today." }
+        - { sv: "Jag är hos en vän.", de: "Ich bin **bei** einem Freund.", en: "I'm at a friend's place." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "The car is in front of the house.", sv: "Bilen står framför huset.", accept: ["Bilen är framför huset."], note: "Cars *stand*: **står** – like *Das Auto steht*." }
+        - speak: { en: "Who's sitting next to you?", sv: "Vem sitter bredvid dig?", accept: ["Vem sitter bredvid er?"], note: "**bredvid** = *neben*. Then **dig** – like *dir*." }
+        - read: { sv: "Polisen står bakom bilen.", en: "The police officer is behind the car.", de: "Der Polizist steht hinter dem Auto." }
+        - type: { en: "She lives at our place.", sv: "Hon bor hos oss.", accept: ["Hon bor hemma hos oss."], note: "**hos** = *bei*: *Sie wohnt bei uns.*" }
+        - listen: { sv: "Huset ligger vid vägen.", en: "The house is by the road.", de: "Das Haus liegt an der Straße." }
+
+  - compare:
+      title: "på = auf"
+      big: "German says {de:auf}? Swedish says [[på]]."
+      md: "Even where English says *at* or *in*."
+      rows:
+        - { sv: "Hon är på jobbet.", de: "Sie ist **auf** der Arbeit.", en: "She's **at** work." }
+        - { sv: "Vem är det på bilden?", de: "Wer ist das **auf** dem Bild?", en: "Who's that **in** the picture?" }
+        - { sv: "Vi bor på landet.", de: "Wir wohnen **auf** dem Land.", en: "We live **in** the countryside." }
+        - { sv: "Vad heter det på svenska?", de: "Wie heißt das **auf** Schwedisch?", en: "What's that **in** Swedish?" }
+  - compare:
+      title: Stand or lie
+      big: "Things [[står]] or [[ligger]] – like German. English: *is*."
+      rows:
+        - { sv: "Bilen står på vägen.", de: "Das Auto **steht** auf der Straße.", en: "The car is on the road." }
+        - { sv: "Boken ligger i bilen.", de: "Das Buch **liegt** im Auto.", en: "The book is in the car." }
+        - { sv: "Var@var~where ligger skolan?", de: "Wo **liegt** die Schule?", en: "Where's the school?", note: "Buildings and towns **ligger** – like *liegen*." }
+        - { sv: "Skolan ligger bakom huset.", de: "Die Schule **liegt** hinter dem Haus.", en: "The school is behind the house." }
+        - { sv: "Barnen sitter i bilen.", de: "Die Kinder **sitzen** im Auto.", en: "The kids are in the car." }
+  - practice:
+      title: Where is it?
+      items:
+        - type: { en: "She's at work.", sv: "Hon är på jobbet.", accept: ["Hon är på arbetet."], note: "*auf der Arbeit* → **på jobbet**." }
+        - speak: { en: "What's that in Swedish?", sv: "Vad heter det på svenska?", accept: ["Vad är det på svenska?"], note: "*auf Schwedisch* → **på svenska**." }
+        - read: { sv: "Var@var~where ligger skolan?", en: "Where's the school?", de: "Wo liegt die Schule?" }
+        - type: { en: "The book is in the car.", sv: "Boken ligger i bilen.", accept: ["Boken är i bilen."], note: "Books *lie*: **ligger** – like *Das Buch liegt*." }
+        - listen: { sv: "Barnen sitter i bilen.", en: "The kids are in the car.", de: "Die Kinder sitzen im Auto." }
+
+  - compare:
+      title: No case endings
+      big: "{de:im} or {de:ins}? Swedish doesn't care: [[i bilen]]."
+      rows:
+        - { sv: "Pengarna ligger i bilen.", de: "Das Geld liegt **im** Auto.", en: "The money is in the car." }
+        - { sv: "Han lägger pengarna i bilen.", de: "Er legt das Geld **ins** Auto.", en: "He puts the money in the car." }
+        - { sv: "Pengarna ligger under boken.", de: "Das Geld liegt unter **dem** Buch.", en: "The money is under the book." }
+        - { sv: "Hon lägger pengarna under boken.", de: "Sie legt das Geld unter **das** Buch.", en: "She puts the money under the book." }
+  - compare:
+      title: Where – or where to?
+      big: "Being there: [[hemma]], [[ute]]. Going there: [[hem]], [[ut]]."
+      md: "Like {de:zu Hause – nach Hause}."
+      rows:
+        - { sv: "Jag är hemma.", de: "Ich bin **zu Hause**.", en: "I'm at home." }
+        - { sv: "Jag går hem.", de: "Ich gehe **nach Hause**.", en: "I'm going home." }
+        - { sv: "Barnen är ute.", de: "Die Kinder sind **draußen**.", en: "The kids are outside." }
+        - { sv: "Barnen går ut.", de: "Die Kinder gehen **raus**.", en: "The kids are going out." }
+  - compare:
+      title: "in i = into"
+      big: "*in* = [[i]]. *into* = [[in i]]."
+      md: "The extra [[in]] = {de:hinein}."
+      rows:
+        - { sv: "Hon är i huset.", de: "Sie ist **im** Haus.", en: "She's **in** the house." }
+        - { sv: "Hon går in i huset.", de: "Sie geht ins Haus **hinein**.", en: "She goes **into** the house." }
+        - { sv: "Vi går in.", de: "Wir gehen **rein**.", en: "We're going in.", note: "No noun after it? Just **in**." }
+  - practice:
+      title: Home and away
+      items:
+        - type: { en: "He puts the money in the car.", sv: "Han lägger pengarna i bilen.", note: "*ins Auto* – Swedish still just **i bilen**." }
+        - speak: { en: "I'm going home.", sv: "Jag går hem.", accept: ["Jag åker hem."], note: "Going there: **hem** = *nach Hause*." }
+        - read: { sv: "Barnen är ute.", en: "The kids are outside.", de: "Die Kinder sind draußen.", note: "Being there: **ute** = *draußen*." }
+        - type: { en: "She goes into the house.", sv: "Hon går in i huset.", note: "*into* = **in i** – *ins Haus*." }
+        - listen: { sv: "Jag är hemma.", en: "I'm at home.", de: "Ich bin zu Hause." }
+
+practice:
+  - type: { en: "The school is next to the house.", sv: "Skolan ligger bredvid huset.", accept: ["Skolan är bredvid huset."], note: "**bredvid** = *neben*. Buildings *lie*: **ligger**." }
+  - type: { en: "Dad is lying under the car.", sv: "Pappa ligger under bilen.", note: "**under** = *unter* – and **bilen** never changes." }
+  - speak: { en: "She's crossing the road.", sv: "Hon går över vägen.", note: "**över** = *über*: *über die Straße*." }
+  - type: { en: "The children are sitting between Mom and Dad.", sv: "Barnen sitter mellan mamma och pappa.", note: "**mellan** = *zwischen*." }
+  - speak: { en: "I'm sitting next to her.", sv: "Jag sitter bredvid henne.", note: "**henne** after **bredvid** – like *neben ihr*." }
+  - read: { sv: "Han står bakom mig.", en: "He's standing behind me.", de: "Er steht hinter mir." }
+  - listen: { sv: "Skolan ligger bakom huset.", en: "The school is behind the house.", de: "Die Schule liegt hinter dem Haus." }
+  - type: { en: "The police officer is standing in front of the school.", sv: "Polisen står framför skolan.", accept: ["Polisen är framför skolan."], note: "**framför** = *vor*." }
+  - speak: { en: "Who's sitting behind you?", sv: "Vem sitter bakom dig?", accept: ["Vem sitter bakom er?"], note: "**bakom** = *hinter*." }
+  - read: { sv: "Vem är det på bilden?", en: "Who's that in the picture?", de: "Wer ist das auf dem Bild?", note: "English *in*, German *auf* – Swedish **på**." }
+  - type: { en: "She's at work today.", sv: "Hon är på jobbet idag.", accept: ["Hon är på jobbet i dag.", "Idag är hon på jobbet.", "I dag är hon på jobbet.", "Hon är på arbetet idag.", "Hon är på arbetet i dag."], note: "*auf der Arbeit* → **på jobbet**." }
+  - listen: { sv: "Vad heter det på svenska?", en: "What's that in Swedish?", de: "Wie heißt das auf Schwedisch?" }
+  - speak: { en: "We live in the countryside.", sv: "Vi bor på landet.", note: "*auf dem Land* → **på landet**." }
+  - type: { en: "The kids are at Dad's today.", sv: "Barnen är hos pappa idag.", accept: ["Barnen är hos pappa i dag.", "Idag är barnen hos pappa.", "I dag är barnen hos pappa.", "Barnen är hemma hos pappa idag."], note: "At someone's place: **hos** = *bei*." }
+  - read: { sv: "Jag är hos en vän.", en: "I'm at a friend's place.", de: "Ich bin bei einem Freund." }
+  - speak: { en: "He's standing by the car.", sv: "Han står vid bilen.", accept: ["Han står bredvid bilen."], note: "By a thing: **vid** = *an*." }
+  - type: { en: "The money is under the book.", sv: "Pengarna ligger under boken.", accept: ["Pengarna är under boken."], note: "Money is plural: **pengarna**." }
+  - speak: { en: "She puts the money under the book.", sv: "Hon lägger pengarna under boken.", note: "*unter das Buch* – Swedish: still **under boken**." }
+  - listen: { sv: "Han lägger boken i bilen.", en: "He puts the book in the car.", de: "Er legt das Buch ins Auto.", note: "*im Auto* or *ins Auto*: always **i bilen**." }
+  - type: { en: "We're at home today.", sv: "Vi är hemma idag.", accept: ["Vi är hemma i dag.", "Idag är vi hemma.", "I dag är vi hemma."], note: "Being there: **hemma** = *zu Hause*." }
+  - speak: { en: "We're going home now.", sv: "Vi går hem nu.", accept: ["Nu går vi hem.", "Vi åker hem nu.", "Nu åker vi hem."], note: "Going there: **hem**. Being there: **hemma**." }
+  - read: { sv: "Barnen går ut.", en: "The kids are going out.", de: "Die Kinder gehen raus." }
+  - listen: { sv: "Är du ute?", en: "Are you outside?", de: "Bist du draußen?" }
+  - type: { en: "The children are going into the school.", sv: "Barnen går in i skolan.", note: "*into* = **in i**." }
+  - read: { sv: "Var@var~where är pengarna? – De ligger i bilen.", en: "Where's the money? – It's in the car.", de: "Wo ist das Geld? – Es liegt im Auto.", note: "**pengarna** is plural, so *it* = **de**." }
+  - listen: { sv: "Bilen står bredvid huset.", en: "The car is next to the house.", de: "Das Auto steht neben dem Haus." }
+  - speak: { en: "The house is between the school and the road.", sv: "Huset ligger mellan skolan och vägen.", accept: ["Huset är mellan skolan och vägen."], note: "Houses **ligger** – like *liegen*." }
+
+patterns:
+  - id: place
+    title: "Where things are: i, på, bakom …"
+    md: "**i** = in · **på** = auf · **bakom** = hinter · **framför** = vor · **bredvid** = neben · **hos** = bei. The noun never changes."
+    sentences:
+      - { sv: "Bilen står framför huset.", en: "The car is in front of the house.", accept: ["Bilen är framför huset."] }
+      - { sv: "Polisen står bakom bilen.", en: "The police officer is standing behind the car.", accept: ["Polisen är bakom bilen."] }
+      - { sv: "Jag sitter bredvid henne.", en: "I'm sitting next to her." }
+      - { sv: "Han står bakom mig.", en: "He's standing behind me.", accept: ["Han är bakom mig."] }
+      - { sv: "Barnen sitter mellan mamma och pappa.", en: "The children are sitting between Mom and Dad." }
+      - { sv: "Pappa ligger under bilen.", en: "Dad is lying under the car." }
+      - { sv: "Boken ligger i bilen.", en: "The book is in the car.", accept: ["Boken är i bilen."] }
+      - { sv: "Pengarna ligger under boken.", en: "The money is under the book.", accept: ["Pengarna är under boken."] }
+      - { sv: "Hon lägger pengarna under boken.", en: "She puts the money under the book." }
+      - { sv: "Skolan ligger bakom huset.", en: "The school is behind the house.", accept: ["Skolan är bakom huset."] }
+      - { sv: "Huset ligger vid vägen.", en: "The house is by the road.", accept: ["Huset är vid vägen."] }
+      - { sv: "Han står vid bilen.", en: "He's standing by the car.", accept: ["Han står bredvid bilen."] }
+      - { sv: "Hon bor hos oss.", en: "She lives at our place.", accept: ["Hon bor hemma hos oss."] }
+      - { sv: "Jag är hos en vän.", en: "I'm at a friend's place.", accept: ["Jag är hemma hos en vän."] }
+      - { sv: "Hon är på jobbet.", en: "She's at work.", accept: ["Hon är på arbetet."] }
+      - { sv: "Vem är det på bilden?", en: "Who's that in the picture?" }
+      - { sv: "Vi bor på landet.", en: "We live in the countryside." }
+      - { sv: "Jag är hemma.", en: "I'm at home." }
+      - { sv: "Jag går hem.", en: "I'm going home.", accept: ["Jag åker hem."] }
+      - { sv: "Hon går in i huset.", en: "She goes into the house." }
+
+addSentences:
+  wh-question:
+    - { sv: "Var@var~where ligger skolan?", en: "Where's the school?", accept: ["Var@var~where är skolan?"] }
+    - { sv: "Vem sitter bredvid dig?", en: "Who's sitting next to you?", accept: ["Vem sitter bredvid er?"] }

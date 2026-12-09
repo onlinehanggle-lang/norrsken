@@ -1,0 +1,154 @@
+id: G19
+introduces: []
+intro: "Give commands: *Come! Read! Don't forget!* One form for everyone – easier than German."
+
+teach:
+  - table:
+      title: Drop the -r
+      big: "Command = present **minus -r**."
+      md: "**-ar** verbs and short verbs. Same as the dictionary form!"
+      head: ["present", "command", "German"]
+      rows:
+        - ["[[väntar]]", "[[Vänta!]]", "Warte!"]
+        - ["[[tittar]]", "[[Titta!]]", "Schau!"]
+        - ["[[lyssnar]]", "[[Lyssna!]]", "Hör zu!"]
+        - ["[[går]]", "[[Gå!]]", "Geh!"]
+        - ["[[tar]]", "[[Ta!]]", "Nimm!"]
+  - table:
+      title: "-er verbs"
+      big: "**-er** verbs: drop the whole **-er**."
+      md: "Final **m** is written single: [[Kom!]], [[Glöm!]]"
+      head: ["present", "command", "German"]
+      rows:
+        - ["[[läser]]", "[[Läs!]]", "Lies!"]
+        - ["[[skriver]]", "[[Skriv!]]", "Schreib!"]
+        - ["[[dricker]]", "[[Drick!]]", "Trink!"]
+        - ["[[äter]]", "[[Ät!]]", "Iss!"]
+        - ["[[kommer]]", "[[Kom!]]", "Komm!"]
+        - ["[[glömmer]]", "[[Glöm!]]", "Vergiss!"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "Wait!", sv: "Vänta!", note: "**väntar** minus **-r**." }
+        - speak: { en: "Read!", sv: "Läs!", note: "**läser** minus **-er** – like *Lies!*" }
+        - type: { en: "Come!", sv: "Kom!", note: "**kommer** → **Kom!** – one m at the end." }
+        - read: { sv: "Drick!", en: "Drink!", de: "Trink!" }
+        - listen: { sv: "Titta!", en: "Look!", de: "Schau!" }
+
+  - compare:
+      title: One for all
+      big: "One form for {de:du, ihr, Sie} – like English."
+      rows:
+        - { sv: "Kom!", de: "Komm! · Kommt! · Kommen Sie!", en: "Come!" }
+        - { sv: "Vänta!", de: "Warte! · Wartet! · Warten Sie!", en: "Wait!" }
+        - { sv: "Läs!", de: "Lies! · Lest! · Lesen Sie!", en: "Read!", note: "No vowel change: **läser → Läs!**" }
+        - { sv: "Ät!", de: "Iss! · Esst! · Essen Sie!", en: "Eat!" }
+  - examples:
+      title: Heard every day
+      big: "Short, bossy – and everywhere."
+      items:
+        - { sv: "Kom in!", en: "Come in!", de: "Komm rein!" }
+        - { sv: "Titta här!", en: "Look here!", de: "Schau mal her!" }
+        - { sv: "Hjälp mig!", en: "Help me!", de: "Hilf mir!" }
+        - { sv: "Ring mig!", en: "Call me!", de: "Ruf mich an!" }
+        - { sv: "Kom igen!", en: "Come on! (literally *come again*)", de: "Komm schon!" }
+        - { sv: "Ha det bra!", en: "Take care! (literally *have it good*)", de: "Mach's gut!" }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "Come in!", sv: "Kom in!", note: "**in** = *rein*: *Komm rein!*" }
+        - speak: { en: "Help me!", sv: "Hjälp mig!", note: "**hjälper** minus **-er**." }
+        - read: { sv: "Ha det bra!", en: "Take care!", de: "Mach's gut!" }
+        - type: { en: "Wait! (to a group)", sv: "Vänta!", note: "One form for all – *Wartet!* is just **Vänta!**" }
+        - listen: { sv: "Ring mig!", en: "Call me!", de: "Ruf mich an!" }
+
+  - compare:
+      title: "Don't!"
+      big: "*Don't* = verb + [[inte]]. No *do*."
+      md: "German often puts {de:nicht} last – Swedish: right after the verb."
+      rows:
+        - { sv: "Gör inte det!", de: "Mach das **nicht**!", en: "Don't do that!", note: "**gör** stays **gör** – nothing to drop." }
+        - { sv: "Glöm inte!", de: "Vergiss es **nicht**!", en: "Don't forget!" }
+        - { sv: "Säg inte så!", de: "Sag so was **nicht**!", en: "Don't say that!" }
+        - { sv: "Glöm inte pengarna!", de: "Vergiss das Geld **nicht**!", en: "Don't forget the money!" }
+        - { sv: "Vänta inte på mig!", de: "Warte **nicht** auf mich!", en: "Don't wait for me!" }
+  - compare:
+      title: Softer, please
+      big: "Add [[snälla]] or [[lite]]. Or just ask."
+      rows:
+        - { sv: "Snälla, vänta!", de: "Bitte warte!", en: "Please wait!" }
+        - { sv: "Vänta lite!", de: "Warte mal kurz!", en: "Wait a moment!", note: "**lite** = *ein bisschen* – it softens." }
+        - { sv: "Snälla, hjälp mig!", de: "Bitte hilf mir!", en: "Please help me!", note: "**snälla** pleads – like *bitte, bitte!*" }
+        - { sv: "Kan du hjälpa mig?", de: "Kannst du mir helfen?", en: "Can you help me?", note: "Politest of all: a question." }
+  - compare:
+      title: "Be …!"
+      big: "*Be …!* = [[Var …!]] – the one rebel."
+      md: "[[är]] → [[Var!]] – like {de:bist → sei}."
+      rows:
+        - { sv: "Var@vara glad!", de: "Sei froh!", en: "Be happy!", note: "Looks like **var** = *wo*. The **!** gives it away." }
+        - { sv: "Var@vara här klockan tre!", de: "Sei um drei hier!", en: "Be here at three!" }
+        - { sv: "Var@vara inte sen!", de: "Komm nicht zu spät!", en: "Don't be late!" }
+        - { sv: "Var@vara inte så säker!", de: "Sei dir nicht so sicher!", en: "Don't be so sure!" }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "Don't do that!", sv: "Gör inte det!", accept: ["Gör det inte!", "Gör inte så!"], note: "**inte** right after the verb – no *do*." }
+        - speak: { en: "Don't forget!", sv: "Glöm inte!", accept: ["Glöm inte det!", "Glöm det inte!"], note: "**glömmer** → **Glöm!** One m." }
+        - read: { sv: "Snälla, vänta!", en: "Please wait!", de: "Bitte warte!" }
+        - type: { en: "Be happy!", sv: "Var@vara glad!", note: "**vara** → **Var!** – not *är*." }
+        - listen: { sv: "Var@vara inte sen!", en: "Don't be late!", de: "Komm nicht zu spät!" }
+
+practice:
+  - type: { en: "Look!", sv: "Titta!", note: "**tittar** minus **-r** – same as the dictionary form." }
+  - type: { en: "Listen!", sv: "Lyssna!", note: "**lyssnar** → **Lyssna!**" }
+  - speak: { en: "Stop it!", sv: "Sluta!", accept: ["Sluta nu!", "Sluta med det!"], note: "**slutar** → **Sluta!** = *Hör auf!*" }
+  - type: { en: "Write!", sv: "Skriv!", note: "**skriver** minus **-er** – like *Schreib!*" }
+  - speak: { en: "Eat!", sv: "Ät!", note: "German changes to *Iss!* – Swedish keeps the vowel." }
+  - read: { sv: "Sitt!", en: "Sit! (to a dog)", de: "Sitz!", note: "**sitter** → **Sitt!** Same dog command as German." }
+  - listen: { sv: "Kom hem!", en: "Come home!", de: "Komm nach Hause!", note: "Going there: **hem**." }
+  - type: { en: "Take it!", sv: "Ta det!", accept: ["Ta den!"], note: "**tar** → **Ta!**" }
+  - speak: { en: "Come on!", sv: "Kom igen!", accept: ["Kom nu!"], note: "Literally *come again*." }
+  - type: { en: "Try again!", sv: "Försök igen!", note: "**försöker** minus **-er**: *Versuch's nochmal!*" }
+  - read: { sv: "Låt mig se!", en: "Let me see!", de: "Lass mich sehen!", note: "**låter** → **Låt!** – German *lass*." }
+  - listen: { sv: "Säg det på svenska!", en: "Say it in Swedish!", de: "Sag es auf Schwedisch!" }
+  - type: { en: "Speak Swedish with me!", sv: "Prata svenska med mig!", accept: ["Tala svenska med mig!"], note: "**pratar** → **Prata!**" }
+  - speak: { en: "Call Mom!", sv: "Ring mamma!", accept: ["Ring till mamma!"], note: "**ringer** → **Ring!**" }
+  - type: { en: "Don't go!", sv: "Gå inte!", note: "Verb, then **inte**. No *don't*." }
+  - speak: { en: "Don't say that!", sv: "Säg inte så!", accept: ["Säg inte det!", "Säg inte det där!"], note: "**säger** → **Säg!** Then **inte**." }
+  - type: { en: "Don't forget the money!", sv: "Glöm inte pengarna!", note: "*Vergiss das Geld nicht* – Swedish: **inte** before **pengarna**." }
+  - read: { sv: "Vänta inte på mig!", en: "Don't wait for me!", de: "Warte nicht auf mich!" }
+  - listen: { sv: "Snälla, hjälp mig!", en: "Please help me!", de: "Bitte hilf mir!" }
+  - speak: { en: "Wait a moment!", sv: "Vänta lite!", note: "**lite** softens it – like *mal kurz*." }
+  - type: { en: "Be here at three!", sv: "Var@vara här klockan tre!", accept: ["Var@vara här klockan 3!"], note: "**vara** → **Var!**" }
+  - read: { sv: "Var@vara inte så säker!", en: "Don't be so sure!", de: "Sei dir nicht so sicher!" }
+  - listen: { sv: "Ha en bra dag!", en: "Have a nice day!", de: "Schönen Tag noch!", note: "**har** → **Ha!**" }
+  - speak: { en: "Read the book!", sv: "Läs boken!" }
+  - read: { sv: "Kom in och sätt dig!", en: "Come in and sit down!", de: "Komm rein und setz dich!", note: "*Setz dich!* = **Sätt dig!** – **dig** = *dich*." }
+  - listen: { sv: "Kom, nu går vi!", en: "Come on, let's go!", de: "Komm, wir gehen!", note: "*Let's go* = **nu går vi**." }
+  - read: { sv: "Sov gott!", en: "Sleep well!", de: "Schlaf gut!", note: "**sover** → **Sov!**" }
+
+patterns:
+  - id: imperative
+    title: "Commands: present minus -r / -er"
+    md: "väntar → **Vänta!** · går → **Gå!** · läser → **Läs!** · kommer → **Kom!** · är → **Var!** – one form for everyone."
+    sentences:
+      - { sv: "Vänta!", en: "Wait!" }
+      - { sv: "Titta!", en: "Look!" }
+      - { sv: "Lyssna!", en: "Listen!" }
+      - { sv: "Kom in!", en: "Come in!" }
+      - { sv: "Kom hem!", en: "Come home!" }
+      - { sv: "Läs boken!", en: "Read the book!" }
+      - { sv: "Hjälp mig!", en: "Help me!" }
+      - { sv: "Ring mig!", en: "Call me!" }
+      - { sv: "Försök igen!", en: "Try again!" }
+      - { sv: "Sluta!", en: "Stop it!", accept: ["Sluta nu!", "Sluta med det!"] }
+      - { sv: "Gör inte det!", en: "Don't do that!", accept: ["Gör det inte!", "Gör inte så!"] }
+      - { sv: "Glöm inte!", en: "Don't forget!", accept: ["Glöm inte det!", "Glöm det inte!"] }
+      - { sv: "Säg inte så!", en: "Don't say that!", accept: ["Säg inte det!", "Säg inte det där!"] }
+      - { sv: "Glöm inte pengarna!", en: "Don't forget the money!" }
+      - { sv: "Vänta lite!", en: "Wait a moment!" }
+      - { sv: "Snälla, hjälp mig!", en: "Please help me!", accept: ["Hjälp mig, snälla!"] }
+      - { sv: "Var@vara glad!", en: "Be happy!" }
+      - { sv: "Var@vara inte sen!", en: "Don't be late!", accept: ["Kom inte för sent!"] }
+      - { sv: "Ha det bra!", en: "Take care!", accept: ["Ha det så bra!"] }
+      - { sv: "Prata svenska med mig!", en: "Speak Swedish with me!", accept: ["Tala svenska med mig!"] }

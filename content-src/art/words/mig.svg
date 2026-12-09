@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="222" rx="84" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(5 23) scale(.9)" stroke-width="3.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84S164 92 163 118C156 104 144 100 128 100S100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 125v2M141 125v2" stroke="#1B1F3B" stroke-width="13"/>
+<path d="M117 122h0M143 122h0" stroke="#FFFFFF" stroke-width="4.5"/>
+<path d="M112 141q16 20 32 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M102 140h0M154 140h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<path d="M94 212Q60 210 76 184M146 212Q180 210 164 184" stroke="#B5835A" stroke-width="15"/>
+<path d="M94 212Q60 210 76 184M146 212Q180 210 164 184" stroke="#F6CFA8" stroke-width="9"/>
+<path d="M84 174l22 10M156 174l-22 10" stroke="#B5835A" stroke-width="9"/>
+<path d="M84 174l22 10M156 174l-22 10" stroke="#F6CFA8" stroke-width="4"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="68" y="170" width="20" height="18" rx="7"/><rect x="152" y="170" width="20" height="18" rx="7"/></g>
+<path d="M66 116l-12-4M64 134h-12M68 152l-10 6M176 116l12-4M178 134h12M174 152l10 6" stroke="#FFD66B"/>
+<path d="M44 56l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5zM72 30l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M116 14H227Q241 14 241 28V42Q241 56 227 56H156L144 76L140 56H116Q102 56 102 42V28Q102 14 116 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="171.5" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Pick me!</text>
+</svg>

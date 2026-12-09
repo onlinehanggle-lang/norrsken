@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M30 214Q38 196 46 214M210 214Q218 194 226 214" fill="#6BCB77" stroke="#3A8A45"/>
+<rect x="176" y="102" width="18" height="34" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M58 214V154H198V214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M62 156V212M194 156V212" stroke="#FFFFFF" stroke-width="6"/>
+<path d="M44 158L128 92L212 158Z" fill="#2A3366" stroke="#1B1F3B"/>
+<rect x="114" y="174" width="28" height="40" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<g fill="#FFD66B" stroke="#FFFFFF" stroke-width="4"><rect x="74" y="170" width="24" height="24"/><rect x="158" y="170" width="24" height="24"/><rect x="104" y="114" width="48" height="34"/></g>
+<path d="M86 170V194M74 182H98M170 170V194M158 182H182" stroke="#FFFFFF"/>
+<path d="M104 104Q86 100 78 84M152 100Q168 94 176 76" fill="none" stroke="#AEB6D9" stroke-width="15"/>
+<path d="M104 104Q86 100 78 84M152 100Q168 94 176 76" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M96 80Q96 44 128 44Q160 44 160 80V146H96Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M99 60Q98 26 140 26L150 52Q124 44 99 60Z" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="141" cy="24" r="7" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M115 72v6M141 72v6" stroke="#1B1F3B" stroke-width="9"/>
+<ellipse cx="128" cy="96" rx="8" ry="10" fill="#2A3366" stroke="#1B1F3B"/>
+<circle cx="106" cy="88" r="5" fill="#F38BC2" opacity=".5"/>
+<circle cx="150" cy="88" r="5" fill="#F38BC2" opacity=".5"/>
+<rect x="98" y="144" width="60" height="9" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M170 18H226Q240 18 240 32V44Q240 58 226 58H186L158 80L170 58Q156 58 156 44V32Q156 18 170 18Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="198" y="46" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Boo!</text>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="142" cy="142" r="104" fill="url(#g)"/>
+<ellipse cx="148" cy="221" rx="82" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M94 218Q92 184 148 178Q204 184 202 218Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M128 182l-10 14 15-3ZM168 182l10 14-15-3Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M181 188l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<g transform="translate(52 49) scale(.75)" stroke-width="4">
+<g fill="#FFF4E0" stroke="#C9B48F"><path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84Z"/><path d="M172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z"/></g>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74C144 74 156 80 156 96L156 150C156 176 144 196 128 196C112 196 100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132C140 132 152 136 152 150C152 174 142 190 128 190C114 190 104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 154v8M139 154v8" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M116 110h0M140 110h0" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M118 108h0M142 108h0" stroke="#FFFFFF" stroke-width="3.6"/>
+<path d="M114 172q14 24 28 0Z" fill="#FF6B81" stroke="#5E3A22"/>
+<path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M98 92L90 62Q128 48 166 62L158 92Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M97 88Q128 104 159 88Z" fill="#1B1F3B" stroke="#1B1F3B"/>
+<path d="M128 62l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2.7"/>
+<path d="M116 56V48Q116 32 128 32Q140 32 140 48V56Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M122 46q0-6 4-8" fill="none" stroke="#FFFFFF"/>
+<path d="M106 34l-10-6M104 48H90M150 34l10-6M152 48h14M128 22v-10" stroke="#5BC8F5" stroke-width="5"/>
+</g>
+</g>
+<path d="M28 14H142Q156 14 156 28V42Q156 56 142 56H120L124 74L104 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="85" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Polizei!</text>
+</svg>

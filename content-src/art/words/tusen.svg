@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient>
+<g id="r"><circle r="9"/><path d="M-4 1a4 4 0 1 1 4 4M-1-1a1.5 1.5 0 1 1 1.5 1.5" fill="none" stroke-width="2"/></g></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(25.6 34) scale(.8)" stroke-width="3.8">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/>
+<path d="M100 96C100 80 112 74 128 74C144 74 156 80 156 96V150C156 176 144 196 128 196C112 196 100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132C140 132 152 136 152 150C152 174 142 190 128 190C114 190 104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<ellipse cx="117" cy="160" rx="5" ry="7" fill="#1B1F3B"/>
+<ellipse cx="139" cy="160" rx="5" ry="7" fill="#1B1F3B"/>
+<path d="M109 110q7-8 14 0M133 110q7-8 14 0" fill="none" stroke="#1B1F3B"/>
+<g fill="#F38BC2" opacity=".7"><ellipse cx="106" cy="126" rx="7" ry="4.5"/><ellipse cx="150" cy="126" rx="7" ry="4.5"/></g>
+<path d="M116 176q12 10 24 0" fill="none" stroke="#5E3A22"/>
+</g>
+<path d="M32 122L18 136M224 134L238 148" stroke="#3A8A45"/>
+<path d="M24 130q-8-2-8 6q8 2 8-6ZM232 142q8-2 8 6q-8 2-8-6Z" fill="#6BCB77" stroke="#3A8A45" stroke-width="2"/>
+<path d="M18 218Q30 184 72 182Q100 168 128 180Q156 168 184 182Q226 184 238 218Z" fill="#6BCB77" stroke="#3A8A45"/>
+<g fill="#FF6B81" stroke="#B83A50">
+<use href="#r" x="40" y="204"/><use href="#r" x="66" y="190"/><use href="#r" x="96" y="186"/><use href="#r" x="128" y="190"/><use href="#r" x="160" y="186"/><use href="#r" x="190" y="190"/><use href="#r" x="216" y="204"/><use href="#r" x="82" y="206"/><use href="#r" x="144" y="206"/><use href="#r" x="36" y="116"/><use href="#r" x="146" y="176"/>
+</g>
+<g fill="#F38BC2" stroke="#B0538A">
+<use href="#r" x="54" y="208"/><use href="#r" x="112" y="204"/><use href="#r" x="174" y="206"/><use href="#r" x="202" y="210"/><use href="#r" x="80" y="190"/><use href="#r" x="220" y="128"/><use href="#r" x="110" y="176"/>
+</g>
+<path d="M216 96c-6-5-11-9-9-14c2-3 7-3 9 1c2-4 7-4 9-1c2 5-3 9-9 14ZM44 92c-4-4-8-7-6-10c1-2 5-2 6 1c1-3 5-3 6-1c2 3-2 6-6 10Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+</g>
+<g stroke-width="3" stroke-linejoin="round">
+<path d="M28 14H118Q132 14 132 28V52Q132 66 118 66H100L106 84L84 66H28Q14 66 14 52V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<rect x="172" y="15" width="70" height="46" rx="23" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="73" y="36" font-size="22">Tausend</text>
+<text x="73" y="59" font-size="22">Dank!</text>
+<text x="207" y="46" font-size="22">1000</text>
+</g>
+</svg>

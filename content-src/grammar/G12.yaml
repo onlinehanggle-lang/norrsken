@@ -1,0 +1,168 @@
+id: G12
+introduces: [min, din, hans, hennes, vaar, er~your, deras]
+intro: "Say *my car*, *our house*, *their kids*. Same **-t** and **-a** as adjectives."
+
+teach:
+  - words: [min, din]
+  - compare:
+      title: "min, din"
+      big: "Same endings as [[stor]]: **-t** and **-a**."
+      md: "Swedish **en**/**ett** decides: {de:das Auto}, but [[min bil]]."
+      rows:
+        - { sv: "min bil", de: "mein Auto", en: "my car" }
+        - { sv: "mitt hus", de: "mein Haus", en: "my house", note: "**ett** word: **mitt**, like **stort**." }
+        - { sv: "mina barn", de: "meine Kinder", en: "my children" }
+        - { sv: "din bil", de: "dein Auto", en: "your car" }
+        - { sv: "ditt hus", de: "dein Haus", en: "your house" }
+        - { sv: "dina vänner", de: "deine Freunde", en: "your friends", note: "Plural: **-a**, like **stora**." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "my car", sv: "min bil" }
+        - type: { en: "my house", sv: "mitt hus", note: "**ett** word → **mitt**, like **stort**." }
+        - speak: { en: "your friends", sv: "dina vänner", accept: ["era vänner"], note: "Plural → **dina**, like **stora**." }
+        - read: { sv: "ditt jobb", en: "your job", de: "dein Job", note: "**jobb** is an ett-word: **ditt**." }
+        - listen: { sv: "mina barn", en: "my children", de: "meine Kinder" }
+
+  - words: [vaar, er~your]
+  - compare:
+      title: "vår, er"
+      big: "[[vår]] = {de:unser}. [[er]] = {de:euer} – not {en:her}!"
+      md: "Same endings again. And [[er]] also means {de:euch}."
+      rows:
+        - { sv: "vår bil", de: "unser Auto", en: "our car" }
+        - { sv: "vårt hus", de: "unser Haus", en: "our house" }
+        - { sv: "våra barn", de: "unsere Kinder", en: "our children" }
+        - { sv: "er bil", de: "**euer** Auto", en: "your car (you all)" }
+        - { sv: "ert hus", de: "**euer** Haus", en: "your house (you all)" }
+        - { sv: "era barn", de: "**eure** Kinder", en: "your children (you all)", note: "Not German *er* (he) – **era** = *eure*." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "our house", sv: "vårt hus", note: "**ett** word: **vårt**." }
+        - speak: { en: "our children", sv: "våra barn" }
+        - read: { sv: "Era barn är här.", en: "Your children are here.", de: "Eure Kinder sind hier.", note: "**era** = *eure* – not *her*!" }
+        - type: { en: "Is that your car? (asking a couple)", sv: "Är det er bil?", accept: ["Är det där er bil?"], note: "**er** = *euer*." }
+
+  - words: [hans, hennes, deras]
+  - compare:
+      title: Never change
+      big: "[[hans]], [[hennes]], [[deras]]: no endings. Ever."
+      md: "Like {en:his, her, their}."
+      rows:
+        - { sv: "hans bil, hans hus, hans barn", de: "sein Auto, sein Haus, sein**e** Kinder", en: "his car, his house, his children" }
+        - { sv: "hennes bil, hennes hus, hennes barn", de: "ihr Auto, ihr Haus, ihr**e** Kinder", en: "her car, her house, her children" }
+        - { sv: "deras bil, deras hus, deras barn", de: "ihr Auto, ihr Haus, ihr**e** Kinder", en: "their car, their house, their children" }
+  - compare:
+      title: "ihr = hennes or deras"
+      big: "{de:ihr} splits: *her* = [[hennes]], *their* = [[deras]]."
+      rows:
+        - { sv: "Det är hennes bil.", de: "Das ist **ihr** Auto.", en: "That's **her** car." }
+        - { sv: "Det är deras bil.", de: "Das ist **ihr** Auto.", en: "That's **their** car." }
+        - { sv: "Hennes mamma bor här.", de: "**Ihre** Mutter wohnt hier.", en: "**Her** mom lives here." }
+        - { sv: "Deras barn är små.", de: "**Ihre** Kinder sind klein.", en: "**Their** children are small." }
+  - practice:
+      title: His, her, their
+      items:
+        - type: { en: "It's his car.", sv: "Det är hans bil.", accept: ["Det där är hans bil."] }
+        - speak: { en: "his children", sv: "hans barn", note: "**hans** never changes – no **-a**." }
+        - listen: { sv: "Hennes mamma bor här.", en: "Her mom lives here.", de: "Ihre Mutter wohnt hier." }
+        - type: { en: "That's their house.", sv: "Det är deras hus.", accept: ["Det där är deras hus."], note: "*ihr Haus* – but *their*: **deras**." }
+
+  - compare:
+      title: No end article
+      big: "[[min bil]] – never *min bilen*. Like {de:mein Auto}."
+      rows:
+        - { sv: "Bilen är här.", de: "**Das** Auto ist hier.", en: "**The** car is here." }
+        - { sv: "Min bil är här.", de: "**Mein** Auto ist hier.", en: "**My** car is here." }
+        - { sv: "Huset är gammalt.", de: "**Das** Haus ist alt.", en: "**The** house is old." }
+        - { sv: "Vårt hus är gammalt.", de: "**Unser** Haus ist alt.", en: "**Our** house is old." }
+        - { sv: "Barnen är trötta.", de: "**Die** Kinder sind müde.", en: "**The** children are tired." }
+        - { sv: "Hans barn är trötta.", de: "**Seine** Kinder sind müde.", en: "**His** children are tired." }
+  - compare:
+      title: "my = mine"
+      big: "*mine* is [[min]] too – still with **-t** and **-a**."
+      rows:
+        - { sv: "Bilen är min.", de: "Das Auto ist **meins**.", en: "The car is **mine**." }
+        - { sv: "Huset är mitt.", de: "Das Haus ist **meins**.", en: "The house is **mine**.", note: "ett-word: **mitt**." }
+        - { sv: "Pengarna är mina.", de: "Das Geld ist **meins**.", en: "The money is **mine**.", note: "**pengar** is plural: **mina**." }
+        - { sv: "Vems bil är det? – Det är hans.", de: "Wessen Auto ist das? – **Seins**.", en: "Whose car is it? – It's **his**." }
+  - examples:
+      title: Family talk
+      big: "Almost word for word German."
+      items:
+        - { sv: "Var@var~where bor din familj?", en: "Where does your family live?", de: "Wo wohnt deine Familie?" }
+        - { sv: "Vad heter din mamma?", en: "What's your mom's name?", de: "Wie heißt deine Mutter?" }
+        - { sv: "Min pappa jobbar här.", en: "My dad works here.", de: "Mein Vater arbeitet hier." }
+        - { sv: "Det är min man.", en: "That's my husband.", de: "Das ist mein Mann." }
+        - { sv: "Hans familj bor i en annan stad.", en: "His family lives in another city.", de: "Seine Familie wohnt in einer anderen Stadt." }
+  - practice:
+      title: Put it to work
+      items:
+        - type: { en: "My car is here.", sv: "Min bil är här.", accept: ["Min bil står här."], note: "No end article: **min bil**, never *min bilen*." }
+        - speak: { en: "The house is mine.", sv: "Huset är mitt.", note: "*mine* = **mitt** for an ett-word." }
+        - type: { en: "Where's my money?", sv: "Var@var~where är mina pengar?", note: "*mein Geld* – but **pengar** is plural: **mina**." }
+        - read: { sv: "Det är min man.", en: "That's my husband.", de: "Das ist mein Mann.", note: "**min man** = *mein Mann*: husband, as in German." }
+        - listen: { sv: "Vad heter din mamma?", en: "What's your mom's name?", de: "Wie heißt deine Mutter?" }
+
+practice:
+  - type: { en: "my job", sv: "mitt jobb", note: "**jobb** is an ett-word: **mitt**." }
+  - type: { en: "my friends", sv: "mina vänner" }
+  - speak: { en: "your car", sv: "din bil", accept: ["er bil"] }
+  - read: { sv: "ditt liv", en: "your life", de: "dein Leben" }
+  - listen: { sv: "vårt land", en: "our country", de: "unser Land" }
+  - type: { en: "our city", sv: "vår stad", note: "**stad** is an en-word: **vår**, no **-t**." }
+  - speak: { en: "Are those your children? (asking a couple)", sv: "Är det era barn?", accept: ["Är det där era barn?", "Är de där era barn?"], note: "**era** = *eure* – not *her*!" }
+  - read: { sv: "Ert hus är stort.", en: "Your house is big.", de: "Euer Haus ist groß.", note: "**ert**, **stort**: the ett **-t** twice." }
+  - type: { en: "his house", sv: "hans hus", note: "**hans** never changes – no **-t**." }
+  - speak: { en: "her friends", sv: "hennes vänner", note: "**hennes** never changes – no **-a**." }
+  - type: { en: "their children", sv: "deras barn", note: "*ihre Kinder* – *their*: **deras**." }
+  - read: { sv: "Det är deras bil.", en: "That's their car.", de: "Das ist ihr Auto.", note: "German *ihr* – here *their*: **deras**." }
+  - listen: { sv: "Hennes jobb är viktigt.", en: "Her job is important.", de: "Ihr Job ist wichtig." }
+  - type: { en: "My car is new.", sv: "Min bil är ny.", note: "**min bil** – no end article." }
+  - speak: { en: "Our house is old.", sv: "Vårt hus är gammalt.", note: "**vårt**, **gammalt**: ett-word, so **-t** twice." }
+  - listen: { sv: "Mina barn är små.", en: "My children are small.", de: "Meine Kinder sind klein." }
+  - type: { en: "The money is mine.", sv: "Pengarna är mina.", note: "**pengar** is plural – so **mina**." }
+  - read: { sv: "Vems hus är det? – Det är vårt.", en: "Whose house is it? – It's ours.", de: "Wessen Haus ist das? – Unseres." }
+  - type: { en: "Where does your family live?", sv: "Var@var~where bor din familj?", accept: ["Var@var~where bor er familj?"] }
+  - speak: { en: "What's your dad's name?", sv: "Vad heter din pappa?", accept: ["Vad heter er pappa?"], note: "Like *Wie heißt dein Vater?*" }
+  - listen: { sv: "Din svenska är verkligen bra!", en: "Your Swedish is really good!", de: "Dein Schwedisch ist wirklich gut!" }
+  - read: { sv: "Jag känner hans mamma.", en: "I know his mom.", de: "Ich kenne seine Mutter.", note: "**känner** = *kennen*: knowing a person." }
+  - type: { en: "I love my family.", sv: "Jag älskar min familj." }
+  - speak: { en: "That's your problem!", sv: "Det är ditt problem!", accept: ["Det är ert problem!"], note: "**problem** is an ett-word: **ditt**." }
+  - listen: { sv: "Hans familj bor i en annan stad.", en: "His family lives in another city.", de: "Seine Familie wohnt in einer anderen Stadt." }
+  - read: { sv: "Det är min sak.", en: "That's my business.", de: "Das ist meine Sache.", note: "**sak** = *Sache* – an en-word, so **min**." }
+  - type: { en: "my car, my house, my children", sv: "min bil, mitt hus, mina barn" }
+  - speak: { en: "We live in their house.", sv: "Vi bor i deras hus." }
+
+patterns:
+  - id: possessive
+    title: "my, your, our: min, mitt, mina"
+    md: "min bil · mi**tt** hus · min**a** barn – same for din, vår, er. **hans, hennes, deras** never change. No end article."
+    sentences:
+      - { sv: "Det är min bil.", en: "That's my car.", accept: ["Det där är min bil."] }
+      - { sv: "Det är mitt hus.", en: "That's my house.", accept: ["Det där är mitt hus."] }
+      - { sv: "Det är mina barn.", en: "Those are my children.", accept: ["Det där är mina barn.", "De är mina barn."] }
+      - { sv: "Är det din bil?", en: "Is that your car?", accept: ["Är det er bil?", "Är det där din bil?", "Är det där er bil?"] }
+      - { sv: "Var@var~where bor din familj?", en: "Where does your family live?", accept: ["Var@var~where bor er familj?"] }
+      - { sv: "Vad heter din mamma?", en: "What's your mom's name?", accept: ["Vad heter er mamma?"] }
+      - { sv: "Min pappa jobbar här.", en: "My dad works here." }
+      - { sv: "Vårt hus är gammalt.", en: "Our house is old." }
+      - { sv: "Våra vänner kommer idag.", en: "Our friends are coming today.", accept: ["Våra vänner kommer i dag.", "Idag kommer våra vänner.", "I dag kommer våra vänner."] }
+      - { sv: "Ert hus är stort.", en: "Your house is big. (to a couple)" }
+      - { sv: "Era barn är här.", en: "Your children are here. (to a couple)" }
+      - { sv: "Det är hans bil.", en: "It's his car.", accept: ["Det där är hans bil."] }
+      - { sv: "Hennes mamma bor här.", en: "Her mom lives here." }
+      - { sv: "Deras hus är nytt.", en: "Their house is new." }
+      - { sv: "Hennes jobb är viktigt.", en: "Her job is important." }
+      - { sv: "Huset är mitt.", en: "The house is mine." }
+      - { sv: "Pengarna är mina.", en: "The money is mine." }
+      - { sv: "Var@var~where är mina pengar?", en: "Where's my money?" }
+      - { sv: "Det är ditt problem!", en: "That's your problem!", accept: ["Det är ert problem!"] }
+      - { sv: "Jag älskar min familj.", en: "I love my family." }
+
+addSentences:
+  adj-after-vara:
+    - { sv: "Min bil är ny.", en: "My car is new." }
+    - { sv: "Mitt hus är stort.", en: "My house is big." }
+    - { sv: "Mina barn är små.", en: "My children are small." }

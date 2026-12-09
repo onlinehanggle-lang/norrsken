@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(19.2 34.5) scale(.85)" stroke-width="3.5">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" stroke="#5A47B8"/>
+<path d="M120 170V188M136 170V188" stroke="#FFFFFF"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M100 104v8M156 104v8" stroke="#3B2A20" stroke-width="5"/>
+<path d="M97 104C96 76 112 70 128 70C144 70 160 76 159 104Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M94 103Q128 94 162 103Q128 120 94 103Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M128 70h0" stroke="#B83A50" stroke-width="8"/>
+<path d="M117 116v2M139 116v2" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M116 126q12 13 24 0Z" fill="#5E3A22" stroke="#5E3A22" stroke-width="2.5"/>
+</g>
+<path d="M164 120L184 108H236L216 120Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M164 120H216V132H164ZM216 120L236 108V120L216 132Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<ellipse cx="200" cy="114" rx="9" ry="3.5" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M188 100q-4-6 0-12M204 100q-4-6 0-12" stroke="#B8C0E0" stroke-width="2.5"/>
+<path d="M154 188Q194 184 190 144" stroke="#5A47B8" stroke-width="15"/>
+<path d="M154 188Q194 184 190 144" stroke="#8E7CF0" stroke-width="9"/>
+<circle cx="190" cy="139" r="8" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M24 92l-6-6M92 92l6-6" stroke="#FFD66B"/>
+<path d="M58 90v-8M51 80h14" stroke="#C79A2E" stroke-width="5"/>
+<circle cx="58" cy="120" r="30" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="58" cy="120" r="23" fill="#FFFFFF" stroke="#C79A2E" stroke-width="2"/>
+<path d="M58 120V97A23 23 0 0 1 58 143Z" fill="#3DDBB0" stroke="#1E8F70" stroke-width="2"/>
+<path d="M58 99v4M79 120h-4M58 141v-4M37 120h4" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M58 120l12 8" stroke="#1B1F3B"/>
+<path d="M58 120h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M102 190Q64 194 64 160" stroke="#5A47B8" stroke-width="15"/>
+<path d="M102 190Q64 194 64 160" stroke="#8E7CF0" stroke-width="9"/>
+<circle cx="62" cy="153" r="8" fill="#D9A273" stroke="#9A6A40"/>
+</g>
+<path d="M68 14H224Q238 14 238 28V40Q238 54 224 54H128L120 80L112 54H68Q54 54 54 40V28Q54 14 68 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="146" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Inom 30 min!</text>
+</svg>

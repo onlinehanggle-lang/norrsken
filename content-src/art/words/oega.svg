@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="118" cy="146" r="104" fill="url(#g)"/>
+<ellipse cx="116" cy="221" rx="80" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-1.2 22.4) scale(.9)" stroke-width="3.3">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<ellipse cx="92" cy="104" rx="16" ry="9" fill="#C98B4A" stroke="#8A5A2A" transform="rotate(-25 92 104)"/>
+<ellipse cx="164" cy="104" rx="16" ry="9" fill="#C98B4A" stroke="#8A5A2A" transform="rotate(25 164 104)"/>
+<path d="M100 96C100 80 112 74 128 74S156 80 156 96V130H100Z" fill="#C98B4A" stroke="#8A5A2A"/>
+</g>
+<rect x="74" y="94" width="80" height="120" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M90 98V210M138 98V210" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M103 165A22 22 0 1 1 125 165L132 198H96Z" fill="#1B1F3B" stroke="#5E3A22"/>
+<circle cx="114" cy="144" r="18" fill="#8A5A2A"/>
+<circle cx="114" cy="144" r="13" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<circle cx="115" cy="146" r="7.5" fill="#1B1F3B"/>
+<circle cx="118" cy="142" r="2.8" fill="#FFFFFF"/>
+<path d="M100 134q14-12 28 0" stroke="#5E3A22" stroke-width="4"/>
+<circle cx="146" cy="156" r="6" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M190 128l3 7l7 3l-7 3l-3 7l-3-7l-7-3l7-3ZM42 150l2.5 5.5l5.5 2.5l-5.5 2.5l-2.5 5.5l-2.5-5.5l-5.5-2.5l5.5-2.5Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M78 14H152Q166 14 166 28V38Q166 52 152 52H124L114 72L108 52H78Q64 52 64 38V28Q64 14 78 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="115" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Auge!</text>
+</g>
+</svg>

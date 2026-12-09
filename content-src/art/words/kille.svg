@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M150 218Q148 172 186 166Q224 172 222 218Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M151 196Q186 204 221 196" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+<g fill="#9C6440" stroke="#5E3A22"><rect x="179" y="148" width="14" height="20" rx="6"/><circle cx="160" cy="134" r="6"/><circle cx="212" cy="134" r="6"/><circle cx="186" cy="130" r="26"/></g>
+<path d="M161 126C158 104 172 98 186 98C202 98 214 104 211 126C204 114 196 112 186 112C176 112 166 116 161 126ZM183 99q-2-12 10-12q-5 5-3 12Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M168 130q6-7 12 0M192 130q6-7 12 0" fill="none" stroke="#1B1F3B"/>
+<path d="M172 140q14 20 28 0Z" fill="#FF6B81" stroke="#5E3A22"/>
+<path d="M166 141h0M206 141h0" stroke="#F38BC2" stroke-width="9" opacity=".6"/>
+<path d="M0-7Q6 3 0 7Q-6 3 0-7Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2" transform="translate(154 118) rotate(-50)"/>
+<path d="M0-7Q6 3 0 7Q-6 3 0-7Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2" transform="translate(220 118) rotate(50)"/>
+<g transform="translate(-36.8 36.1) scale(.85)" stroke-width="3.5">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" fill="none" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M111 112q6-6 12 0M133 112q6-6 12 0" fill="none" stroke="#1B1F3B"/>
+<path d="M116 121q12 14 24 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M109 121h0M147 121h0" stroke="#F38BC2" stroke-width="9" opacity=".45"/>
+</g>
+<path d="M98 186Q130 180 156 190M40 188Q24 172 30 150" fill="none" stroke="#1E8F70" stroke-width="15"/>
+<path d="M98 186Q130 180 156 190M40 188Q24 172 30 150" fill="none" stroke="#3DDBB0" stroke-width="9"/>
+<path d="M164 186l6-4M166 192l7 0M163 198l6 4M28 138l-3-7M34 137l1-8M39 141l5-6" stroke="#B5835A" stroke-width="7"/>
+<path d="M164 186l6-4M166 192l7 0M163 198l6 4M28 138l-3-7M34 137l1-8M39 141l5-6" stroke="#F6CFA8" stroke-width="2.5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="160" cy="191" r="7.5"/><circle cx="31" cy="145" r="7.5"/></g>
+<path d="M178 180l4-5M180 202l5 3M18 134l-4-3M22 124l-2-5" stroke="#FFD66B" stroke-width="2.5"/>
+<path d="M232 158q-6-4-2-10M234 176q-6 0-6-7" fill="none" stroke="#FFD66B" stroke-width="2.5"/>
+</g>
+<path d="M28 14H186Q200 14 200 28V42Q200 56 186 56H82L66 74L64 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="107" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Kille kille!</text>
+</svg>

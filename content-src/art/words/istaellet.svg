@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="222" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M124 194Q162 194 174 168" stroke="#B5835A" stroke-width="13"/>
+<path d="M124 194Q162 194 174 168" stroke="#F6CFA8" stroke-width="7"/>
+<g transform="translate(-21.6 12.7) scale(.95)" stroke-width="3.2">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M120 128v2M146 128v2" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M122 125h0M148 125h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M106 114q8 0 15-7M136 107q6 6 15 7" stroke="#8F3A1C"/>
+<path d="M114 149q5-6 10 0t10 0t10 0" stroke="#B83A50"/>
+<path d="M104 140h0M154 140h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<path d="M169 134L171 112L160 100L166 95L177 106L188 95L194 100L183 112L185 134Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M162 130L177 174L192 130Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M168 134l14 14M179 133l8 8M186 134l-14 14M175 133l-8 8" stroke="#C79A2E" stroke-width="2"/>
+<path d="M146 96a12 12 0 1 1 24 0a12 12 0 1 1-24 0ZM184 96a12 12 0 1 1 24 0a12 12 0 1 1-24 0ZM163 86a14 14 0 1 1 28 0a14 14 0 1 1-28 0Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M153 94h0M161 99h0M172 82h0M182 88h0M177 78h0M192 94h0M200 99h0" stroke="#3A8A45" stroke-width="4"/>
+<circle cx="177" cy="160" r="8.5" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<path d="M28 14H154Q168 14 168 28V42Q168 56 154 56H96L82 74L80 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="91" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Instead?!</text>
+</svg>

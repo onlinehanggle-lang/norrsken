@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M124 214Q122 166 150 160Q178 166 176 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M180 214Q178 164 204 158Q230 164 228 214Z" fill="#6BCB77" stroke="#3A8A45"/>
+<circle cx="150" cy="134" r="20" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="204" cy="130" r="20" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M132 138Q132 164 150 166Q168 164 168 138Q160 146 150 146Q140 146 132 138Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M186 134Q186 160 204 162Q222 160 222 134Q214 142 204 142Q194 142 186 134Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M134 118Q120 114 122 96Q128 110 138 110ZM166 118Q180 114 178 96Q172 110 162 110ZM188 114Q174 110 176 92Q182 106 192 106ZM220 114Q234 110 232 92Q226 106 216 106Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M130 126Q130 106 150 106Q170 106 170 126ZM184 122Q184 102 204 102Q224 102 224 122Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M141 132q4-4 8 0M153 132q4-4 8 0M195 128q4-4 8 0M207 128q4-4 8 0" fill="none" stroke="#1B1F3B"/>
+<path d="M143 148q7 7 14 0ZM197 144q7 7 14 0Z" fill="#FFFFFF" stroke="#5E3A22" stroke-width="2.5"/>
+<path d="M146 182L152 160H206L212 182Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M146 182Q148 166 164 170Q176 158 192 168Q206 164 210 182Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M160 176h0M176 170h0M192 176h0M168 180h0M200 179h0" stroke="#C79A2E" stroke-width="6"/>
+<rect x="142" y="182" width="72" height="32" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M142 194H214M178 182V214" stroke="#FFD66B" stroke-width="5"/>
+<path d="M130 176Q126 200 140 202" fill="none" stroke="#2A86B5" stroke-width="15"/>
+<path d="M130 176Q126 200 140 202" fill="none" stroke="#5BC8F5" stroke-width="9"/>
+<path d="M226 176Q230 200 216 202" fill="none" stroke="#3A8A45" stroke-width="15"/>
+<path d="M226 176Q230 200 216 202" fill="none" stroke="#6BCB77" stroke-width="9"/>
+<circle cx="143" cy="202" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="213" cy="202" r="7" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M120 76l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM232 160l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<g transform="translate(-40.4 44) scale(.8)" stroke-width="3.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M84 196Q128 204 172 196" fill="none" stroke="#FFF4E0" stroke-width="6"/>
+<path d="M106 156Q128 176 150 156" fill="none" stroke="#8A5A2A"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M99 104Q100 86 110 80M157 104Q156 86 146 80" fill="none" stroke="#8A5A2A" stroke-width="8"/>
+<path d="M108 98l12 5M148 98l-12 5" fill="none" stroke="#8A5A2A"/>
+<path d="M116 108v2M140 108v2" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M118 130q10-8 20 0" fill="none" stroke="#B5835A"/>
+<path d="M110 114q6 9 0 13q-6-4 0-13ZM146 114q6 9 0 13q-6-4 0-13Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.5"/>
+</g>
+<path d="M94 182Q112 178 118 160" fill="none" stroke="#8A5A2A" stroke-width="15"/>
+<path d="M94 182Q112 178 118 160" fill="none" stroke="#C98B4A" stroke-width="9"/>
+<path d="M122 154L130 148" stroke="#B5835A" stroke-width="9"/>
+<path d="M122 154L130 148" stroke="#F6CFA8"/>
+<circle cx="119" cy="157" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<path d="M28 14H172Q186 14 186 28V40Q186 54 172 54H76L64 78L60 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="100" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Theirs now!</text>
+</svg>

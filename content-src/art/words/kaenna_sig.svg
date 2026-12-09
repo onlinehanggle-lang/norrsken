@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M40 194H216M40 208H216" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M40 194H216M40 208H216" stroke="#C98B4A" stroke-width="3"/>
+<path d="M48 214V186l10-10 10 10V214ZM76 214V186l10-10 10 10V214ZM104 214V186l10-10 10 10V214ZM132 214V186l10-10 10 10V214ZM160 214V186l10-10 10 10V214ZM188 214V186l10-10 10 10V214Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M22 100h24M16 116h28M22 132h22" stroke="#B8C0E0" stroke-width="4"/>
+<g transform="translate(132 82) rotate(14) scale(.66)" stroke-width="4.5">
+<path d="M-22 40Q-60 28-96 46Q-84 62-92 80Q-64 72-44 92Q-34 66 22 46Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M-18 56L-42 74L-64 68M-8 98L-38 118L-62 106M10 98L46 112L76 104" stroke="#2A86B5" stroke-width="21"/>
+<path d="M-18 56L-42 74L-64 68" stroke="#5BC8F5" stroke-width="13"/>
+<path d="M-8 98L-38 118L-62 106M10 98L46 112L76 104" stroke="#7680A8" stroke-width="21"/>
+<path d="M-8 98L-38 118L-62 106M10 98L46 112L76 104" stroke="#B8C0E0" stroke-width="13"/>
+<g fill="#8A5A2A" stroke="#5E3A22"><ellipse cx="-66" cy="100" rx="13" ry="8" transform="rotate(-30 -66 100)"/><ellipse cx="84" cy="100" rx="13" ry="8" transform="rotate(-14 84 100)"/></g>
+<circle cx="-66" cy="66" r="9" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M-26 50Q0 34 30 46Q34 78 22 104Q0 112-22 102Q-30 76-26 50Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M2 58l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M22 52L44 24L50-12" stroke="#2A86B5" stroke-width="21"/>
+<path d="M22 52L44 24L50-12" stroke="#5BC8F5" stroke-width="13"/>
+<circle cx="50" cy="-20" r="12" fill="#F6CFA8" stroke="#B5835A"/>
+<g transform="translate(-128 -108)">
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="128" width="18" height="24" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="9"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M117 129q11 13 22 0Z" fill="#FFFFFF" stroke="#5E3A22"/>
+<path d="M116 123q12-6 24 0" stroke="#7680A8"/>
+<path d="M120 105v3M142 105v3" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M110 92q7-5 13 0M133 92q7-5 13 0" stroke="#7680A8"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366"/>
+</g>
+</g>
+<path d="M196 60l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5zM216 100l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M28 14H178Q192 14 192 28V40Q192 54 178 54H112L100 70L96 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="103" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Wie zwanzig!</text>
+</svg>

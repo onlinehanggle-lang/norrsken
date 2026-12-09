@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="218" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M106 160L104 204L76 206M86 160L84 204L54 206" fill="none" stroke="#8A5A2A" stroke-width="19"/>
+<path d="M106 160L104 204L76 206M86 160L84 204L54 206" fill="none" stroke="#C98B4A" stroke-width="13"/>
+<path d="M72 200a11 7 0 1 0 0 14a11 7 0 1 0 0-14M50 200a11 7 0 1 0 0 14a11 7 0 1 0 0-14" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M72 154Q68 120 104 118L148 118Q176 120 172 150Q168 168 142 168L94 170Q74 170 72 154Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M96 122Q94 146 104 166" fill="none" stroke="#2A86B5"/>
+<path d="M156 146L150 204M174 146L180 204" fill="none" stroke="#2A86B5" stroke-width="16"/>
+<path d="M156 146L150 204M174 146L180 204" fill="none" stroke="#5BC8F5" stroke-width="10"/>
+<g fill="#F6CFA8" stroke="#B5835A"><ellipse cx="148" cy="208" rx="10" ry="6"/><ellipse cx="182" cy="208" rx="10" ry="6"/></g>
+<g transform="translate(70.4 26.4) scale(.95)" stroke-width="3.2">
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" fill="none" stroke="#B8C0E0" stroke-width="6.3"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M116 124q12-6 24 0M108 94l14 4M148 94l-14 4" fill="none" stroke="#7680A8"/>
+<path d="M110 104l9 4l-9 4M146 104l-9 4l9 4" fill="none" stroke="#1B1F3B"/>
+</g>
+<path d="M199 194L190 188M240 194L242 185" stroke="#B8C0E0"/>
+<path d="M199 198a10 10 0 1 0 20 0a10 10 0 1 0-20 0M221 198a10 10 0 1 0 20 0a10 10 0 1 0-20 0" fill="#5BC8F5" fill-opacity=".45" stroke="#B8C0E0"/>
+<path d="M219 196q2-3 2 0" fill="none" stroke="#B8C0E0"/>
+<path d="M204 193q2-3 5-3M226 193q2-3 5-3" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M232 170l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<g stroke-width="3" stroke-linejoin="round">
+<path d="M28 14H138Q152 14 152 28V52Q152 66 138 66L164 92L112 66H28Q14 66 14 52V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="219" cy="38" r="23" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="83" y="36" font-size="20">auf allen</text>
+<text x="83" y="58" font-size="20">vieren</text>
+<text x="219" y="48" font-size="28">4</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="136" cy="222" rx="90" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(25.6 30) scale(.8)" stroke-width="3.8">
+<g fill="#FFF4E0" stroke="#C9B48F"><path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84Z"/><path d="M172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z"/></g>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="94" cy="110" rx="16" ry="9" transform="rotate(-45 94 110)"/><ellipse cx="162" cy="110" rx="16" ry="9" transform="rotate(45 162 110)"/><path d="M100 96C100 80 112 74 128 74C144 74 156 80 156 96L156 150C156 176 144 196 128 196C112 196 100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132C140 132 152 136 152 150C152 174 142 190 128 190C114 190 104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<ellipse cx="117" cy="158" rx="5" ry="7" fill="#1B1F3B"/>
+<ellipse cx="139" cy="158" rx="5" ry="7" fill="#1B1F3B"/>
+<path d="M108 102l10 6-10 6M148 102l-10 6 10 6" fill="none" stroke="#1B1F3B"/>
+</g>
+<path d="M160 164L170 142H180L178 164Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M76 190V176Q76 164 90 164H160Q176 164 188 170Q198 174 198 186V190Q198 200 188 200H86Q76 200 76 190Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M82 178H192M138 166V198" fill="none" stroke="#2A86B5"/>
+<circle cx="193" cy="183" r="4" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M89 204a12 12 0 1 0 24 0a12 12 0 1 0-24 0M159 204a12 12 0 1 0 24 0a12 12 0 1 0-24 0" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M101 204h0M171 204h0" stroke="#B8C0E0" stroke-width="9"/>
+<path d="M30 92Q30 150 64 164M57.5 154L64 164L52 166.6" fill="none" stroke="#C79A2E" stroke-width="10"/>
+<path d="M30 92Q30 150 64 164M57.5 154L64 164L52 166.6" fill="none" stroke="#FFD66B" stroke-width="5"/>
+<path d="M204 126l10-4M206 138l12 0M202 150l10 4" stroke="#B8C0E0"/>
+<path d="M66 118q5 8 0 12q-5-4 0-12ZM200 100q5 8 0 12q-5-4 0-12Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M28 14H196Q210 14 210 28V40Q210 54 196 54H130L120 74L114 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="112" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Rein ins Auto!</text>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient>
+<g id="b"><path d="M14 0h12" stroke="#B8C0E0" stroke-width="3"/><path d="M8-4H-4Q-10-4-10 0Q-10 4-4 4H8Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/></g></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="220" rx="88" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M140 178L170 192L156 212M128 182L154 200L132 214" fill="none" stroke="#8A5A2A" stroke-width="17"/>
+<path d="M140 178L170 192L156 212M128 182L154 200L132 214" fill="none" stroke="#C98B4A" stroke-width="11"/>
+<path d="M150 206a12 7 0 1 0 0 14a12 7 0 1 0 0-14M126 208a12 7 0 1 0 0 14a12 7 0 1 0 0-14" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M106 170Q80 190 56 188M102 152Q96 124 84 106" fill="none" stroke="#2A86B5" stroke-width="15"/>
+<path d="M106 170Q80 190 56 188M102 152Q96 124 84 106" fill="none" stroke="#5BC8F5" stroke-width="9"/>
+<path d="M134 176L100 158" stroke="#2A86B5" stroke-width="42"/>
+<path d="M134 176L100 158" stroke="#5BC8F5" stroke-width="36"/>
+<path d="M126 162Q116 172 100 168" fill="none" stroke="#2A86B5"/>
+<g transform="translate(72 146) rotate(-62) scale(.72) translate(-128 -108)" stroke-width="4.2">
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" fill="none" stroke="#B8C0E0" stroke-width="8.3"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M116 124q12-6 24 0M108 92h14M134 92h14" fill="none" stroke="#7680A8"/>
+<path d="M104 100H152V104Q152 116 141 116Q131 116 130 104H126Q125 116 115 116Q104 116 104 104Z" fill="#1B1F3B" stroke="#1B1F3B"/>
+<path d="M110 106l5-4M136 106l5-4" stroke="#FFFFFF" stroke-width="2.8"/>
+</g>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="52" cy="187" r="8"/><circle cx="82" cy="101" r="8"/></g>
+<use href="#b" x="122" y="100"/>
+<use href="#b" x="164" y="94"/>
+<use href="#b" x="206" y="100"/>
+<use href="#b" x="140" y="122"/>
+<use href="#b" x="182" y="118"/>
+<use href="#b" x="216" y="126"/>
+<use href="#b" x="158" y="144"/>
+<use href="#b" x="196" y="142"/>
+<use href="#b" x="214" y="162"/>
+</g>
+<g stroke-width="3" stroke-linejoin="round">
+<path d="M28 14H86Q100 14 100 28V42Q100 56 86 56H72L60 92L54 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="219" cy="38" r="23" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="57" y="45" font-size="26">Neo!</text>
+<text x="219" y="48" font-size="28">9</text>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M120 128h16M120 140h16" stroke="#FFFFFF" stroke-width="5"/>
+<g>
+<path d="M76 80C54 80 40 114 40 138C40 160 56 176 76 176C96 176 112 160 112 138C112 114 98 80 76 80Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M60 104q7-6 14 0M82 104q7-6 14 0" stroke="#22160F"/>
+<path d="M68 116v3M90 116v3" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M78 134q-10-9-22-3q-7 4-5 11q4-7 12-5q9 2 15-3q6 5 15 3q8-2 12 5q2-7-5-11q-12-6-22 3z" fill="#3B2A20" stroke="#22160F" stroke-width="2.5"/>
+<ellipse cx="78" cy="149" rx="4" ry="4.5" fill="#5E3A22"/>
+<path d="M54 128h0M102 128h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+<path d="M44 158H108Q108 188 86 194V202H98Q104 202 104 208V212H52V208Q52 202 58 202H68V194Q44 188 44 158Z" fill="#8E7CF0" stroke="#5A47B8"/>
+</g>
+<g transform="matrix(-1 0 0 1 256 0)">
+<path d="M76 80C54 80 40 114 40 138C40 160 56 176 76 176C96 176 112 160 112 138C112 114 98 80 76 80Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M60 104q7-6 14 0M82 104q7-6 14 0" stroke="#22160F"/>
+<path d="M68 116v3M90 116v3" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M78 134q-10-9-22-3q-7 4-5 11q4-7 12-5q9 2 15-3q6 5 15 3q8-2 12 5q2-7-5-11q-12-6-22 3z" fill="#3B2A20" stroke="#22160F" stroke-width="2.5"/>
+<ellipse cx="78" cy="149" rx="4" ry="4.5" fill="#5E3A22"/>
+<path d="M54 128h0M102 128h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+<path d="M44 158H108Q108 188 86 194V202H98Q104 202 104 208V212H52V208Q52 202 58 202H68V194Q44 188 44 158Z" fill="#8E7CF0" stroke="#5A47B8"/>
+</g>
+</g>
+<g stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round" fill="#FFFFFF">
+<path d="M28 16H100Q114 16 114 30V40Q114 54 100 54H82L74 70L66 54H28Q14 54 14 40V30Q14 16 28 16Z"/>
+<path d="M228 16H156Q142 16 142 30V40Q142 54 156 54H174L182 70L190 54H228Q242 54 242 40V30Q242 16 228 16Z"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">
+<text x="64" y="43">alike!</text>
+<text x="192" y="43">alike!</text>
+</g>
+</svg>

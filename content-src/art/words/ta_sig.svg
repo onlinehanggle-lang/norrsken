@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="224" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="128" cy="204" rx="104" ry="18" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M222 200V150M210 204V162" stroke="#3A8A45"/>
+<path d="M222 152v-14M210 164v-12" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M222 152v-14M210 164v-12" stroke="#C98B4A" stroke-width="4"/>
+<path d="M214 126V94M205 103l9-9 9 9" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M108 114Q82 100 62 78" stroke="#AEB6D9" stroke-width="12"/>
+<path d="M108 114Q82 100 62 78" stroke="#FFFFFF" stroke-width="7"/>
+<g fill="#FFFFFF" stroke="#AEB6D9"><circle cx="103" cy="132" r="10"/><circle cx="157" cy="132" r="10"/></g>
+<path d="M92 210Q90 160 130 154Q170 160 168 210Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M130 178h0M130 194h0" stroke="#FFD66B" stroke-width="7"/>
+<path d="M122 154l8 16 8-16Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="130" cy="126" r="27" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 108L106 84Q130 72 154 84L168 108Q130 94 92 108Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M97 104Q130 93 163 104" stroke="#FFD66B"/>
+<path d="M114 122l8 3-8 3M146 122l-8 3 8 3" stroke="#1B1F3B"/>
+<path d="M112 114l10 3M148 114l-10 3" stroke="#3B2A20"/>
+<path d="M110 136h0M150 136h0" stroke="#FF6B81" stroke-width="8" opacity=".45"/>
+<rect x="122" y="141" width="16" height="7" rx="2" fill="#FFFFFF" stroke="#5E3A22" stroke-width="2"/>
+<path d="M112 136q2 4 8 2q6-4 10-1q4-3 10 1q6 2 8-2" stroke="#3B2A20" stroke-width="4"/>
+<path d="M102 170Q58 164 60 86" stroke="#B83A50" stroke-width="15"/>
+<path d="M102 170Q58 164 60 86" stroke="#FF6B81" stroke-width="9"/>
+<path d="M158 170Q192 170 188 140" stroke="#B83A50" stroke-width="15"/>
+<path d="M158 170Q192 170 188 140" stroke="#FF6B81" stroke-width="9"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="60" cy="78" r="9"/><circle cx="188" cy="134" r="9"/></g>
+<path d="M76 198Q130 208 184 198Q182 214 130 216Q78 214 76 198Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M50 208a4 4 0 1 0 8 0a4 4 0 1 0-8 0M196 210a3 3 0 1 0 6 0a3 3 0 1 0-6 0M40 198a2 2 0 1 0 4 0a2 2 0 1 0-4 0" stroke="#3A8A45" stroke-width="2"/>
+<path d="M94 182q3 5 0 8q-3-3 0-8ZM166 186q3 5 0 8q-3-3 0-8Z" fill="#6BCB77" stroke="#3A8A45" stroke-width="2"/>
+</g>
+<path d="M32 14H224Q238 14 238 28V38Q238 52 224 52H162L150 72L146 52H32Q18 52 18 38V28Q18 14 32 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Jag tar mig upp!</text>
+</svg>

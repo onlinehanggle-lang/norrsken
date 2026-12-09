@@ -1,0 +1,194 @@
+id: G13
+introduces: [noll, tvaa, tre, fyra, fem, sex, sju, aatta, nio, tio, elva, tolv, tjugo, trettio, hundra, tusen, krona, kosta]
+intro: "Count, say your age and ask prices. The numbers are German cousins."
+
+teach:
+  - words: [noll, tvaa, tre, fyra, fem, sex]
+  - table:
+      title: "1 to 6"
+      big: "German cousins – say them out loud."
+      md: "Zero: [[noll]]. One: [[en dag]], [[ett år]] – like {de:ein Tag, ein Jahr}."
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[en]] · [[ett]]", "eins", "one"]
+        - ["[[två]]", "zwei", "two"]
+        - ["[[tre]]", "drei", "three"]
+        - ["[[fyra]]", "vier", "four"]
+        - ["[[fem]]", "fünf", "five"]
+        - ["[[sex]]", "sechs", "six"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "three", sv: "tre", note: "*drei* → **tre**." }
+        - listen: { sv: "fyra", en: "four", de: "vier", note: "**y** = German *ü*: *FÜ-ra*." }
+        - speak: { en: "two", sv: "två", note: "Long å, like *Boot*: *tvoh*." }
+        - read: { sv: "sex", en: "six", de: "sechs", note: "Yes, really: *sechs* → **sex**." }
+        - read: { sv: "Hur många är ni? – Vi är fyra.", en: "How many of you are there? – There are four of us.", de: "Wie viele seid ihr? – Wir sind zu viert.", note: "No *zu viert* – just **fyra**." }
+
+  - words: [sju, aatta, nio, tio, elva, tolv]
+  - table:
+      title: "7 to 12"
+      big: "{de:zehn, zwölf} → [[tio]], [[tolv]]: z turns into t."
+      md: "[[sju]]: the sj-sound. [[åtta]]: **tt** = {de:cht}."
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[sju]]", "sieben", "seven"]
+        - ["[[åtta]]", "acht", "eight"]
+        - ["[[nio]]", "neun", "nine"]
+        - ["[[tio]]", "zehn", "ten"]
+        - ["[[elva]]", "elf", "eleven"]
+        - ["[[tolv]]", "zwölf", "twelve"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "ten", sv: "tio", note: "*zehn* → **tio**: z turns into t." }
+        - speak: { en: "seven", sv: "sju", note: "The sj-sound: breathy, lips pushed forward." }
+        - listen: { sv: "åtta", en: "eight", de: "acht", note: "**tt** = German *cht*." }
+        - read: { sv: "tolv", en: "twelve", de: "zwölf" }
+
+  - words: [tjugo, trettio, hundra, tusen]
+  - table:
+      title: "20, 30, 100, 1000"
+      big: "Written [[tjugo]], [[trettio]]. Said *tjugi*, *tretti*."
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[tjugo]]", "zwanzig", "twenty"]
+        - ["[[trettio]]", "dreißig", "thirty"]
+        - ["[[hundra]]", "hundert", "a hundred"]
+        - ["[[tusen]]", "tausend", "a thousand"]
+  - compare:
+      title: Twenty-five
+      big: "Tens first – like English. No {de:und}!"
+      md: "Written as one word."
+      rows:
+        - { sv: "tjugo+ett", de: "einundzwanzig", en: "twenty-one" }
+        - { sv: "tjugo+fem", de: "fünfundzwanzig", en: "twenty-five" }
+        - { sv: "trettio+två", de: "zweiunddreißig", en: "thirty-two" }
+        - { sv: "trettio+nio", de: "neununddreißig", en: "thirty-nine" }
+  - compare:
+      title: Hundreds, thousands
+      big: "**tvåhundra**, **tretusen** – one word, like German."
+      md: "[[hundra]], [[tusen]] alone: no *one* needed."
+      rows:
+        - { sv: "hundra år", de: "hundert Jahre", en: "a hundred years" }
+        - { sv: "två+hundra", de: "zweihundert", en: "two hundred" }
+        - { sv: "fem+hundra", de: "fünfhundert", en: "five hundred" }
+        - { sv: "tusen år", de: "tausend Jahre", en: "a thousand years" }
+        - { sv: "tre+tusen", de: "dreitausend", en: "three thousand" }
+  - practice:
+      title: Build them
+      items:
+        - type: { en: "twenty-five", sv: "tjugo+fem", note: "Tens first, one word: **tjugo** + **fem**." }
+        - speak: { en: "thirty-eight", sv: "trettio+åtta", note: "Said *tretti-åtta*." }
+        - read: { sv: "tjugo+tre", en: "twenty-three", de: "dreiundzwanzig" }
+        - listen: { sv: "fem+hundra", en: "five hundred", de: "fünfhundert" }
+        - type: { en: "three thousand", sv: "tre+tusen", note: "One word, like *dreitausend*." }
+
+  - compare:
+      title: How old?
+      big: "[[Hur gammal är du?]] – [[Jag är tjugo år.]]"
+      md: "[[år]] alone is enough – no {de:alt}, no {en:old}."
+      rows:
+        - { sv: "Hur gammal är du?", de: "Wie alt bist du?", en: "How old are you?" }
+        - { sv: "Jag är tjugo+fem år.", de: "Ich bin fünfundzwanzig.", en: "I'm twenty-five." }
+        - { sv: "Hon är tolv.", de: "Sie ist zwölf.", en: "She's twelve.", note: "Or just the number." }
+        - { sv: "Han är ett år.", de: "Er ist ein Jahr alt.", en: "He's one year old.", note: "**ett år** – *one* takes the noun's gender." }
+        - { sv: "Hur gammalt är barnet?", de: "Wie alt ist das Kind?", en: "How old is the child?", note: "**barnet** is an ett-word: **gammalt**." }
+  - practice:
+      title: Your age
+      items:
+        - type: { en: "How old are you?", sv: "Hur gammal är du?", accept: ["Hur gamla är ni?"], note: "Like *Wie alt bist du?*" }
+        - speak: { en: "I'm thirty.", sv: "Jag är trettio år.", accept: ["Jag är trettio.", "Jag är trettio år gammal."], note: "Said *tretti*." }
+        - read: { sv: "Hur gamla är barnen?", en: "How old are the children?", de: "Wie alt sind die Kinder?", note: "Several children: **gamla**." }
+        - listen: { sv: "Hon är elva år.", en: "She's eleven.", de: "Sie ist elf." }
+
+  - words: [krona, kosta]
+  - compare:
+      title: What does it cost?
+      big: "[[Vad kostar det?]] = {de:Was kostet das?}"
+      rows:
+        - { sv: "Vad kostar det?", de: "Was kostet das?", en: "What does it cost?" }
+        - { sv: "Hur mycket kostar boken?", de: "Wie viel kostet das Buch?", en: "How much is the book?" }
+        - { sv: "Det kostar tjugo kronor.", de: "Das kostet zwanzig Kronen.", en: "It costs twenty kronor.", note: "**krona** → **kronor**, like **mamma** → **mammor**." }
+        - { sv: "Det kostar bara en krona.", de: "Das kostet nur eine Krone.", en: "It only costs one krona.", note: "**en krona** – *one* takes the gender again." }
+        - { sv: "Det kostar för mycket!", de: "Das kostet zu viel!", en: "It costs too much!", note: "**för** = *zu*." }
+  - practice:
+      title: At the till
+      items:
+        - type: { en: "How much is the car?", sv: "Hur mycket kostar bilen?", accept: ["Vad kostar bilen?"] }
+        - speak: { en: "It costs thirty kronor.", sv: "Det kostar trettio kronor.", note: "Plural: **kronor**." }
+        - listen: { sv: "Boken kostar två+hundra kronor.", en: "The book costs two hundred kronor.", de: "Das Buch kostet zweihundert Kronen." }
+        - read: { sv: "Det kostar inte mycket.", en: "It doesn't cost much.", de: "Das kostet nicht viel." }
+
+practice:
+  - type: { en: "four", sv: "fyra" }
+  - speak: { en: "eleven", sv: "elva", note: "German *elf* – plus an **a**." }
+  - type: { en: "twelve", sv: "tolv", note: "*zwölf* → **tolv**: z turns into t." }
+  - listen: { sv: "sju", en: "seven", de: "sieben", note: "The sj-sound – breathy, round lips." }
+  - read: { sv: "nio", en: "nine", de: "neun" }
+  - type: { en: "twenty-one", sv: "tjugo+ett", accept: ["tjugo+en"], note: "English order: *twenty-one*, not *einundzwanzig*." }
+  - speak: { en: "thirty-five", sv: "trettio+fem", note: "Said *tretti-fem*." }
+  - type: { en: "two hundred", sv: "två+hundra", note: "One word, like *zweihundert*." }
+  - listen: { sv: "tusen", en: "a thousand", de: "tausend" }
+  - type: { en: "We have two cars.", sv: "Vi har två bilar." }
+  - speak: { en: "They have four children.", sv: "De har fyra barn.", note: "**barn** stays **barn** – one child or four." }
+  - read: { sv: "En vecka har sju dagar.", en: "A week has seven days.", de: "Eine Woche hat sieben Tage." }
+  - type: { en: "There are four of us.", sv: "Vi är fyra.", accept: ["Vi är fyra personer."], note: "German needs *zu viert* – Swedish just says **fyra**." }
+  - speak: { en: "How old are you?", sv: "Hur gammal är du?", accept: ["Hur gamla är ni?"] }
+  - type: { en: "I'm twenty-five.", sv: "Jag är tjugo+fem år.", accept: ["Jag är tjugo+fem.", "Jag är tjugo+fem år gammal."], note: "**år** is enough – no **gammal** needed." }
+  - speak: { en: "She's twelve.", sv: "Hon är tolv år.", accept: ["Hon är tolv.", "Hon är tolv år gammal."] }
+  - read: { sv: "Hur gammalt är barnet?", en: "How old is the child?", de: "Wie alt ist das Kind?", note: "**barnet** is an ett-word: **gammalt**." }
+  - listen: { sv: "Huset är hundra år gammalt.", en: "The house is a hundred years old.", de: "Das Haus ist hundert Jahre alt." }
+  - type: { en: "What does it cost?", sv: "Vad kostar det?", accept: ["Hur mycket kostar det?"], note: "= *Was kostet das?*" }
+  - speak: { en: "How much is the book?", sv: "Hur mycket kostar boken?", accept: ["Vad kostar boken?"] }
+  - type: { en: "It costs twenty kronor.", sv: "Det kostar tjugo kronor.", accept: ["Den kostar tjugo kronor."], note: "Several crowns: **kronor**." }
+  - listen: { sv: "Det kostar bara en krona.", en: "It only costs one krona.", de: "Das kostet nur eine Krone." }
+  - speak: { en: "It costs too much!", sv: "Det kostar för mycket!", note: "**för** = *zu*: *zu viel*." }
+  - read: { sv: "Bilen kostar hundra+tusen kronor.", en: "The car costs a hundred thousand kronor.", de: "Das Auto kostet hunderttausend Kronen." }
+  - listen: { sv: "Nio gånger av tio har hon rätt.", en: "Nine times out of ten, she's right.", de: "In neun von zehn Fällen hat sie recht." }
+  - read: { sv: "Det står två–noll.", en: "It's two–nil.", de: "Es steht zwei zu null.", note: "The score – just like *Es steht 2:0*." }
+  - read: { sv: "Tusen tack!", en: "Thanks a million!", de: "Tausend Dank!" }
+  - type: { en: "It takes three days.", sv: "Det tar tre dagar.", note: "Like English *it takes* – not *es dauert*." }
+
+patterns:
+  - id: numbers
+    title: "Numbers"
+    md: "German cousins: tre = drei, tio = zehn, tolv = zwölf. Tens first: tjugofem = twenty-five."
+    sentences:
+      - { sv: "Vi har två bilar.", en: "We have two cars." }
+      - { sv: "De har fyra barn.", en: "They have four children." }
+      - { sv: "En vecka har sju dagar.", en: "A week has seven days." }
+      - { sv: "Det tar tre dagar.", en: "It takes three days." }
+      - { sv: "Det tar två veckor.", en: "It takes two weeks." }
+      - { sv: "Jag har fem frågor.", en: "I have five questions." }
+      - { sv: "Vi är fyra.", en: "There are four of us.", accept: ["Vi är fyra personer."] }
+      - { sv: "Vi är åtta i familjen.", en: "There are eight of us in the family." }
+      - { sv: "Hon har tolv böcker.", en: "She has twelve books." }
+      - { sv: "Hon har sex vänner här.", en: "She has six friends here." }
+      - { sv: "Elva år är en lång tid.", en: "Eleven years is a long time." }
+      - { sv: "Hon har två barn.", en: "She has two children." }
+      - { sv: "Det finns trettio hus här.", en: "There are thirty houses here.", accept: ["Här finns det trettio hus.", "Här finns trettio hus.", "Det är trettio hus här."] }
+      - { sv: "Vi har tjugo+fem frågor.", en: "We have twenty-five questions." }
+      - { sv: "Han har tre+tusen böcker.", en: "He has three thousand books." }
+      - { sv: "Det tar hundra år.", en: "It takes a hundred years." }
+  - id: age-price
+    title: "Age and prices"
+    md: "Hur gammal är du? – Jag är tjugo (år). · Vad kostar det? – Det kostar tjugo kronor."
+    sentences:
+      - { sv: "Hur gammal är du?", en: "How old are you?", accept: ["Hur gamla är ni?"] }
+      - { sv: "Jag är tjugo+fem år.", en: "I'm twenty-five.", accept: ["Jag är tjugo+fem.", "Jag är tjugo+fem år gammal."] }
+      - { sv: "Hon är tolv år.", en: "She's twelve.", accept: ["Hon är tolv.", "Hon är tolv år gammal."] }
+      - { sv: "Han är trettio+tre.", en: "He's thirty-three.", accept: ["Han är trettio+tre år.", "Han är trettio+tre år gammal."] }
+      - { sv: "Han är ett år.", en: "He's one year old.", accept: ["Han är ett år gammal."] }
+      - { sv: "Hur gammalt är barnet?", en: "How old is the child?" }
+      - { sv: "Hur gamla är barnen?", en: "How old are the children?" }
+      - { sv: "Huset är hundra år gammalt.", en: "The house is a hundred years old." }
+      - { sv: "Vad kostar det?", en: "What does it cost?", accept: ["Hur mycket kostar det?"] }
+      - { sv: "Hur mycket kostar boken?", en: "How much is the book?", accept: ["Vad kostar boken?"] }
+      - { sv: "Vad kostar bilen?", en: "What does the car cost?", accept: ["Hur mycket kostar bilen?"] }
+      - { sv: "Det kostar tjugo kronor.", en: "It costs twenty kronor.", accept: ["Den kostar tjugo kronor."] }
+      - { sv: "Det kostar bara en krona.", en: "It only costs one krona.", accept: ["Den kostar bara en krona."] }
+      - { sv: "Boken kostar två+hundra kronor.", en: "The book costs two hundred kronor." }
+      - { sv: "Bilen kostar hundra+tusen kronor.", en: "The car costs a hundred thousand kronor." }
+      - { sv: "Det kostar för mycket.", en: "It costs too much.", accept: ["Den kostar för mycket."] }
+      - { sv: "Det kostar inte mycket.", en: "It doesn't cost much.", accept: ["Den kostar inte mycket."] }

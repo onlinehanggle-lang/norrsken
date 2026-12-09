@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(142 75) scale(.5)" stroke-width="6">
+<path d="M84 214Q80 150 128 144Q176 150 172 214Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M92 118C88 72 168 72 164 118L166 140Q150 142 146 128H110Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 78 158 80 158 102C140 90 116 92 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M117 110h0M139 110h0" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M114 122h28v9h-28ZM118 127l4-4 4 4 4-4 4 4 4-4 4 4" fill="#FFFFFF" stroke="#5E3A22" stroke-width="4"/>
+</g>
+<path d="M184 116q-10 11 0 30M224 116q10 11 0 30" fill="none" stroke="#B8C0E0"/>
+<ellipse cx="166" cy="201" rx="70" ry="17" fill="#FFFFFF" stroke="#AEB6D9"/>
+<ellipse cx="166" cy="202" rx="59" ry="12" fill="#5BC8F5" stroke="#2A86B5"/>
+<g transform="translate(84.6 128.5) scale(.48)" stroke-width="6">
+<path d="M82 84a14 14 0 1 0 28 0a14 14 0 1 0-28 0M146 84a14 14 0 1 0 28 0a14 14 0 1 0-28 0" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 80 164 80 163 118C150 96 106 96 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M106 128q8-9 16 0M134 128q8-9 16 0" fill="none" stroke="#1B1F3B"/>
+<path d="M112 138h32q-2 20-16 20t-16-20Z" fill="#FF6B81" stroke="#B83A50" stroke-width="5"/>
+</g>
+<g transform="translate(116.3 127.4) scale(.56)" stroke-width="5.4">
+<path d="M91 114a7 7 0 1 0 14 0a7 7 0 1 0-14 0M151 114a7 7 0 1 0 14 0a7 7 0 1 0-14 0M98 110a30 30 0 1 0 60 0a30 30 0 1 0-60 0" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M97 102C94 70 164 70 159 102C150 86 106 86 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M117 108v3M139 108v3" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M113 120h30q-2 18-15 18t-15-18Z" fill="#FF6B81" stroke="#B83A50" stroke-width="5"/>
+</g>
+<path d="M134 205q8-4 16 0M180 205q8-4 16 0" fill="none" stroke="#FFFFFF"/>
+<g transform="translate(-40.2 59.9) scale(.72)" stroke-width="4.2">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M128 135h0" stroke="#5E3A22" stroke-width="9"/>
+<path d="M110 108q7 5 14 0M132 108q7 5 14 0M108 98l12-4M148 98l-12-4" fill="none" stroke="#1B1F3B"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" fill="none" stroke="#2A3366" stroke-width="2.8"/>
+<path d="M98 94Q98 62 128 62Q158 62 158 94ZM101 86h54a7 7 0 0 1 0 14h-54a7 7 0 0 1 0-14Z" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="128" cy="58" r="10" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M112 154Q128 178 144 154" fill="none" stroke="#2A3366" stroke-width="2.8"/>
+<rect x="122" y="168" width="18" height="11" rx="5" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<path d="M78 186Q94 182 100 170" fill="none" stroke="#2A86B5" stroke-width="13"/>
+<path d="M78 186Q94 182 100 170" fill="none" stroke="#5BC8F5" stroke-width="7"/>
+<circle cx="102" cy="166" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M28 14H204Q218 14 218 28V42Q218 56 204 56H70L54 78L56 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="116" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Nur ein Teil?!</text>
+</g>
+</svg>

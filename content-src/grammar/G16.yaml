@@ -1,0 +1,141 @@
+id: G16
+introduces: []
+intro: "Say *hard to learn* or *I like reading*. **att** = *zu* – in English word order."
+
+teach:
+  - compare:
+      title: "att = zu"
+      big: "[[att]] = {de:zu} = *to*. Said *å*."
+      rows:
+        - { sv: "Bra att veta!", de: "Gut **zu** wissen!", en: "Good **to** know!" }
+        - { sv: "Det är svårt att säga.", de: "Das ist schwer **zu** sagen.", en: "That's hard **to** say.", note: "**svårt**: the **-t** after **det är**." }
+        - { sv: "Jag har inget att göra.", de: "Ich habe nichts **zu** tun.", en: "I have nothing **to** do." }
+        - { sv: "Vi har mycket att göra.", de: "Wir haben viel **zu** tun.", en: "We have a lot **to** do." }
+        - { sv: "Jag har inte tid att vänta.", de: "Ich habe keine Zeit **zu** warten.", en: "I don't have time **to** wait." }
+  - compare:
+      title: Not at the end
+      big: "[[att]] + verb first. **Then** the rest."
+      md: "English order: {en:to learn Swedish}. Never {de:Schwedisch zu lernen}."
+      rows:
+        - { sv: "Det är svårt att [lära sig]@laera_sig svenska.", de: "Es ist schwer, Schwedisch **zu lernen**.", en: "It's hard **to learn** Swedish." }
+        - { sv: "Det är viktigt att läsa böcker.", de: "Es ist wichtig, Bücher **zu lesen**.", en: "It's important **to read** books." }
+        - { sv: "Det är inte lätt att hitta ett jobb.", de: "Es ist nicht leicht, einen Job **zu finden**.", en: "It isn't easy **to find** a job." }
+        - { sv: "Jag har inte tid att prata med dig.", de: "Ich habe keine Zeit, mit dir **zu reden**.", en: "I don't have time **to talk** to you." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "Good to know!", sv: "Bra att veta!", accept: ["Det är bra att veta!"], note: "= *Gut zu wissen!*" }
+        - speak: { en: "It's hard to learn Swedish.", sv: "Det är svårt att [lära sig]@laera_sig svenska.", note: "**att lära sig** first – then **svenska**." }
+        - read: { sv: "Vi har mycket att göra.", en: "We have a lot to do.", de: "Wir haben viel zu tun." }
+        - listen: { sv: "Det är inte lätt att hitta ett jobb.", en: "It isn't easy to find a job.", de: "Es ist nicht leicht, einen Job zu finden." }
+        - type: { en: "I don't have time to talk to you.", sv: "Jag har inte tid att prata med dig.", accept: ["Jag har ingen tid att prata med dig.", "Jag har inte tid att prata med er.", "Jag har ingen tid att prata med er.", "Jag har inte tid att tala med dig."], note: "**att prata** first, then **med dig**." }
+
+  - compare:
+      title: I like reading
+      big: "*like doing* = [[gillar att]] + verb."
+      md: "No *-ing*. German just says {de:gern}."
+      rows:
+        - { sv: "Jag gillar att läsa.", de: "Ich lese **gern**.", en: "I like **reading**." }
+        - { sv: "Vi gillar att vara hemma.", de: "Wir sind **gern** zu Hause.", en: "We like **being** at home." }
+        - { sv: "Hon älskar att köra bil.", de: "Sie fährt **sehr gern** Auto.", en: "She loves **driving**.", note: "**köra bil** = *Auto fahren* – no article." }
+        - { sv: "Han älskar att prata.", de: "Er redet **sehr gern**.", en: "He loves **talking**." }
+        - { sv: "Gillar du att läsa?", de: "Liest du **gern**?", en: "Do you like **reading**?" }
+  - table:
+      title: att or not?
+      big: "Helpers ([[kan]], [[vill]], [[måste]] …): **no** [[att]]."
+      md: "Like {de:ich will lesen}. Even when English says *to*."
+      head: ["No att", "att"]
+      rows:
+        - ["[[Jag vill läsa.]]", "[[Jag gillar att läsa.]]"]
+        - ["[[Jag kan vänta.]]", "[[Jag har tid att vänta.]]"]
+        - ["[[Jag måste jobba.]]", "[[Jag älskar att jobba.]]"]
+        - ["[[Vi brukar äta hemma.]]", "[[Vi gillar att äta hemma.]]"]
+        - ["[[Du behöver inte svara.]]", "[[Det är svårt att svara.]]"]
+  - practice:
+      title: att or not?
+      items:
+        - type: { en: "I like reading.", sv: "Jag gillar att läsa.", accept: ["Jag tycker om att läsa."], note: "*-ing* → **att** + verb." }
+        - type: { en: "I want to read.", sv: "Jag vill läsa.", note: "**vill** is a helper: no **att** – despite *to*." }
+        - speak: { en: "She loves driving.", sv: "Hon älskar att köra bil.", accept: ["Hon älskar att köra."] }
+        - listen: { sv: "Vi gillar att äta hemma.", en: "We like eating at home.", de: "Wir essen gern zu Hause." }
+        - read: { sv: "Du behöver inte svara.", en: "You don't have to answer.", de: "Du musst nicht antworten.", note: "**behöver** is a helper: no **att**." }
+
+  - compare:
+      title: "för att = um … zu"
+      big: "*in order to* = [[för att]] + verb."
+      md: "German wraps {de:um … zu} around. Swedish keeps it together."
+      rows:
+        - { sv: "Jag läser för att [lära mig]@laera_sig svenska.", de: "Ich lese, **um** Schwedisch **zu lernen**.", en: "I read **to** learn Swedish.", note: "With **jag**, **lära sig** becomes **lära mig**." }
+        - { sv: "Hon jobbar för att kunna köpa ett hus.", de: "Sie arbeitet, **um** ein Haus kaufen **zu können**.", en: "She works **so she can** buy a house." }
+        - { sv: "Han ringer för att fråga en sak.", de: "Er ruft an, **um** etwas **zu fragen**.", en: "He's calling **to** ask something." }
+        - { sv: "Hon stannar hemma för att arbeta.", de: "Sie bleibt zu Hause, **um zu** arbeiten.", en: "She's staying home **to** work." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "I'm reading to learn Swedish.", sv: "Jag läser för att [lära mig]@laera_sig svenska.", note: "**för att** = *um … zu*." }
+        - speak: { en: "He's calling to ask something.", sv: "Han ringer för att fråga en sak.", accept: ["Han ringer för att fråga något."] }
+        - read: { sv: "Hon jobbar för att kunna köpa ett hus.", en: "She works so she can buy a house.", de: "Sie arbeitet, um ein Haus kaufen zu können." }
+        - listen: { sv: "Jag ringer bara för att säga hej.", en: "I'm just calling to say hi.", de: "Ich rufe nur an, um Hallo zu sagen." }
+
+practice:
+  - type: { en: "It's important to listen.", sv: "Det är viktigt att lyssna.", note: "**viktigt**: the **-t** after **det är**." }
+  - type: { en: "I have nothing to do.", sv: "Jag har inget att göra.", accept: ["Jag har inte något att göra."], note: "= *Ich habe nichts zu tun*." }
+  - type: { en: "It takes time to learn Swedish.", sv: "Det tar tid att [lära sig]@laera_sig svenska.", note: "**att lära sig** first – not *Schwedisch zu lernen*." }
+  - type: { en: "Do you like reading?", sv: "Gillar du att läsa?", accept: ["Gillar ni att läsa?", "Tycker du om att läsa?", "Tycker ni om att läsa?"] }
+  - type: { en: "I have to work.", sv: "Jag måste jobba.", accept: ["Jag måste arbeta."], note: "*have to* – but **måste** never takes **att**." }
+  - type: { en: "Is it hard to learn Swedish?", sv: "Är det svårt att [lära sig]@laera_sig svenska?", note: "A question: just flip to **Är det**." }
+  - type: { en: "It's easy to understand.", sv: "Det är lätt att förstå." }
+  - type: { en: "I love being at home.", sv: "Jag älskar att vara hemma.", note: "*being* → **att vara**." }
+  - type: { en: "I'm here to learn Swedish.", sv: "Jag är här för att [lära mig]@laera_sig svenska.", note: "*um … zu* = **för att**." }
+  - type: { en: "It isn't good to be alone.", sv: "Det är inte bra att vara ensam.", note: "**ensam** = *allein* – and *einsam*." }
+  - speak: { en: "It's hard to say.", sv: "Det är svårt att säga.", accept: ["Svårt att säga."], note: "= *Schwer zu sagen*." }
+  - speak: { en: "I love speaking Swedish.", sv: "Jag älskar att prata svenska.", accept: ["Jag älskar att tala svenska."], note: "*-ing* → **att** + verb." }
+  - speak: { en: "I want to learn Swedish.", sv: "Jag vill [lära mig]@laera_sig svenska.", note: "**vill** is a helper: no **att**." }
+  - speak: { en: "I don't have time to wait.", sv: "Jag har inte tid att vänta.", accept: ["Jag har ingen tid att vänta."] }
+  - speak: { en: "We usually eat at home.", sv: "Vi brukar äta hemma.", note: "**brukar** is a helper: no **att**." }
+  - speak: { en: "She likes being alone.", sv: "Hon gillar att vara ensam.", accept: ["Hon tycker om att vara ensam."] }
+  - speak: { en: "It's important to read books.", sv: "Det är viktigt att läsa böcker." }
+  - speak: { en: "I'm learning Swedish so I can talk to you.", sv: "Jag [lär mig]@laera_sig svenska för att kunna prata med dig.", accept: ["Jag [lär mig]@laera_sig svenska för att kunna tala med dig.", "Jag [lär mig]@laera_sig svenska för att kunna prata med er."], note: "**för att kunna** = *um … zu können*." }
+  - read: { sv: "Det är inte lätt att vara mamma.", en: "It's not easy being a mom.", de: "Es ist nicht leicht, Mutter zu sein.", note: "*being* → **att vara**." }
+  - read: { sv: "Jag har inte tid att prata nu.", en: "I don't have time to talk now.", de: "Ich habe jetzt keine Zeit zu reden." }
+  - read: { sv: "Det är bra att ha vänner.", en: "It's good to have friends.", de: "Es ist gut, Freunde zu haben." }
+  - read: { sv: "Hon älskar att läsa böcker.", en: "She loves reading books.", de: "Sie liest sehr gern Bücher." }
+  - read: { sv: "Du behöver inte svara nu.", en: "You don't have to answer now.", de: "Du musst jetzt nicht antworten.", note: "**behöver** is a helper: no **att**." }
+  - listen: { sv: "Bra att veta!", en: "Good to know!", de: "Gut zu wissen!" }
+  - listen: { sv: "Det är svårt att svara.", en: "It's hard to answer.", de: "Das ist schwer zu beantworten." }
+  - listen: { sv: "Vi har mycket att göra idag.", en: "We have a lot to do today.", de: "Wir haben heute viel zu tun." }
+  - listen: { sv: "Han älskar att köra bil.", en: "He loves driving.", de: "Er fährt sehr gern Auto." }
+  - listen: { sv: "Hon stannar hemma för att arbeta.", en: "She's staying home to work.", de: "Sie bleibt zu Hause, um zu arbeiten." }
+
+patterns:
+  - id: att-inf
+    title: "att + verb: svårt att lära sig"
+    md: "**att** + verb first, then the rest: Det är svårt **att lära sig** svenska. Jag gillar **att läsa**. **för att** = *um … zu*."
+    sentences:
+      - { sv: "Det är svårt att [lära sig]@laera_sig svenska.", en: "It's hard to learn Swedish." }
+      - { sv: "Det tar tid att [lära sig]@laera_sig svenska.", en: "It takes time to learn Swedish." }
+      - { sv: "Bra att veta!", en: "Good to know!", accept: ["Det är bra att veta!"] }
+      - { sv: "Det är svårt att säga.", en: "It's hard to say.", accept: ["Svårt att säga."] }
+      - { sv: "Jag har inget att göra.", en: "I have nothing to do.", accept: ["Jag har inte något att göra."] }
+      - { sv: "Vi har mycket att göra.", en: "We have a lot to do." }
+      - { sv: "Jag har inte tid att vänta.", en: "I don't have time to wait.", accept: ["Jag har ingen tid att vänta."] }
+      - { sv: "Det är viktigt att läsa böcker.", en: "It's important to read books." }
+      - { sv: "Det är inte lätt att hitta ett jobb.", en: "It isn't easy to find a job.", accept: ["Det är inte lätt att hitta jobb."] }
+      - { sv: "Jag gillar att läsa.", en: "I like reading.", accept: ["Jag tycker om att läsa."] }
+      - { sv: "Hon älskar att köra bil.", en: "She loves driving.", accept: ["Hon älskar att köra."] }
+      - { sv: "Vi gillar att vara hemma.", en: "We like being at home.", accept: ["Vi tycker om att vara hemma."] }
+      - { sv: "Gillar du att läsa?", en: "Do you like reading?", accept: ["Gillar ni att läsa?", "Tycker du om att läsa?", "Tycker ni om att läsa?"] }
+      - { sv: "Jag har inte tid att prata med dig.", en: "I don't have time to talk to you.", accept: ["Jag har ingen tid att prata med dig.", "Jag har inte tid att prata med er.", "Jag har ingen tid att prata med er.", "Jag har inte tid att tala med dig."] }
+      - { sv: "Hon jobbar för att kunna köpa ett hus.", en: "She works so she can buy a house.", accept: ["Hon arbetar för att kunna köpa ett hus."] }
+      - { sv: "Han ringer för att fråga en sak.", en: "He's calling to ask something.", accept: ["Han ringer för att fråga något."] }
+      - { sv: "Det är lätt att förstå.", en: "It's easy to understand." }
+      - { sv: "Det är inte bra att vara ensam.", en: "It isn't good to be alone." }
+      - { sv: "Är det svårt att [lära sig]@laera_sig svenska?", en: "Is it hard to learn Swedish?" }
+      - { sv: "Jag är här för att [lära mig]@laera_sig svenska.", en: "I'm here to learn Swedish." }
+
+addSentences:
+  modal-inf:
+    - { sv: "Jag måste arbeta hemma idag.", en: "I have to work at home today.", accept: ["Jag måste jobba hemma idag.", "Jag måste arbeta hemma i dag.", "Jag måste jobba hemma i dag.", "Idag måste jag arbeta hemma.", "Idag måste jag jobba hemma.", "I dag måste jag arbeta hemma.", "I dag måste jag jobba hemma."] }
+    - { sv: "Vi behöver köpa mat.", en: "We need to buy food.", accept: ["Vi måste köpa mat.", "Vi behöver handla mat.", "Vi måste handla mat."] }
+    - { sv: "Du behöver inte svara.", en: "You don't have to answer.", accept: ["Ni behöver inte svara.", "Du måste inte svara.", "Ni måste inte svara."] }
+    - { sv: "Vi brukar äta hemma.", en: "We usually eat at home." }

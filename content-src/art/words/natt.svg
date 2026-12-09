@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="132" cy="221" rx="90" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M216 56a26 26 0 1 0 20 38a21 21 0 1 1-20-38Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M200 118l2 5 5 2-5 2-2 5-2-5-5-2 5-2ZM40 92l2 5 5 2-5 2-2 5-2-5-5-2 5-2ZM232 140l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<g transform="translate(-3.6 14.7) scale(.95)" stroke-width="3.2">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M110 186h0M128 200h0M146 188h0M116 206h0M140 208h0" stroke="#FFFFFF" stroke-width="6"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M106 126q9 6 18 0M132 126q9 6 18 0" fill="none" stroke="#1B1F3B"/>
+<ellipse cx="128" cy="147" rx="7" ry="9" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M104 138h0M152 138h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+<path d="M156 124q5 6 0 9q-5-3 0-9Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<g fill="#C98B4A" stroke="#8A5A2A">
+<circle cx="161" cy="152" r="7"/><circle cx="187" cy="152" r="7"/>
+<ellipse cx="174" cy="196" rx="18" ry="20"/>
+<circle cx="174" cy="164" r="16"/>
+</g>
+<ellipse cx="174" cy="170" rx="7" ry="5" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<path d="M168 159h0M180 159h0M174 167h0" stroke="#1B1F3B" stroke-width="4"/>
+<path d="M144 188Q166 204 188 196" fill="none" stroke="#2A86B5" stroke-width="13"/>
+<path d="M144 188Q166 204 188 196" fill="none" stroke="#5BC8F5" stroke-width="7"/>
+<circle cx="190" cy="195" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<path d="M28 14H172Q186 14 186 28V42Q186 56 172 56H118L106 74L102 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="100" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Gute Nacht!</text>
+</svg>

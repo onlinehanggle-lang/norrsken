@@ -1,0 +1,199 @@
+id: G11
+introduces: []
+intro: "Say *a big house*, *big houses*. Endings **-t** and **-a** – even after **är**, unlike German."
+
+teach:
+  - compare:
+      title: Three forms
+      big: "**en** word: nothing. **ett** word: **+t**. Plural: **+a**."
+      md: "**-t** = German **-es**: {de:ein großes} → [[ett stort]], like {de:das} → [[det]]."
+      rows:
+        - { sv: "en stor stad", de: "eine große Stadt", en: "a big city" }
+        - { sv: "ett stort land", de: "ein groß**es** Land", en: "a big country" }
+        - { sv: "stora städer", de: "groß**e** Städte", en: "big cities" }
+        - { sv: "stora länder", de: "groß**e** Länder", en: "big countries", note: "Plural: **-a** for en- and ett-words alike." }
+  - table:
+      title: More adjectives
+      big: "Same endings for most adjectives."
+      head: ["en word", "ett word", "plural"]
+      rows:
+        - ["[[en lång dag]]", "[[ett lång==t== år|ett långt år]]", "[[lång==a== dagar|långa dagar]]"]
+        - ["[[en viktig fråga]]", "[[ett viktig==t== ord|ett viktigt ord]]", "[[viktig==a== frågor|viktiga frågor]]"]
+        - ["[[en svensk bil]]", "[[ett svensk==t== ord|ett svenskt ord]]", "[[svensk==a== bilar|svenska bilar]]"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "a big country", sv: "ett stort land", note: "**ett** word → **+t**. Like *ein großes Land*." }
+        - speak: { en: "big cities", sv: "stora städer", note: "Plural → **-a**, like *große Städte*." }
+        - type: { en: "a long day", sv: "en lång dag", note: "**en** word: no ending." }
+        - read: { sv: "ett viktigt ord", en: "an important word", de: "ein wichtiges Wort" }
+        - listen: { sv: "svenska bilar", en: "Swedish cars", de: "schwedische Autos" }
+
+  - compare:
+      title: "After är, too"
+      big: "The ending **stays** after [[är]]. Unlike German!"
+      rows:
+        - { sv: "Bilen är stor.", de: "Das Auto ist groß.", en: "The car is big." }
+        - { sv: "Huset är stort.", de: "Das Haus ist **groß**.", en: "The house is big.", note: "ett-word: **stort** – even after **är**." }
+        - { sv: "Bilarna är stora.", de: "Die Autos sind **groß**.", en: "The cars are big." }
+        - { sv: "Husen är stora.", de: "Die Häuser sind **groß**.", en: "The houses are big." }
+        - { sv: "Ordet är svenskt.", de: "Das Wort ist **schwedisch**.", en: "The word is Swedish." }
+  - compare:
+      title: "We, you, they"
+      big: "[[vi]], [[ni]], [[de]]? Plural: **-a**."
+      rows:
+        - { sv: "Jag är trött.", de: "Ich bin müde.", en: "I'm tired." }
+        - { sv: "Vi är trötta.", de: "Wir sind **müde**.", en: "We're tired." }
+        - { sv: "Är ni glada?", de: "Seid ihr **froh**?", en: "Are you (all) happy?" }
+        - { sv: "De är sena.", de: "Sie sind **spät** dran.", en: "They're late." }
+        - { sv: "Vi är nya här.", de: "Wir sind **neu** hier.", en: "We're new here." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "The house is big.", sv: "Huset är stort.", note: "*Das Haus ist groß* – but Swedish keeps the **-t**." }
+        - speak: { en: "The cars are big.", sv: "Bilarna är stora." }
+        - type: { en: "We're tired.", sv: "Vi är trötta.", note: "Several people: **trötta**." }
+        - read: { sv: "Är ni glada?", en: "Are you (all) happy?", de: "Seid ihr froh?" }
+        - listen: { sv: "De är sena.", en: "They're late.", de: "Sie sind spät dran." }
+
+  - table:
+      title: Double t
+      big: "Long vowel (+ **d**) at the end? Make it **-tt**."
+      md: "The vowel turns short. Already **-tt**? No change: [[trött]], [[rätt]]."
+      head: ["en word", "ett word", "plural"]
+      rows:
+        - ["[[ny]]", "[[ny==tt==|nytt]]", "[[ny==a==|nya]]"]
+        - ["[[glad]]", "[[gla==tt==|glatt]]", "[[glad==a==|glada]]"]
+        - ["[[god]]", "[[go==tt==|gott]]", "[[god==a==|goda]]"]
+        - ["[[trött]]", "[[trött]]", "[[trött==a==|trötta]]"]
+  - table:
+      title: Rebels
+      big: "Four rebels. Learn them as sets."
+      md: "[[små]] ≈ {en:small}. [[bra]] never changes – like {de:prima}."
+      head: ["en word", "ett word", "plural"]
+      rows:
+        - ["[[liten]]", "[[lite==t==|litet]]", "[[små]]"]
+        - ["[[gammal]]", "[[gammal==t==|gammalt]]", "[[gaml==a==|gamla]]"]
+        - ["[[egen]]", "[[ege==t==|eget]]", "[[egn==a==|egna]]"]
+        - ["[[bra]]", "[[bra]]", "[[bra]]"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "a new house", sv: "ett nytt hus", note: "Long vowel at the end: **-tt**." }
+        - speak: { en: "small children", sv: "små barn", note: "**liten** → **små** – think *small*." }
+        - type: { en: "The house is old.", sv: "Huset är gammalt.", note: "*ist alt* – Swedish still adds **-t**." }
+        - read: { sv: "Gott nytt år!", en: "Happy New Year!", de: "Ein gutes neues Jahr!", note: "**god** → **gott**, **ny** → **nytt**." }
+        - listen: { sv: "Barnet är trött.", en: "The child is tired.", de: "Das Kind ist müde.", note: "Already **-tt**: nothing to add." }
+
+  - compare:
+      title: "det → -t"
+      big: "[[Det är]] + adjective? Always **-t**."
+      rows:
+        - { sv: "Det är sent.", de: "Es ist spät.", en: "It's late." }
+        - { sv: "Det är viktigt.", de: "Das ist wichtig.", en: "That's important." }
+        - { sv: "Det är gott!", de: "Das schmeckt gut!", en: "It's tasty!", note: "Tasty: **Det är gott!** Fine: **Det är bra.**" }
+        - { sv: "Det är rätt.", de: "Das ist richtig.", en: "That's right.", note: "Already **-tt**: no change." }
+        - { sv: "Allt är nytt.", de: "Alles ist neu.", en: "Everything is new.", note: "**allt** works the same way." }
+  - compare:
+      title: "many, some, no"
+      big: "[[många]], [[några]], [[inga]] + adjective: **-a**."
+      md: "Like {de:viele neue Autos}."
+      rows:
+        - { sv: "många nya bilar", de: "viele neue Autos", en: "lots of new cars" }
+        - { sv: "Hon har många nya vänner.", de: "Sie hat viele neue Freunde.", en: "She has lots of new friends." }
+        - { sv: "Jag har några viktiga frågor.", de: "Ich habe ein paar wichtige Fragen.", en: "I have a few important questions." }
+        - { sv: "Det finns inga stora städer här.", de: "Hier gibt es keine groß**en** Städte.", en: "There are no big cities here.", note: "German switches to *-en*. Swedish: still **-a**." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "It's late.", sv: "Det är sent.", note: "*Es ist spät* – Swedish adds **-t**." }
+        - speak: { en: "She has lots of new friends.", sv: "Hon har många nya vänner." }
+        - listen: { sv: "Det är gott!", en: "It's tasty!", de: "Das schmeckt gut!" }
+        - read: { sv: "Det finns inga stora städer här.", en: "There are no big cities here.", de: "Hier gibt es keine großen Städte.", note: "*keine großen* – Swedish keeps **-a**." }
+        - type: { en: "That's important.", sv: "Det är viktigt.", accept: ["Det där är viktigt."] }
+
+practice:
+  - type: { en: "a new car", sv: "en ny bil" }
+  - type: { en: "new houses", sv: "nya hus", note: "**hus** doesn't change – **nya** shows it's plural." }
+  - speak: { en: "a small house", sv: "ett litet hus", note: "**liten** → **litet**: drop the n, add **t**." }
+  - type: { en: "old friends", sv: "gamla vänner", note: "**gammal** → **gamla** – shorter, with one **m**." }
+  - speak: { en: "an old car", sv: "en gammal bil" }
+  - read: { sv: "Hon har ett nytt jobb.", en: "She has a new job.", de: "Sie hat einen neuen Job.", note: "**jobb** is an ett-word, so **nytt**." }
+  - listen: { sv: "Han har en stor familj.", en: "He has a big family.", de: "Er hat eine große Familie." }
+  - type: { en: "We have a house of our own.", sv: "Vi har ett eget hus.", note: "**egen** → **eget**, like **liten** → **litet**." }
+  - speak: { en: "She has small children.", sv: "Hon har små barn." }
+  - type: { en: "There are lots of old houses here.", sv: "Det finns många gamla hus här.", accept: ["Här finns det många gamla hus.", "Här finns många gamla hus.", "Det är många gamla hus här."], note: "**det finns** = *es gibt*. Plural: **gamla**." }
+  - read: { sv: "Det tar ett helt år.", en: "It takes a whole year.", de: "Das dauert ein ganzes Jahr.", note: "**hel** → **helt**: *ein ganzes Jahr*." }
+  - listen: { sv: "Det är ett svenskt ord.", en: "It's a Swedish word.", de: "Das ist ein schwedisches Wort." }
+  - type: { en: "a good friend", sv: "en god vän", accept: ["en bra vän"], note: "**god** or **bra** – both work here." }
+  - type: { en: "The children are tired.", sv: "Barnen är trötta.", note: "German *sind müde* – Swedish adds **-a**." }
+  - speak: { en: "The house isn't big.", sv: "Huset är inte stort.", note: "**inte** in between – the **-t** stays." }
+  - speak: { en: "We're a bit tired.", sv: "Vi är lite trötta.", note: "**lite** = *ein bisschen*." }
+  - read: { sv: "Världen är liten!", en: "It's a small world!", de: "Die Welt ist klein!", note: "**världen** is an en-word: no ending." }
+  - listen: { sv: "Vi är nya här.", en: "We're new here.", de: "Wir sind neu hier." }
+  - type: { en: "Are you Swedish?", sv: "Är du svensk?", accept: ["Är ni svenska?"], note: "Asking several people? **Är ni svenska?**" }
+  - speak: { en: "We have a house. It's old.", sv: "Vi har ett hus. Det är gammalt.", note: "**ett** hus → **det** → **gammalt**." }
+  - read: { sv: "Jag har en bil. Den är ny.", en: "I have a car. It's new.", de: "Ich habe ein Auto. Es ist neu.", note: "**en** bil → **den** → **ny**, no ending." }
+  - listen: { sv: "Gott nytt år!", en: "Happy New Year!", de: "Ein gutes neues Jahr!", note: "**gott** – short o, almost English *got*." }
+  - read: { sv: "Hur gammalt är huset?", en: "How old is the house?", de: "Wie alt ist das Haus?", note: "**huset** is an ett-word: **gammalt**." }
+  - read: { sv: "Barnen blir trötta.", en: "The children are getting tired.", de: "Die Kinder werden müde.", note: "After **blir** (*wird*) too: **trötta**." }
+  - speak: { en: "The question is important.", sv: "Frågan är viktig.", note: "**frågan** is an en-word: no ending." }
+  - listen: { sv: "Bilarna är inte nya.", en: "The cars aren't new.", de: "Die Autos sind nicht neu." }
+  - type: { en: "a big city, a big country, big cities", sv: "en stor stad, ett stort land, stora städer" }
+  - speak: { en: "Everything is new.", sv: "Allt är nytt.", note: "**allt** + adjective: **-t**, like **det**." }
+
+patterns:
+  - id: adj-agree
+    title: "Adjective + noun: -t and -a"
+    md: "**en** word: en stor bil · **ett** word: ett stor**t** hus · plural: stor**a** bilar, stor**a** hus."
+    sentences:
+      - { sv: "Jag behöver en ny bil.", en: "I need a new car." }
+      - { sv: "Vi har ett nytt hus.", en: "We have a new house." }
+      - { sv: "De har ett stort hus.", en: "They have a big house." }
+      - { sv: "Hon har ett nytt jobb.", en: "She has a new job." }
+      - { sv: "Han har en stor familj.", en: "He has a big family." }
+      - { sv: "Det är ett litet land.", en: "It's a small country." }
+      - { sv: "Det är en stor stad.", en: "It's a big city." }
+      - { sv: "Det är ett svenskt ord.", en: "It's a Swedish word." }
+      - { sv: "Det är ett gammalt hus.", en: "It's an old house." }
+      - { sv: "Hon har små barn.", en: "She has small children." }
+      - { sv: "Vi är gamla vänner.", en: "We're old friends." }
+      - { sv: "Vi är goda vänner.", en: "We're good friends.", accept: ["Vi är bra vänner."] }
+      - { sv: "Det finns många gamla hus här.", en: "There are lots of old houses here.", accept: ["Här finns det många gamla hus.", "Här finns många gamla hus.", "Det är många gamla hus här."] }
+      - { sv: "Hon har många nya vänner.", en: "She has lots of new friends." }
+      - { sv: "Jag har några viktiga frågor.", en: "I have a few important questions." }
+      - { sv: "Det finns inga stora städer här.", en: "There are no big cities here.", accept: ["Här finns det inga stora städer.", "Här finns inga stora städer.", "Det finns inte några stora städer här."] }
+      - { sv: "Gott nytt år!", en: "Happy New Year!" }
+      - { sv: "Vi har ett eget hus.", en: "We have a house of our own." }
+      - { sv: "Det tar ett helt år.", en: "It takes a whole year." }
+      - { sv: "Hon börjar ett nytt liv.", en: "She's starting a new life." }
+  - id: adj-after-vara
+    title: "After är: the ending stays"
+    md: "Bilen är stor · Huset är stor**t** · Bilarna är stor**a** – German just says *ist groß*."
+    sentences:
+      - { sv: "Bilen är stor.", en: "The car is big." }
+      - { sv: "Huset är stort.", en: "The house is big." }
+      - { sv: "Bilarna är stora.", en: "The cars are big." }
+      - { sv: "Huset är nytt.", en: "The house is new." }
+      - { sv: "Husen är gamla.", en: "The houses are old." }
+      - { sv: "Barnen är små.", en: "The children are small." }
+      - { sv: "Barnet är trött.", en: "The child is tired." }
+      - { sv: "Vi är trötta.", en: "We're tired." }
+      - { sv: "Är ni glada?", en: "Are you (all) happy?" }
+      - { sv: "Vi är nya här.", en: "We're new here." }
+      - { sv: "Du är sen!", en: "You're late!", accept: ["Ni är sena!"] }
+      - { sv: "Det är sent.", en: "It's late." }
+      - { sv: "Det är viktigt.", en: "That's important.", accept: ["Det där är viktigt."] }
+      - { sv: "Allt är nytt.", en: "Everything is new." }
+      - { sv: "Huset är inte stort.", en: "The house isn't big." }
+      - { sv: "Världen är liten!", en: "The world is small!" }
+      - { sv: "Landet är litet.", en: "The country is small." }
+      - { sv: "Frågan är viktig.", en: "The question is important." }
+      - { sv: "Vi har ett hus. Det är gammalt.", en: "We have a house. It's old." }
+      - { sv: "Är du svensk?", en: "Are you Swedish?", accept: ["Är ni svenska?"] }
+
+addSentences:
+  pron-vara:
+    - { sv: "Vi är glada.", en: "We are happy." }
+    - { sv: "De är trötta.", en: "They are tired." }
+    - { sv: "Ni är glada.", en: "You (several) are happy." }

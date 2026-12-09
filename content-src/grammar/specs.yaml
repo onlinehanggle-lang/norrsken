@@ -74,7 +74,7 @@
   stage: 1
   title: "Numbers, age and prices"
   subtitle: "Hur gammal är du? Jag är tjugo år."
-  introduces: [noll, tvaa, tre, fyra, fem, sex, sju, aatta, nio, tio, elva, tolv, tjugo, trettio, hundra, tusen]
+  introduces: [noll, tvaa, tre, fyra, fem, sex, sju, aatta, nio, tio, elva, tolv, tjugo, trettio, hundra, tusen, krona, kosta]
 - id: G14
   stage: 1
   title: "Me, you, him: object pronouns"
@@ -83,7 +83,7 @@
 - id: G15
   stage: 1
   title: "Can, want, must: modal verbs"
-  subtitle: "Jag kan simma – the infinitive does NOT go to the end"
+  subtitle: "Jag kan prata svenska – the infinitive does NOT go to the end"
   needs: [kunna, vilja, ska, maaste]
   unlocks: [vb.inf]
 - id: G16
@@ -95,12 +95,13 @@
   stage: 1
   title: "Where things are: prepositions of place"
   subtitle: i, på, under, över, bredvid, mellan
+  introduces: [bredvid, framfoer, bakom]
   needs: [i, paa, under, oever]
 - id: G18
   stage: 1
   title: "Telling time and days"
   subtitle: "Vad är klockan? På måndag."
-  introduces: [maandag, tisdag, onsdag, torsdag, fredag, loerdag, soendag]
+  introduces: [maandag, tisdag, onsdag, torsdag, fredag, loerdag, soendag, halv, kvart, imorgon]
   needs: [klocka, dag, vecka]
 - id: G19
   stage: 1

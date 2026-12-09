@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="108" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="20" y="176" width="216" height="40" rx="5" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M20 190V181Q20 176 25 176H231Q236 176 236 181V190Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M51 190V216M82 190V216M113 190V216M144 190V216M175 190V216M206 190V216" stroke="#AEB6D9"/>
+<path d="M30 210Q30 196 36 196Q42 196 42 210ZM61 210Q61 196 67 196Q73 196 73 210ZM92 210Q92 196 98 196Q104 196 104 210ZM123 210Q123 196 129 196Q135 196 135 210ZM154 210Q154 196 160 196Q166 196 166 210ZM185 210Q185 196 191 196Q197 196 197 210ZM216 210Q216 196 222 196Q228 196 228 210Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M100 162L92 174M156 162L164 174" stroke="#C79A2E" stroke-width="9"/>
+<path d="M110 70L128 80L146 70" fill="none" stroke="#7680A8" stroke-width="4"/>
+<path d="M78 82Q74 58 98 52L110 76Z" fill="#FFD66B" stroke="#C79A2E" transform="rotate(-12 94 70)"/>
+<path d="M178 82Q182 58 158 52L146 76Z" fill="#FFD66B" stroke="#C79A2E" transform="rotate(12 162 70)"/>
+<circle cx="128" cy="122" r="46" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="128" cy="122" r="36" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M128 90v6M128 148v6M96 122h6M154 122h6" stroke="#7680A8"/>
+<path d="M106 104l13 6M150 104l-13 6" stroke="#1B1F3B"/>
+<path d="M115 114v2M141 114v2" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M110 128Q128 152 146 128Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M64 98l-10-4M62 116H50M68 134l-10 4M192 98l10-4M194 116h12M188 134l10 4M86 50l-6-8M170 50l6-8" stroke="#B8C0E0" stroke-width="4"/>
+</g>
+<path d="M28 14H126Q140 14 140 28V38Q140 52 126 52H86L74 70L72 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="77" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Wecker!</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="44" y="26" width="168" height="92" rx="4" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M98 96h60" stroke="#AEB6D9"/>
+<path d="M14 26H52Q40 96 56 168H14Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M242 26H204Q216 96 200 168H242Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M28 32Q24 100 30 160M228 32Q232 100 226 160" stroke="#B83A50" stroke-width="2"/>
+<path d="M14 14H242V26Q228 36 214 26Q200 36 186 26Q172 36 158 26Q144 36 128 26Q112 36 98 26Q84 36 70 26Q56 36 42 26Q28 36 14 26Z" fill="#FF6B81" stroke="#B83A50"/>
+<g transform="translate(46 52) scale(.78)" stroke-width="3.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" stroke="#5A47B8"/>
+<path d="M110 156L120 178M146 156L136 178" stroke="#1B1F3B"/>
+<rect x="110" y="174" width="36" height="24" rx="5" fill="#2A3366" stroke="#1B1F3B"/>
+<circle cx="128" cy="186" r="7" fill="#B8C0E0" stroke="#7680A8"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="116" r="7"/><circle cx="158" cy="116" r="7"/><circle cx="128" cy="112" r="30"/></g>
+<path d="M100 92Q98 60 128 60Q158 60 156 92Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M88 94Q128 82 168 94L160 100H96Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M102 84Q128 78 154 84" stroke="#FF6B81" stroke-width="5"/>
+<path d="M107 104l10 5-10 5M149 104l-10 5 10 5" stroke="#1B1F3B" stroke-width="3.8"/>
+<path d="M111 121q17 22 34 0Z" fill="#5E3A22" stroke="#5E3A22"/>
+<path d="M122 133q6-4 12 0" stroke="#FF6B81" stroke-width="5"/>
+<path d="M99 118q-5 7 0 10q5-3 0-10ZM157 118q-5 7 0 10q5-3 0-10Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.6"/>
+<path d="M94 184Q62 150 70 104" stroke="#5A47B8" stroke-width="19"/>
+<path d="M94 184Q62 150 70 104" stroke="#8E7CF0" stroke-width="11.5"/>
+<path d="M72 96L78 78" stroke="#9A6A40" stroke-width="11"/>
+<path d="M72 96L78 78" stroke="#D9A273" stroke-width="5"/>
+<circle cx="70" cy="100" r="10" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M180 120q8 12 0 24M190 112q12 20 0 40" stroke="#B8C0E0" stroke-width="4"/>
+</g>
+</g>
+<text x="128" y="86" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle" letter-spacing="5">SLUT</text>
+</svg>

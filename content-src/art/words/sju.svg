@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient>
+<path id="s" d="M-23 0V-14H-13Q-12-9-7-9Q-1-9-1-4V0ZM1 0V-14H11Q12-9 17-9Q23-9 23-4V0Z"/></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="108" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M78 196V122A50 50 0 0 1 178 122V196Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M92 196V124A36 36 0 0 1 164 124V196Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M164 196V124Q176 110 196 108V202Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M180 116V198" stroke="#8A5A2A" stroke-width="2"/>
+<circle cx="172" cy="160" r="3.5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M108 196Q108 170 128 168Q148 170 148 196Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M104 128L124 76L152 128Z" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="128" cy="138" r="16" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M112 140Q112 180 128 182Q144 180 144 140Q128 150 112 140Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M100 128H156" stroke="#B83A50" stroke-width="7"/>
+<path d="M100 128H156" stroke="#FF6B81" stroke-width="3"/>
+<path d="M121 136h0M135 136h0" stroke="#1B1F3B" stroke-width="5"/>
+<circle cx="128" cy="144" r="5.5" fill="#F6CFA8" stroke="#B5835A"/>
+<g stroke-width="2.5">
+<use href="#s" x="53" y="199" fill="#FF6B81" stroke="#B83A50"/>
+<use href="#s" x="103" y="199" fill="#FFD66B" stroke="#C79A2E"/>
+<use href="#s" x="153" y="199" fill="#6BCB77" stroke="#3A8A45"/>
+<use href="#s" x="203" y="199" fill="#5BC8F5" stroke="#2A86B5"/>
+<use href="#s" x="78" y="218" fill="#8E7CF0" stroke="#5A47B8"/>
+<use href="#s" x="128" y="218" fill="#F38BC2" stroke="#B0538A"/>
+<use href="#s" x="178" y="218" fill="#3DDBB0" stroke="#1E8F70"/>
+</g>
+</g>
+<g stroke-width="3" stroke-linejoin="round">
+<path d="M28 14H112Q126 14 126 28V42Q126 56 112 56H100L114 80L84 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="219" cy="38" r="23" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="70" y="44" font-size="24">Schuh!</text>
+<text x="219" y="48" font-size="28">7</text>
+</g>
+</svg>

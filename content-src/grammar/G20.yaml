@@ -1,0 +1,183 @@
+id: G20
+introduces: []
+intro: "Say *the big car*: [[den stora bilen]] – *the* twice! Plus *my new car*: [[min nya bil]]."
+
+teach:
+  - table:
+      title: Double the
+      big: "Adjective? Then *the* comes **twice**."
+      md: "Front: [[den]], [[det]], [[de]]. Back: the ending you know."
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[bil==en==|bilen]]", "der Wagen", "the car"]
+        - ["[[==den== stora bil==en==|den stora bilen]]", "**der** große Wagen", "**the** big car"]
+        - ["[[==det== stora hus==et==|det stora huset]]", "**das** große Haus", "**the** big house"]
+        - ["[[==de== stora hus==en==|de stora husen]]", "**die** großen Häuser", "**the** big houses"]
+  - table:
+      title: Always -a
+      big: "After [[den]], [[det]], [[de]]: adjective + **-a**."
+      md: "The **-t** goes – like {de:ein neues → das neue}."
+      head: ["a …", "the …", "German"]
+      rows:
+        - ["[[en ny bil]]", "[[den ny==a== bilen|den nya bilen]]", "der neu**e** Wagen"]
+        - ["[[ett ny==tt== hus|ett nytt hus]]", "[[det ny==a== huset|det nya huset]]", "das neu**e** Haus"]
+        - ["[[nya hus]]", "[[de ny==a== husen|de nya husen]]", "die neu**en** Häuser"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "the big car", sv: "den stora bilen", note: "*the* twice: **den** … bil**en**." }
+        - type: { en: "the new house", sv: "det nya huset", note: "**ett nytt** → **det nya**: the **-t** goes." }
+        - speak: { en: "the big houses", sv: "de stora husen", note: "**de** – said *dom*." }
+        - read: { sv: "det svenska ordet", en: "the Swedish word", de: "das schwedische Wort" }
+        - listen: { sv: "den långa vägen", en: "the long road", de: "der lange Weg" }
+
+  - table:
+      title: Little and old
+      big: "[[liten]] → [[lilla]]. Plural: [[små]]."
+      md: "[[lilla]] ≈ {en:little}. [[gammal]] → [[gamla]] – as in the plural."
+      head: ["a …", "the …", "German"]
+      rows:
+        - ["[[en liten bil]]", "[[den ==lilla== bilen|den lilla bilen]]", "der kleine Wagen"]
+        - ["[[ett litet hus]]", "[[det ==lilla== huset|det lilla huset]]", "das kleine Haus"]
+        - ["[[små hus]]", "[[de ==små== husen|de små husen]]", "die kleinen Häuser"]
+        - ["[[en gammal bil]]", "[[den ==gamla== bilen|den gamla bilen]]", "der alte Wagen"]
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "the little house", sv: "det lilla huset", note: "**liten** → **lilla** – think *little*." }
+        - speak: { en: "the small children", sv: "de små barnen", note: "Several: **små** – with or without *the*." }
+        - type: { en: "the old car", sv: "den gamla bilen" }
+        - read: { sv: "Det lilla huset ligger bakom skolan.", en: "The little house is behind the school.", de: "Das kleine Haus liegt hinter der Schule." }
+        - listen: { sv: "De gamla husen ligger vid vägen.", en: "The old houses are by the road.", de: "Die alten Häuser liegen an der Straße." }
+
+  - compare:
+      title: No adjective?
+      big: "No adjective, no [[den]]. [[den bilen]] = *that car*."
+      rows:
+        - { sv: "Bilen är ny.", de: "Der Wagen ist neu.", en: "The car is new." }
+        - { sv: "Den nya bilen är stor.", de: "Der neue Wagen ist groß.", en: "The new car is big." }
+        - { sv: "Barnet sover.", de: "Das Kind schläft.", en: "The child is sleeping." }
+        - { sv: "Det lilla barnet sover.", de: "Das kleine Kind schläft.", en: "The little child is sleeping." }
+        - { sv: "Den bilen är ny.", de: "**Der** Wagen da ist neu.", en: "**That** car is new.", note: "Stressed **den** = *that*." }
+  - compare:
+      title: My new car
+      big: "After [[min]]: **-a**, and no end article."
+      md: "German: {de:neuer, neues, neuen}. Swedish: always [[nya]]."
+      rows:
+        - { sv: "min nya bil", de: "mein neu**er** Wagen", en: "my new car" }
+        - { sv: "mitt nya hus", de: "mein neu**es** Haus", en: "my new house", note: "Not *nytt*: after **mitt** it's **nya**." }
+        - { sv: "mina nya vänner", de: "meine neu**en** Freunde", en: "my new friends" }
+        - { sv: "hans stora rum", de: "sein groß**es** Zimmer", en: "his big room" }
+        - { sv: "hennes lilla bil", de: "ihr klein**er** Wagen", en: "her little car", note: "**lilla** here too." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "The car is new.", sv: "Bilen är ny.", note: "No adjective before **bilen** – so no **den**." }
+        - speak: { en: "That car is new.", sv: "Den bilen är ny.", accept: ["[Den där]@den_daer bilen är ny."], note: "**den** + noun, no adjective = *that*." }
+        - type: { en: "my new house", sv: "mitt nya hus", note: "*mein neues Haus* – but Swedish: **nya**, never *nytt*." }
+        - speak: { en: "my new car", sv: "min nya bil", note: "No end article after **min**." }
+        - read: { sv: "Vi säljer vårt gamla hus.", en: "We're selling our old house.", de: "Wir verkaufen unser altes Haus." }
+
+  - compare:
+      title: "hela, nästa"
+      big: "[[hela]], [[nästa]]: no [[den]] in front."
+      md: "[[nästa]] drops the end article too – like {de:nächste Woche}."
+      rows:
+        - { sv: "hela dagen", de: "den ganzen Tag", en: "all day" }
+        - { sv: "hela tiden", de: "die ganze Zeit", en: "all the time" }
+        - { sv: "hela året", de: "das ganze Jahr", en: "the whole year", note: "*a* whole year: **ett helt år**." }
+        - { sv: "nästa vecka", de: "nächste Woche", en: "next week" }
+        - { sv: "sista gången", de: "das letzte Mal", en: "the last time", note: "**sista** often skips **den** – but **den sista gången** is fine too." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "all day", sv: "hela dagen", note: "No **den** before **hela**." }
+        - speak: { en: "next week", sv: "nästa vecka", note: "Like *nächste Woche* – no *the* at all." }
+        - type: { en: "the whole world", sv: "hela världen" }
+        - read: { sv: "Hon jobbar hela tiden.", en: "She works all the time.", de: "Sie arbeitet die ganze Zeit." }
+        - listen: { sv: "Det är sista gången!", en: "It's the last time!", de: "Das ist das letzte Mal!" }
+
+practice:
+  - type: { en: "the new car", sv: "den nya bilen" }
+  - type: { en: "the big house", sv: "det stora huset", note: "**ett stort hus** → **det stora huset**: the **-t** goes." }
+  - speak: { en: "the old houses", sv: "de gamla husen", note: "**de** – said *dom*." }
+  - type: { en: "the little car", sv: "den lilla bilen", note: "One: **lilla**. Several: **små**." }
+  - speak: { en: "the little houses", sv: "de små husen", note: "Plural: **små** – never *lilla*." }
+  - read: { sv: "Den nya bilen är snabb.", en: "The new car is fast.", de: "Der neue Wagen ist schnell." }
+  - listen: { sv: "Det stora rummet är fullt.", en: "The big room is full.", de: "Das große Zimmer ist voll." }
+  - type: { en: "The little child is tired.", sv: "Det lilla barnet är trött.", note: "**barn** is an ett-word: **det lilla barnet**." }
+  - speak: { en: "I like the new film.", sv: "Jag gillar den nya filmen.", accept: ["Jag tycker om den nya filmen."] }
+  - listen: { sv: "Den unga kvinnan är polis.", en: "The young woman is a police officer.", de: "Die junge Frau ist Polizistin." }
+  - type: { en: "The house is old.", sv: "Huset är gammalt.", note: "No adjective in front: no **det**. After **är**: **-t**." }
+  - speak: { en: "The old house is beautiful.", sv: "Det gamla huset är vackert.", accept: ["Det gamla huset är fint."], note: "In front: **gamla**. After **är**: **vackert**." }
+  - read: { sv: "Den bilen är inte min.", en: "That car isn't mine.", de: "Der Wagen da ist nicht meiner.", note: "**den** + noun, no adjective = *that*." }
+  - type: { en: "my old car", sv: "min gamla bil", note: "After **min**: **gamla** – and just **bil**." }
+  - type: { en: "our old house", sv: "vårt gamla hus", note: "*unser altes Haus* – but Swedish: **gamla**." }
+  - speak: { en: "her little car", sv: "hennes lilla bil", note: "**lilla** after a possessive, too." }
+  - read: { sv: "Hans stora rum är fullt av böcker.", en: "His big room is full of books.", de: "Sein großes Zimmer ist voller Bücher." }
+  - type: { en: "I'm meeting my old friends.", sv: "Jag träffar mina gamla vänner.", accept: ["Jag ska träffa mina gamla vänner."] }
+  - speak: { en: "Where's your new book?", sv: "Var@var~where är din nya bok?", accept: ["Var@var~where är er nya bok?"] }
+  - listen: { sv: "Är det din nya klocka?", en: "Is that your new watch?", de: "Ist das deine neue Uhr?" }
+  - type: { en: "the whole family", sv: "hela familjen", note: "**hela** + end article – but no **den**." }
+  - speak: { en: "We're coming next week.", sv: "Vi kommer nästa vecka.", accept: ["Nästa vecka kommer vi."], note: "**nästa vecka** – like *nächste Woche*." }
+  - read: { sv: "Hela världen tittar.", en: "The whole world is watching.", de: "Die ganze Welt schaut zu." }
+  - listen: { sv: "Hon sover hela dagen.", en: "She sleeps all day.", de: "Sie schläft den ganzen Tag." }
+  - speak: { en: "This is my little room.", sv: "[Det här]@den_haer är mitt lilla rum.", accept: ["Detta är mitt lilla rum."] }
+  - read: { sv: "Titta på den lilla flickan!", en: "Look at the little girl!", de: "Schau dir das kleine Mädchen an!" }
+  - type: { en: "a big house, the big house, my big house", sv: "ett stort hus, det stora huset, mitt stora hus", note: "**-t**, then **-a**, then **-a**." }
+
+patterns:
+  - id: double-def
+    title: "the + adjective: the twice"
+    md: "**den** stor**a** bil**en** · **det** stor**a** hus**et** · **de** stor**a** hus**en** – but **hela** dagen, **nästa** vecka."
+    sentences:
+      - { sv: "Den nya bilen är snabb.", en: "The new car is fast." }
+      - { sv: "Det gamla huset ligger vid vägen.", en: "The old house is by the road.", accept: ["Det gamla huset är vid vägen."] }
+      - { sv: "De små barnen sover.", en: "The little children are sleeping." }
+      - { sv: "Det lilla barnet är trött.", en: "The little child is tired." }
+      - { sv: "Jag gillar den nya filmen.", en: "I like the new film.", accept: ["Jag tycker om den nya filmen."] }
+      - { sv: "De gamla husen är vackra.", en: "The old houses are beautiful.", accept: ["De gamla husen är fina."] }
+      - { sv: "Det stora rummet är fullt.", en: "The big room is full." }
+      - { sv: "Den unga kvinnan är polis.", en: "The young woman is a police officer." }
+      - { sv: "Vi tar den långa vägen.", en: "We're taking the long road.", accept: ["Vi åker den långa vägen."] }
+      - { sv: "De nya orden är svåra.", en: "The new words are hard." }
+      - { sv: "Det gamla huset är vackert.", en: "The old house is beautiful.", accept: ["Det gamla huset är fint."] }
+      - { sv: "Det lilla huset ligger bakom skolan.", en: "The little house is behind the school.", accept: ["Det lilla huset är bakom skolan."] }
+      - { sv: "Var@var~where är de nya böckerna?", en: "Where are the new books?" }
+      - { sv: "Titta på den lilla flickan!", en: "Look at the little girl!" }
+      - { sv: "Den nya skolan är stor.", en: "The new school is big." }
+      - { sv: "Hon sover hela dagen.", en: "She sleeps all day." }
+      - { sv: "Hela familjen är här.", en: "The whole family is here." }
+      - { sv: "Vi kommer nästa vecka.", en: "We're coming next week.", accept: ["Nästa vecka kommer vi."] }
+  - id: possessive-adj
+    title: "my + adjective: -a, no end article"
+    md: "min **nya** bil · mitt **nya** hus · mina **nya** vänner – German *mein neues Haus*, Swedish **mitt nya hus**."
+    sentences:
+      - { sv: "Min nya bil är snabb.", en: "My new car is fast." }
+      - { sv: "Vi säljer vårt gamla hus.", en: "We're selling our old house." }
+      - { sv: "Hans stora rum är fullt av böcker.", en: "His big room is full of books." }
+      - { sv: "Hennes lilla bil står där.", en: "Her little car is over there.", accept: ["Hennes lilla bil är där."] }
+      - { sv: "Mina små barn sover.", en: "My little children are sleeping." }
+      - { sv: "Var@var~where är din nya bok?", en: "Where's your new book?", accept: ["Var@var~where är er nya bok?"] }
+      - { sv: "Det är mitt nya jobb.", en: "That's my new job.", accept: ["[Det där]@den_daer är mitt nya jobb."] }
+      - { sv: "Jag träffar mina gamla vänner.", en: "I'm meeting my old friends.", accept: ["Jag ska träffa mina gamla vänner."] }
+      - { sv: "Deras nya hus är stort.", en: "Their new house is big." }
+      - { sv: "[Det här]@den_haer är mitt lilla rum.", en: "This is my little room.", accept: ["Detta är mitt lilla rum."] }
+      - { sv: "Vår svenska vän kommer imorgon.", en: "Our Swedish friend is coming tomorrow.", accept: ["Vår svenska vän kommer i morgon."] }
+      - { sv: "Är det er nya bil?", en: "Is that your new car?", accept: ["Är det din nya bil?"] }
+      - { sv: "Jag älskar mitt nya liv.", en: "I love my new life." }
+      - { sv: "Min gamla skola ligger här.", en: "My old school is here.", accept: ["Min gamla skola är här."] }
+      - { sv: "Jag hittar inte min nya klocka.", en: "I can't find my new watch." }
+      - { sv: "Dina nya vänner är roliga.", en: "Your new friends are fun.", accept: ["Era nya vänner är roliga."] }
+      - { sv: "Hans nya fru är polis.", en: "His new wife is a police officer." }
+      - { sv: "Det är vår enda bil.", en: "It's our only car." }
+
+addSentences:
+  adj-agree:
+    - { sv: "Det är en vacker stad.", en: "It's a beautiful city.", accept: ["Det är en fin stad."] }
+    - { sv: "Hon har ett roligt jobb.", en: "She has a fun job." }
+    - { sv: "Vi har ett stort rum.", en: "We have a big room." }
+    - { sv: "Det är ett vanligt namn.", en: "It's a common name." }
+    - { sv: "Han är en ung man.", en: "He's a young man." }
+    - { sv: "Hon har vackra ögon.", en: "She has beautiful eyes." }
+    - { sv: "Det är en bra film.", en: "It's a good film." }
