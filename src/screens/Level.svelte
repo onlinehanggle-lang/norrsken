@@ -29,7 +29,7 @@
 </script>
 
 <div class="screen">
-  <TopBar title={meta ? `Level ${meta.n}` : 'Level'} onback={() => router.go('/')} />
+  <TopBar title={meta ? `Level ${meta.n}` : 'Level'} onback={() => router.back('/')} />
 
   {#if !meta}
     <p class="muted">This level doesn’t exist.</p>

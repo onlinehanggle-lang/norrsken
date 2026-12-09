@@ -27,9 +27,9 @@
   type Phase = 'loading' | 'card' | 'waiting' | 'leech' | 'done' | 'empty';
   let phase = $state<Phase>('loading');
   let queue: CardRow[] = [];
-  let idx = 0;
-  let later: CardRow[] = [];
+  let idx = $state(0);
   // Raw state: cards go into IndexedDB, which can't store reactive proxies.
+  let later = $state.raw<CardRow[]>([]);
   let current = $state.raw<CardRow | null>(null);
   let item = $state.raw<ExerciseItem | null>(null);
   let sentenceId: string | undefined;
@@ -76,7 +76,9 @@
     if (card.kind === 'grammar') {
       const p = data.patterns[card.itemId];
       if (!p) return null;
-      const s = pickSentence(p.sentences, { doneLevel: Math.max(doneLevel, 1), recent: card.recent });
+      // The card's own level counts as known: its lesson is taught even if its practice isn't passed yet.
+      const lvl = data.catalog?.levels.find((l) => l.id === card.levelId)?.n ?? 0;
+      const s = pickSentence(p.sentences, { doneLevel: Math.max(doneLevel, lvl, 1), recent: card.recent });
       if (!s) return null;
       sentenceId = s.id;
       return {
@@ -124,8 +126,12 @@
     if (quick && sessionMs >= 5 * 60_000) return finish(false);
     if (idx < queue.length) return show(queue[idx++]);
     if (later.length) {
-      later.sort((a, b) => a.due - b.due);
-      if (later[0].due <= Date.now()) return show(later.shift()!);
+      later = [...later].sort((a, b) => a.due - b.due);
+      if (later[0].due <= Date.now()) {
+        const [next, ...rest] = later;
+        later = rest;
+        return show(next);
+      }
       waitUntil = later[0].due;
       phase = 'waiting';
       return;
@@ -149,7 +155,7 @@
     if (r.grade > 1) passed += 1;
     sessionMs += r.activeMs;
     const now = Date.now();
-    if ((updated.fsrs.state === 1 || updated.fsrs.state === 3) && updated.due < nextDayStart(now)) later.push(updated);
+    if ((updated.fsrs.state === 1 || updated.fsrs.state === 3) && updated.due < nextDayStart(now)) later = [...later, updated];
     if (updated.leech && !card.leech && card.kind === 'word') {
       leechWord = data.lexicon.get(card.itemId) ?? null;
       if (leechWord) {
@@ -178,7 +184,7 @@
 </script>
 
 <div class="screen full">
-  <TopBar icon="x" title={quick ? 'Quick training · 5 min' : 'Daily training'} onback={() => router.go('/')}>
+  <TopBar icon="x" title={quick ? 'Quick training · 5 min' : 'Daily training'} onback={() => router.back('/')}>
     {#snippet right()}
       {#if phase === 'card' || phase === 'waiting'}<span class="chip num">{left} left</span>{/if}
     {/snippet}
@@ -192,7 +198,7 @@
       <div class="medal"><Icon name="check" size={40} stroke={2.6} /></div>
       <h1>Nothing due right now</h1>
       <p class="muted">Finish levels to get new cards. Reviews come back when they’re due.</p>
-      <button class="btn btn-glass" onclick={() => router.go('/')}>Back to the path</button>
+      <button class="btn btn-glass" onclick={() => router.go('/', true)}>Back to the path</button>
     </div>
   {:else if phase === 'card' && item}
     {#key item.id + reviewed}
@@ -231,7 +237,7 @@
         {/if}
       </div>
       <p class="muted small">Real study time this session: {formatMinutes(sessionMs)}.</p>
-      <button class="btn btn-primary" onclick={() => router.go('/')}>Back to the path</button>
+      <button class="btn btn-primary" onclick={() => router.go('/', true)}>Back to the path</button>
     </div>
   {/if}
 </div>

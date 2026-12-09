@@ -7,6 +7,7 @@
   import { displayAnswer } from '../lib/check/variants';
   import { normalize } from '../lib/check/normalize';
   import { listen, type AsrError, type ListenHandle } from '../lib/speech/asr';
+  import { MIC_BLOCKED } from '../lib/speech/help';
   import { speak } from '../lib/speech/tts';
   import { clock } from '../lib/time/clock.svelte';
   import { db } from '../lib/db/schema';
@@ -167,7 +168,8 @@
     const res = await listenHandle.result;
     listenHandle = null;
     clock.setAudioActive(false);
-    if (phase !== 'listening') return;
+    // After 'Type instead' or 'Say it aloud' the abandoned recording must not grade the answer.
+    if (phase !== 'listening' || mode !== 'speak') return;
     if (!res.ok) {
       phase = verdict ? 'feedback' : 'ask';
       asrError = res.error;
@@ -187,12 +189,26 @@
     toFeedback(r.verdict);
   }
 
+  /** Drop a running attempt; toggleMic ignores whatever it still returns. */
+  function stopListening() {
+    listenHandle?.abort();
+    listenHandle = null;
+    clock.setAudioActive(false);
+  }
+
   function sayAloudInstead() {
+    stopListening();
     asrError = null;
     toFeedback('self');
   }
 
   async function typeInstead() {
+    stopListening();
+    phase = 'ask';
+    // Reached via 'Again' after a spoken try: that result must not tint the empty field, and
+    // overriding the typed answer must not mark its speech log row (firstVerdict keeps it).
+    verdict = null;
+    speechLogId = undefined;
     asrError = null;
     mode = 'type';
     credited += clock.end();
@@ -360,8 +376,9 @@
       {#if asrError}
         <div class="err">
           {#if asrError === 'no-speech'}Didn’t catch that. Try again.
-          {:else if asrError === 'not-allowed'}The microphone is blocked. Allow it in Chrome’s site settings.
+          {:else if asrError === 'not-allowed'}{MIC_BLOCKED}
           {:else if asrError === 'network'}Speech recognition needs internet.
+          {:else if asrError === 'language-not-supported'}Your phone can’t recognize Swedish speech right now.
           {:else if asrError === 'unsupported'}This browser can’t recognize speech.
           {:else}Something went wrong with the microphone.{/if}
         </div>

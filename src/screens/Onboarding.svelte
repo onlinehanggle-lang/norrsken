@@ -2,9 +2,11 @@
   import { onMount } from 'svelte';
   import { fly } from 'svelte/transition';
   import Icon from '../ui/Icon.svelte';
+  import VoiceHelp from '../ui/VoiceHelp.svelte';
   import { saveSettings, settings } from '../lib/settings.svelte';
-  import { loadVoices, speak, swedishVoices, ttsSupported } from '../lib/speech/tts';
-  import { asrSupported, listen } from '../lib/speech/asr';
+  import { loadVoices, onVoicesChange, speak, swedishVoices, ttsSupported } from '../lib/speech/tts';
+  import { asrSupported, listen, type ListenHandle } from '../lib/speech/asr';
+  import { MIC_BLOCKED } from '../lib/speech/help';
 
   let step = $state(0);
   let voices = $state<SpeechSynthesisVoice[]>([]);
@@ -13,10 +15,13 @@
   let heard = $state('');
   let micError = $state('');
   let goal = $state(settings.dailyGoalMin || 20);
+  let micHandle: ListenHandle | null = null;
 
-  onMount(async () => {
-    await loadVoices();
-    voices = swedishVoices();
+  onMount(() => {
+    const refresh = () => (voices = swedishVoices());
+    void loadVoices().then(refresh);
+    // Chrome on Android may list its voices only a few seconds after start-up.
+    return onVoicesChange(refresh);
   });
 
   function hello() {
@@ -24,11 +29,18 @@
   }
 
   async function testMic() {
+    // A second tap ends the attempt (like in the exercises) instead of starting another one.
+    if (micState === 'listening') {
+      micHandle?.stop();
+      return;
+    }
     micState = 'listening';
     heard = '';
     micError = '';
     const h = listen({ maxMs: 6000, onInterim: (t) => (heard = t) });
+    micHandle = h;
     const r = await h.result;
+    micHandle = null;
     if (r.ok) {
       heard = r.alternatives[0]?.text ?? '';
       micState = 'ok';
@@ -36,12 +48,16 @@
       micState = 'fail';
       micError =
         r.error === 'not-allowed'
-          ? 'The microphone is blocked. Allow it for this site in Chrome, then try again.'
+          ? MIC_BLOCKED
           : r.error === 'network'
             ? 'Speech recognition needs an internet connection.'
             : r.error === 'no-speech'
               ? 'Didn’t hear anything. Try again a bit louder.'
-              : 'Speech recognition isn’t available here.';
+              : r.error === 'aborted'
+                ? 'Tap the mic to try again.'
+                : r.error === 'language-not-supported'
+                  ? 'Your phone can’t recognize Swedish speech right now. You can type instead.'
+                  : 'Speech recognition isn’t available here.';
     }
   }
 
@@ -84,15 +100,9 @@
         {#if !ttsSupported}
           <p class="warn">This browser can’t speak. Open the app in Chrome.</p>
         {:else if !voices.length || voiceHelp}
-          <div class="help glass">
-            <b>No Swedish voice yet?</b> On your Samsung:
-            <ol>
-              <li>Settings → General management → <b>Text-to-speech</b></li>
-              <li>Preferred engine: <b>Speech Services by Google</b></li>
-              <li>Tap the gear → Install voice data → <b>Svenska (Sverige)</b></li>
-              <li>Come back and tap play again</li>
-            </ol>
-          </div>
+          <!-- Chrome on Android lists Swedish even without a Swedish voice, so the help also opens
+               from "No sound or not Swedish". -->
+          <VoiceHelp />
         {/if}
         <div class="actions">
           <button class="btn btn-ghost" onclick={() => (voiceHelp = true)}>No sound or not Swedish</button>
@@ -235,15 +245,6 @@
     color: var(--amber);
     font-size: 15px;
     text-align: center;
-  }
-  .help {
-    padding: 14px 16px;
-    font-size: 15px;
-    line-height: 1.55;
-  }
-  .help ol {
-    margin: 8px 0 0;
-    padding-left: 20px;
   }
   .actions {
     margin-top: auto;

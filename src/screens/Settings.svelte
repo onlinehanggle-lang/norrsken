@@ -3,8 +3,9 @@
   import TopBar from '../ui/TopBar.svelte';
   import Icon from '../ui/Icon.svelte';
   import Sheet from '../ui/Sheet.svelte';
+  import VoiceHelp from '../ui/VoiceHelp.svelte';
   import { settings, saveSettings } from '../lib/settings.svelte';
-  import { loadVoices, swedishVoices, speak, pickVoice } from '../lib/speech/tts';
+  import { loadVoices, onVoicesChange, swedishVoices, speak, pickVoice } from '../lib/speech/tts';
   import { asrSupported, micPermission } from '../lib/speech/asr';
   import { backupSummary, parseBackup, restoreBackup, shareBackup, type Backup } from '../lib/backup';
   import { applyUpdate, checkForUpdates } from '../lib/pwa';
@@ -19,6 +20,8 @@
   let restoreOpen = $state(false);
   let fileInput = $state<HTMLInputElement>();
   let checking = $state(false);
+  let voiceHelp = $state(false);
+  let backupNote = $state(false);
 
   onMount(async () => {
     await loadVoices();
@@ -27,8 +30,11 @@
     const est = await navigator.storage?.estimate?.();
     if (est?.usage !== undefined) usage = `${(est.usage / 1e6).toFixed(1)} MB used on this phone`;
   });
+  // Chrome on Android may list its voices only a few seconds after start-up.
+  onMount(() => onVoicesChange(() => (voices = swedishVoices())));
 
-  const activeVoice = $derived(pickVoice(settings.voiceURI)?.voiceURI ?? '');
+  // pickVoice reads tts.ts's plain list; depending on `voices` keeps the highlight in step with it.
+  const activeVoice = $derived(voices.length ? (pickVoice(settings.voiceURI)?.voiceURI ?? '') : '');
 
   async function testVoice() {
     await speak('Hej! Jag heter Norrsken. Vad heter du?');
@@ -38,7 +44,9 @@
     const ok = await shareBackup();
     if (ok) {
       await saveSettings({ lastBackupAt: Date.now() });
-      toast('Backup saved.');
+      // Android reports success as soon as an app is picked, before that app has saved anything.
+      // A note rather than a toast: a toast would be gone by the time the user is back from Drive.
+      backupNote = true;
     }
   }
 
@@ -65,11 +73,15 @@
 
   async function updates() {
     checking = true;
-    await checkForUpdates();
-    setTimeout(() => {
+    try {
+      const found = await checkForUpdates();
+      // Once the new version is ready, the button turns into 'Update now' by itself.
+      if (!app.updateReady) toast(found ? 'New version found. Downloading…' : 'You have the latest version.');
+    } catch {
+      toast('Couldn’t check. Your phone seems to be offline.');
+    } finally {
       checking = false;
-      if (!app.updateReady) toast('You have the latest version.');
-    }, 2500);
+    }
   }
 
   const lastBackup = $derived(settings.lastBackupAt ? new Date(settings.lastBackupAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : 'never');
@@ -94,15 +106,9 @@
           <button class="voice" class:on={activeVoice === v.voiceURI} onclick={() => saveSettings({ voiceURI: v.voiceURI })}>
             <span class="dot"></span>
             <span class="vname">{v.name}</span>
-            <span class="faint tiny">{v.localService ? 'on device' : 'online'}</span>
           </button>
         {/each}
       </div>
-    {:else}
-      <p class="warn small">
-        No Swedish voice found. On your Samsung, open Settings → General management → Text-to-speech, pick
-        <b>Speech Services by Google</b>, then install the voice data for <b>Svenska (Sverige)</b>.
-      </p>
     {/if}
     <div class="row">
       <span class="small muted">Speed</span>
@@ -110,6 +116,14 @@
       <span class="num val">{settings.ttsRate.toFixed(2)}×</span>
     </div>
     <button class="btn btn-glass btn-sm" onclick={testVoice}><Icon name="speaker" size={17} /> Test the voice</button>
+    <!-- Chrome on Android lists Swedish even when no Swedish voice is installed, so the help stays one tap away. -->
+    {#if !voices.length}
+      <VoiceHelp />
+    {:else if voiceHelp}
+      <VoiceHelp title="Doesn’t sound Swedish?" />
+    {:else}
+      <button class="btn btn-ghost btn-sm" onclick={() => (voiceHelp = true)}>Doesn’t sound Swedish?</button>
+    {/if}
   </section>
 
   <section class="glass group">
@@ -152,6 +166,7 @@
       <button class="btn btn-primary btn-sm spacer" onclick={backup}><Icon name="upload" size={17} /> Back up now</button>
       <button class="btn btn-glass btn-sm spacer" onclick={() => fileInput?.click()}><Icon name="download" size={17} /> Restore</button>
     </div>
+    {#if backupNote}<p class="small muted">Check that the backup file saved.</p>{/if}
     <input bind:this={fileInput} type="file" accept=".txt,.json,text/plain,application/json" hidden onchange={pickFile} />
   </section>
 
@@ -235,9 +250,6 @@
     border-color: var(--teal);
     background: var(--teal);
     box-shadow: 0 0 8px var(--teal);
-  }
-  .warn {
-    color: var(--amber);
   }
   .toggle {
     display: flex;

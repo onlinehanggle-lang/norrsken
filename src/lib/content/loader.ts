@@ -68,14 +68,32 @@ export function loadLevel(meta: LevelMeta): Promise<LevelContent> {
 export function loadArt(file: string): Promise<string> {
   let p = artCache.get(file);
   if (!p) {
-    p = fetch(`${BASE}art/${file}`).then((r) => {
+    const url = `${BASE}art/${file}`;
+    p = fetch(url).then((r) => {
       if (!r.ok) throw new Error(`art ${file}`);
+      keepForOffline(url, r);
       return r.text();
     });
     p.catch(() => artCache.delete(file));
     artCache.set(file, p);
   }
   return p;
+}
+
+/**
+ * The service worker caches drawings (the 'norrsken-art' route in vite.config.ts), but only for pages
+ * it controls, and the first visit stays uncontrolled until a reload. Store those drawings in the
+ * same cache under the same URL, so the worker finds them offline later.
+ */
+function keepForOffline(url: string, res: Response): void {
+  if (!import.meta.env.PROD || typeof caches === 'undefined') return;
+  const sw = navigator.serviceWorker;
+  if (!sw || sw.controller) return;
+  const copy = res.clone();
+  caches
+    .open('norrsken-art')
+    .then((c) => c.put(url, copy))
+    .catch(() => undefined);
 }
 
 export async function loadArtLib(file: string): Promise<string> {

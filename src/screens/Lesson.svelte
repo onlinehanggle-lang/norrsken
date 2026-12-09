@@ -15,7 +15,7 @@
   import type { ExerciseItem, LevelContent, TeachStep } from '../lib/content/types';
   import { finishPractice, finishTeach, PASS_MARK, testOut, TEST_OUT_MARK } from '../lib/progress';
   import { clock } from '../lib/time/clock.svelte';
-  import { db } from '../lib/db/schema';
+  import { db, getMeta, setMeta } from '../lib/db/schema';
   import { bumpDaily } from '../lib/db/schema';
   import { dayKey, formatMinutes } from '../lib/dates';
   import { feedback } from '../lib/feedback';
@@ -55,6 +55,7 @@
   const misses: Record<string, number> = {};
   let leaveResolve = $state<((ok: boolean) => void) | null>(null);
   let leaveOpen = $state(false);
+  let alive = true;
 
   const words = meta ? meta.words.map((w) => data.lexicon.get(w)).filter((w) => !!w) : [];
   const nextMeta = meta && data.catalog ? data.catalog.levels[data.catalog.levels.findIndex((l) => l.id === meta.id) + 1] : undefined;
@@ -76,6 +77,9 @@
       errorText = 'This level couldn’t be loaded. Check your connection and try again.';
       return;
     }
+    const saved = part === 'teach' ? await getMeta<TeachSave | null>(TEACH_KEY, null).catch(() => null) : null;
+    // Left while loading: onDestroy already ran, and a guard set now would block every later navigation.
+    if (!alive) return;
     void prefetchArt(words.map((w) => w.art).filter((a): a is string => !!a));
     app.sessionActive = true;
     router.setGuard(
@@ -86,11 +90,12 @@
           leaveOpen = true;
         }),
     );
-    if (part === 'teach') startTeach();
+    if (part === 'teach') startTeach(saved);
     else startPractice();
   });
 
   onDestroy(() => {
+    alive = false;
     clock.end();
     router.setGuard(null);
     app.sessionActive = false;
@@ -103,17 +108,68 @@
   }
 
   // ---------------- teach ----------------
-  function startTeach() {
+  // The place in the teach part is saved as the learner moves on: Android may discard the page
+  // in the background, and the reload should continue the lesson instead of starting it over.
+  const TEACH_KEY = 'teachProgress';
+  interface TeachSave {
+    levelId: string;
+    sig: string;
+    stepIdx: number;
+    miniIdx: number;
+    /** The Quick check in progress, saved as is: vocab ones are reshuffled on every start and grow retries. */
+    mini: ExerciseItem[];
+    misses: Record<string, number>;
+  }
+  let teachSig = '';
+
+  function startTeach(saved: TeachSave | null) {
     if (!content || !meta) return;
-    steps = meta.kind === 'vocab' ? vocabTeach(words, caps()) : content.teach;
+    // Reloaded on "Lesson done!" (see completeTeach).
+    if (history.state?.teachDone === id) {
+      phase = 'teachDone';
+      return;
+    }
+    const c = caps();
+    // Like authoredPractice: no speaking/listening items when they're off, and no Quick check left empty.
+    steps =
+      meta.kind === 'vocab'
+        ? vocabTeach(words, c)
+        : content.teach.flatMap((s): TeachStep[] => {
+            if (s.k !== 'practice') return [s];
+            const items = s.items.filter((i) => !(i.mode === 'speak' && !c.asr) && !(i.mode === 'listen' && !c.tts));
+            return items.length ? [{ ...s, items }] : [];
+          });
     if (meta.kind !== 'vocab' && meta.words.length) {
       // Grammar/pron lessons that introduce words: insert word cards where the content asks, else up front.
       const hasWordSteps = steps.some((s) => s.k === 'word');
       if (!hasWordSteps) steps = [...meta.words.map((w) => ({ k: 'word' as const, id: w })), ...steps];
     }
+    // Step kinds and word ids only: the order inside vocab Quick checks is random.
+    teachSig = steps.map((s) => (s.k === 'word' ? s.id : s.k)).join(' ');
     stepIdx = 0;
     phase = 'teach';
+    if (saved?.levelId === id && saved.sig === teachSig && saved.stepIdx < steps.length) {
+      stepIdx = saved.stepIdx;
+      Object.assign(misses, saved.misses);
+      if (steps[stepIdx].k === 'practice' && saved.miniIdx < saved.mini.length) {
+        mini = saved.mini;
+        miniIdx = saved.miniIdx;
+        return;
+      }
+    }
     enterStep();
+  }
+
+  function saveTeach() {
+    const save: TeachSave = {
+      levelId: id,
+      sig: teachSig,
+      stepIdx,
+      miniIdx,
+      mini: steps[stepIdx]?.k === 'practice' ? $state.snapshot(mini) : [],
+      misses: { ...misses },
+    };
+    void setMeta(TEACH_KEY, save);
   }
 
   function wordsIn(step: TeachStep): number {
@@ -130,6 +186,7 @@
     } else {
       clock.start('explain', { kind: teachKind, levelId: id, words: s.k === 'word' ? 45 : wordsIn(s) });
     }
+    saveTeach();
   }
 
   function nextStep() {
@@ -173,8 +230,10 @@
       countMiss(item);
       if (isFirst) mini = [...mini, { ...item, id: `${item.id}:r1` }];
     }
-    if (miniIdx + 1 < mini.length) miniIdx += 1;
-    else {
+    if (miniIdx + 1 < mini.length) {
+      miniIdx += 1;
+      saveTeach();
+    } else {
       stepIdx += 1;
       enterStep();
     }
@@ -184,6 +243,10 @@
     if (!meta || !content) return;
     clock.end();
     newWords = await finishTeach(meta, content, misses);
+    // The URL still says /teach. Marking this history entry brings a reload here back to "Lesson done!",
+    // while a later visit to the lesson gets a new entry and starts it normally.
+    if (alive) history.replaceState({ teachDone: id }, '');
+    void db.meta.delete(TEACH_KEY);
     await Promise.all([refreshLevels(), refreshDue()]);
     phase = 'teachDone';
     feedback('done');
@@ -252,7 +315,7 @@
 </script>
 
 <div class="screen full lesson {kindClass}">
-  <TopBar icon="x" title={meta ? `Level ${meta.n} · ${part === 'teach' ? 'Lesson' : part === 'test' ? 'Test out' : 'Practice'}` : ''} onback={() => router.go(`/level/${id}`)}>
+  <TopBar icon="x" title={meta ? `Level ${meta.n} · ${part === 'teach' ? 'Lesson' : part === 'test' ? 'Test out' : 'Practice'}` : ''} onback={() => router.back(`/level/${id}`)}>
     {#snippet right()}
       {#if phase === 'practice'}<span class="chip num">{answered}/{unique}</span>{/if}
     {/snippet}
@@ -262,7 +325,7 @@
   {#if phase === 'loading'}
     <div class="center grow"><div class="muted">Loading…</div></div>
   {:else if phase === 'error'}
-    <div class="center grow stack"><p class="muted">{errorText}</p><button class="btn btn-glass" onclick={() => router.go('/')}>Back</button></div>
+    <div class="center grow stack"><p class="muted">{errorText}</p><button class="btn btn-glass" onclick={() => router.back('/')}>Back</button></div>
   {:else if phase === 'teach' && step}
     {#key `${stepIdx}:${miniIdx}:${mini[miniIdx]?.id ?? ''}`}
       <div class="stage grow" in:fly={{ x: 40, duration: 280 }}>
@@ -290,8 +353,9 @@
         Now lock it in with the practice round: you need {Math.round(PASS_MARK * 100)}% to unlock the next level.
       </p>
       <div class="stack" style="--gap:10px; width:100%">
-        <button class="btn btn-primary btn-block" onclick={startPractice}>Start practice <Icon name="arrowRight" size={18} /></button>
-        <button class="btn btn-ghost btn-block" onclick={() => router.go('/')}>Later</button>
+        <!-- Its own URL, so a reload during practice comes back to practice. -->
+        <button class="btn btn-primary btn-block" onclick={() => router.go(`/level/${id}/practice`, true)}>Start practice <Icon name="arrowRight" size={18} /></button>
+        <button class="btn btn-ghost btn-block" onclick={() => router.go('/', true)}>Later</button>
       </div>
     </div>
   {:else if phase === 'practice' && queue[qIdx]}

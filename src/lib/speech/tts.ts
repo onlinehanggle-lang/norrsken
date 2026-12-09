@@ -5,9 +5,25 @@ export const ttsSupported = typeof window !== 'undefined' && 'speechSynthesis' i
 
 let voices: SpeechSynthesisVoice[] = [];
 let loading: Promise<SpeechSynthesisVoice[]> | null = null;
+const voiceListeners = new Set<() => void>();
 
 function isSwedish(v: SpeechSynthesisVoice): boolean {
   return v.lang.replace('_', '-').toLowerCase().startsWith('sv');
+}
+
+/** Call fn whenever the browser's voice list changes. Returns a function that unsubscribes. */
+export function onVoicesChange(fn: () => void): () => void {
+  voiceListeners.add(fn);
+  return () => voiceListeners.delete(fn);
+}
+
+// Chrome on Android can deliver its voice list long after start-up, so keep it fresh for the
+// whole session instead of trusting the first answer.
+if (ttsSupported) {
+  window.speechSynthesis.addEventListener('voiceschanged', () => {
+    voices = window.speechSynthesis.getVoices();
+    for (const fn of voiceListeners) fn();
+  });
 }
 
 export function loadVoices(timeoutMs = 2000): Promise<SpeechSynthesisVoice[]> {
@@ -31,6 +47,8 @@ export function loadVoices(timeoutMs = 2000): Promise<SpeechSynthesisVoice[]> {
       if (voices.length || Date.now() - start > timeoutMs) {
         clearInterval(poll);
         synth.removeEventListener('voiceschanged', done);
+        // Still empty: let the next call ask again instead of keeping [] for the session.
+        if (!voices.length) loading = null;
         resolve(voices);
       }
     }, 150);

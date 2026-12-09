@@ -1,5 +1,6 @@
 // Speech recognition through Chrome's Web Speech API (sv-SE). On Android it always needs
-// the network. A new recognizer is created for every attempt; the result is decided on 'end'.
+// the network. A new recognizer is created for every attempt; the result is normally decided
+// on 'end', but every attempt settles even if 'end' never comes.
 
 import { stopSpeaking } from './tts';
 
@@ -15,6 +16,7 @@ type SR = {
   onerror: ((e: { error: string }) => void) | null;
   onend: (() => void) | null;
   onstart: (() => void) | null;
+  onaudiostart: (() => void) | null;
   onspeechstart: (() => void) | null;
 };
 type SpeechRecognitionEventLike = {
@@ -30,7 +32,15 @@ function ctor(): (new () => SR) | undefined {
 
 export const asrSupported = !!ctor();
 
-export type AsrError = 'no-speech' | 'not-allowed' | 'network' | 'audio-capture' | 'unsupported' | 'aborted' | 'other';
+export type AsrError =
+  | 'no-speech'
+  | 'not-allowed'
+  | 'network'
+  | 'audio-capture'
+  | 'language-not-supported'
+  | 'unsupported'
+  | 'aborted'
+  | 'other';
 
 export type AsrResult =
   | { ok: true; alternatives: { text: string; confidence: number }[] }
@@ -56,6 +66,12 @@ export function setFakeRecognizer(fn: typeof fakeRecognizer): void {
 
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+/**
+ * Chrome doesn't always fire 'end' (159/160 skip it after a denied permission or an abort during
+ * the permission prompt), so an attempt never waits longer than this for it.
+ */
+const SAFETY_MS = 30_000;
+
 export function listen(opts: ListenOptions = {}): ListenHandle {
   if (fakeRecognizer) {
     const p = fakeRecognizer(opts);
@@ -66,87 +82,109 @@ export function listen(opts: ListenOptions = {}): ListenHandle {
 
   let rec: SR | null = null;
   let stopTimer: ReturnType<typeof setTimeout> | undefined;
-  let abortTimer: ReturnType<typeof setTimeout> | undefined;
-  let aborted = false;
+  let safetyTimer: ReturnType<typeof setTimeout> | undefined;
+  let settled = false;
+  let resolve!: (r: AsrResult) => void;
+  const result = new Promise<AsrResult>((r) => (resolve = r));
+  // Every way out goes through here, so the result settles exactly once.
+  const settle = (r: AsrResult) => {
+    if (settled) return;
+    settled = true;
+    clearTimeout(stopTimer);
+    clearTimeout(safetyTimer);
+    resolve(r);
+  };
 
-  const result = (async (): Promise<AsrResult> => {
+  void (async () => {
     // Never let the app's own voice be recognized.
     stopSpeaking();
     await wait(300);
-    if (aborted) return { ok: false, error: 'aborted' };
-    return new Promise<AsrResult>((resolve) => {
-      rec = new C();
-      rec.lang = 'sv-SE';
-      rec.continuous = false;
-      rec.interimResults = true;
-      rec.maxAlternatives = 5;
-      const finals: { text: string; confidence: number }[][] = [];
-      let lastInterim = '';
-      let error: AsrError | null = null;
-
-      rec.onspeechstart = () => opts.onSpeechStart?.();
-      rec.onresult = (e) => {
-        for (let i = e.resultIndex; i < e.results.length; i++) {
-          const res = e.results[i];
-          const alts: { text: string; confidence: number }[] = [];
-          for (let j = 0; j < res.length; j++) alts.push({ text: res[j].transcript.trim(), confidence: res[j].confidence });
-          // On Android, interim results may arrive marked final with confidence 0.
-          if (res.isFinal && alts.some((a) => a.confidence > 0)) finals.push(alts);
-          else if (alts[0]?.text) {
-            lastInterim = alts[0].text;
-            opts.onInterim?.(lastInterim);
-          }
-        }
-      };
-      rec.onerror = (e) => {
-        const map: Record<string, AsrError> = {
-          'no-speech': 'no-speech',
-          'not-allowed': 'not-allowed',
-          'service-not-allowed': 'not-allowed',
-          network: 'network',
-          'audio-capture': 'audio-capture',
-          aborted: 'aborted',
+    if (settled) return;
+    rec = new C();
+    rec.lang = 'sv-SE';
+    rec.continuous = false;
+    rec.interimResults = true;
+    rec.maxAlternatives = 5;
+    const finals: { text: string; confidence: number }[][] = [];
+    let lastInterim = '';
+    let error: AsrError | null = null;
+    const outcome = (): AsrResult => {
+      if (finals.length) {
+        // Join multiple final segments; keep the alternatives of the last segment.
+        const head = finals
+          .slice(0, -1)
+          .map((f) => f[0].text)
+          .join(' ');
+        const last = finals[finals.length - 1];
+        return {
+          ok: true,
+          alternatives: last.map((a) => ({ text: head ? `${head} ${a.text}` : a.text, confidence: a.confidence })),
         };
-        error = map[e.error] ?? 'other';
-      };
-      rec.onend = () => {
-        clearTimeout(stopTimer);
-        clearTimeout(abortTimer);
-        if (finals.length) {
-          // Join multiple final segments; keep the alternatives of the last segment.
-          const head = finals
-            .slice(0, -1)
-            .map((f) => f[0].text)
-            .join(' ');
-          const last = finals[finals.length - 1];
-          resolve({
-            ok: true,
-            alternatives: last.map((a) => ({ text: head ? `${head} ${a.text}` : a.text, confidence: a.confidence })),
-          });
-        } else if (lastInterim) {
-          resolve({ ok: true, alternatives: [{ text: lastInterim, confidence: 0 }] });
-        } else {
-          resolve({ ok: false, error: error ?? 'no-speech' });
-        }
-      };
-      try {
-        rec.start();
-      } catch {
-        resolve({ ok: false, error: 'other' });
-        return;
       }
-      stopTimer = setTimeout(() => {
-        rec?.stop();
-        abortTimer = setTimeout(() => rec?.abort(), 2000);
-      }, opts.maxMs ?? 8000);
-    });
-  })();
+      if (lastInterim) return { ok: true, alternatives: [{ text: lastInterim, confidence: 0 }] };
+      return { ok: false, error: error ?? 'no-speech' };
+    };
+    const giveUpIn = (ms: number) => {
+      clearTimeout(safetyTimer);
+      safetyTimer = setTimeout(() => {
+        settle(outcome());
+        rec?.abort();
+      }, ms);
+    };
+
+    rec.onaudiostart = () => {
+      // The time limit starts when the microphone is really open, not while the permission
+      // prompt is showing.
+      clearTimeout(stopTimer);
+      stopTimer = setTimeout(() => rec?.stop(), opts.maxMs ?? 8000);
+      giveUpIn(SAFETY_MS);
+    };
+    rec.onspeechstart = () => opts.onSpeechStart?.();
+    rec.onresult = (e) => {
+      if (settled) return;
+      for (let i = e.resultIndex; i < e.results.length; i++) {
+        const res = e.results[i];
+        const alts: { text: string; confidence: number }[] = [];
+        for (let j = 0; j < res.length; j++) alts.push({ text: res[j].transcript.trim(), confidence: res[j].confidence });
+        // On Android, interim results may arrive marked final with confidence 0.
+        if (res.isFinal && alts.some((a) => a.confidence > 0)) finals.push(alts);
+        else if (alts[0]?.text) {
+          lastInterim = alts[0].text;
+          opts.onInterim?.(lastInterim);
+        }
+      }
+    };
+    rec.onerror = (e) => {
+      const map: Record<string, AsrError> = {
+        'no-speech': 'no-speech',
+        'not-allowed': 'not-allowed',
+        'service-not-allowed': 'not-allowed',
+        network: 'network',
+        'audio-capture': 'audio-capture',
+        'language-not-supported': 'language-not-supported',
+        aborted: 'aborted',
+      };
+      error = map[e.error] ?? 'other';
+      // A blocked microphone may never be followed by 'end', so answer right away. After any
+      // other error 'end' normally follows at once; don't keep the mic "listening" if it doesn't.
+      if (error === 'not-allowed') settle({ ok: false, error });
+      else giveUpIn(1500);
+    };
+    rec.onend = () => settle(outcome());
+    try {
+      rec.start();
+    } catch {
+      settle({ ok: false, error: 'other' });
+      return;
+    }
+    giveUpIn(SAFETY_MS);
+  })().catch(() => settle({ ok: false, error: 'other' }));
 
   return {
     result,
     stop: () => rec?.stop(),
     abort: () => {
-      aborted = true;
+      settle({ ok: false, error: 'aborted' });
       rec?.abort();
     },
   };
