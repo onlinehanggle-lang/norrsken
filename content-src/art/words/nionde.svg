@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M156 214Q154 146 174 140Q186 136 200 132Q214 136 226 140Q244 146 242 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M174 152v62M226 152v62" fill="none" stroke="#2A86B5"/>
+<circle cx="174" cy="126" r="14" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="200" cy="116" r="14" fill="#9C6440" stroke="#5E3A22"/>
+<circle cx="226" cy="126" r="14" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M160 124Q160 108 174 108Q188 108 188 124Q182 116 174 116Q166 116 160 124ZM212 124Q212 108 226 108Q240 108 240 124Q234 116 226 116Q218 116 212 124Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M186 112Q186 98 200 98Q214 98 214 112Q206 106 200 106Q194 106 186 112Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M169 124h0M179 124h0M195 114h0M205 114h0M221 124h0M231 124h0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M170 132a4 5 0 1 0 8 0a4 5 0 1 0-8 0M196 122a4 5 0 1 0 8 0a4 5 0 1 0-8 0M222 132a4 5 0 1 0 8 0a4 5 0 1 0-8 0" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M180 86V66l14-4v20M216 92V74l12-3" fill="none" stroke="#C79A2E" stroke-width="4"/>
+<path d="M175 86a5 4 0 1 0 10 0a5 4 0 1 0-10 0M189 82a5 4 0 1 0 10 0a5 4 0 1 0-10 0M211 92a5 4 0 1 0 10 0a5 4 0 1 0-10 0" fill="#FFD66B" stroke="#C79A2E" stroke-width="2.5"/>
+<path d="M128 160V200M112 214L128 198L144 214" fill="none" stroke="#7680A8" stroke-width="8"/>
+<path d="M128 160V200M112 214L128 198L144 214" fill="none" stroke="#B8C0E0" stroke-width="3.5"/>
+<rect x="94" y="78" width="68" height="84" rx="3" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M102 90h52M102 96h52M102 102h52" fill="none" stroke="#B8C0E0" stroke-width="2"/>
+<rect x="88" y="156" width="80" height="10" rx="3" fill="#B8C0E0" stroke="#7680A8"/>
+<g transform="translate(-31.6 59) scale(.7)" stroke-width="4.3">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M110 112q6-7 12 0M134 112q6-7 12 0" fill="none" stroke="#1B1F3B"/>
+<path d="M118 122h20q-2 14-10 14t-10-14Z" fill="#FF6B81" stroke="#B83A50"/>
+</g>
+<path d="M38 176Q22 152 30 116" fill="none" stroke="#1E8F70" stroke-width="13"/>
+<path d="M38 176Q22 152 30 116" fill="none" stroke="#3DDBB0" stroke-width="7"/>
+<path d="M32 110L58 74" stroke="#FFFFFF" stroke-width="4"/>
+<circle cx="31" cy="113" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M50 70l-6-4M54 62l-2-7M62 76l6 1" fill="none" stroke="#FFD66B"/>
+</g>
+<path d="M28 14H220Q234 14 234 28V34Q234 48 220 48H96L80 98L78 48H28Q14 48 14 34V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="124" y="37.5" font-size="19">Beethovens Neunte</text>
+<text x="128" y="152" font-size="64">9</text>
+</g>
+</svg>

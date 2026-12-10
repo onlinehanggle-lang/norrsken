@@ -1,0 +1,166 @@
+id: G41
+introduces: []
+intro: "Put *never, maybe, already* in the right spot: wherever [[inte]] goes, they go."
+
+teach:
+  - compare:
+      title: Where inte sits
+      big: "[[aldrig]], [[alltid]], [[kanske]] …: same seat as [[inte]]."
+      md: "Right after the verb – not before it like English, not late like German {de:nicht}."
+      rows:
+        - { sv: "Jag dricker aldrig kaffe.", de: "Ich trinke **nie** Kaffee.", en: "I **never** drink coffee." }
+        - { sv: "Hon kommer alltid för sent.", de: "Sie kommt **immer** zu spät.", en: "She **always** comes late." }
+        - { sv: "Vi äter ofta här.", de: "Wir essen **oft** hier.", en: "We **often** eat here." }
+        - { sv: "Vi tar inte bilen idag.", de: "Wir nehmen das Auto heute **nicht**.", en: "We're **not** taking the car today." }
+        - { sv: "Han säger kanske ja.", de: "Er sagt **vielleicht** ja.", en: "He **might** say yes.", note: "Exception: **kanske** may also go before the verb: [[han kanske säger ja]]." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I never drink coffee.", sv: "Jag dricker aldrig kaffe.", note: "Verb first, then **aldrig** – *Ich trinke nie Kaffee*." }
+        - speak: { en: "We often eat here.", sv: "Vi äter ofta här.", accept: ["Här äter vi ofta."], note: "Not *vi ofta äter* – **äter ofta**." }
+        - type: { en: "We're not taking the car today.", sv: "Vi tar inte bilen idag.", accept: ["Vi tar inte bilen i dag.", "Idag tar vi inte bilen.", "I dag tar vi inte bilen."], note: "**inte** right after **tar** – not at the end like *nicht*." }
+        - read: { sv: "Hon vet redan allt.", en: "She already knows everything.", de: "Sie weiß schon alles." }
+        - listen: { sv: "Jag förstår fortfarande inte.", en: "I still don't understand.", de: "Ich verstehe es immer noch nicht.", note: "Two adverbs? Both right after the verb." }
+
+  - compare:
+      title: Two verbs
+      big: "Two verbs? After the **first** one."
+      md: "Like [[kan inte komma]] – {de:kann nicht kommen}."
+      rows:
+        - { sv: "Jag har aldrig varit där.", de: "Ich bin **nie** dort gewesen.", en: "I've **never** been there." }
+        - { sv: "Vi har redan ätit.", de: "Wir haben **schon** gegessen.", en: "We've **already** eaten." }
+        - { sv: "Du måste alltid fråga först.", de: "Du musst **immer** zuerst fragen.", en: "You **always** have to ask first.", note: "English: before *have to*. Swedish: after **måste**." }
+        - { sv: "Jag vill gärna hjälpa dig.", de: "Ich würde dir **gern** helfen.", en: "I'd be **happy** to help you." }
+  - compare:
+      title: Seat 1 taken
+      big: "Something else first? Verb – subject – adverb."
+      md: "Questions too – and after a whole clause in seat 1."
+      rows:
+        - { sv: "Idag kommer han inte.", de: "Heute kommt er **nicht**.", en: "Today he isn't coming." }
+        - { sv: "Kommer du också?", de: "Kommst du **auch**?", en: "Are you coming **too**?" }
+        - { sv: "Varför ringer du aldrig?", de: "Warum rufst du **nie** an?", en: "Why do you **never** call?" }
+        - { sv: "Nu har jag äntligen tid.", de: "Jetzt habe ich **endlich** Zeit.", en: "Now I **finally** have time." }
+        - { sv: "När jag kom hem, var han inte där.", de: "Als ich heimkam, war er **nicht** da.", en: "When I got home, he wasn't there." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "I've never been there.", sv: "Jag har aldrig varit där.", accept: ["Där har jag aldrig varit."], note: "After the first verb: **har aldrig varit**." }
+        - speak: { en: "You always have to ask first.", sv: "Du måste alltid fråga först.", accept: ["Ni måste alltid fråga först."], note: "**alltid** after **måste** – not before it." }
+        - type: { en: "Today he isn't coming.", cue: "Start with **idag**.", sv: "Idag kommer han inte.", accept: ["I dag kommer han inte."], note: "Verb – subject – **inte**." }
+        - speak: { en: "Are you coming too?", sv: "Kommer du också?", accept: ["Kommer ni också?"], note: "*Kommst du auch?* – word for word." }
+        - read: { sv: "Nu har jag äntligen tid.", en: "Now I finally have time.", de: "Jetzt habe ich endlich Zeit." }
+
+  - compare:
+      title: German's little words
+      big: "[[ju]] = {de:ja}. [[nog]] = {de:wohl}. [[väl]] = {de:doch, oder?}"
+      md: "Same seat – and before [[inte]]."
+      rows:
+        - { sv: "Vi är ju vänner.", de: "Wir sind **ja** Freunde.", en: "We're friends, **after all**." }
+        - { sv: "Det är ju inte så farligt.", de: "Das ist **ja** nicht so schlimm.", en: "It's not that bad, **you know**." }
+        - { sv: "Han kommer nog inte.", de: "Er kommt **wohl** nicht.", en: "He's **probably** not coming." }
+        - { sv: "Hon har nog redan gått.", de: "Sie ist **wohl** schon gegangen.", en: "She's **probably** already left." }
+        - { sv: "Du kommer väl?", de: "Du kommst **doch**, oder?", en: "You're coming, **aren't you**?" }
+  - compare:
+      title: Not … either
+      big: "{de:auch nicht} = [[inte heller]]. Never *också inte*."
+      rows:
+        - { sv: "Jag kommer inte heller.", de: "Ich komme **auch nicht**.", en: "I'm not coming **either**." }
+        - { sv: "Hon har inte heller tid.", de: "Sie hat **auch keine** Zeit.", en: "She doesn't have time **either**." }
+        - { sv: "Jag gillar inte kaffe. – Inte jag heller!", de: "Ich mag keinen Kaffee. – Ich **auch nicht**!", en: "I don't like coffee. – Me **neither**!" }
+  - practice:
+      title: Little words
+      items:
+        - type: { en: "He's probably not coming.", sv: "Han kommer nog inte.", accept: ["Han kommer säkert inte."], note: "**nog** = *wohl* – and before **inte**." }
+        - speak: { en: "You're coming, aren't you?", cue: "Use **väl**.", sv: "Du kommer väl?", accept: ["Ni kommer väl?"], note: "**väl** = *doch, oder?*" }
+        - listen: { sv: "Vi är ju vänner.", en: "We're friends, after all.", de: "Wir sind ja Freunde.", note: "**ju** = *ja*: we both know it." }
+        - type: { en: "I'm not coming either.", sv: "Jag kommer inte heller.", accept: ["Jag kommer heller inte."], note: "*auch nicht* = **inte heller**." }
+        - read: { sv: "Inte jag heller!", en: "Me neither!", de: "Ich auch nicht!" }
+
+  - compare:
+      title: Little pronouns jump
+      big: "Short pronoun? It may jump before [[inte]]."
+      md: "Two verbs? It stays: [[har inte sett honom]]. Nouns never jump."
+      rows:
+        - { sv: "Jag ser honom inte.", de: "Ich sehe **ihn nicht**.", en: "I don't see him." }
+        - { sv: "Jag förstår det inte.", de: "Ich verstehe **es nicht**.", en: "I don't understand it." }
+        - { sv: "Jag träffar dem ofta.", de: "Ich treffe **sie oft**.", en: "I often meet them." }
+        - { sv: "Jag ser inte bilen.", de: "Ich sehe das Auto **nicht**.", en: "I don't see the car.", note: "A noun stays after **inte**." }
+        - { sv: "Jag har inte sett honom.", de: "Ich habe **ihn nicht** gesehen.", en: "I haven't seen him.", note: "Two verbs: **honom** stays put – unlike German." }
+  - compare:
+      title: "Side clause: BIFF"
+      big: "Side clause? Adverb **before** the verb – BIFF."
+      rows:
+        - { sv: "Han kommer inte.", de: "Er kommt nicht.", en: "He isn't coming." }
+        - { sv: "Jag vet att han inte kommer.", de: "Ich weiß, dass er **nicht** kommt.", en: "I know he isn't coming." }
+        - { sv: "Hon säger att hon aldrig dricker kaffe.", de: "Sie sagt, dass sie **nie** Kaffee trinkt.", en: "She says she never drinks coffee." }
+        - { sv: "Hon är glad eftersom hon äntligen har tid.", de: "Sie ist froh, weil sie **endlich** Zeit hat.", en: "She's happy because she finally has time." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "I don't see him.", sv: "Jag ser honom inte.", accept: ["Jag ser inte honom."], note: "Short pronoun before **inte** – *ich sehe ihn nicht*." }
+        - type: { en: "I haven't seen him.", sv: "Jag har inte sett honom.", note: "Two verbs: **honom** stays at the end – unlike German." }
+        - speak: { en: "I don't understand it.", sv: "Jag förstår det inte.", accept: ["Jag förstår inte det."] }
+        - read: { sv: "Jag vet att hon redan har ätit.", en: "I know she's already eaten.", de: "Ich weiß, dass sie schon gegessen hat." }
+        - listen: { sv: "Hon säger att hon aldrig dricker kaffe.", en: "She says she never drinks coffee.", de: "Sie sagt, dass sie nie Kaffee trinkt." }
+
+practice:
+  - type: { en: "She's always late.", sv: "Hon kommer alltid för sent.", accept: ["Hon är alltid sen.", "Hon kommer alltid sent."], note: "**alltid** right after the verb." }
+  - speak: { en: "I often work from home.", sv: "Jag jobbar ofta hemma.", accept: ["Jag arbetar ofta hemma."], note: "Not *jag ofta jobbar* – **jobbar ofta**." }
+  - type: { en: "We never watch TV.", sv: "Vi tittar aldrig på tv.", accept: ["Vi ser aldrig på tv.", "Vi kollar aldrig på tv."], note: "*never watch* → **tittar aldrig**." }
+  - read: { sv: "Han äter bara fisk.", en: "He only eats fish.", de: "Er isst nur Fisch." }
+  - listen: { sv: "Jag vet faktiskt inte.", en: "I actually don't know.", de: "Ich weiß es tatsächlich nicht.", note: "**faktiskt** before **inte** – like *tatsächlich nicht*." }
+  - type: { en: "I've always wanted a dog.", sv: "Jag har alltid velat ha en hund.", accept: ["Jag har alltid velat ha hund."], note: "After the first verb: **har alltid**." }
+  - speak: { en: "She can't come today.", sv: "Hon kan inte komma idag.", accept: ["Hon kan inte komma i dag.", "Idag kan hon inte komma.", "I dag kan hon inte komma."] }
+  - read: { sv: "Vi har fortfarande inte ätit.", en: "We still haven't eaten.", de: "Wir haben immer noch nicht gegessen." }
+  - listen: { sv: "Jag har nästan glömt det.", en: "I've almost forgotten it.", de: "Ich habe es fast vergessen." }
+  - type: { en: "Tomorrow I can't come.", cue: "Start with **imorgon**.", sv: "Imorgon kan jag inte komma.", accept: ["I morgon kan jag inte komma."], note: "Verb – subject – **inte**." }
+  - speak: { en: "Why are you always so tired?", sv: "Varför är du alltid så trött?", accept: ["Varför är ni alltid så trötta?"] }
+  - read: { sv: "Tyvärr kan jag inte komma.", en: "Unfortunately I can't come.", de: "Leider kann ich nicht kommen.", note: "**tyvärr** in seat 1 – then the verb, as always." }
+  - listen: { sv: "Egentligen har jag inte tid.", en: "Actually, I don't have time.", de: "Eigentlich habe ich keine Zeit." }
+  - type: { en: "Do you often eat here?", sv: "Äter du ofta här?", accept: ["Äter ni ofta här?"], note: "Verb – subject – **ofta**." }
+  - speak: { en: "He's probably asleep.", sv: "Han sover nog.", accept: ["Han sover säkert."], note: "**nog** = *wohl*: *Er schläft wohl*." }
+  - read: { sv: "Det är ju inte så farligt.", en: "It's not that bad, you know.", de: "Das ist ja nicht so schlimm." }
+  - listen: { sv: "Du har väl inte glömt mig?", en: "You haven't forgotten me, have you?", de: "Du hast mich doch nicht vergessen?" }
+  - type: { en: "She doesn't have time either.", sv: "Hon har inte heller tid.", accept: ["Hon har inte tid heller.", "Hon har heller inte tid.", "Hon har inte heller någon tid.", "Hon har ingen tid heller."], note: "*auch keine Zeit* = **inte heller**." }
+  - speak: { en: "Me neither!", sv: "Inte jag heller!", note: "*Ich auch nicht!*" }
+  - type: { en: "I don't know her.", sv: "Jag känner henne inte.", accept: ["Jag känner inte henne."], note: "**henne** may jump before **inte**." }
+  - speak: { en: "I haven't seen them.", sv: "Jag har inte sett dem.", note: "Two verbs: **dem** stays last." }
+  - read: { sv: "Jag träffar dem ofta.", en: "I often meet them.", de: "Ich treffe sie oft." }
+  - type: { en: "I really like you.", sv: "Jag [tycker verkligen om]@tycka_om dig.", accept: ["Jag gillar dig verkligen.", "Jag gillar verkligen dig.", "Jag [tycker verkligen om]@tycka_om er.", "Jag gillar er verkligen.", "Jag gillar verkligen er."], note: "**verkligen** squeezes in – like **inte**." }
+  - listen: { sv: "Jag går nog inte ut ikväll.", en: "I probably won't go out tonight.", de: "Ich gehe heute Abend wohl nicht aus.", note: "**nog** before **inte** – and **ut** stays close." }
+  - type: { en: "She says she can't come.", sv: "Hon säger att hon inte kan komma.", accept: ["Hon säger hon inte kan komma."], note: "Side clause: **inte** before **kan** – BIFF." }
+  - speak: { en: "He says he's already eaten.", sv: "Han säger att han redan har ätit.", accept: ["Han säger han redan har ätit.", "Han säger att han redan ätit.", "Han säger han redan ätit.", "Han säger att han har ätit redan."] }
+  - read: { sv: "När jag kom hem, var han inte där.", en: "When I got home, he wasn't there.", de: "Als ich heimkam, war er nicht da.", note: "Clause in seat 1: verb, subject, **inte**." }
+  - listen: { sv: "Jag är glad att du också kommer.", en: "I'm glad you're coming too.", de: "Ich freue mich, dass du auch kommst." }
+
+patterns:
+  - id: sentence-adverbs
+    title: "aldrig, kanske, också … – where inte goes"
+    md: "Where **inte** sits: right after the (first) verb · verb – subject – **aldrig** after seat 1 · short pronoun may jump before **inte** · side clause: before the verb."
+    sentences:
+      - { sv: "Jag dricker aldrig kaffe.", en: "I never drink coffee." }
+      - { sv: "Hon kommer alltid för sent.", en: "She's always late.", accept: ["Hon är alltid sen.", "Hon kommer alltid sent."] }
+      - { sv: "Vi äter ofta här.", en: "We often eat here.", accept: ["Här äter vi ofta."] }
+      - { sv: "Hon vet redan allt.", en: "She already knows everything.", accept: ["Hon vet allt redan."] }
+      - { sv: "Jag förstår fortfarande inte.", en: "I still don't understand.", accept: ["Jag förstår fortfarande inte det.", "Jag förstår det fortfarande inte."] }
+      - { sv: "Han säger kanske ja.", en: "Maybe he'll say yes.", accept: ["Han kanske säger ja.", "Kanske säger han ja.", "Han kommer kanske att säga ja.", "Han kanske kommer att säga ja."] }
+      - { sv: "Jag har aldrig varit där.", en: "I've never been there.", accept: ["Där har jag aldrig varit."] }
+      - { sv: "Vi har redan ätit.", en: "We've already eaten.", accept: ["Vi har ätit redan."] }
+      - { sv: "Du måste alltid fråga först.", en: "You always have to ask first.", accept: ["Ni måste alltid fråga först."] }
+      - { sv: "Jag har alltid velat ha en hund.", en: "I've always wanted a dog.", accept: ["Jag har alltid velat ha hund."] }
+      - { sv: "Idag kommer han inte.", en: "Today he isn't coming.", accept: ["I dag kommer han inte.", "Han kommer inte idag.", "Han kommer inte i dag."] }
+      - { sv: "Kommer du också?", en: "Are you coming too?", accept: ["Kommer ni också?"] }
+      - { sv: "Varför ringer du aldrig?", en: "Why do you never call?", accept: ["Varför ringer ni aldrig?"] }
+      - { sv: "Han kommer nog inte.", en: "He's probably not coming.", accept: ["Han kommer säkert inte."] }
+      - { sv: "Jag kommer inte heller.", en: "I'm not coming either.", accept: ["Jag kommer heller inte."] }
+      - { sv: "Jag ser honom inte.", en: "I don't see him.", accept: ["Jag ser inte honom."] }
+      - { sv: "Jag har inte sett honom.", en: "I haven't seen him." }
+      - { sv: "Jag förstår det inte.", en: "I don't understand it.", accept: ["Jag förstår inte det."] }
+      - { sv: "Tyvärr kan jag inte komma.", en: "Unfortunately I can't come.", accept: ["Jag kan tyvärr inte komma."] }
+      - { sv: "Jag [tycker verkligen om]@tycka_om dig.", en: "I really like you.", accept: ["Jag gillar dig verkligen.", "Jag gillar verkligen dig.", "Jag [tycker verkligen om]@tycka_om er.", "Jag gillar er verkligen.", "Jag gillar verkligen er."] }
+
+addSentences:
+  biff:
+    - { sv: "Jag vet att han fortfarande bor där.", en: "I know he still lives there.", accept: ["Jag vet han fortfarande bor där.", "Jag vet att han bor där fortfarande."] }
+    - { sv: "Han säger att han redan har ätit.", en: "He says he's already eaten.", accept: ["Han säger han redan har ätit.", "Han säger att han redan ätit.", "Han säger han redan ätit.", "Han säger att han har ätit redan."] }
+    - { sv: "Jag är glad att du också kommer.", en: "I'm glad you're coming too.", accept: ["Jag är glad att ni också kommer.", "Jag är glad du också kommer.", "Jag är glad ni också kommer.", "Jag är glad att du kommer också.", "Jag är glad att ni kommer också."] }

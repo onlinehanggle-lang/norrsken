@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M14 96H32V114H50V132H68V150H86V168H14Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M80 170A52 16 0 0 1 184 170" stroke="#B0538A" stroke-width="20"/>
+<path d="M80 170A52 16 0 0 1 184 170" stroke="#F38BC2" stroke-width="14"/>
+<path d="M108 160Q86 140 92 112Q98 96 116 98M156 160Q178 140 172 112Q166 96 148 98" stroke="#1E8F70" stroke-width="15"/>
+<path d="M108 160Q86 140 92 112Q98 96 116 98M156 160Q178 140 172 112Q166 96 148 98" stroke="#3DDBB0" stroke-width="9"/>
+<g transform="translate(32.2 28.2) scale(.78)" stroke-width="3.8">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M111 112q6-6 12 0M133 112q6-6 12 0" stroke="#1B1F3B"/>
+<path d="M116 122q12 14 24 0Z" fill="#FF6B81" stroke="#B5835A"/>
+<g fill="#F38BC2" opacity=".5"><circle cx="108" cy="122" r="4.5"/><circle cx="148" cy="122" r="4.5"/></g>
+</g>
+<path d="M14 172q9.5-6 19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0V206Q242 214 232 214H24Q14 214 14 206Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M80 170A52 16 0 0 0 184 170" stroke="#B0538A" stroke-width="20"/>
+<path d="M80 170A52 16 0 0 0 184 170" stroke="#F38BC2" stroke-width="14"/>
+<path d="M80 170A52 16 0 0 0 184 170" stroke="#FFFFFF" stroke-width="14" stroke-dasharray="10 18" stroke-linecap="butt"/>
+<path d="M58 186q8-4 14 0M190 186q8-4 14 0M34 198q8-4 14 0M208 200q8-4 14 0" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M28 14H208Q222 14 222 28V40Q222 54 208 54H140L128 70L124 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="118" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">Denk positiv!</text>
+</svg>

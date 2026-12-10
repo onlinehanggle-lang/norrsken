@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-19.2 21.4) scale(.9)" stroke-width="3.3">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" stroke="#5A47B8"/>
+<path d="M120 170V188M136 170V188" stroke="#FFFFFF"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M107 107l11 5l-11 5M149 107l-11 5l11 5" stroke="#1B1F3B"/>
+<path d="M106 99l13-5M150 99l-13-5" stroke="#22160F"/>
+<path d="M115 129Q128 119 141 129Q128 142 115 129Z" fill="#5E3A22" stroke="#5E3A22"/>
+</g>
+<path d="M76 121q-16-14-30 4M116 121q16-14 30 4" stroke="#2A86B5" stroke-width="9"/>
+<path d="M76 121q-16-14-30 4M116 121q16-14 30 4" stroke="#5BC8F5" stroke-width="4"/>
+<path d="M44 131q5 8 0 12q-5-4 0-12ZM148 131q5 8 0 12q-5-4 0-12ZM36 112q4 6 0 9q-4-3 0-9Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M122 178Q144 174 156 188" stroke="#5A47B8" stroke-width="15"/>
+<path d="M122 178Q144 174 156 188" stroke="#8E7CF0" stroke-width="9"/>
+<rect x="112" y="194" width="124" height="18" rx="7" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M164 185H182Q188 188.5 182 192H164Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<circle cx="159" cy="190" r="7" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M178 196C172 168 192 148 206 140C220 148 240 168 234 196Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M187 196C184 176 196 162 206 158C216 162 228 176 225 196Z" fill="#FFFFFF" stroke="#F38BC2" stroke-width="2.5"/>
+<path d="M195 196C194 182 200 172 206 170C212 172 218 182 217 196M202 196C202 189 204 183 206 182C208 183 210 189 210 196" stroke="#F38BC2" stroke-width="2.5"/>
+<path d="M206 140l3-11" stroke="#6BCB77" stroke-width="4"/>
+<path d="M28 14H226Q240 14 240 28V40Q240 54 226 54H98L84 72L82 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="127" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Zwiebeln schälen!</text>
+</svg>

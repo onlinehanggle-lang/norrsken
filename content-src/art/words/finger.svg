@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="100" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M52 192L34 174L28 154" stroke="#B5835A" stroke-width="13"/>
+<path d="M52 192L34 174L28 154" stroke="#F6CFA8" stroke-width="7"/>
+<path d="M30 160L22 124" stroke="#8A5A2A" stroke-width="7"/>
+<path d="M30 160L22 124" stroke="#C98B4A" stroke-width="3"/>
+<path d="M22 124l-1-6" stroke="#B0538A" stroke-width="9"/>
+<path d="M22 124l-1-6" stroke="#F38BC2" stroke-width="4.5"/>
+<circle cx="28" cy="156" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<g transform="translate(72 150) scale(.7) translate(-128 -124)" stroke-width="4.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84S164 92 163 118C156 104 144 100 128 100S100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M124 126h0M148 126h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M126 123h0M150 123h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M118 140q14 16 28 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M104 138h0M156 138h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<path d="M92 196Q122 206 150 190" stroke="#B5835A" stroke-width="16"/>
+<path d="M92 196Q122 206 150 190" stroke="#F6CFA8" stroke-width="10"/>
+<rect x="152" y="84" width="30" height="88" rx="15" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M146 160Q144 148 156 148H190Q202 148 202 162V184Q202 200 186 200H160Q146 200 146 186Z" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M184 150v12M193 152v10" stroke="#B5835A" stroke-width="2.5"/>
+<path d="M148 172Q164 164 180 172" stroke="#B5835A"/>
+<path d="M161 122v2M173 122v2" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M160 133q7 8 14 0" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M157 130h0M177 130h0" stroke="#F38BC2" stroke-width="6" opacity=".7"/>
+<path d="M149 102V88Q149 70 167 70Q185 70 185 88V102Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M147 103H187" stroke="#7680A8" stroke-width="6"/>
+<path d="M159 80h0M167 78h0M175 80h0M155 89h0M163 88h0M171 88h0M179 89h0M159 96h0M167 96h0M175 96h0" stroke="#7680A8" stroke-width="3.5"/>
+<path d="M200 82l8-6M204 96h10M196 70l4-8" stroke="#FFD66B"/>
+</g>
+<path d="M28 14H170Q184 14 184 28V38Q184 52 170 52H80L70 74L62 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="99" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Fingerhut!</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="140" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(72.8 19.4) scale(.9)" stroke-width="3.3">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M104 190h0M150 196h0M126 208h0M160 176h0" stroke="#FFD66B" stroke-width="12"/>
+<path d="M90 158q6 12 12 0q6 12 12 0q6 12 12 0q6 12 12 0q6 12 12 0q6 12 12 0q6 12 12 0q-12 16-38 16t-38-16Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g fill="#5BC8F5" stroke="#2A86B5"><circle cx="92" cy="92" r="13"/><circle cx="86" cy="112" r="12"/><circle cx="164" cy="92" r="13"/><circle cx="170" cy="112" r="12"/></g>
+<circle cx="128" cy="110" r="31" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M106 122h0M150 122h0" stroke="#F38BC2" stroke-width="11" opacity=".7"/>
+<path d="M110 100l9 5-9 5M146 100l-9 5 9 5" fill="none" stroke="#1B1F3B" stroke-width="3.5"/>
+<ellipse cx="130" cy="134" rx="8" ry="7" fill="#B83A50" stroke="#B83A50"/>
+<circle cx="128" cy="118" r="10" fill="#FF6B81" stroke="#B83A50"/>
+</g>
+<path d="M22 108h28M16 126h36M22 144h28" stroke="#B8C0E0" stroke-width="4"/>
+<g transform="rotate(12 116 130)">
+<ellipse cx="116" cy="168" rx="40" ry="7" fill="#FFFFFF" stroke="#AEB6D9"/>
+<rect x="86" y="104" width="60" height="62" rx="3" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M88 122h56M88 146h56" stroke="#FFFFFF" stroke-width="7" stroke-linecap="butt"/>
+<path d="M88 132h56M88 156h56" stroke="#FF6B81" stroke-width="4" stroke-linecap="butt"/>
+<path d="M82 108Q82 74 116 74Q150 74 150 108Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M100 92h0M132 88h0M118 98h0M140 100h0M94 104h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M108 70q-8-6-12 2q8 4 12-2ZM124 70q8-6 12 2q-8 4-12-2Z" fill="#6BCB77" stroke="#3A8A45" stroke-width="2"/>
+<circle cx="116" cy="68" r="8" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M113 66q3-4 6 0t-3 5" fill="none" stroke="#B0538A" stroke-width="2"/>
+</g>
+<path transform="translate(6 2)" d="M146 104l8 8 4-12 6 14 12-4-6 12 10 6-12 4 4 12-12-6-4 10-6-12-10 6 2-12-10-4 10-6-6-10Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M140 92h0M176 86h0M144 166h0M186 152h0M132 80h0" stroke="#FFFFFF" stroke-width="7"/>
+<path d="M32 14H222Q236 14 236 28V36Q236 50 222 50H196L196 72L182 50H32Q18 50 18 36V28Q18 14 32 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="127" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Tortenschlacht!</text>
+</svg>

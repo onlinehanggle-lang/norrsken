@@ -1,0 +1,153 @@
+id: G44
+introduces: []
+intro: "Understand *dom, mej, nåt, sen* in speech and chats. Still write [[de]], [[mig]], [[något]], [[sedan]]."
+
+teach:
+  - table:
+      title: Old spelling
+      big: "Write [[mig]], say *mej*. Old spelling, new sound."
+      md: "In this app: type the written form. Speaking? Both count."
+      head: ["written", "said", "meaning"]
+      rows:
+        - ["[[mig]] · [[dig]] · [[sig]]", "*mej · dej · sej*", "me · you · -self"]
+        - ["[[de]]", "*dom*", "they"]
+        - ["[[dem]]", "*dom*", "them"]
+  - table:
+      title: Short forms
+      big: "Short in speech, long in writing."
+      md: "[[sa]] and [[la]] are fine in writing, too."
+      head: ["written", "said"]
+      rows:
+        - ["[[något]] · [[någon]] · [[några]]", "*nåt · nån · nåra*"]
+        - ["[[sedan]]", "*sen*"]
+        - ["[[sade]] · [[lade]]", "*sa · la*"]
+        - ["[[vad]]", "*va*"]
+        - ["[[sådan]] · [[sådant]] · [[sådana]]", "*sån · sånt · såna*"]
+  - practice:
+      title: Quick check
+      items:
+        - read: { sv: "Vad gör dom@de?", en: "What are they doing?", de: "Was machen die?", note: "*dom* = **de** – *they*." }
+        - type: { en: "Can you hear me?", sv: "Hör du mig?", accept: ["Hör ni mig?", "Kan du höra mig?", "Kan ni höra mig?"], note: "Said *mej* – written **mig**." }
+        - listen: { sv: "Va@vad sa du?", en: "What did you say?", de: "Was hast du gesagt?", note: "*va* = **vad**." }
+        - type: { en: "What did they say?", sv: "Vad sa de?", accept: ["Vad sade de?"], note: "Said *va sa dom*. Written **vad**, **de**." }
+        - speak: { en: "Something's wrong.", sv: "Det är något fel.", accept: ["Något är fel.", "Det är någonting fel.", "Någonting är fel."], note: "Say *nåt* – Swedes do." }
+
+  - compare:
+      title: In chats
+      big: "Texts and chats: often spelled as it's said."
+      md: "Everywhere else: the classic spelling."
+      rows:
+        - { sv: "Vad gör dom@de?", de: "Was machen die?", en: "What are they doing?" }
+        - { sv: "Ring mej@mig sen@sedan!", de: "Ruf mich später an!", en: "Call me later!" }
+        - { sv: "Jag saknar dej@dig!", de: "Ich vermisse dich!", en: "I miss you!" }
+        - { sv: "Kom hit sen@sedan!", de: "Komm später vorbei!", en: "Come over later!" }
+        - { sv: "Han tänker bara på sej@sig själv.", de: "Er denkt nur an sich selbst.", en: "He only thinks about himself." }
+  - compare:
+      title: German does it too
+      big: "*nåt* = {de:was}. *nån* = {de:wer}. Casual German does the same."
+      rows:
+        - { sv: "Har du ätit nåt@naagot?", de: "Hast du **was** gegessen?", en: "Have you eaten anything?" }
+        - { sv: "Är det nån@naagon hemma?", de: "Ist **wer** zu Hause?", en: "Is anybody home?" }
+        - { sv: "Sånt@saadan händer.", de: "**So was** passiert.", en: "Things like that happen." }
+        - { sv: "Jag vill ha en sån@saadan bil!", de: "Ich will **so'n** Auto!", en: "I want a car like that!" }
+        - { sv: "Kul, va@vad?", de: "Macht Spaß, **was**?", en: "Fun, huh?" }
+  - practice:
+      title: Your turn
+      items:
+        - read: { sv: "Ring mej@mig sen@sedan!", en: "Call me later!", de: "Ruf mich später an!", note: "*mej* = **mig**, *sen* = **sedan**." }
+        - listen: { sv: "Är det nån@naagon hemma?", en: "Is anybody home?", de: "Ist wer zu Hause?" }
+        - read: { sv: "Jag vill ha en sån@saadan bil!", en: "I want a car like that!", de: "Ich will so'n Auto!", note: "*en sån* = **en sådan** – German *so'n*." }
+        - type: { en: "Have you eaten anything?", sv: "Har du ätit något?", accept: ["Har du ätit någonting?", "Har ni ätit något?", "Har ni ätit någonting?"], note: "Said *nåt* – written **något**." }
+        - speak: { en: "I miss you!", sv: "Jag saknar dig!", accept: ["Jag saknar er!"], note: "Say *dej* – Swedes do." }
+
+  - compare:
+      title: "de or dem?"
+      big: "One sound, two spellings: *they* [[de]], *them* [[dem]]."
+      md: "German {de:sie} can't help here. Follow English."
+      rows:
+        - { sv: "De bor här.", de: "**Sie** wohnen hier.", en: "**They** live here." }
+        - { sv: "Jag känner dem.", de: "Ich kenne **sie**.", en: "I know **them**." }
+        - { sv: "De ringer dem.", de: "**Sie** rufen **sie** an.", en: "**They**'re calling **them**.", note: "Said *dom ringer dom*." }
+        - { sv: "Vi åker med dem.", de: "Wir fahren mit **ihnen**.", en: "We're going with **them**." }
+        - { sv: "Jag känner de där killarna.", de: "Ich kenne **die** Typen da.", en: "I know **those** guys.", note: "*the, these, those*: always **de**." }
+  - practice:
+      title: "de or dem?"
+      items:
+        - type: { en: "I know them.", sv: "Jag känner dem.", note: "*them* → **dem**. Said *dom*." }
+        - type: { en: "They're coming tomorrow.", sv: "De kommer imorgon.", accept: ["De kommer i morgon.", "Imorgon kommer de.", "I morgon kommer de."], note: "*they* → **de**. Said *dom*." }
+        - speak: { en: "They're calling them.", sv: "De ringer dem.", accept: ["De ringer till dem."], note: "Both said *dom* – speaking, nobody can tell!" }
+        - read: { sv: "Var@var~where är dom@de? – Jag ser dom@dem inte!", en: "Where are they? – I can't see them!", de: "Wo sind die? – Ich seh die nicht!", note: "First *dom* = **de**, then **dem**." }
+        - type: { en: "We're going with them.", sv: "Vi åker med dem.", accept: ["Vi följer med dem.", "Vi går med dem.", "Vi ska åka med dem.", "Vi ska följa med dem."], note: "After **med**: *them* → **dem**." }
+
+  - compare:
+      title: "sen: later or late?"
+      big: "*sen* = [[sedan]]: *later*, *then*, *ago*."
+      md: "But [[sen]] is also *late*."
+      rows:
+        - { sv: "Vad gör du sen@sedan?", de: "Was machst du **später**?", en: "What are you doing **later**?" }
+        - { sv: "Först äter vi, sen@sedan går vi ut.", de: "Erst essen wir, **dann** gehen wir aus.", en: "First we eat, **then** we go out." }
+        - { sv: "Det var för två år sen@sedan!", de: "Das war **vor** zwei Jahren!", en: "That was two years **ago**!" }
+        - { sv: "Du är sen!", de: "Du bist **spät** dran!", en: "You're **late**!", note: "This [[sen]] is the adjective *late*." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "Call me later!", sv: "Ring mig sedan!", accept: ["Ring mig senare!"], note: "Said *ring mej sen*. Written **mig**, **sedan**." }
+        - listen: { sv: "Vad gör du sen@sedan?", en: "What are you doing later?", de: "Was machst du später?" }
+        - speak: { en: "First we eat, then we go out.", sv: "Först äter vi, sedan går vi ut.", accept: ["Först äter vi och sedan går vi ut.", "Vi äter först, sedan går vi ut."], note: "Say *sen*. Verb second: **sedan går vi**." }
+        - read: { sv: "Du är sen!", en: "You're late!", de: "Du bist spät dran!", note: "This **sen** = *late* – not **sedan**." }
+
+practice:
+  - type: { en: "What are they doing?", sv: "Vad gör de?", note: "Said *va gör dom*. Written **vad**, **de**." }
+  - read: { sv: "Va@vad gör du ikväll?", en: "What are you doing tonight?", de: "Was machst du heute Abend?", note: "*va* = **vad**." }
+  - type: { en: "Has anyone seen them?", sv: "Har någon sett dem?", note: "*nån* → **någon**. *dom* → **dem**: *them*." }
+  - listen: { sv: "Va@vad sa dom@de?", en: "What did they say?", de: "Was haben die gesagt?" }
+  - speak: { en: "Give them something to eat!", sv: "Ge dem något att äta!", accept: ["Ge dem någonting att äta!"], note: "Say it like a Swede: *ge dom nåt att äta*." }
+  - type: { en: "Wait for me!", sv: "Vänta på mig!", note: "Said *mej* – written **mig**." }
+  - read: { sv: "Jag gillar såna@saadan filmer.", en: "I like films like that.", de: "Ich mag solche Filme.", note: "*såna* = **sådana** – *solche*." }
+  - type: { en: "Did you say something?", sv: "Sa du något?", accept: ["Sade du något?", "Sa du någonting?", "Sade du någonting?", "Sa ni något?", "Sade ni något?", "Sa ni någonting?", "Sade ni någonting?"], note: "Said *sa du nåt*. Written **något**." }
+  - listen: { sv: "Har du nåra@naagon frågor?", en: "Do you have any questions?", de: "Hast du irgendwelche Fragen?", note: "*nåra* = **några**." }
+  - speak: { en: "I'll call you later.", sv: "Jag ringer dig sedan.", accept: ["Jag ringer dig senare.", "Jag ringer till dig sedan.", "Jag ringer till dig senare.", "Jag ringer er sedan.", "Jag ringer er senare.", "Jag ska ringa dig sedan.", "Jag ska ringa dig senare."], note: "Say *dej* and *sen* – that's how it sounds." }
+  - type: { en: "She only thinks about herself.", sv: "Hon tänker bara på sig själv.", note: "Said *sej* – written **sig**." }
+  - read: { sv: "Hon [bryr sej]@bry_sig inte.", en: "She doesn't care.", de: "Es ist ihr egal.", note: "*sej* = **sig**." }
+  - type: { en: "They see them.", sv: "De ser dem.", note: "Both said *dom*: *they* **de**, *them* **dem**." }
+  - listen: { sv: "Har du sett nåt@naagot sånt@saadan?", en: "Have you seen anything like that?", de: "Hast du so was schon mal gesehen?" }
+  - type: { en: "I know those guys.", sv: "Jag känner de där killarna.", accept: ["Jag känner de killarna."], note: "*those guys*: **de där** – never *dem*." }
+  - type: { en: "They're coming later.", sv: "De kommer sedan.", accept: ["De kommer senare."], note: "Said *dom kommer sen*. Written **de**, **sedan**." }
+  - speak: { en: "Is anybody there?", sv: "Är det någon där?", accept: ["Är någon där?"], note: "Say *nån* – like German *Ist da wer?*" }
+  - read: { sv: "Jag har inte sett dom@dem på länge!", en: "I haven't seen them in ages!", de: "Ich hab die ewig nicht gesehen!", note: "*dom* = **dem** here: *them*." }
+  - listen: { sv: "Ring mej@mig när du är hemma!", en: "Call me when you're home!", de: "Ruf mich an, wenn du zu Hause bist!" }
+  - type: { en: "He said no.", sv: "Han sa nej.", accept: ["Han sade nej."], note: "**sa** or **sade** – both fine in writing." }
+  - type: { en: "What did you say?", sv: "Vad sa du?", accept: ["Vad sade du?", "Vad sa ni?", "Vad sade ni?"], note: "Said *va sa du*. Written **vad**." }
+  - speak: { en: "I want a car like that.", sv: "Jag vill ha en sådan bil.", accept: ["Jag vill ha en bil som den där."], note: "Say *en sån bil* – German *so'n Auto*." }
+  - listen: { sv: "Kul, va@vad?", en: "Fun, huh?", de: "Macht Spaß, was?", note: "Tag **va** at the end – like German *was?*" }
+  - type: { en: "Things like that happen.", sv: "Sådant händer.", accept: ["Sådana saker händer."], note: "Said *sånt* – written **sådant**." }
+  - read: { sv: "Vad gör dom@de? – Ingen aning!", en: "What are they doing? – No idea!", de: "Was machen die? – Keine Ahnung!" }
+  - speak: { en: "Do they know anything?", sv: "Vet de något?", accept: ["Vet de någonting?"], note: "Say *vet dom nåt* – that's normal Swedish." }
+  - listen: { sv: "Hon sa att dom@de var hemma.", en: "She said they were home.", de: "Sie hat gesagt, die sind zu Hause." }
+  - type: { en: "Can you help me with something?", sv: "Kan du hjälpa mig med något?", accept: ["Kan ni hjälpa mig med något?", "Kan du hjälpa mig med någonting?", "Kan ni hjälpa mig med någonting?"], note: "Said *mej*, *nåt*. Written **mig**, **något**." }
+
+patterns:
+  - id: spoken-forms
+    title: "mej→mig, dom→de/dem, nåt→något, sen→sedan"
+    md: "Said **mej, dej, sej** – written **mig, dig, sig** · said **dom** – written **de** (*they*) or **dem** (*them*) · said **nåt, nån, nåra** – written **något, någon, några** · said **sen** – written **sedan**."
+    sentences:
+      - { sv: "Vad gör de?", en: "What are they doing?" }
+      - { sv: "Vad sa de?", en: "What did they say?", accept: ["Vad sade de?"] }
+      - { sv: "Jag känner dem.", en: "I know them." }
+      - { sv: "De ringer dem.", en: "They're calling them.", accept: ["De ringer till dem."] }
+      - { sv: "Vi åker med dem.", en: "We're going with them.", accept: ["Vi följer med dem.", "Vi går med dem.", "Vi ska åka med dem.", "Vi ska följa med dem."] }
+      - { sv: "Har någon sett dem?", en: "Has anyone seen them?" }
+      - { sv: "Ge dem något att äta!", en: "Give them something to eat!", accept: ["Ge dem någonting att äta!"] }
+      - { sv: "Vet de något?", en: "Do they know anything?", accept: ["Vet de någonting?"] }
+      - { sv: "Har du ätit något?", en: "Have you eaten anything?", accept: ["Har du ätit någonting?", "Har ni ätit något?", "Har ni ätit någonting?"] }
+      - { sv: "Är det någon hemma?", en: "Is anybody home?", accept: ["Är någon hemma?"] }
+      - { sv: "Jag har några frågor till dig.", en: "I have a few questions for you.", accept: ["Jag har några frågor till er.", "Jag har ett par frågor till dig.", "Jag har ett par frågor till er."] }
+      - { sv: "Kan du hjälpa mig med något?", en: "Can you help me with something?", accept: ["Kan ni hjälpa mig med något?", "Kan du hjälpa mig med någonting?", "Kan ni hjälpa mig med någonting?"] }
+      - { sv: "Jag saknar dig!", en: "I miss you!", accept: ["Jag saknar er!"] }
+      - { sv: "Hon [bryr sig]@bry_sig inte.", en: "She doesn't care.", accept: ["Hon [bryr sig]@bry_sig inte om det."] }
+      - { sv: "Ring mig sedan!", en: "Call me later!", accept: ["Ring mig senare!"] }
+      - { sv: "Jag ringer dem sedan.", en: "I'll call them later.", accept: ["Jag ringer dem senare.", "Jag ringer till dem sedan.", "Jag ringer till dem senare.", "Jag ska ringa dem sedan.", "Jag ska ringa dem senare."] }
+      - { sv: "De kommer sedan.", en: "They're coming later.", accept: ["De kommer senare."] }
+      - { sv: "Vad gör du sedan?", en: "What are you doing later?", accept: ["Vad gör ni sedan?", "Vad gör du senare?", "Vad gör ni senare?", "Vad ska du göra sedan?", "Vad ska ni göra sedan?", "Vad ska du göra senare?", "Vad ska ni göra senare?"] }
+      - { sv: "Först äter vi, sedan går vi ut.", en: "First we eat, then we go out.", accept: ["Först äter vi och sedan går vi ut.", "Vi äter först, sedan går vi ut."] }
+      - { sv: "Vi träffade dem för två år sedan.", en: "We met them two years ago.", accept: ["För två år sedan träffade vi dem."] }

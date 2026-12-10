@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="112" cy="221" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M132 108Q112 80 132 70Q150 64 146 90" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="5 7"/>
+<g transform="translate(-52 12)">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M120 110h0M142 110h0" stroke="#1B1F3B" stroke-width="7.5"/>
+<path d="M113 100q5-4 10-1M135 99q5-3 10 1" stroke="#B08F2E" stroke-width="2.5"/>
+<path d="M117 122q11 13 22 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M109 121h0M147 121h0" stroke="#F38BC2" stroke-width="8" opacity=".45"/>
+</g>
+<path d="M108 178Q128 160 132 122" stroke="#1E8F70" stroke-width="15"/>
+<path d="M108 178Q128 160 132 122" stroke="#3DDBB0" stroke-width="9"/>
+<circle cx="132" cy="116" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M238 64L140 98L170 111Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M238 64L170 111L180 132Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M160 98l50-19M168 103l42-16M178 91h7v7h-7zM192 86h7v7h-7z" stroke="#7680A8" stroke-width="2"/>
+<path d="M124 80l-8-4M118 92h-9" stroke="#FFD66B"/>
+</g>
+<path d="M28 14H194Q208 14 208 28V40Q208 54 194 54H72L60 70L58 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="111" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Papierflieger!</text>
+</svg>

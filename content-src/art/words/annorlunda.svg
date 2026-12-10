@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient>
+<g id="z" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><path d="M-12 14L-13 56H13L12 14ZM-13-22l-7-16 12 8ZM13-22l7-16-12 8ZM-16-18Q-17-32 0-32Q17-32 16-18L12 16Q0 26-12 16Z" fill="#FFFFFF" stroke="#AEB6D9"/><path d="M-15-14h7M15-14h-7M-14-4h7M14-4h-7M-12 6h4M12 6h-4M-6-30l6 8 6-8M-9-34l3-6 3 5 3-6 3 6 3-5 3 6M-13 30h7M13 30h-7M-13 44h7M13 44h-7" fill="none" stroke="#2A3366" stroke-width="4"/><ellipse cy="14" rx="11" ry="9" fill="#2A3366" stroke="#1B1F3B"/><path d="M-7-8h0M7-8h0" stroke="#1B1F3B" stroke-width="6"/><path d="M-4 13h0M4 13h0" stroke="#7680A8"/></g></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<use href="#z" transform="translate(30 104) scale(.75)"/>
+<use href="#z" transform="translate(69 100) scale(.75)"/>
+<use href="#z" transform="translate(108 104) scale(.75)"/>
+<use href="#z" transform="translate(148 104) scale(.75)"/>
+<use href="#z" transform="translate(187 100) scale(.75)"/>
+<use href="#z" transform="translate(226 104) scale(.75)"/>
+<use href="#z" transform="translate(36 162) scale(.95)"/>
+<use href="#z" transform="translate(84 164) scale(.95)"/>
+<use href="#z" transform="translate(172 164) scale(.95)"/>
+<use href="#z" transform="translate(220 162) scale(.95)"/>
+<g transform="translate(128 150) scale(1.15)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<path d="M-12 14L-13 56H13L12 14ZM-13-22l-7-16 12 8ZM13-22l7-16-12 8ZM-16-18Q-17-32 0-32Q17-32 16-18L12 16Q0 26-12 16Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M-9-15h0M9-22h0M2-12h0M-11-3h0M11-5h0M-6 4h0M8 5h0M-5 26h0M7 33h0M-6 42h0M6 49h0M0-25h0" stroke="#FF6B81" stroke-width="6.5"/>
+<path d="M-9-34l3-6 3 5 3-6 3 6 3-5 3 6" stroke="#FF6B81" stroke-width="4"/>
+<ellipse cy="14" rx="11" ry="9" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M-10-8q3-4 6 0M4-8q3-4 6 0M-5 17q5 4 10 0" stroke="#1B1F3B"/>
+</g>
+<path d="M162 120l2 6 6 2-6 2-2 6-2-6-6-2 6-2ZM90 126l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2" stroke-linejoin="round"/>
+<path d="M50 14H206Q220 14 220 28V36Q220 50 206 50H142L128 94L118 50H50Q36 50 36 36V28Q36 14 50 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Ganz anders!</text>
+</svg>

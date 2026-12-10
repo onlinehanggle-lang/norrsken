@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="142" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="156" y="196" width="84" height="16" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M194 194Q188 172 168 174Q160 176 160 192" stroke="#7680A8" stroke-width="7"/>
+<path d="M194 194Q188 172 168 174Q160 176 160 192" stroke="#B8C0E0" stroke-width="2.5"/>
+<circle cx="194" cy="192" r="6" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M202 192H238V164Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M226 184h0M232 176h0M214 188h0M222 189h0" stroke="#C79A2E" stroke-width="4.5"/>
+<path d="M218 146l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M108 170Q96 162 98 148Q100 138 108 140" stroke="#B0538A" stroke-width="6"/>
+<path d="M108 170Q96 162 98 148Q100 138 108 140" stroke="#F38BC2" stroke-width="2.5"/>
+<path d="M118 176L114 204M132 178L136 206" stroke="#7680A8" stroke-width="8"/>
+<path d="M118 176L114 204M132 178L136 206" stroke="#B8C0E0" stroke-width="3"/>
+<ellipse cx="124" cy="160" rx="18" ry="22" fill="#B8C0E0" stroke="#7680A8" transform="rotate(15 124 160)"/>
+<path d="M134 150q8-5 12 1M137 161q8-5 12 1" stroke="#7680A8" stroke-width="7"/>
+<path d="M134 150q8-5 12 1M137 161q8-5 12 1" stroke="#B8C0E0" stroke-width="2.5"/>
+<circle cx="134" cy="108" r="11" fill="#B8C0E0" stroke="#7680A8"/>
+<circle cx="134" cy="108" r="5.5" fill="#F38BC2"/>
+<path d="M126 126Q126 110 144 110Q156 112 170 124Q158 134 144 136Q128 136 126 126Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M146 119h8a4 4 0 0 1-8 0Z" fill="#1B1F3B" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M145 118h10M160 128l10-4M160 131l11 1M22 120l12 2M66 120l-12 2" stroke="#7680A8" stroke-width="2"/>
+<circle cx="170" cy="124" r="3.5" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M158 92q6 9 0 13q-6-4 0-13Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M26 211a8 4 0 1 0 16 0a8 4 0 1 0-16 0M46 211a8 4 0 1 0 16 0a8 4 0 1 0-16 0M66 211a7 3.5 0 1 0 14 0a7 3.5 0 1 0-14 0M80 211a7 3.5 0 1 0 14 0a7 3.5 0 1 0-14 0" fill="#F38BC2" stroke="#B0538A"/>
+<ellipse cx="80" cy="188" rx="16" ry="24" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M58 123a9 9 0 1 0 18 0a9 9 0 1 0-18 0M84 123a9 9 0 1 0 18 0a9 9 0 1 0-18 0" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M80 124Q96 126 94 142Q90 154 80 156Q70 154 66 142Q64 126 80 124Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M74 137h0M86 137h0" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M64 146l9 1M96 146l-9 1" stroke="#C9B48F" stroke-width="2"/>
+<path d="M69 151a5 5 0 1 0 10 0a5 5 0 1 0-10 0M81 151a5 5 0 1 0 10 0a5 5 0 1 0-10 0" fill="#FFF4E0" stroke="#C9B48F"/>
+<ellipse cx="44" cy="180" rx="20" ry="32" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M15 98a11 11 0 1 0 22 0a11 11 0 1 0-22 0M51 98a11 11 0 1 0 22 0a11 11 0 1 0-22 0" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M20 98h0M68 98h0M63 123h0M97 123h0" stroke="#F38BC2" stroke-width="9"/>
+<path d="M44 98Q66 100 64 120Q60 138 44 140Q28 138 24 120Q22 100 44 98Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M37 113h0M51 113h0" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M38 111h0M52 111h0" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M44 121h0M80 144h0" stroke="#F38BC2" stroke-width="6.5"/>
+<ellipse cx="44" cy="131" rx="5" ry="6.5" fill="#B83A50"/>
+<path d="M20 132a6 6 0 1 0 12 0a6 6 0 1 0-12 0M56 132a6 6 0 1 0 12 0a6 6 0 1 0-12 0" fill="#B8C0E0" stroke="#7680A8" stroke-width="2"/>
+<path d="M28 14H154Q168 14 168 28V40Q168 54 154 54H58L44 72L42 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="91" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Spannend!</text>
+</svg>

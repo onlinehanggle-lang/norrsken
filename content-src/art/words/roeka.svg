@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M56 80V216M200 80V216" stroke="#7680A8" stroke-width="10"/>
+<path d="M56 80V216M200 80V216" stroke="#B8C0E0" stroke-width="4"/>
+<rect x="38" y="14" width="180" height="70" rx="8" fill="#FF6B81" stroke="#B83A50"/>
+<rect x="47" y="23" width="162" height="52" rx="4" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<g transform="translate(3.2 34.1) scale(.85)" stroke-width="3.5">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 156V214" stroke="#2A86B5"/>
+<path d="M120 178h0M120 196h0" stroke="#FFFFFF" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="7"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M134 130Q150 144 164 146" stroke="#5E3A22" stroke-width="10"/>
+<path d="M134 130Q150 144 164 146" stroke="#8A5A2A" stroke-width="4"/>
+<path d="M160 124H182V140Q182 154 171 154Q160 154 160 140Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<ellipse cx="171" cy="124" rx="11" ry="4" fill="#3B2A20" stroke="#5E3A22"/>
+<path d="M168 124h6" stroke="#FF6B81" stroke-width="4"/>
+<path d="M116 124q12-6 24 0" stroke="#7680A8"/>
+<path d="M111 108q6-6 12 0M133 108q6-6 12 0" stroke="#1B1F3B"/>
+<path d="M110 92q7-4 13 0M133 92q7-4 13 0" stroke="#7680A8"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.4"/>
+</g>
+<path d="M148 134q-5-6 0-11t1-11" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M150 106a5 5 0 1 0 10 0a5 5 0 1 0-10 0M158 93a7 7 0 1 0 14 0a7 7 0 1 0-14 0M170 80a10 10 0 1 0 20 0a10 10 0 1 0-20 0" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">
+<text x="128" y="45">Rauchen</text>
+<text x="128" y="68">verboten!</text>
+</g>
+</svg>

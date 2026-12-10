@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="102" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M43 168V150C43 37 213 37 213 150V168H183V150C183 77 73 77 73 150V168Q58 186 43 168Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M50 146C50 97 89 71 126 71" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".45"/>
+<path d="M58 177l-5 8h10Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="2"/>
+<ellipse cx="198" cy="169" rx="15" ry="7" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M191 168h0M204 170h0M199 165h0M196 172h0" stroke="#FFF4E0" stroke-width="3.5"/>
+<g transform="translate(38.4 61.2) scale(.7)" stroke-width="4.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 124h0M141 124h0" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M117 122h0M143 122h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M114 138h28q-2 18-14 18t-14-18Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M101 138h0M155 138h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+</g>
+<path d="M110 192Q80 192 64 164M146 192Q176 192 192 164" fill="none" stroke="#C79A2E" stroke-width="15"/>
+<path d="M110 192Q80 192 64 164M146 192Q176 192 192 164" fill="none" stroke="#FFD66B" stroke-width="9"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="61" cy="158" r="7.5"/><circle cx="195" cy="158" r="7.5"/></g>
+<path d="M28 96l3 7 7 3-7 3-3 7-3-7-7-3 7-3ZM230 112l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M44 14H212Q226 14 226 28V36Q226 50 212 50H136L128 62L120 50H44Q30 50 30 36V28Q30 14 44 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">What a curve!</text>
+</svg>

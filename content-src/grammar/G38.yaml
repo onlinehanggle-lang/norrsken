@@ -1,0 +1,145 @@
+id: G38
+introduces: []
+intro: "Say *I had eaten*: swap [[har]] for [[hade]]. Like German *hatte gegessen*."
+
+teach:
+  - compare:
+      title: "har → hade"
+      big: "*had done*: just swap [[har]] for [[hade]]."
+      rows:
+        - { sv: "Jag har ätit.", de: "Ich **habe** gegessen.", en: "I **have** eaten." }
+        - { sv: "Jag hade ätit.", de: "Ich **hatte** gegessen.", en: "I **had** eaten." }
+        - { sv: "Hon har läst boken.", de: "Sie **hat** das Buch gelesen.", en: "She **has** read the book." }
+        - { sv: "Hon hade redan läst boken.", de: "Sie **hatte** das Buch schon gelesen.", en: "She **had** already read the book." }
+        - { sv: "De har köpt ett hus.", de: "Sie **haben** ein Haus gekauft.", en: "They've bought a house." }
+        - { sv: "De hade köpt ett hus.", de: "Sie **hatten** ein Haus gekauft.", en: "They'd bought a house." }
+  - compare:
+      title: Always hade
+      big: "Always [[hade]] – even where German says {de:war}."
+      md: "Just like [[har kommit]] in the perfect."
+      rows:
+        - { sv: "Han hade kommit hem.", de: "Er **war** nach Hause gekommen.", en: "He'd come home." }
+        - { sv: "Hon hade redan åkt.", de: "Sie **war** schon weggefahren.", en: "She'd already left." }
+        - { sv: "Det hade blivit sent.", de: "Es **war** spät geworden.", en: "It had gotten late." }
+        - { sv: "Hon hade aldrig varit där.", de: "Sie **war** nie dort gewesen.", en: "She'd never been there." }
+        - { sv: "Vad hade hänt?", de: "Was **war** passiert?", en: "What had happened?" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I had eaten.", sv: "Jag hade ätit.", note: "**har** → **hade**, like *habe* → *hatte*." }
+        - type: { en: "He had come home.", sv: "Han hade kommit hem.", note: "*war gekommen* – but **hade kommit**." }
+        - speak: { en: "She had already read the book.", sv: "Hon hade redan läst boken.", accept: ["Hon hade läst boken redan."], note: "**redan** right after **hade** – like **inte**." }
+        - read: { sv: "Det hade blivit sent.", en: "It had gotten late.", de: "Es war spät geworden." }
+        - listen: { sv: "Vad hade hänt?", en: "What had happened?", de: "Was war passiert?" }
+
+  - compare:
+      title: One before the other
+      big: "Two past events? The **earlier** one gets [[hade]]."
+      rows:
+        - { sv: "När jag kom, hade de redan ätit.", de: "Als ich kam, **hatten** sie schon gegessen.", en: "When I came, they **had** already eaten.", note: "Clause first – then **hade de**, as always." }
+        - { sv: "När vi kom dit, hade filmen redan börjat.", de: "Als wir ankamen, **hatte** der Film schon angefangen.", en: "When we got there, the film **had** already started." }
+        - { sv: "Hon hade redan gått när jag kom.", de: "Sie **war** schon gegangen, als ich kam.", en: "She **had** already left when I came." }
+        - { sv: "Jag hade precis kommit hem när hon ringde.", de: "Ich **war** gerade nach Hause gekommen, als sie anrief.", en: "I'd just gotten home when she called.", note: "[[hade precis]] = *had just*." }
+  - compare:
+      title: He said he had …
+      big: "Reporting the past? Earlier things get [[hade]]."
+      md: "Side clause: [[inte hade]] – BIFF."
+      rows:
+        - { sv: "Han sa att han hade glömt det.", de: "Er sagte, dass er es vergessen **hatte**.", en: "He said he **had** forgotten it." }
+        - { sv: "Jag visste inte att hon hade flyttat.", de: "Ich wusste nicht, dass sie umgezogen **war**.", en: "I didn't know she **had** moved.", note: "In writing, **hade** may drop here: [[att hon flyttat]]." }
+        - { sv: "Jag trodde att du hade gått hem.", de: "Ich dachte, du **wärst** nach Hause gegangen.", en: "I thought you **had** gone home." }
+        - { sv: "Hon sa att hon inte hade sovit.", de: "Sie sagte, dass sie nicht geschlafen **hatte**.", en: "She said she **hadn't** slept." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "When I came, they had already eaten.", sv: "När jag kom, hade de redan ätit.", accept: ["När jag kom, så hade de redan ätit.", "När jag kom, då hade de redan ätit.", "När jag kom, hade de ätit redan.", "De hade redan ätit när jag kom.", "De hade ätit redan när jag kom."], note: "Clause in seat 1 – then **hade de**." }
+        - speak: { en: "He said he had forgotten it.", sv: "Han sa att han hade glömt det.", accept: ["Han sade att han hade glömt det.", "Han sa han hade glömt det.", "Han sade han hade glömt det.", "Han sa att han glömt det.", "Han sade att han glömt det."], note: "*dass er es vergessen hatte* – **hade glömt**." }
+        - type: { en: "She said she hadn't slept.", sv: "Hon sa att hon inte hade sovit.", accept: ["Hon sade att hon inte hade sovit.", "Hon sa hon inte hade sovit.", "Hon sade hon inte hade sovit.", "Hon sa att hon inte sovit.", "Hon sade att hon inte sovit."], note: "Side clause: **inte** before **hade**." }
+        - read: { sv: "Jag hade precis kommit hem när hon ringde.", en: "I'd just gotten home when she called.", de: "Ich war gerade nach Hause gekommen, als sie anrief.", note: "**hade precis** = *had just*." }
+        - listen: { sv: "Jag visste inte att hon hade flyttat.", en: "I didn't know she had moved.", de: "Ich wusste nicht, dass sie umgezogen war." }
+
+  - compare:
+      title: inte and questions
+      big: "[[inte]] right after [[hade]]. Questions: [[hade]] first."
+      rows:
+        - { sv: "Jag hade inte sett filmen.", de: "Ich **hatte** den Film **nicht** gesehen.", en: "I **hadn't** seen the film." }
+        - { sv: "Han hade aldrig sett något sådant.", de: "Er **hatte** so etwas **noch nie** gesehen.", en: "He'd **never** seen anything like it.", note: "[[aldrig]] sits where [[inte]] sits." }
+        - { sv: "Hade du hört det?", de: "**Hattest** du das gehört?", en: "**Had** you heard that?" }
+        - { sv: "Varför hade ingen sagt något?", de: "Warum **hatte** niemand etwas gesagt?", en: "Why **had** nobody said anything?" }
+  - compare:
+      title: Had or had done?
+      big: "[[hade]] + a thing: *had*. [[hade]] + a verb: *had done*."
+      rows:
+        - { sv: "Jag hade en katt.", de: "Ich **hatte** eine Katze.", en: "I **had** a cat." }
+        - { sv: "Jag hade köpt en katt.", de: "Ich **hatte** eine Katze **gekauft**.", en: "I **had bought** a cat." }
+        - { sv: "Vi hade inga pengar.", de: "Wir **hatten** kein Geld.", en: "We **had** no money." }
+        - { sv: "Vi hade inte betalat.", de: "Wir **hatten** nicht **bezahlt**.", en: "We **hadn't paid**." }
+        - { sv: "Hon hade haft en lång dag.", de: "Sie **hatte** einen langen Tag **gehabt**.", en: "She'd **had** a long day.", note: "Both at once: [[hade haft]] = {de:hatte gehabt}." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "I hadn't seen the film.", sv: "Jag hade inte sett filmen.", note: "**inte** right after **hade** – like **har inte**." }
+        - speak: { en: "Had you heard that?", sv: "Hade du hört det?", accept: ["Hade ni hört det?", "Hade du hört det där?", "Hade ni hört det där?"], note: "Question: **hade** first." }
+        - type: { en: "I had a cat.", sv: "Jag hade en katt.", note: "**hade** + a thing = just *had*." }
+        - type: { en: "I had bought a cat.", sv: "Jag hade köpt en katt.", note: "**hade** + **köpt** = *had bought*." }
+        - listen: { sv: "Hon hade haft en lång dag.", en: "She'd had a long day.", de: "Sie hatte einen langen Tag gehabt.", note: "**hade haft** = *had had*." }
+
+practice:
+  - type: { en: "We had already eaten.", sv: "Vi hade redan ätit.", accept: ["Vi hade ätit redan."], note: "*Wir hatten schon gegessen* – **hade ätit**." }
+  - speak: { en: "She had gone home.", sv: "Hon hade gått hem.", accept: ["Hon hade åkt hem."], note: "*war gegangen* – but **hade gått**." }
+  - type: { en: "They had come home.", sv: "De hade kommit hem.", note: "*waren gekommen* – Swedish **hade kommit**." }
+  - read: { sv: "Vi hade köpt ett nytt hus.", en: "We had bought a new house.", de: "Wir hatten ein neues Haus gekauft." }
+  - listen: { sv: "Hon hade aldrig varit i @name:Sverige.", en: "She had never been to Sweden.", de: "Sie war nie in Schweden gewesen." }
+  - type: { en: "What had happened?", sv: "Vad hade hänt?", note: "*Was war passiert?* – **hade hänt**." }
+  - speak: { en: "It had gotten late.", sv: "Det hade blivit sent.", note: "*war geworden* → **hade blivit**." }
+  - listen: { sv: "Alla hade gått hem.", en: "Everyone had gone home.", de: "Alle waren nach Hause gegangen." }
+  - type: { en: "When we got there, the film had already started.", sv: "När vi kom dit, hade filmen redan börjat.", accept: ["När vi kom dit, så hade filmen redan börjat.", "När vi kom dit, då hade filmen redan börjat.", "När vi kom fram, hade filmen redan börjat.", "Filmen hade redan börjat när vi kom dit.", "Filmen hade redan börjat när vi kom fram."], note: "Clause in seat 1 – then **hade filmen**." }
+  - speak: { en: "She had already left when I came.", sv: "Hon hade redan gått när jag kom.", accept: ["Hon hade redan åkt när jag kom.", "När jag kom, hade hon redan gått.", "När jag kom, hade hon redan åkt."] }
+  - read: { sv: "Jag trodde att du hade gått hem.", en: "I thought you had gone home.", de: "Ich dachte, du wärst nach Hause gegangen." }
+  - type: { en: "I didn't know she had moved.", sv: "Jag visste inte att hon hade flyttat.", accept: ["Jag visste inte hon hade flyttat.", "Jag visste inte att hon flyttat."], note: "*dass sie umgezogen war* – **hade flyttat**." }
+  - listen: { sv: "Han sa att han hade glömt det.", en: "He said he had forgotten it.", de: "Er sagte, dass er es vergessen hatte." }
+  - speak: { en: "Since I hadn't slept, I was tired.", sv: "Eftersom jag inte hade sovit, var jag trött.", accept: ["Eftersom jag inte hade sovit, så var jag trött.", "Jag var trött eftersom jag inte hade sovit.", "Eftersom jag inte sovit, var jag trött.", "Jag var trött eftersom jag inte sovit."], note: "BIFF: **inte hade**. Then **var jag**." }
+  - type: { en: "We hadn't paid.", sv: "Vi hade inte betalat.", note: "**inte** right after **hade**." }
+  - read: { sv: "Varför hade ingen sagt något?", en: "Why had nobody said anything?", de: "Warum hatte niemand etwas gesagt?" }
+  - speak: { en: "Had you eaten?", sv: "Hade du ätit?", accept: ["Hade ni ätit?"], note: "Question: **hade** first." }
+  - type: { en: "We'd never been there before.", sv: "Vi hade aldrig varit där förut.", accept: ["Vi hade aldrig varit där tidigare.", "Vi hade aldrig varit där.", "Där hade vi aldrig varit förut."], note: "*noch nie gewesen* – **hade aldrig varit**." }
+  - listen: { sv: "Det hade jag inte tänkt på.", en: "I hadn't thought of that.", de: "Daran hatte ich nicht gedacht." }
+  - type: { en: "We had no money.", sv: "Vi hade inga pengar.", accept: ["Vi hade inte några pengar."], note: "**hade** + a thing = just *had*." }
+  - speak: { en: "She'd had a long day.", sv: "Hon hade haft en lång dag.", note: "*had had* = **hade haft** – like *hatte gehabt*." }
+  - read: { sv: "Hon hade glömt sin telefon hemma.", en: "She had left her phone at home.", de: "Sie hatte ihr Handy zu Hause vergessen.", note: "Her own phone: **sin**." }
+  - listen: { sv: "Jag hade inte hunnit äta.", en: "I hadn't had time to eat.", de: "Ich war nicht zum Essen gekommen.", note: "**hinna** = to have time to." }
+  - type: { en: "I'd just gotten home when she called.", sv: "Jag hade precis kommit hem när hon ringde.", accept: ["Jag hade just kommit hem när hon ringde."], note: "**precis** after **hade**, like **inte**." }
+  - read: { sv: "Vi hade inga pengar, så vi stannade hemma.", en: "We had no money, so we stayed home.", de: "Wir hatten kein Geld, also sind wir zu Hause geblieben." }
+  - speak: { en: "I had forgotten her name.", sv: "Jag hade glömt hennes namn.", note: "*vergessen* → **glömt**." }
+
+patterns:
+  - id: pluperfect
+    title: "Pluperfect: always hade + -t / -it"
+    md: "**hade** + the form after **har** – even for *war gekommen*: hade ät**it** · hade köp**t** · hade **gått** · hade **varit**."
+    sentences:
+      - { sv: "Jag hade ätit.", en: "I had eaten." }
+      - { sv: "Vi hade redan ätit.", en: "We had already eaten.", accept: ["Vi hade ätit redan."] }
+      - { sv: "Hon hade gått hem.", en: "She had gone home.", accept: ["Hon hade åkt hem."] }
+      - { sv: "Han hade kommit hem.", en: "He had come home." }
+      - { sv: "Det hade blivit sent.", en: "It had gotten late." }
+      - { sv: "Vad hade hänt?", en: "What had happened?" }
+      - { sv: "Hon hade aldrig varit där.", en: "She had never been there.", accept: ["Där hade hon aldrig varit."] }
+      - { sv: "Jag hade inte sett filmen.", en: "I hadn't seen the film." }
+      - { sv: "Hade du hört det?", en: "Had you heard that?", accept: ["Hade ni hört det?", "Hade du hört det där?", "Hade ni hört det där?"] }
+      - { sv: "När jag kom, hade de redan ätit.", en: "When I came, they had already eaten.", accept: ["När jag kom, så hade de redan ätit.", "När jag kom, då hade de redan ätit.", "När jag kom, hade de ätit redan.", "De hade redan ätit när jag kom.", "De hade ätit redan när jag kom."] }
+      - { sv: "När vi kom dit, hade filmen redan börjat.", en: "When we got there, the film had already started.", accept: ["När vi kom dit, så hade filmen redan börjat.", "När vi kom dit, då hade filmen redan börjat.", "När vi kom fram, hade filmen redan börjat.", "Filmen hade redan börjat när vi kom dit.", "Filmen hade redan börjat när vi kom fram."] }
+      - { sv: "Jag hade precis kommit hem när hon ringde.", en: "I'd just gotten home when she called.", accept: ["Jag hade just kommit hem när hon ringde."] }
+      - { sv: "Han sa att han hade glömt det.", en: "He said he had forgotten it.", accept: ["Han sade att han hade glömt det.", "Han sa han hade glömt det.", "Han sade han hade glömt det.", "Han sa att han glömt det.", "Han sade att han glömt det."] }
+      - { sv: "Jag visste inte att hon hade flyttat.", en: "I didn't know she had moved.", accept: ["Jag visste inte hon hade flyttat.", "Jag visste inte att hon flyttat."] }
+      - { sv: "Jag trodde att du hade gått hem.", en: "I thought you had gone home.", accept: ["Jag trodde du hade gått hem.", "Jag trodde att du gått hem.", "Jag trodde att ni hade gått hem.", "Jag trodde ni hade gått hem.", "Jag trodde att du hade åkt hem.", "Jag trodde du hade åkt hem."] }
+      - { sv: "Jag hade köpt en katt.", en: "I had bought a cat." }
+      - { sv: "Hon hade haft en lång dag.", en: "She'd had a long day." }
+      - { sv: "Vi hade aldrig varit där förut.", en: "We'd never been there before.", accept: ["Vi hade aldrig varit där tidigare.", "Där hade vi aldrig varit förut."] }
+      - { sv: "Alla hade gått hem.", en: "Everyone had gone home.", accept: ["Alla hade åkt hem."] }
+      - { sv: "Det hade jag inte tänkt på.", en: "I hadn't thought of that.", accept: ["Jag hade inte tänkt på det."] }
+
+addSentences:
+  biff:
+    - { sv: "Hon sa att hon inte hade sovit.", en: "She said she hadn't slept.", accept: ["Hon sade att hon inte hade sovit.", "Hon sa hon inte hade sovit.", "Hon sade hon inte hade sovit.", "Hon sa att hon inte sovit.", "Hon sade att hon inte sovit."] }
+  sub-first:
+    - { sv: "Eftersom jag inte hade sovit, var jag trött.", en: "Since I hadn't slept, I was tired.", accept: ["Eftersom jag inte hade sovit, så var jag trött.", "Eftersom jag inte sovit, var jag trött."] }

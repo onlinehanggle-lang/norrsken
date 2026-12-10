@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M24 62l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5ZM124 60l2 5 5 2-5 2-2 5-2-5-5-2 5-2ZM226 184l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<path d="M188 62v-8M188 154v8M142 108h-8M234 108h8M155.5 75.5l-5.7-5.7M220.5 140.5l5.7 5.7M155.5 140.5l-5.7 5.7M220.5 75.5l5.7-5.7" stroke="#FFD66B" stroke-width="4"/>
+<circle cx="188" cy="108" r="40" fill="#FFF4E0" stroke="#FFD66B" stroke-width="5"/>
+<circle cx="188" cy="108" r="33" fill="#1B1F3B" stroke="#1B1F3B"/>
+<path d="M217 70l3 6 6 3-6 3-3 6-3-6-6-3 6-3Z" fill="#FFFFFF" stroke="#FFD66B" stroke-width="2"/>
+<path d="M40 216Q36 176 80 172Q124 176 120 216Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M58 216Q58 194 80 192Q102 194 102 216" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<g transform="translate(-4.5 60.2) scale(.66)" stroke-width="4.5">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 145v4M139 145v4" stroke="#1B1F3B" stroke-width="10"/>
+<g fill="#FFFFFF" stroke="#1B1F3B" stroke-width="4"><circle cx="115" cy="108" r="10"/><circle cx="141" cy="108" r="10"/></g>
+<path d="M119 104h0M145 104h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M102 86q10-9 20-3M134 83q10-6 20 3" stroke="#5E3A22"/>
+<ellipse cx="128" cy="172" rx="10" ry="12" fill="#FF6B81" stroke="#5E3A22"/>
+<path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
+</g>
+<path d="M30 12H226Q240 12 240 26V36Q240 50 226 50H80L64 78L64 50H30Q16 50 16 36V26Q16 12 30 12Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="37" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="#1B1F3B" text-anchor="middle">Totale Finsternis!</text>
+</svg>

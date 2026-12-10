@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M84 214Q80 172 110 166Q132 158 154 166Q184 172 180 214Z" fill="#6BCB77" stroke="#3A8A45"/>
+<g transform="translate(42.4 27) scale(.7)" stroke-width="4.3" fill="#6BCB77" stroke="#3A8A45">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z"/>
+<path d="M77.5 110.8a16 9-25 1 0 29-13.6a16 9-25 1 0-29 13.6M149.5 97.2a16 9 25 1 0 29 13.6a16 9 25 1 0-29-13.6"/>
+<path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z"/>
+<path d="M116 108h0M140 108h0M117 158v6M139 158v6" stroke-width="11"/>
+<path d="M108 88q4 4 8 0M136 84q4 4 8 0M114 124q4 4 8 0M70 72q4 4 8 0M176 68q4 4 8 0" fill="none"/>
+</g>
+<rect x="106" y="180" width="52" height="34" rx="4" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M90 98q6-8 12-2q-6 6-12 2ZM86 118q6-6 12 0q-6 6-12 0Z" fill="#6BCB77" stroke="#3A8A45" stroke-width="2"/>
+<g transform="translate(-26.6 102.8) scale(.52)" stroke-width="5.8">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M121 110h0M143 110h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M118 124q11 10 22 0Z" fill="#FF6B81" stroke="#B83A50"/>
+</g>
+<path d="M104 116L80 150L62 168M110 126L80 150L66 178" stroke="#7680A8" stroke-width="7"/>
+<path d="M104 116L80 150L62 168M110 126L80 150L66 178" stroke="#B8C0E0" stroke-width="3"/>
+<path d="M30 190Q46 180 60 168M50 194Q58 186 66 178" fill="none" stroke="#1E8F70" stroke-width="10"/>
+<path d="M30 190Q46 180 60 168M50 194Q58 186 66 178" fill="none" stroke="#3DDBB0" stroke-width="5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="62" cy="167" r="5"/><circle cx="67" cy="178" r="5"/></g>
+<path d="M198 214Q196 140 222 134Q244 140 242 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<circle cx="222" cy="116" r="15" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M211 103Q211 86 222 86Q233 86 233 103ZM180 214Q180 178 198 174Q216 178 216 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<ellipse cx="222" cy="103" rx="20" ry="5" fill="#FFD66B" stroke="#C79A2E"/>
+<rect x="200" y="110" width="22" height="15" rx="3" fill="#2A3366" stroke="#1B1F3B"/>
+<circle cx="207" cy="117.5" r="4.5" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M192 96l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="203" cy="127" r="5"/><circle cx="198" cy="160" r="13"/></g>
+<path d="M185 157Q186 143 198 143Q210 143 211 157ZM198 155h16" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M194 162h0M203 162h0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M198.5 169v1" stroke="#B83A50" stroke-width="6"/>
+</g>
+<path d="M28 14H228Q242 14 242 28V34Q242 48 228 48H222L214 78L204 48H28Q14 48 14 34V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="128" y="37.5" font-size="18.5">Das 8. Weltwunder!</text>
+<text x="132" y="209" font-size="33">8.</text>
+</g>
+</svg>

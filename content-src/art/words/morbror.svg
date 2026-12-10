@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="102" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-15.4 79.3) scale(.62)" stroke-width="4.8">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M110 112q6-7 12 0M134 112q6-7 12 0" fill="none" stroke="#1B1F3B"/>
+<path d="M116 122h24q-2 14-12 14t-12-14Z" fill="#FF6B81" stroke="#B83A50"/>
+</g>
+<path d="M44 190Q30 172 30 148M84 190Q98 172 100 148" fill="none" stroke="#1E8F70" stroke-width="12"/>
+<path d="M44 190Q30 172 30 148M84 190Q98 172 100 148" fill="none" stroke="#3DDBB0" stroke-width="6"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="30" cy="145" r="6"/><circle cx="100" cy="145" r="6"/></g>
+<path d="M62 106C56 98 50 92 54 86C57 82 62 84 62 88C62 84 67 82 70 86C74 92 68 98 62 106Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<g transform="translate(58.2 15.1) scale(.92)" stroke-width="3.3">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M88 200q2-9 12-9M110 214q0-9 10-10M136 212q4-8 12-6M94 176q6-6 14-2" fill="none" stroke="#3A8A45" stroke-width="4"/>
+<path d="M98 188h0M122 204h0M148 207h0M104 166h0" stroke="#FFFFFF" stroke-width="14"/>
+<path d="M98 188h0M122 204h0M148 207h0M104 166h0" stroke="#FFD66B" stroke-width="5"/>
+<path d="M140 190l6-26 12 2-4 24ZM150 190l14-22 10 6-12 16Z" fill="#6BCB77" stroke="#3A8A45" stroke-width="2.5"/>
+<path d="M136 190h28v14h-28Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M108 154L128 178L148 154L140 168L128 172L116 168Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 104C92 80 102 62 124 58C132 42 160 42 166 58C170 68 164 78 158 80C162 88 162 96 159 104C150 92 138 88 126 88C112 88 104 94 97 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M104 102h20v6q-10 12-20 0ZM132 102h20v6q-10 12-20 0ZM124 104h8M104 104l-6-2M152 104l6-2" fill="#2A3366" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M109 105l5 3M137 105l5 3" stroke="#5BC8F5" stroke-width="2.5"/>
+<path d="M112 124q16 22 32 0Z" fill="#FFFFFF" stroke="#B5835A"/>
+<path d="M112 122q16-10 32 0q-16 6-32 0Z" fill="#F2CF6B" stroke="#B08F2E" stroke-width="2.5"/>
+</g>
+<path d="M144 180Q130 168 128 146" fill="none" stroke="#B83A50" stroke-width="15"/>
+<path d="M144 180Q130 168 128 146" fill="none" stroke="#FF6B81" stroke-width="9"/>
+<g fill="#6BCB77" stroke="#3A8A45" stroke-width="2"><rect x="104" y="112" width="20" height="32" rx="2" transform="rotate(-30 126 144)"/><rect x="116" y="110" width="20" height="32" rx="2"/><rect x="126" y="112" width="20" height="32" rx="2" transform="rotate(30 126 144)"/></g>
+<circle cx="128" cy="144" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M28 14H137Q151 14 151 28V52Q151 66 137 66H136L150 100L116 66H28Q14 66 14 52V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="126" y="132" font-size="16" fill="#3A8A45">$</text>
+<text x="82" y="37" font-size="21">Onkel aus</text>
+<text x="82" y="59" font-size="21">Amerika!</text>
+</g>
+</svg>

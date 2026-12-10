@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="118" cy="220" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M42 214Q38 172 106 164Q174 172 170 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M106 170V214" stroke="#2A86B5"/>
+<path d="M97 190h0M97 204h0" stroke="#FFFFFF" stroke-width="6"/>
+<g fill="#F6CFA8" stroke="#B5835A">
+<circle cx="66" cy="132" r="9"/>
+<ellipse cx="156" cy="126" rx="24" ry="33"/>
+</g>
+<path d="M158 100q19 3 16 26q-2 16-14 22" fill="none" stroke="#B5835A"/>
+<ellipse cx="162" cy="128" rx="6" ry="9" fill="#5E3A22"/>
+<circle cx="106" cy="128" r="40" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M69 112C69 91 85 83 93 88M143 112C143 91 127 83 119 88" fill="none" stroke="#B8C0E0" stroke-width="8"/>
+<path d="M74 139C74 181 138 181 138 139C130 152 119 149 106 149C93 149 82 152 74 139Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M90 149q8-6 16-2q8-4 16 2" fill="none" stroke="#7680A8"/>
+<path d="M83 120h16M113 120h16" stroke="#B5835A" stroke-width="2.5"/>
+<path d="M96 124v3M126 124v3" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M79 125a12 12 0 1 0 24 0a12 12 0 1 0-24 0M109 125a12 12 0 1 0 24 0a12 12 0 1 0-24 0M103 125h6" fill="none" stroke="#2A3366" stroke-width="2"/>
+<path d="M78 106l18 5M134 106l-18 5" stroke="#7680A8"/>
+<path d="M162 130C182 133 186 110 201 104" fill="none" stroke="#B0538A" stroke-width="15"/>
+<path d="M162 130C182 133 186 110 201 104" fill="none" stroke="#F38BC2" stroke-width="9"/>
+<path d="M175 122l3 8M187 112l6 5" stroke="#B0538A" stroke-width="2"/>
+<circle cx="205" cy="99" r="11" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M199 97q2.5-3 5 0M207 94q2.5-3 5 0" fill="none" stroke="#1B1F3B" stroke-width="2"/>
+<ellipse cx="209" cy="104" rx="2.8" ry="3.4" fill="#B83A50"/>
+<path d="M213 68V48L231 42V62M190 80V62q10 4 7 13" fill="none" stroke="#C79A2E"/>
+<path d="M213 48L231 42" stroke="#C79A2E" stroke-width="6"/>
+<g fill="#FFD66B" stroke="#C79A2E" stroke-width="2">
+<ellipse cx="208" cy="69" rx="6" ry="4.6" transform="rotate(-20 208 69)"/>
+<ellipse cx="226" cy="63" rx="6" ry="4.6" transform="rotate(-20 226 63)"/>
+<ellipse cx="185" cy="81" rx="6" ry="4.6" transform="rotate(-20 185 81)"/>
+</g>
+</g>
+<path d="M28 14H144Q158 14 158 28V42Q158 56 144 56H84L72 74L66 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="86" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Ohrwurm!</text>
+</svg>

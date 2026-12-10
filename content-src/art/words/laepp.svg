@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="116" cy="221" rx="86" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(110 124) scale(1.2) translate(-128 -110)" stroke-width="2.5">
+<path d="M80 184Q78 158 128 152Q178 158 176 184Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M117 105v5M139 105v5" stroke="#1B1F3B" stroke-width="5.5"/>
+<path d="M110 99l8-3M146 99l-8-3" stroke="#B08F2E" stroke-width="2"/>
+<path d="M120 119q8-3 16 0" stroke="#B83A50" stroke-width="2"/>
+<path d="M107 117h0M149 117h0" stroke="#F38BC2" stroke-width="7" opacity=".45"/>
+<ellipse cx="128" cy="128" rx="16" ry="9.5" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M119 125q5-3 10-2" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M110 112q3 4 0 6q-3-2 0-6Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="1.6"/>
+</g>
+<path d="M136 138l8-4M138 148h9M136 158l8 4" stroke="#FFD66B"/>
+<path d="M152 146Q172 136 170 116Q168 100 186 98" stroke="#B8C0E0" stroke-width="2" stroke-dasharray="2 7"/>
+<g fill="#FFFFFF" stroke="#AEB6D9"><ellipse cx="200" cy="80" rx="8" ry="11" transform="rotate(-30 200 80)"/><ellipse cx="213" cy="82" rx="7" ry="10" transform="rotate(20 213 82)"/></g>
+<ellipse cx="205" cy="96" rx="15" ry="11" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M199 88v16M208 88v16" stroke="#1B1F3B" stroke-width="4"/>
+<path d="M190 96h-6" stroke="#1B1F3B"/>
+<path d="M215 93h0" stroke="#1B1F3B" stroke-width="4"/>
+<path d="M66 14H222Q236 14 236 28V38Q236 52 222 52H100L84 68L86 52H66Q52 52 52 38V28Q52 14 66 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="144" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Dicke Lippe!</text>
+</svg>

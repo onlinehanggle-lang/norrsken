@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="126" y="160" width="108" height="54" rx="5" fill="#B8C0E0" stroke="#7680A8"/>
+<rect x="140" y="167" width="80" height="41" rx="4" fill="#FFD66B" stroke="#C79A2E"/>
+<rect x="136" y="154" width="88" height="10" rx="5" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M146 158Q146 124 180 124Q214 124 214 158Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M156 146q2-10 12-13" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M150 112l-7-7M210 112l7-7M138 132h-9M222 132h9" stroke="#FFD66B"/>
+<g transform="translate(-15.8 45.3) scale(.78)" stroke-width="3.9">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M106 128q8-8 16 0M134 128q8-8 16 0" stroke="#1B1F3B"/>
+<path d="M104 112l14 5M152 112l-14 5" stroke="#8F3A1C"/>
+<path d="M112 140h32q-2 16-16 16t-16-16Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M115 143h26" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M104 140h0M152 140h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+</g>
+<path d="M102 184Q146 176 172 130" stroke="#C79A2E" stroke-width="12"/>
+<path d="M102 184Q146 176 172 130" stroke="#FFD66B" stroke-width="7"/>
+<circle cx="176" cy="124" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<path d="M28 14H202Q216 14 216 28V36Q216 50 202 50H92L82 84L74 50H28Q14 50 14 36V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="115" y="39.5" font-size="21">Nicht drücken!</text>
+<text x="180" y="185" font-size="18">TRYCK</text>
+<text x="180" y="203" font-size="18">INTE!</text>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="136" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="134" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g fill="#9C6440" stroke="#5E3A22">
+<ellipse cx="212" cy="66" rx="12" ry="32" transform="rotate(24 212 66)"/>
+<path d="M144 94L134 70l5 3 4-6 4 5 5-5 3 6 4-2L166 92Z"/>
+<path d="M128 214C116 178 128 140 172 136C216 140 226 178 214 214Z"/>
+<ellipse cx="172" cy="112" rx="36" ry="31"/>
+</g>
+<ellipse cx="212" cy="68" rx="5" ry="22" fill="#C98B4A" stroke="#C98B4A" transform="rotate(24 212 68)"/>
+<path d="M146 98q2-10 12-14M138 176q2-18 14-24M200 156q8 8 8 24" stroke="#C98B4A" stroke-width="4"/>
+<path d="M172 143L150 132L152 154ZM172 143L194 132L192 154Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<circle cx="172" cy="143" r="6" fill="#3DDBB0" stroke="#1E8F70"/>
+<g fill="#FFF4E0" stroke="#5E3A22" stroke-width="2"><ellipse cx="158" cy="108" rx="6" ry="7"/><ellipse cx="186" cy="108" rx="6" ry="7"/></g>
+<path d="M159 110h0M187 110h0" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M168 120h8l-4 5ZM172 125v4M164 128q8 6 16 0M146 122l-14-2M146 128l-14 4M198 122l14-2M198 128l14 4" stroke="#5E3A22" stroke-width="2.5"/>
+<g transform="translate(74 146) scale(.76)" stroke-width="3.9">
+<path d="M-34 90Q-36 48 0 42Q36 48 34 90Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="-32" cy="-40" r="14"/><circle cx="32" cy="-40" r="14"/></g>
+<circle r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M-35-6C-36-32-18-40 0-40C18-40 36-32 35-6C28-20 16-24 0-24C-16-24-28-20-35-6Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M-20 2q7-8 14 0M6 2q7-8 14 0" stroke="#1B1F3B"/>
+<path d="M-25 14h0M25 14h0" stroke="#F38BC2" stroke-width="14" opacity=".6"/>
+<path d="M-11 12q11 16 22 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<g transform="translate(-29 28) rotate(-120)">
+<path d="M-16 20C-18-18-12-52 0-52S18-18 16 20l-5 5-5-5-6 5-6-5-5 5Z" fill="#9C6440" stroke="#5E3A22"/>
+<path d="M0-42V8" stroke="#C98B4A" stroke-width="9"/>
+</g>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="-28" cy="37" r="10"/><circle cx="-50" cy="48" r="10"/></g>
+</g>
+<path d="M92 170h0M100 178h0M90 182h0M104 166h0" stroke="#5E3A22" stroke-width="5"/>
+<path d="M28 14h169q14 0 14 14v8q0 14-14 14h-121l-6 18-12-18h-30q-14 0-14-14v-8q0-14 14-14z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="112" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Erst die Ohren!</text>
+</g>
+</svg>

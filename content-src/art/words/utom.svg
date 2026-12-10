@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient>
+<g id="p"><path d="M0-28C6-28 7-21 5-15C3-10 3-7 7-1C12 7 12 19 7 27Q0 30-7 27C-12 19-12 7-7-1C-3-7-3-10-5-15C-7-21-6-28 0-28Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/><path d="M-4-12H4M-4-7H4" stroke="#FF6B81" stroke-width="2.5" stroke-linecap="butt"/></g></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<use href="#p" transform="translate(44 112) rotate(-60)"/>
+<use href="#p" transform="translate(74 86) rotate(-25)"/>
+<use href="#p" transform="translate(190 88) rotate(30)"/>
+<use href="#p" transform="translate(210 122) rotate(65)"/>
+<use href="#p" transform="translate(46 166) rotate(-105)"/>
+<use href="#p" transform="translate(210 168) rotate(110)"/>
+<use href="#p" transform="translate(82 206) rotate(-90)"/>
+<use href="#p" transform="translate(180 206) rotate(90)"/>
+<path d="M98 124q-7 9-2 18M158 118q7 9 2 18" stroke="#B8C0E0"/>
+<g transform="translate(128 158) rotate(-7)">
+<path d="M0-53.2C11.4-53.2 13.3-39.9 9.5-28.5C5.7-19 5.7-13.3 13.3-1.9C22.8 13.3 22.8 36.1 13.3 51.3Q0 57-13.3 51.3C-22.8 36.1-22.8 13.3-13.3-1.9C-5.7-13.3-5.7-19-9.5-28.5C-13.3-39.9-11.4-53.2 0-53.2Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M-6-21H6M-6-15H6" stroke="#FF6B81" stroke-width="4" stroke-linecap="butt"/>
+<path d="M-7 9v4M7 9v4" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M-6 26q3-3 6 0t6 0" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M18-46q4 6 0 9q-4-3 0-9Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<circle cx="226" cy="200" r="15" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M220 195h0M228 193h0M224 202h0" stroke="#5A47B8" stroke-width="5"/>
+<path d="M30 12H226Q240 12 240 26V38Q240 52 226 52H138L128 74L122 52H30Q16 52 16 38V26Q16 12 30 12Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Alle außer einem!</text>
+</svg>

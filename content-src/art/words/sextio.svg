@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="100" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M104 130H152L204 214H52Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M93.6 147h0M83.2 164h0M72.8 181h0M62.4 198h0M162.4 147h0M172.8 164h0M183.2 181h0M193.6 198h0" stroke="#FFD66B" stroke-width="6"/>
+<path d="M36 96l3 8 8 3-8 3-3 8-3-8-8-3 8-3ZM220 82l3 8 8 3-8 3-3 8-3-8-8-3 8-3ZM218 140l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M121 184L127 207M135 184L132 204" stroke="#B5835A" stroke-width="9"/>
+<path d="M121 184L127 207M135 184L132 204" stroke="#F6CFA8" stroke-width="5"/>
+<g fill="#FF6B81" stroke="#B83A50">
+<ellipse cx="126" cy="209" rx="7" ry="4"/><ellipse cx="135" cy="205" rx="7" ry="4"/>
+<path d="M108 186Q108 140 116 114Q128 106 140 114Q148 140 148 186Z"/>
+</g>
+<path d="M112 122L148 160" stroke="#AEB6D9" stroke-width="32" stroke-linecap="butt"/>
+<path d="M112 122L148 160" stroke="#FFFFFF" stroke-width="26" stroke-linecap="butt"/>
+<path d="M116 118Q98 128 100 140Q104 148 113 150M140 118Q156 108 160 90" stroke="#B5835A" stroke-width="9"/>
+<path d="M116 118Q98 128 100 140Q104 148 113 150M140 118Q156 108 160 90" stroke="#F6CFA8" stroke-width="5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="114" cy="150" r="5"/><circle cx="161" cy="86" r="6"/><rect x="122" y="102" width="12" height="12" rx="5"/><circle cx="128" cy="90" r="20"/></g>
+<path d="M106 96C96 96 96 86 104 86C100 62 116 55 128 55C140 55 156 62 152 86C160 86 160 96 150 96C148 82 140 75 128 75C116 75 108 82 106 96Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M112 70q6-7 14-5M132 63q9-1 13 7" stroke="#7680A8" stroke-width="2.5"/>
+<path d="M121 91h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M131 92q4-4 8 0M117 87l-3-2M139 88l3-2" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M121 99q7 7 14 0q-7 2-14 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M115 97h0M141 97h0" stroke="#F38BC2" stroke-width="7" opacity=".6"/>
+<path d="M120 110h0M124 113h0M128 114h0M132 113h0M136 110h0" stroke="#FFFFFF" stroke-width="4.5"/>
+</g>
+<path d="M28 14H150Q164 14 164 28V36Q164 50 150 50H112L104 66L94 50H28Q14 50 14 36V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="89" y="39.5" font-size="21">60 &amp; sexy!</text>
+<text x="130" y="150.5" font-size="27" transform="rotate(46.5 130 141)">60</text>
+</g>
+</svg>

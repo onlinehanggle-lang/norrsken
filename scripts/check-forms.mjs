@@ -33,9 +33,17 @@ const RARE_BUT_RIGHT = new Set([
   'mints', 'hjärtana', 'ledset', 'samhällena', 'situationerna', 'tv:n', 'tv:ar', 'tv:arna', 'tv-apparaterna',
   'middagarna', 'exemplen', 'meningarna', 'munnarna', 'sanningarna', 'språken', 'solarna', 'sorterna',
   'åldrarna', 'intressena', 'lägena', 'käftarna', 'ursäktat', 'metern', 'metrarna', 'meterna', 'riksdagar', 'riksdagarna',
+  'aningarna', 'bröden', 'eftermiddagar', 'erfarenheterna', 'faktumen', 'farbröderna', 'farfadern', 'farfäder', 'farfäderna', 'farmodern',
+  'farmödrar', 'farmödrarna', 'fastern', 'fastrarna', 'frukostar', 'frukostarna', 'förmiddagar', 'förmiddagarna', 'glassar', 'glassarna',
+  'grönsaken', 'halsarna', 'himlarna', 'höstar', 'höstarna', 'innehållit', 'juicer', 'juicerna', 'jularna', 'kommuner',
+  'kommunerna', 'kulturerna', 'luncherna', 'magarna', 'morbrodern', 'morbröderna', 'morfadern', 'morfäder', 'morfäderna', 'mormödrarna',
+  'mostrarna', 'nackarna', 'näsorna', 'ostarna', 'potatisarna', 'presidenterna', 'ryggarna', 'salladerna', 'släkter', 'släkterna',
+  'soppor', 'sopporna', 'spridde', 'stöden', 'syskonet', 'tårtorna', 'utvecklingar', 'utvecklingarna', 'vinerna', 'vårar',
+  'vårarna',
 ]);
 // Adjectives that never take -t or -a.
-const INDECLINABLE = new Set(['bra', 'udda', 'extra', 'olika', 'nära', 'enda', 'nästa', 'sista', 'fel', 'förra', 'kul', 'vidare']);
+const INDECLINABLE = new Set(['bra', 'udda', 'extra', 'olika', 'nära', 'enda', 'nästa', 'sista', 'fel', 'förra', 'kul', 'vidare',
+  'annorlunda', 'spännande', 'rosa', 'lila', 'orange']);
 
 let issues = 0;
 for (const L of levels) {

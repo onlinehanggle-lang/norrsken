@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M32 158Q20 170 22 186" fill="none" stroke="#C79A2E"/>
+<path d="M18 186l4 8 4-8Z" fill="#8A5A2A" stroke="#5E3A22" stroke-width="2"/>
+<path d="M46 176V212M64 180V212M98 180V212M114 176V212" stroke="#C79A2E" stroke-width="12"/>
+<path d="M46 176V212M64 180V212M98 180V212M114 176V212" stroke="#FFD66B" stroke-width="6"/>
+<ellipse cx="76" cy="164" rx="48" ry="24" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M50 156h0M76 172h0M98 154h0M60 176h0" stroke="#C98B4A" stroke-width="10"/>
+<path d="M104 160L184 82" stroke="#C79A2E" stroke-width="34"/>
+<path d="M104 160L184 82" stroke="#FFD66B" stroke-width="28"/>
+<path d="M114 150h0M170 96h0" stroke="#C98B4A" stroke-width="9"/>
+<path d="M106 127L137 159M122 111L153 143M138 96L169 127" stroke="#B83A50" stroke-width="19"/>
+<path d="M106 127L137 159M122 111L153 143M138 96L169 127" stroke="#FF6B81" stroke-width="13"/>
+<path d="M113 134l17 17M129 118l17 17M145 103l17 17" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M153 142Q186 148 180 188Q176 214 206 208Q236 200 218 186Q200 178 196 196Q194 212 226 212" fill="none" stroke="#B83A50" stroke-width="16"/>
+<path d="M153 142Q186 148 180 188Q176 214 206 208Q236 200 218 186Q200 178 196 196Q194 212 226 212" fill="none" stroke="#FF6B81" stroke-width="10"/>
+<path d="M188 160l8-4M181 182l9 1M210 205l3 8M197 200l-7 6" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M176 56V42M196 56V42" stroke="#C79A2E" stroke-width="5"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><circle cx="176" cy="40" r="6"/><circle cx="196" cy="40" r="6"/></g>
+<g fill="#FFD66B" stroke="#C79A2E">
+<ellipse cx="160" cy="64" rx="12" ry="6" transform="rotate(-20 160 64)"/><ellipse cx="214" cy="64" rx="12" ry="6" transform="rotate(20 214 64)"/>
+<ellipse cx="186" cy="76" rx="26" ry="22"/>
+</g>
+<ellipse cx="196" cy="94" rx="18" ry="13" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M190 92h0M202 92h0" stroke="#C9B48F" stroke-width="5"/>
+<path d="M190 102q6-4 12 0" fill="none" stroke="#8A5A2A" stroke-width="2.5"/>
+<path d="M168 74q5 4 10 0M190 74q5 4 10 0" fill="none" stroke="#1B1F3B"/>
+<path d="M167 66l11-4M201 66l-11-4" stroke="#8A5A2A" stroke-width="2.5"/>
+<path d="M216 76q6 9 0 13q-6-4 0-13Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<path d="M28 12H146Q160 12 160 26V36Q160 50 146 50H138L156 64L116 50H28Q14 50 14 36V26Q14 12 28 12Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="87" y="38" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Mein Hals!</text>
+</svg>

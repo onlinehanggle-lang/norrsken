@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M14 152h12M14 168h14M16 184h10" stroke="#B8C0E0"/>
+<path d="M60 186L46 208M82 186L98 196L95 209M50 160L36 174L45 184M90 160L104 172L108 158" stroke="#1B1F3B" stroke-width="13"/>
+<path d="M60 186L46 208M82 186L98 196L95 209M50 160L36 174L45 184M90 160L104 172L108 158" stroke="#2A3366" stroke-width="7"/>
+<g fill="#3B2A20" stroke="#22160F"><ellipse cx="43" cy="211" rx="8" ry="4.5"/><ellipse cx="98" cy="212" rx="8" ry="4.5"/></g>
+<path d="M44 192Q42 158 70 150Q98 158 96 192Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M61 152L70 168L79 152Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M70 157v12" stroke="#1B1F3B" stroke-width="4"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><circle cx="45" cy="185" r="6"/><circle cx="108" cy="156" r="6"/></g>
+<g transform="translate(70 118) scale(.52) translate(-128 -130)" stroke-width="5.8">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/></g>
+<path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="128" cy="161" rx="24" ry="29" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 160v6M139 160v6" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M102 100h24v8a12 10 0 0 1-24 0ZM130 100h24v8a12 10 0 0 1-24 0ZM126 103h4" fill="#1B1F3B" stroke="#1B1F3B"/>
+<path d="M118 180h20" stroke="#5E3A22"/>
+<circle cx="160" cy="112" r="6" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M163 119q8 6 2 12t2 12t-2 12t2 12t-2 12" stroke="#B8C0E0" stroke-width="3.8"/>
+</g>
+<g fill="#2A3366" stroke="#1B1F3B"><circle cx="140" cy="200" r="12"/><circle cx="204" cy="190" r="22"/></g>
+<circle cx="204" cy="190" r="12" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M140 200L156 170M150 182L198 158M194 140L204 190M194 140H182" stroke="#B83A50" stroke-width="9"/>
+<path d="M140 200L156 170M150 182L198 158M194 140L204 190M194 140H182" stroke="#FF6B81" stroke-width="4"/>
+<path d="M138 170Q136 136 160 132Q182 136 180 170Z" fill="#FFD66B" stroke="#C79A2E"/>
+<ellipse cx="156" cy="169" rx="12" ry="5" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M164 164L188 158L208 192M168 144Q178 150 184 141" stroke="#B5835A" stroke-width="13"/>
+<path d="M164 164L188 158L208 192M168 144Q178 150 184 141" stroke="#F6CFA8" stroke-width="7"/>
+<ellipse cx="210" cy="196" rx="9" ry="5" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="184" cy="140" r="6" fill="#F6CFA8" stroke="#B5835A"/>
+<g transform="translate(160 112) scale(.55) translate(-128 -124)" stroke-width="5.5">
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 128h0M141 128h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M116 142q12 12 24 0Z" fill="#FF6B81" stroke="#B83A50"/>
+</g>
+</g>
+<path d="M32 14H224Q238 14 238 28V40Q238 54 224 54H86L72 76L70 54H32Q18 54 18 40V28Q18 14 32 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Frau Präsidentin!</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="142" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M14 120Q26 112 38 120T62 120T86 120T110 120T134 120T158 120T182 120T206 120T230 120Q236 116 242 120V170H14Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M14 208V166Q60 152 128 160T242 154V208Q242 214 236 214H20Q14 214 14 208Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M16 164q10-8 20-2t20-4t20 0" stroke="#FFFFFF" stroke-width="5"/>
+<g transform="rotate(-8 112 176)">
+<path d="M54 150H136Q148 150 154 162H178V184H154Q148 200 136 200H54Q40 200 40 186V164Q40 150 54 150Z" fill="#6BCB77" fill-opacity=".45" stroke="#3A8A45"/>
+<path d="M62 162H124V188H62Q56 175 62 162Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<ellipse cx="124" cy="175" rx="6" ry="13" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M124 172q3 3 0 6" stroke="#C9B48F" stroke-width="2"/>
+<path d="M93 163V187" stroke="#FF6B81" stroke-width="6"/>
+<path d="M93 175l-9-8v16ZM93 175l9-8v16Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M52 157H134" stroke="#FFFFFF" stroke-width="3" opacity=".8"/>
+<rect x="176" y="164" width="15" height="18" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+</g>
+<path d="M196 194l-10 10M204 198l-6 12M226 194l10 10M218 198l6 12" stroke="#B83A50" stroke-width="4"/>
+<path d="M198 176Q190 168 186 162M224 172Q230 160 228 146" stroke="#B83A50" stroke-width="10"/>
+<path d="M198 176Q190 168 186 162M224 172Q230 160 228 146" stroke="#FF6B81" stroke-width="4"/>
+<ellipse cx="212" cy="182" rx="24" ry="16" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M188 150Q176 156 180 168Q186 178 196 172L188 166L196 158Q194 148 188 150Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M228 126Q218 128 218 140Q220 150 230 150L232 140L240 142Q240 128 228 126Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M204 168V156M220 168V156" stroke="#B83A50"/>
+<g fill="#FFFFFF" stroke="#AEB6D9"><circle cx="204" cy="150" r="7"/><circle cx="220" cy="150" r="7"/></g>
+<path d="M201 151h0M217 151h0" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M204 186q8 5 16 0" stroke="#B83A50" stroke-width="2.5"/>
+</g>
+<path d="M40 14H220Q234 14 234 28V38Q234 52 220 52H214L216 74L196 52H40Q26 52 26 38V28Q26 14 40 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="130" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Flaschenpost!</text>
+</svg>

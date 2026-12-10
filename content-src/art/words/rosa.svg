@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".45"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="140" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="132" cy="220" rx="108" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g fill="#F38BC2" stroke="#B0538A">
+<rect x="104" y="108" width="128" height="104" rx="3"/>
+<path d="M94 114L168 68L242 114Z"/>
+</g>
+<path d="M136 116v92M168 116v92M200 116v92" stroke="#B0538A" stroke-width="2"/>
+<g fill="#FFFFFF" stroke="#B0538A" stroke-width="2"><circle cx="164" cy="150" r="7"/><circle cx="186" cy="150" r="7"/></g>
+<path d="M162 151h0M184 151h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M218 160q12-2 10-11t-10-4-2 8" stroke="#B0538A" stroke-width="3.5"/>
+<path d="M96 186H236M96 202H236" stroke="#B0538A" stroke-width="10"/>
+<path d="M96 186H236M96 202H236" stroke="#F38BC2" stroke-width="5"/>
+<path d="M110 174v38M154 174v38M198 174v38M236 174v38" stroke="#B0538A" stroke-width="11"/>
+<path d="M110 174v38M154 174v38M198 174v38M236 174v38" stroke="#F38BC2" stroke-width="6"/>
+<path d="M24 212q2-8 30-6q18-6 40 0q40-6 80 0q40-6 60 0q12 6 0 12q-100 8-204 0q-8-2-6-6Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M107 156v12a4 4 0 0 0 8 0v-12M119 152v8a3 3 0 0 0 6 0v-8" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M88 192L100 160" stroke="#8A5A2A" stroke-width="5"/>
+<path d="M100 160L112 156V124" stroke="#7680A8" stroke-width="4"/>
+<rect x="106" y="118" width="16" height="40" rx="6" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M82 214l-4-22h28l-4 22Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M79 194h26" stroke="#F38BC2" stroke-width="6"/>
+<g transform="translate(54 146) scale(.74)" stroke-width="4">
+<path d="M-34 90Q-36 48 0 42Q36 48 34 90Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="-32" cy="-40" r="14"/><circle cx="32" cy="-40" r="14"/></g>
+<circle r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M-35-6C-36-32-18-40 0-40C18-40 36-32 35-6C28-20 16-24 0-24C-16-24-28-20-35-6Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M-10 4h0M17 4h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M-20-8q6-4 12-2M8-12q7-6 14-2" stroke="#8F3A1C"/>
+<path d="M-4 22q6-5 12 0" stroke="#B5835A"/>
+<path d="M-24 16h0M-10 60h0M14 72h0M-18 76h0" stroke="#F38BC2" stroke-width="9"/>
+</g>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="86" cy="192" r="7"/></g>
+<path d="M28 14h182q14 0 14 14v10q0 14-14 14h-134l-14 20-4-20h-30q-14 0-14-14v-10q0-14 14-14z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="119" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Schweinchenrosa!</text>
+<text x="92" y="106" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="28" fill="#FFD66B">?</text>
+</g>
+</svg>

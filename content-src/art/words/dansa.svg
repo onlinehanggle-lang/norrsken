@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="218" rx="70" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M74 140Q62 156 74 172M184 138Q196 154 186 170" fill="none" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M114 150L86 144L54 128M128 156L131 184L128 210" fill="none" stroke="#B0538A" stroke-width="9"/>
+<path d="M114 150L86 144L54 128M128 156L131 184L128 210" fill="none" stroke="#F38BC2" stroke-width="4"/>
+<path d="M110 122C92 102 88 84 96 68C108 86 118 100 128 116ZM142 118C154 98 164 84 174 76C174 96 164 112 150 126Z" fill="#F38BC2" stroke="#B0538A"/>
+<ellipse cx="128" cy="134" rx="30" ry="20" transform="rotate(-12 128 134)" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M82 150Q94 136 108 144Q118 132 130 142Q142 132 152 144Q166 136 176 150Q160 166 130 164Q98 166 82 150Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M94 151q7-5 14 0M122 154q7-5 14 0M150 151q7-5 14 0" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M150 126C172 114 150 98 162 86" fill="none" stroke="#B0538A" stroke-width="13"/>
+<path d="M150 126C172 114 150 98 162 86" fill="none" stroke="#F38BC2" stroke-width="7"/>
+<circle cx="166" cy="82" r="12" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M176 78Q192 78 192 92Q186 86 177 88Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M191 88Q194 94 189 98Q188 92 184 89Z" fill="#2A3366" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M159 81q4 3 8 0M167 80l3-2" fill="none" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M210 124V104L228 99V119" fill="none" stroke="#C79A2E"/>
+<path d="M198 124a6 4.5 0 1 0 12 0a6 4.5 0 1 0-12 0ZM216 119a6 4.5 0 1 0 12 0a6 4.5 0 1 0-12 0Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M40 96l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5zM214 160l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M28 14H184Q198 14 198 28V40Q198 54 184 54H160L160 70L144 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="106" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Schwanensee!</text>
+</svg>

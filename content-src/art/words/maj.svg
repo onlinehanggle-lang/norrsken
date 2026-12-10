@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="142" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="96" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M170 206L184 60" stroke="#8A5A2A" stroke-width="8"/>
+<path d="M170 206L184 60" stroke="#C98B4A" stroke-width="3"/>
+<path d="M184 62Q202 52 218 62T240 66V106Q222 98 206 106T180 104Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M114 184L112 208M134 184L150 194L150 206" stroke="#1B1F3B" stroke-width="13"/>
+<path d="M114 184L112 208M134 184L150 194L150 206" stroke="#2A3366" stroke-width="7"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="108" cy="211" rx="10" ry="5.5"/><ellipse cx="154" cy="209" rx="10" ry="5.5"/></g>
+<path d="M146 162L166 150L176 130" stroke="#C79A2E" stroke-width="13"/>
+<path d="M146 162L166 150L176 130" stroke="#FFD66B" stroke-width="7"/>
+<circle cx="176" cy="128" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
+<g transform="translate(124 110) scale(.85) translate(-128 -124)" stroke-width="3.5">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84S164 92 163 118C156 104 144 100 128 100S100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M112 126v4M140 126v4" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M104 114l14 4M152 114l-14 4" stroke="#8F3A1C" stroke-width="3.5"/>
+<path d="M152 138h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<path d="M108 168L101 152" stroke="#C79A2E" stroke-width="13"/>
+<path d="M108 168L101 152" stroke="#FFD66B" stroke-width="7"/>
+<g transform="translate(122 134) rotate(8)">
+<path d="M0-6L-44-20V20L0 6Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<ellipse cx="-44" rx="7" ry="20" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M-24-13V13" stroke="#FF6B81" stroke-width="5"/>
+<path d="M-18 8v12" stroke="#7680A8" stroke-width="6"/>
+</g>
+<circle cx="101" cy="150" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M62 96l-10-6M58 114H44M62 132l-10 6" stroke="#FFD66B"/>
+</g>
+<path d="M28 14H180Q194 14 194 28V38Q194 52 180 52H76L64 74L60 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="104" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">Erster Mai!</text>
+</svg>

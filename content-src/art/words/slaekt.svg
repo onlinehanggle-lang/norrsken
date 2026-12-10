@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="84" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M110 214Q120 196 118 176H138Q136 196 146 214Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M36 156Q14 132 32 108Q30 80 60 76Q76 54 104 64Q128 50 152 64Q180 54 196 76Q226 80 224 108Q242 132 220 156Q212 182 182 178Q160 192 128 184Q96 192 74 178Q44 182 36 156Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M76 182H180" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M76 182H180" stroke="#C98B4A" stroke-width="3"/>
+<path d="M32 98a21 21 0 1 0 42 0a21 21 0 1 0-42 0M182 98a21 21 0 1 0 42 0a21 21 0 1 0-42 0M38 148a19 19 0 1 0 38 0a19 19 0 1 0-38 0M180 148a19 19 0 1 0 38 0a19 19 0 1 0-38 0" fill="#FFF4E0" stroke="#C79A2E" stroke-width="5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="53" cy="102" r="12"/><circle cx="199" cy="152" r="11"/></g>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="203" cy="102" r="12"/><circle cx="57" cy="152" r="11"/></g>
+<path d="M40 100C38 82 68 82 66 100Q53 90 40 100Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M191 98C191 84 215 84 215 98Q203 92 191 98Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M45 158C41 134 73 134 69 158Q69 146 57 144Q45 146 45 158Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M188 150C188 136 210 136 210 150Q199 144 188 150Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M46 103q3-3 6 0M55 103q3-3 6 0M196 103q3-3 6 0M205 103q3-3 6 0M50 153q3-3 6 0M59 153q3-3 6 0M192 153q3-3 6 0M201 153q3-3 6 0M47 109q6 5 12 0M197 110q6 5 12 0M51 159q6 5 12 0M193 159q6 5 12 0" fill="none" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M197 109q6-3 12 0" fill="none" stroke="#22160F"/>
+<path d="M108 164v16M120 166v16M136 166v16M148 164v16" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M94 156a10 10 0 0 1 0-20a12 12 0 0 1 18-12a12 12 0 0 1 32 0a12 12 0 0 1 18 12a10 10 0 0 1 0 20a12 12 0 0 1-18 12h-32a12 12 0 0 1-18-12Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M114 98Q98 88 90 98Q100 106 114 104ZM142 98Q158 88 166 98Q156 106 142 104Z" fill="#1B1F3B" stroke="#1B1F3B"/>
+<path d="M110 99q-8-3-14 0M146 99q8-3 14 0" fill="none" stroke="#F38BC2" stroke-width="2.5"/>
+<path d="M112 90Q128 82 144 90Q146 116 136 130Q128 136 120 130Q110 116 112 90Z" fill="#1B1F3B"/>
+<path d="M110 94a8 8 0 0 1 6-12a9 9 0 0 1 12-4a9 9 0 0 1 12 4a8 8 0 0 1 6 12Q128 88 110 94Z" fill="#2A3366" stroke="#1B1F3B"/>
+<circle cx="121" cy="104" r="5" fill="#FFFFFF"/>
+<path d="M122 104h0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M131 105q4-4 8 0" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M119 118q9 10 18 0Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+</g>
+<path d="M36 12H220Q234 12 234 26V36Q234 50 220 50H140L128 66L116 50H36Q22 50 22 36V26Q22 12 36 12Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="38" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Schwarzes Schaf!</text>
+</svg>

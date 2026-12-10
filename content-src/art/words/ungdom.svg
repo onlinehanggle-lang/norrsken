@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M14 179L242 227V232Q242 236 238 236H18Q14 236 14 232Z" fill="#6BCB77" stroke="#3A8A45"/>
+<ellipse cx="134" cy="205" rx="66" ry="6" transform="rotate(12 134 205)" fill="#0B1026" stroke="none" opacity=".45"/>
+<path d="M18 152l34 7M26 132l30 6M34 170l20 4" stroke="#B8C0E0" stroke-width="4"/>
+<g transform="translate(6 -8) rotate(12 128 170)">
+<path d="M108 126Q96 108 96 90M148 126Q162 108 164 88" stroke="#B5835A" stroke-width="14"/>
+<path d="M108 126Q96 108 96 90M148 126Q162 108 164 88" stroke="#F6CFA8" stroke-width="8"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="96" cy="85" r="7"/><circle cx="164" cy="83" r="7"/></g>
+<path d="M100 150Q100 120 128 118Q156 120 156 150Z" fill="#6BCB77" stroke="#3A8A45"/>
+<rect x="120" y="106" width="16" height="16" rx="6" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="128" cy="90" r="25" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M103 84Q102 62 128 61Q154 62 153 84Q128 76 103 84Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M106 80Q92 80 84 86" stroke="#B83A50" stroke-width="9"/>
+<path d="M106 80Q92 80 84 86" stroke="#FF6B81" stroke-width="3.5"/>
+<path d="M112 93q5-6 10 0M134 93q5-6 10 0" stroke="#1B1F3B"/>
+<path d="M113 101q15 20 30 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M107 100h0M149 100h0" stroke="#F38BC2" stroke-width="8" opacity=".5"/>
+<path d="M74 136L60 118" stroke="#7680A8" stroke-width="5"/>
+<path d="M60 118H46" stroke="#B83A50" stroke-width="10"/>
+<path d="M60 118H46" stroke="#FF6B81" stroke-width="4"/>
+<path d="M74 136H186L174 188H88Z" fill="#B8C0E0" fill-opacity=".6" stroke="#7680A8"/>
+<path d="M96 136l4 52M118 136v52M140 136v52M162 136l-4 52M80 162H180" stroke="#7680A8" stroke-width="2"/>
+<path d="M92 188L98 199H168L172 188" stroke="#7680A8" stroke-width="4"/>
+<g fill="#2A3366" stroke="#1B1F3B"><circle cx="100" cy="204" r="7"/><circle cx="166" cy="204" r="7"/></g>
+</g>
+<path d="M28 14H164Q178 14 178 28V36Q178 50 164 50H140L132 64L122 50H28Q14 50 14 36V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="96" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="#1B1F3B" text-anchor="middle">Young &amp; dumb!</text>
+</svg>

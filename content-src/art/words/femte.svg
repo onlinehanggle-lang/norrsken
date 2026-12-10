@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="214" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M14 140h8M14 156h12M20 172h8" stroke="#B8C0E0" stroke-width="4"/>
+<rect x="28" y="118" width="200" height="54" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M30 136H226M30 154H226" stroke="#8A5A2A" stroke-width="2"/>
+<rect x="22" y="108" width="212" height="12" rx="4" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M34 186a20 20 0 1 0 40 0a20 20 0 1 0-40 0M82 186a20 20 0 1 0 40 0a20 20 0 1 0-40 0M134 186a20 20 0 1 0 40 0a20 20 0 1 0-40 0M182 186a20 20 0 1 0 40 0a20 20 0 1 0-40 0" fill="#C98B4A" stroke="#5E3A22"/>
+<path d="M54 166v40M34 186h40M102 166v40M82 186h40M154 166v40M134 186h40M202 166v40M182 186h40" stroke="#8A5A2A"/>
+<path d="M54 186h0M102 186h0M154 186h0M202 186h0" stroke="#5E3A22" stroke-width="22"/>
+<path d="M54 186h0M102 186h0M154 186h0M202 186h0" stroke="#FFF4E0" stroke-width="17"/>
+<path d="M92 98q-8-16 0-32M164 66q8 16 0 32M86 70l6-5 5 6M170 94l-6 5-5-6" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+<circle cx="128" cy="82" r="25" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M128 57v50M103 82h50M110 64l36 36M146 64l-36 36" stroke="#C79A2E"/>
+<circle cx="128" cy="82" r="12" fill="#FFFFFF" stroke="#C79A2E"/>
+<path d="M34 14H222Q236 14 236 28V36Q236 50 222 50H140L128 58L120 50H34Q20 50 20 36V28Q20 14 34 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="128" y="89" font-size="20">5</text>
+<g font-size="15"><text x="54" y="191">1</text><text x="102" y="191">2</text><text x="154" y="191">3</text><text x="202" y="191">4</text></g>
+<text x="128" y="40" font-size="21">Das fünfte Rad!</text>
+</g>
+</svg>

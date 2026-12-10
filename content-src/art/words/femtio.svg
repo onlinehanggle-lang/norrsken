@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="20" y="66" width="216" height="146" fill="#FFF4E0" stroke="#C9B48F"/>
+<rect x="24" y="96" width="120" height="104" rx="3" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M18 92L26 70H138L146 92Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M54 72l-4 18M82 72v18M110 72l4 18M134 72l6 18" stroke="#FFFFFF" stroke-width="8"/>
+<rect x="31" y="106" width="106" height="84" rx="4" fill="#FFFFFF" stroke="#AEB6D9"/>
+<rect x="150" y="78" width="78" height="134" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M152 212Q150 168 170 160Q192 168 190 212Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M188 212Q186 176 206 168Q228 176 226 212Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M170 212Q168 186 190 180Q212 186 210 212Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M160 150Q146 132 146 106" fill="none" stroke="#5A47B8" stroke-width="13"/>
+<path d="M160 150Q146 132 146 106" fill="none" stroke="#8E7CF0" stroke-width="7"/>
+<path d="M218 158Q236 150 236 128" fill="none" stroke="#1E8F70" stroke-width="13"/>
+<path d="M218 158Q236 150 236 128" fill="none" stroke="#3DDBB0" stroke-width="7"/>
+<path d="M134 86h22l4 26h-30ZM218 106h20l2 22h-24Z" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="146" cy="108" r="6"/><circle cx="168" cy="132" r="19"/></g>
+<path d="M149 128C148 110 160 108 170 108C182 108 188 116 187 128C182 121 176 120 168 120C160 120 154 122 149 128Z" fill="#3B2A20" stroke="#22160F"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="234" cy="130" r="6"/><circle cx="208" cy="138" r="18"/></g>
+<path d="M188 150C186 122 198 114 208 114C220 114 230 122 228 150L222 150Q220 132 208 130Q196 132 194 150Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="174" cy="162" r="8"/><circle cx="206" cy="162" r="8"/></g>
+<circle cx="190" cy="180" r="19" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M171 178C170 164 180 160 190 160C200 160 210 164 209 178C204 171 198 170 190 170C182 170 176 171 171 178Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M159 132l5 3-5 3M177 132l-5 3 5 3M199 138l5 3-5 3M217 138l-5 3 5 3M181 180l5 3-5 3M199 180l-5 3 5 3" fill="none" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M164 142h8v3h-8ZM204 148h8v3h-8ZM186 190h8v3h-8Z" fill="#B83A50" stroke="#B83A50" stroke-width="3"/>
+<path d="M32 14H222Q236 14 236 28V36Q236 50 222 50H178L170 90L160 50H32Q18 50 18 36V28Q18 14 32 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#FF6B81" text-anchor="middle">
+<text x="84" y="134" font-size="22">REA</text>
+<text x="84" y="177" font-size="34">–50%</text>
+<text x="127" y="40" font-size="20" fill="#1B1F3B">Fünfzig Prozent!</text>
+</g>
+</svg>

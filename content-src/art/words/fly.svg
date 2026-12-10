@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="138" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="218" rx="108" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="24" y="96" width="76" height="62" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M16 98L62 66L108 98Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M32 106h18v16h-18zM74 106h18v16h-18z" fill="#FFD66B" stroke="#C79A2E"/>
+<rect x="53" y="130" width="18" height="28" rx="2" fill="#8E7CF0" stroke="#5A47B8"/>
+<g transform="translate(81 19.4) scale(.82)" stroke-width="3.7">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" fill="none" stroke="#B8C0E0" stroke-width="7"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M116 128q12 13 24 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M116 124q12-6 24 0" fill="none" stroke="#7680A8"/>
+<path d="M111 108q6-7 12 0M133 108q6-7 12 0" fill="none" stroke="#1B1F3B"/>
+<path d="M110 91q7-4 13 0M133 91q7-4 13 0" fill="none" stroke="#7680A8"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" fill="none" stroke="#2A3366" stroke-width="2.9"/>
+</g>
+<rect x="16" y="158" width="224" height="54" rx="8" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M18 160H238" stroke="#3A8A45" stroke-width="9"/>
+<path d="M18 160H238" stroke="#6BCB77" stroke-width="4"/>
+<path d="M62 168Q64 196 96 196H158Q186 196 186 170" fill="none" stroke="#5E3A22" stroke-width="16"/>
+<path d="M156 163q4-10 14-6q5-8 16-2q8-6 16 2q10-4 14 6Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M166 152Q150 140 146 112M208 152Q222 148 228 158" fill="none" stroke="#2A86B5" stroke-width="14"/>
+<path d="M166 152Q150 140 146 112M208 152Q222 148 228 158" fill="none" stroke="#5BC8F5" stroke-width="8"/>
+<path d="M144 104L137 82" stroke="#7680A8" stroke-width="5"/>
+<ellipse cx="135" cy="74" rx="6" ry="8.5" transform="rotate(-18 135 74)" fill="#B8C0E0" stroke="#7680A8"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="146" cy="106" r="7.5"/><circle cx="229" cy="159" r="7"/></g>
+<path d="M154 136a4 4 0 1 0 8 0a4 4 0 1 0-8 0M224 124a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0M230 140a3 3 0 1 0 6 0a3 3 0 1 0-6 0" fill="#C98B4A" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M116 84l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M76 14H226Q240 14 240 28V40Q240 54 226 54H192L184 74L176 54H76Q62 54 62 40V28Q62 14 76 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="151" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">Ich fliehe!</text>
+</svg>

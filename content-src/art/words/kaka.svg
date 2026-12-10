@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".35"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="96" ry="7" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M52 160l14 8M76 126l10 14M102 106l6 16M128 98v18M154 106l-6 16M180 126l-10 14M204 160l-14 8" stroke="#B8C0E0"/>
+<path d="M128 150l3 7 7 3-7 3-3 7-3-7-7-3 7-3ZM100 164l2 5 5 2-5 2-2 5-2-5-5-2 5-2ZM158 166l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M36 190L128 202L220 190V206L128 218L36 206Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M42 184Q88 172 128 194V208Q88 188 42 198Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M214 184Q168 172 128 194V208Q168 188 214 198Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M56 186q30-8 58 2M142 188q28-10 58-2" stroke="#C9B48F" stroke-width="2"/>
+<circle cx="32" cy="138" r="13" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="32" cy="138" r="5" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M44 108L60 90H78L62 108Z" fill="#9C6440" stroke="#5E3A22"/>
+<path d="M57 101h0M65 96h0M69 102h0" stroke="#FFFFFF" stroke-width="3"/>
+<g transform="rotate(-12 94 79)"><rect x="83" y="68" width="22" height="22" rx="3" fill="#FFF4E0" stroke="#C9B48F"/><path d="M84 69h10v10h-10zM94 79h10v10h-10z" fill="#9C6440" stroke="#9C6440" stroke-width="1"/></g>
+<path d="M139 72A4.5 4.5 0 0 1 135.8 79.8A4.5 4.5 0 0 1 128 83A4.5 4.5 0 0 1 120.2 79.8A4.5 4.5 0 0 1 117 72A4.5 4.5 0 0 1 120.2 64.2A4.5 4.5 0 0 1 128 61A4.5 4.5 0 0 1 135.8 64.2A4.5 4.5 0 0 1 139 72Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<circle cx="128" cy="72" r="4.5" stroke="#C9B48F" stroke-width="2"/>
+<path d="M162 92C148 82 144 74 148 68C152 62 160 64 162 70C164 64 172 62 176 68C180 74 176 82 162 92Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M162 86C153 80 151 75 153 72M171 72C173 75 171 80 162 86" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="182" y="94" width="30" height="12" rx="6" fill="#FFD66B" stroke="#C79A2E" transform="rotate(22 197 100)"/>
+<path d="M190 96h0M198 101h0M205 103h0" stroke="#FFFFFF" stroke-width="3"/>
+<circle cx="224" cy="138" r="13" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M211 138A13 13 0 0 0 237 138Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M28 14H228Q240 14 240 26V38Q240 50 228 50H28Q16 50 16 38V26Q16 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="#1B1F3B" text-anchor="middle">Sju sorters kakor!</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="118" cy="221" rx="96" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M184 50l-12 8M240 50l-2 12M196 58l-6 12M228 58l4 12" stroke="#FFD66B"/>
+<path d="M212 20V14" stroke="#7680A8" stroke-width="4"/>
+<path d="M190 40Q190 20 212 20Q234 20 234 40Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M203 40a9 8 0 0 0 18 0Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M140 166L172 140L194 98" stroke="#1E8F70" stroke-width="15"/>
+<path d="M140 166L172 140L194 98" stroke="#3DDBB0" stroke-width="9"/>
+<g transform="rotate(-14 207 76)">
+<rect x="190" y="64" width="34" height="23" rx="3" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M196 72h13M196 79h8" stroke="#5BC8F5" stroke-width="3"/>
+<path d="M216 76h0" stroke="#2A3366" stroke-width="6"/>
+</g>
+<circle cx="194" cy="94" r="8.5" fill="#F6CFA8" stroke="#B5835A"/>
+<g transform="translate(110 120) scale(.85) translate(-128 -110)" stroke-width="3.5">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M90 84C88 64 104 54 128 54C152 54 168 64 166 84Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M92 84Q128 100 164 84Z" fill="#1B1F3B" stroke="#1B1F3B"/>
+<circle cx="128" cy="68" r="6" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M111 113q6 3 12 0" stroke="#1B1F3B"/>
+<path d="M141 107v5" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M110 104l13 4M134 98q7-5 14-1" stroke="#B08F2E"/>
+<ellipse cx="131" cy="127" rx="4" ry="4.5" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M107 121h0M151 121h0" stroke="#F38BC2" stroke-width="8" opacity=".5"/>
+</g>
+<g fill="#FFFFFF" stroke="#AEB6D9">
+<rect x="50" y="166" width="34" height="22" rx="3" transform="rotate(-28 67 177)"/>
+<rect x="56" y="160" width="34" height="22" rx="3" transform="rotate(-8 73 171)"/>
+<rect x="62" y="158" width="34" height="22" rx="3" transform="rotate(12 79 169)"/>
+</g>
+<path d="M86 168L78 186" stroke="#1E8F70" stroke-width="15"/>
+<path d="M86 168L78 186" stroke="#3DDBB0" stroke-width="9"/>
+<circle cx="78" cy="188" r="8.5" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<path d="M28 14H170Q184 14 184 28V40Q184 54 170 54H104L92 72L86 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="99" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Kontrolle!</text>
+</svg>

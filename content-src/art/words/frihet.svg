@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="136" cy="220" rx="84" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(47.8 60) scale(.72)" stroke-width="4.2">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M98 168Q130 196 168 178M92 198Q124 210 160 200" stroke="#3A8A45" stroke-width="2.8"/>
+<g fill="#6BCB77" stroke="#3A8A45"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M116 124q12-6 24 0M110 96q7-4 13 0M133 96q7-4 13 0" stroke="#1E8F70"/>
+<path d="M117 107h0M139 107h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.8"/>
+<path d="M99 98L78 79L105 88L108 85L99 58L118 79L122 79L128 52L134 79L138 79L157 58L148 85L151 88L178 79L157 98Q128 88 99 98Z" fill="#6BCB77" stroke="#3A8A45"/>
+</g>
+<path d="M112 178Q96 150 100 115" stroke="#3A8A45" stroke-width="15"/>
+<path d="M112 178Q96 150 100 115" stroke="#6BCB77" stroke-width="9"/>
+<path d="M100 87C89 80 92 69 100 61C108 69 111 80 100 87Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M100 83C96 79 97 74 100 70C103 74 104 79 100 83Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M89 89H111L106 101H94Z" fill="#6BCB77" stroke="#3A8A45"/>
+<circle cx="100" cy="109" r="7" fill="#6BCB77" stroke="#3A8A45"/>
+<g transform="rotate(-14 174 178)">
+<rect x="161" y="158" width="26" height="38" rx="3" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M167 170h14M167 178h14" stroke="#3A8A45" stroke-width="2"/>
+</g>
+<path d="M166 180Q156 194 166 200" stroke="#3A8A45" stroke-width="15"/>
+<path d="M166 180Q156 194 166 200" stroke="#6BCB77" stroke-width="9"/>
+<circle cx="168" cy="200" r="7" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M29 14H221Q235 14 235 28V40Q235 54 221 54H170L162 74L150 54H29Q15 54 15 40V28Q15 14 29 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="125" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Freiheitsstatue!</text>
+</svg>

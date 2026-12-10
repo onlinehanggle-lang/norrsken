@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="108" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M88 84L128 56L168 84Z" fill="#FF6B81" stroke="#B83A50"/>
+<rect x="96" y="82" width="64" height="130" fill="#FFF4E0" stroke="#C9B48F"/>
+<rect x="114" y="168" width="28" height="44" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<circle cx="128" cy="122" r="30" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="128" cy="122" r="24" fill="#FFFFFF" stroke="#C79A2E" stroke-width="2"/>
+<path d="M128 102h0M138 104.7h0M145.3 112h0M148 122h0M145.3 132h0M138 139.3h0M128 142h0M118 139.3h0M110.7 132h0M108 122h0M110.7 112h0M118 104.7h0" stroke="#1B1F3B" stroke-width="4"/>
+<path d="M128 122L114 114M128 122V102" stroke="#1B1F3B" stroke-width="4"/>
+<g transform="translate(-45.8 45.1) scale(.78)" stroke-width="3.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M84 214Q82 170 112 158L118 214ZM172 214Q174 170 144 158L138 214Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M110 150L128 174L146 150Z" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="98" cy="116" r="7"/><circle cx="158" cy="116" r="7"/><circle cx="128" cy="114" r="28"/></g>
+<path d="M100 92Q98 50 128 52Q158 50 156 92Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M82 92Q128 76 174 92Q128 102 82 92Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M110 114q7 5 14 0M132 114q7 5 14 0" fill="none" stroke="#1B1F3B"/>
+<path d="M114 128q14-8 28 0q-14 4-28 0Z" fill="#3B2A20" stroke="#22160F"/>
+<circle cx="128" cy="135" r="4" fill="#5E3A22"/>
+</g>
+<g transform="translate(102.2 45.1) scale(.78)" stroke-width="3.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M84 214Q82 170 112 158L118 214ZM172 214Q174 170 144 158L138 214Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M110 150L128 174L146 150Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<g fill="#9C6440" stroke="#5E3A22"><circle cx="98" cy="116" r="7"/><circle cx="158" cy="116" r="7"/><circle cx="128" cy="114" r="28"/></g>
+<path d="M100 92Q98 50 128 52Q158 50 156 92Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M82 92Q128 76 174 92Q128 102 82 92Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M110 114q7 5 14 0M132 114q7 5 14 0" fill="none" stroke="#1B1F3B"/>
+<circle cx="128" cy="132" r="4" fill="#22160F"/>
+</g>
+<path d="M82 144h0M174 144h0" stroke="#FFFFFF" stroke-width="10"/>
+<path d="M91 134h0M165 134h0" stroke="#FFFFFF" stroke-width="7"/>
+<path d="M32 14H222Q236 14 236 28V36Q236 50 222 50H60L54 76L44 50H32Q18 50 18 36V28Q18 14 32 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="127" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Noch Vormittag!</text>
+</svg>

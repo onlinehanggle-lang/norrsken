@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M52 186Q50 140 74 118M88 84Q104 66 128 68M210 116Q214 150 194 170" stroke="#B8C0E0" stroke-width="4" stroke-dasharray="1 10"/>
+<path d="M100 140L64 122Q74 146 64 170L102 150Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M116 100Q116 78 138 74Q142 86 150 92Z" fill="#FF6B81" stroke="#B83A50"/>
+<ellipse cx="140" cy="122" rx="54" ry="30" fill="#B8C0E0" stroke="#7680A8" transform="rotate(-25 140 122)"/>
+<path d="M124 110q6 6 0 12M138 104q6 6 0 12M131 124q6 6 0 12" stroke="#7680A8" stroke-width="2"/>
+<path d="M153 95Q168 108 168 130" stroke="#7680A8" stroke-width="2.5"/>
+<path d="M162 130Q174 146 156 152Q156 140 162 130Z" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="172" cy="100" r="8" fill="#FFFFFF" stroke="#FF6B81"/>
+<path d="M174 100h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M190 101Q186 121 164 117Q180 114 190 101Z" fill="#FFFFFF" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M161 113l4 5" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M14 196q9.5-7 19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0V210q0 4-4 4H18q-4 0-4-4Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M44 190q-8-12-4-24M58 188q2-16 10-22M72 192q8-10 18-12" stroke="#5BC8F5" stroke-width="4"/>
+<path d="M30 160q4 6 0 9q-4-3 0-9ZM96 168q4 6 0 9q-4-3 0-9ZM58 146q4 6 0 9q-4-3 0-9Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M30 12H226Q240 12 240 26V38Q240 52 226 52H194L188 72L178 52H30Q16 52 16 38V26Q16 12 30 12Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Pigg som en mört!</text>
+</svg>

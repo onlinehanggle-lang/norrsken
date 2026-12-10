@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="14" y="14" width="228" height="11" rx="2" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M150 25Q146 36 158 34Q160 48 170 38Q180 46 188 36Q198 52 204 36Q216 42 220 30Q236 34 232 25Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M188 46q3 5 0 8q-3-3 0-8ZM164 46q3 4 0 7q-3-3 0-7Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<g fill="#C98B4A"><circle cx="176" cy="28" r="3"/><circle cx="208" cy="30" r="2.5"/><circle cx="160" cy="27" r="2"/></g>
+<path d="M140 32l-8 4M238 40l4 6M150 44l-6 8" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M210 116Q238 92 220 56" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="1 8"/>
+<path d="M60 216Q58 186 100 180Q142 186 140 216Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<g transform="translate(23.2 77.6) scale(.6)" stroke-width="5">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<g fill="#FFFFFF"><circle cx="116" cy="108" r="8"/><circle cx="140" cy="108" r="8"/></g>
+<g fill="#1B1F3B"><circle cx="120" cy="104" r="4.5"/><circle cx="144" cy="104" r="4.5"/><ellipse cx="117" cy="158" rx="4" ry="6"/><ellipse cx="139" cy="158" rx="4" ry="6"/></g>
+<path d="M114 172q14 16 28 0Z" fill="#FF6B81" stroke="#5E3A22"/>
+<path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M164 64q8 12 0 18q-8-6 0-18Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="3.5"/>
+</g>
+<path d="M126 198Q160 196 170 150" stroke="#8A5A2A" stroke-width="15"/>
+<path d="M126 198Q160 196 170 150" stroke="#C98B4A" stroke-width="9"/>
+<path d="M170 146L190 130" stroke="#5E3A22" stroke-width="9"/>
+<path d="M170 146L190 130" stroke="#8A5A2A" stroke-width="4"/>
+<g transform="rotate(-30 210 116)"><ellipse cx="210" cy="116" rx="22" ry="13" fill="#B8C0E0" stroke="#7680A8"/><ellipse cx="210" cy="115" rx="16" ry="8" fill="#2A3366"/></g>
+<ellipse cx="170" cy="146" rx="8" ry="7" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M28 58H198Q212 58 212 72V82Q212 96 198 96H112L104 114L96 96H28Q14 96 14 82V72Q14 58 28 58Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="113" y="84" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Netter Versuch!</text>
+</svg>

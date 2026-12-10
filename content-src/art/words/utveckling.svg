@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M30 194Q25 204 30 211M52 198Q55 206 53 211M60 172Q73 190 68 209" stroke="#8A5A2A" stroke-width="14"/>
+<path d="M30 194Q25 204 30 211M52 198Q55 206 53 211M60 172Q73 190 68 209" stroke="#C98B4A" stroke-width="8"/>
+<g fill="#C98B4A" stroke="#8A5A2A">
+<ellipse cx="44" cy="184" rx="25" ry="18" transform="rotate(-22 44 184)"/>
+<ellipse cx="32" cy="213" rx="8" ry="4"/><ellipse cx="56" cy="213" rx="8" ry="4"/><circle cx="68" cy="211" r="6"/>
+<circle cx="50" cy="154" r="5.5"/><circle cx="82" cy="154" r="5.5"/><circle cx="66" cy="156" r="16"/>
+</g>
+<path d="M54 160Q53 148 60 149Q66 151 72 149Q79 148 78 160Q78 172 66 172Q54 172 54 160Z" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<path d="M61 155h0M71 155h0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M61 165q5 3 10 0" stroke="#8A5A2A" stroke-width="2.5"/>
+<path d="M110 182L104 208M122 182L132 205M130 150Q138 160 142 166" stroke="#9A6A40" stroke-width="13"/>
+<path d="M110 182L104 208M122 182L132 205M130 150Q138 160 142 166" stroke="#D9A273" stroke-width="7"/>
+<path d="M140 170Q136 163 143 162Q151 163 158 183Q163 200 156 206Q148 210 144 198Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M98 188Q96 152 118 140Q140 148 138 188L132 194L126 188L120 194L114 188L108 194L102 188Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M110 160h0M126 168h0M114 178h0M130 154h0" stroke="#C98B4A" stroke-width="6"/>
+<g fill="#D9A273" stroke="#9A6A40"><ellipse cx="102" cy="211" rx="8" ry="4.5"/><ellipse cx="136" cy="208" rx="8" ry="4.5"/><circle cx="143" cy="167" r="6.5"/><circle cx="122" cy="121" r="17"/></g>
+<path d="M104 124Q98 104 108 98Q110 88 122 90Q132 84 138 96Q148 102 140 124Q136 110 122 108Q108 110 104 124Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M112 116q10-5 20 0M116 131q6 4 12 0" stroke="#22160F"/>
+<path d="M117 122h0M127 122h0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M192 172L180 206M202 172L216 204" stroke="#1B1F3B" stroke-width="15"/>
+<path d="M192 172L180 206M202 172L216 204" stroke="#2A3366" stroke-width="9"/>
+<g fill="#3B2A20" stroke="#22160F"><ellipse cx="177" cy="209" rx="10" ry="5"/><ellipse cx="220" cy="207" rx="10" ry="5"/></g>
+<path d="M178 180Q174 132 198 124Q222 132 218 180Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M190 126L198 144L206 126Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M198 131L195 147L198 153L201 147Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M184 136Q172 150 168 164M212 136Q226 148 230 162" stroke="#5A47B8" stroke-width="15"/>
+<path d="M184 136Q172 150 168 164M212 136Q226 148 230 162" stroke="#8E7CF0" stroke-width="9"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="167" cy="167" r="7"/><circle cx="231" cy="165" r="7"/></g>
+<g transform="translate(198 102) scale(.72) translate(-128 -110)" stroke-width="4.2">
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M117 112h0M139 112h0" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M111 100q6-4 12-1M133 99q6-3 12 1" stroke="#22160F" stroke-width="3.5"/>
+<path d="M116 124q12 10 24 0" stroke="#5E3A22" stroke-width="3.5"/>
+</g>
+</g>
+<path d="M28 14H184Q198 14 198 28V42Q198 56 184 56H174L180 69L158 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="106" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Entwicklung!</text>
+</svg>

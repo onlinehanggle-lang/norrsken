@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(105.5 72.1) scale(.66)" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-width="4.5" stroke-dasharray="8 8" opacity=".6">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84ZM100 100Q78 112 74 100Q80 90 100 92ZM156 100Q178 112 182 100Q176 90 156 92Z"/>
+<path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/>
+</g>
+<g transform="translate(157.3 156) scale(.26)" stroke-width="7.7">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M116 106h0M140 106h0" stroke="#1B1F3B" stroke-width="18"/>
+<path d="M117 160v4M139 160v4" stroke="#1B1F3B" stroke-width="10"/>
+</g>
+<path d="M174 160l2-8M208 168l7-5M166 178l-8-2M214 190l8 1" stroke="#FFD66B"/>
+<path d="M147 176H160L156 184H170L166 192H178" stroke="#5A47B8" stroke-width="9"/>
+<path d="M147 176H160L156 184H170L166 192H178" stroke="#8E7CF0" stroke-width="4"/>
+<g transform="translate(62 144) scale(.78) translate(-128 -124)" stroke-width="3.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84S164 92 163 118C156 104 144 100 128 100S100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<g fill="#1B1F3B"><circle cx="118" cy="128" r="5"/><circle cx="144" cy="128" r="5"/></g>
+<path d="M106 112l14 6M154 112l-14 6" stroke="#8F3A1C"/>
+<path d="M112 140q16 22 34-2Z" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#F38BC2" opacity=".5"><circle cx="102" cy="140" r="4.5"/><circle cx="156" cy="140" r="4.5"/></g>
+</g>
+<g transform="translate(104 164) rotate(20)">
+<path d="M-4 2h8l-2 12h-6Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<rect x="-10" y="-12" width="40" height="15" rx="7.5" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M2-11V2M10-11V2" stroke="#FFD66B"/>
+<path d="M30-9L42-15V9L30 1Z" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<path d="M80 186Q94 182 101 171" stroke="#B5835A" stroke-width="12"/>
+<path d="M80 186Q94 182 101 171" stroke="#F6CFA8" stroke-width="7"/>
+<circle cx="102" cy="170" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M28 14H174Q188 14 188 28V40Q188 54 174 54H74L60 74L58 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="101" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Mini-Elsa!</text>
+</svg>

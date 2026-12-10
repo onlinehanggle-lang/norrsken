@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M14 200a13 13 0 1 0 26 0a13 13 0 1 0-26 0M40 200a13 13 0 1 0 26 0a13 13 0 1 0-26 0M66 200a13 13 0 1 0 26 0a13 13 0 1 0-26 0M92 200a13 13 0 1 0 26 0a13 13 0 1 0-26 0M27 178a13 13 0 1 0 26 0a13 13 0 1 0-26 0M53 178a13 13 0 1 0 26 0a13 13 0 1 0-26 0M79 178a13 13 0 1 0 26 0a13 13 0 1 0-26 0M40 156a13 13 0 1 0 26 0a13 13 0 1 0-26 0M66 156a13 13 0 1 0 26 0a13 13 0 1 0-26 0" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M22 200a5 5 0 1 1 5 5M48 200a5 5 0 1 1 5 5M74 200a5 5 0 1 1 5 5M100 200a5 5 0 1 1 5 5M35 178a5 5 0 1 1 5 5M61 178a5 5 0 1 1 5 5M87 178a5 5 0 1 1 5 5M48 156a5 5 0 1 1 5 5M74 156a5 5 0 1 1 5 5" stroke="#C79A2E" stroke-width="2"/>
+<path d="M100 212Q98 168 112 138Q124 124 142 132Q154 150 152 212Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M126 146v14M120 151h12" stroke="#FFD66B" stroke-width="4"/>
+<path d="M220.4 164.8L212.4 148.8A34 34 0 1 0 151.6 179.2L159.6 195.2Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M160 166q6-20 28-28M174 148q14-8 30-6" stroke="#C79A2E" stroke-width="2"/>
+<circle cx="190" cy="180" r="34" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M165 172a26 26 0 0 1 20-18M215 188a26 26 0 0 1-20 18M171 200a26 26 0 0 1-6-11M209 160a26 26 0 0 1 6 11M158 140l-4-5M182 130v-7M206 140l4-5M224 176l7-1M214 204l5 4M17 189l-3-4M28 166l-6-4M44 145l-4-6M84 144l3-6" stroke="#C79A2E" stroke-width="2.5"/>
+<path d="M178 112q22-12 42 6m0 0l-1-9m1 9l-9 1" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M138 140Q150 146 154 160M134 152Q146 168 154 180" stroke="#5A47B8" stroke-width="14"/>
+<path d="M138 140Q150 146 154 160M134 152Q146 168 154 180" stroke="#8E7CF0" stroke-width="8"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="156" cy="162" r="7"/><circle cx="156" cy="182" r="7"/><circle cx="128" cy="112" r="20"/></g>
+<path d="M112 101Q108 78 128 62Q148 78 144 101Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M128 66V100M113 95H143" stroke="#FFD66B" stroke-width="4"/>
+<path d="M116 111h8a4 4 0 0 1-8 0ZM132 111h8a4 4 0 0 1-8 0Z" fill="#1B1F3B" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M114 105l9 3M142 105l-9 3" stroke="#B5835A" stroke-width="2.5"/>
+<path d="M118 120q10 11 20 0Z" fill="#FFFFFF" stroke="#B5835A" stroke-width="2.5"/>
+<path d="M112 120h0M144 120h0" stroke="#F38BC2" stroke-width="8" opacity=".6"/>
+</g>
+<path d="M28 14H170Q184 14 184 28V38Q184 52 170 52H122L114 68L104 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" text-anchor="middle">
+<text x="99" y="41" font-size="22" fill="#1B1F3B">Der Zehnte!</text>
+<text x="190" y="193" font-size="36" fill="#B83A50">10</text>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(4 2) rotate(-24 48 128)">
+<rect x="22" y="96" width="54" height="38" rx="4" fill="#B8C0E0" stroke="#7680A8"/>
+<rect x="28" y="102" width="42" height="26" rx="2" fill="#5BC8F5"/>
+<path d="M49 134v10M36 146h26" stroke="#7680A8" stroke-width="5"/>
+<rect x="14" y="150" width="70" height="8" rx="2" fill="#C98B4A" stroke="#8A5A2A"/>
+</g>
+<g transform="rotate(20 212 112)">
+<circle cx="212" cy="112" r="20" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M212 100v12l8 6" stroke="#1B1F3B"/>
+</g>
+<rect x="196" y="150" width="26" height="32" rx="2" fill="#FFFFFF" stroke="#AEB6D9" transform="rotate(28 209 166)"/>
+<rect x="30" y="178" width="22" height="28" rx="2" fill="#FFFFFF" stroke="#AEB6D9" transform="rotate(-34 41 192)"/>
+<rect x="92" y="132" width="72" height="52" rx="14" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M128 194v10M128 205L98 211M128 205L158 211M128 205v7" stroke="#7680A8" stroke-width="6"/>
+<g fill="#2A3366" stroke="#1B1F3B" stroke-width="2"><circle cx="96" cy="211" r="4.5"/><circle cx="160" cy="211" r="4.5"/><circle cx="128" cy="213" r="4.5"/></g>
+<g transform="translate(128 120) scale(.7) translate(-128 -124)" stroke-width="4.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84S164 92 163 118C156 104 144 100 128 100S100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 126a2 2 0 1 1 4 0a4 4 0 1 1-8 0a6 6 0 1 1 12 0M141 126a2 2 0 1 1 4 0a4 4 0 1 1-8 0a6 6 0 1 1 12 0" stroke="#1B1F3B" stroke-width="3"/>
+<path d="M110 142q18 26 36 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#F38BC2" opacity=".5"><circle cx="100" cy="140" r="5"/><circle cx="156" cy="140" r="5"/></g>
+</g>
+<ellipse cx="128" cy="188" rx="42" ry="9" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M62 168Q60 204 128 206M194 168Q196 204 128 206" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="2 8"/>
+<path d="M58 176l4-10l6 9M198 176l-4-10l-6 9" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M28 14H222Q236 14 236 28V40Q236 54 222 54H138L128 70L122 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="125" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Kontor-Karussell!</text>
+</svg>

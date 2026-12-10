@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="219" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M42 166V212M58 166V212M94 178V212M110 178V212M146 190V212M162 190V212M198 200V212M214 200V212" stroke="#1B1F3B" stroke-width="12"/>
+<path d="M42 166V212M58 166V212M94 178V212M110 178V212M146 190V212M162 190V212M198 200V212M214 200V212" stroke="#2A3366" stroke-width="7"/>
+<path d="M28 122V160M72 122V160M80 144V176M124 144V176M132 166V188M176 166V188M184 186V198M228 186V198" stroke="#B5835A" stroke-width="11"/>
+<path d="M28 122V160M72 122V160M80 144V176M124 144V176M132 166V188M176 166V188M184 186V198M228 186V198" stroke="#F6CFA8" stroke-width="6"/>
+<g fill="#FF6B81" stroke="#B83A50">
+<rect x="30" y="110" width="40" height="60" rx="10"/>
+<rect x="82" y="132" width="40" height="50" rx="10"/>
+<rect x="134" y="154" width="40" height="40" rx="10"/>
+<rect x="186" y="176" width="40" height="28" rx="10"/>
+</g>
+<g fill="#F6CFA8" stroke="#B5835A">
+<circle cx="50" cy="88" r="21"/><circle cx="102" cy="110" r="21"/><circle cx="154" cy="132" r="21"/><circle cx="206" cy="154" r="21"/>
+</g>
+<path d="M26 92C24 52 76 52 74 92H68V80H32V92ZM78 114C76 74 128 74 126 114H120V102H84V114ZM130 136C128 96 180 96 178 136H172V124H136V136ZM182 158C180 118 232 118 230 158H224V146H188V158Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M43 90h0M57 90h0M95 112h0M109 112h0M147 134h0M161 134h0M199 156h0M213 156h0" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M44 98q6 6 12 0M96 120q6 6 12 0M148 142q6 6 12 0M200 164q6 6 12 0" stroke="#B5835A" stroke-width="2.5"/>
+<path d="M36 96h0M64 96h0M88 118h0M116 118h0M140 140h0M168 140h0M192 162h0M220 162h0" stroke="#F38BC2" stroke-width="7" opacity=".5"/>
+<path d="M28 14h196q14 0 14 14v8q0 14-14 14h-84l-12 18-4-18h-96q-14 0-14-14v-8q0-14 14-14z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="126" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Wie Orgelpfeifen!</text>
+</g>
+</svg>

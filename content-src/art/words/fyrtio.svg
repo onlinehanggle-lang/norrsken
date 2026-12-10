@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M190 140V214" stroke="#7680A8" stroke-width="10"/>
+<path d="M190 140V214" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M112 80H212L236 110L212 140H112Q104 140 104 132V88Q104 80 112 80Z" fill="#2A86B5" stroke="#FFFFFF"/>
+<path d="M28 146v18M22 172v12M106 150v18M112 176v12M52 214q16-7 32 0" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M62 150L46 164L56 178M74 150L90 164L80 178" stroke="#1B1F3B" stroke-width="14"/>
+<path d="M62 150L46 164L56 178M74 150L90 164L80 178" stroke="#2A3366" stroke-width="8"/>
+<path d="M46 154Q44 114 68 108Q92 114 90 154Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M58 112Q68 122 78 112" stroke="#5A47B8"/>
+<path d="M68 130V200M38 130H98M48 178H88" stroke="#7680A8" stroke-width="8"/>
+<path d="M68 130V200M38 130H98M48 178H88" stroke="#B8C0E0" stroke-width="3.5"/>
+<path d="M62 185l12 3l-12 3l12 3l-12 3" stroke="#7680A8"/>
+<path d="M68 202v3" stroke="#1B1F3B" stroke-width="8"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="55" cy="180" rx="9" ry="5"/><ellipse cx="81" cy="180" rx="9" ry="5"/></g>
+<path d="M52 116Q40 120 44 128M84 116Q96 120 92 128" stroke="#5A47B8" stroke-width="13"/>
+<path d="M52 116Q40 120 44 128M84 116Q96 120 92 128" stroke="#8E7CF0" stroke-width="7"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="44" cy="130" r="6.5"/><circle cx="92" cy="130" r="6.5"/></g>
+<g transform="translate(-21.6 11) scale(.7)" stroke-width="4.3">
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M121 110h0M143 110h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M110 96q6-6 13-4M134 92q7-2 13 4" stroke="#22160F"/>
+<ellipse cx="130" cy="126" rx="6" ry="7" fill="#5E3A22" stroke="#5E3A22"/>
+</g>
+</g>
+<path d="M28 14H156Q170 14 170 28V38Q170 52 156 52H78L66 72L60 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" text-anchor="middle">
+<text x="92" y="41" font-size="22" fill="#1B1F3B">Forty km?!</text>
+<text x="158" y="101" font-size="15" fill="#FFFFFF" letter-spacing=".5">STOCKHOLM</text>
+<text x="158" y="132" font-size="34" fill="#FFFFFF">40<tspan font-size="20" dx="5">km</tspan></text>
+</g>
+</svg>

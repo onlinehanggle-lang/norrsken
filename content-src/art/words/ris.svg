@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M24 214Q22 164 114 154Q206 164 204 214Z" fill="#6BCB77" stroke="#3A8A45"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="74" cy="122" r="9"/><circle cx="154" cy="122" r="9"/><circle cx="114" cy="118" r="40"/></g>
+<path d="M76 108Q68 74 94 70Q104 58 122 64Q144 58 152 80Q164 88 152 108Q140 90 114 90Q88 90 76 108Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M78 124Q74 172 114 178Q154 172 150 124Q140 144 114 144Q88 144 78 124Z" fill="#D9653B" stroke="#8F3A1C"/>
+<ellipse cx="112" cy="144" rx="13" ry="10" fill="#5E3A22" stroke="#5E3A22"/>
+<path d="M106 137h12" stroke="#FFFFFF" stroke-width="3"/>
+<circle cx="114" cy="126" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M104 113v3M130 113v3" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M90 102q8-6 16-2M120 100q8-4 16 2" stroke="#8F3A1C" stroke-width="5"/>
+<path d="M30 190H210Q204 214 120 214Q36 214 30 190Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M36 192Q40 172 66 170Q80 152 108 156Q134 150 146 166Q178 166 204 192Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M62 182l6-2M86 170l5 2M124 166l6-1M150 178l5 2M104 182h6M170 182l4 3M78 190l5 1M134 186l5-1" stroke="#C9B48F" stroke-width="2"/>
+<path d="M204.8 120.2L228.3 102L236.9 128.6L207.2 127.8Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M189.8 92.6L207.9 69L223.1 92.6L194.2 99.4Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M198 90l13-14M202 94l16-6M212 120l18-8M213 125l20 0" stroke="#C79A2E" stroke-width="2"/>
+<path d="M124 140L192 96M126 150L206 124" stroke="#8A5A2A" stroke-width="7"/>
+<path d="M124 140L192 96M126 150L206 124" stroke="#C98B4A" stroke-width="3"/>
+<path d="M188.7 91L195.3 101M204.1 118.3L207.9 129.7" stroke="#FF6B81" stroke-width="5"/>
+<circle cx="122" cy="145" r="9" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M204 200Q212 160 184 132" stroke="#3A8A45" stroke-width="16"/>
+<path d="M204 200Q212 160 184 132" stroke="#6BCB77" stroke-width="10"/>
+<circle cx="177" cy="121" r="14" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M28 14H184Q198 14 198 28V38Q198 52 184 52H90L80 68L74 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="106" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Riesen-Reis!</text>
+</svg>

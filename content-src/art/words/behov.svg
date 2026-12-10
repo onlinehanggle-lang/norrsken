@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="166" y="72" width="66" height="142" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M184 86h36v46h-36zM184 146h36v54h-36z" stroke="#8A5A2A" stroke-width="2"/>
+<circle cx="175" cy="146" r="5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M122 180Q144 178 146 158" stroke="#C79A2E" stroke-width="11"/>
+<path d="M122 180Q144 178 146 158" stroke="#FFD66B" stroke-width="5"/>
+<path d="M88 182L114 208" stroke="#C79A2E" stroke-width="15"/>
+<path d="M88 182L114 208" stroke="#FFD66B" stroke-width="9"/>
+<path d="M114 182L88 208" stroke="#C79A2E" stroke-width="15"/>
+<path d="M114 182L88 208" stroke="#FFD66B" stroke-width="9"/>
+<g fill="#FFD66B" stroke="#C79A2E"><ellipse cx="84" cy="211" rx="10" ry="5"/><ellipse cx="118" cy="211" rx="10" ry="5"/><ellipse cx="101" cy="164" rx="26" ry="28"/></g>
+<ellipse cx="101" cy="170" rx="15" ry="18" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<g fill="#FFD66B" stroke="#C79A2E"><circle cx="94" cy="148" r="7"/><circle cx="108" cy="148" r="7"/><circle cx="101" cy="112" r="30"/></g>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="70" cy="118" rx="10" ry="21" transform="rotate(16 70 118)"/><ellipse cx="132" cy="118" rx="10" ry="21" transform="rotate(-16 132 118)"/></g>
+<ellipse cx="101" cy="127" rx="15" ry="11" fill="#FFF4E0" stroke="#C9B48F"/>
+<ellipse cx="101" cy="120" rx="6" ry="4.5" fill="#1B1F3B"/>
+<path d="M90 105h0M112 105h0" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M92 103h0M114 103h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M81 97l10-5M121 97l-10-5" stroke="#8A5A2A"/>
+<path d="M93 132q8 4 16 0" stroke="#8A5A2A" stroke-width="2.5"/>
+<path d="M96 132q-8 14 6 16q12 0 6-16M104 148Q130 160 128 186Q126 210 144 212Q160 212 160 202" stroke="#B83A50" stroke-width="7"/>
+<path d="M96 132q-8 14 6 16q12 0 6-16M104 148Q130 160 128 186Q126 210 144 212Q160 212 160 202" stroke="#FF6B81" stroke-width="3"/>
+<path d="M66 86q4 6 0 9q-4-3 0-9ZM138 84q4 6 0 9q-4-3 0-9Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M68 194q-4 5 0 10M136 192q4 5 0 10" stroke="#B8C0E0"/>
+</g>
+<path d="M28 14H198Q212 14 212 28V42Q212 56 198 56H112L100 76L94 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="113" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Ich muss mal!</text>
+</svg>

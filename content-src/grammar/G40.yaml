@@ -1,0 +1,164 @@
+id: G40
+introduces: []
+intro: "Say *a week ago*, *in a week*, *for a week* – and *last Monday*."
+
+teach:
+  - compare:
+      title: Ago or ahead
+      big: "Ago: [[för]] … [[sedan]]. From now: [[om]]."
+      rows:
+        - { sv: "för en vecka sedan", de: "**vor** einer Woche", en: "a week **ago**" }
+        - { sv: "om en vecka", de: "**in** einer Woche", en: "**in** a week" }
+        - { sv: "Hon ringde för en timme sedan.", de: "Sie hat **vor** einer Stunde angerufen.", en: "She called an hour **ago**." }
+        - { sv: "Jag ringer om en timme.", de: "Ich rufe **in** einer Stunde an.", en: "I'll call **in** an hour." }
+        - { sv: "Vi flyttade hit för fem år sedan.", de: "Wir sind **vor** fünf Jahren hierhergezogen.", en: "We moved here five years **ago**." }
+        - { sv: "Filmen börjar om tio minuter.", de: "Der Film fängt **in** zehn Minuten an.", en: "The film starts **in** ten minutes." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "a week ago", sv: "för en vecka sedan", note: "**för** in front, **sedan** at the end – like *ago*." }
+        - type: { en: "in a week", sv: "om en vecka", note: "From now: **om** – *in einer Woche*." }
+        - speak: { en: "She called an hour ago.", sv: "Hon ringde för en timme sedan.", accept: ["För en timme sedan ringde hon."] }
+        - read: { sv: "Filmen börjar om tio minuter.", en: "The film starts in ten minutes.", de: "Der Film fängt in zehn Minuten an." }
+        - listen: { sv: "Vi flyttade hit för fem år sedan.", en: "We moved here five years ago.", de: "Wir sind vor fünf Jahren hierhergezogen." }
+
+  - compare:
+      title: For how long
+      big: "*for two years* = [[i två år]]."
+      md: "Like {de:zwei Jahre lang}. The [[i]] may drop."
+      rows:
+        - { sv: "Jag bodde där i två år.", de: "Ich habe dort zwei Jahre **lang** gewohnt.", en: "I lived there **for** two years." }
+        - { sv: "Hon var sjuk i en vecka.", de: "Sie war eine Woche **lang** krank.", en: "She was sick **for** a week." }
+        - { sv: "Han sov i tio minuter.", de: "Er hat zehn Minuten **lang** geschlafen.", en: "He slept **for** ten minutes." }
+        - { sv: "Vi stannar tre dagar.", de: "Wir bleiben drei Tage.", en: "We're staying **for** three days.", note: "No **i** – just as good." }
+        - { sv: "Vi har väntat i en timme.", de: "Wir warten **seit** einer Stunde.", en: "We've been waiting **for** an hour.", note: "German *seit* + present. Swedish: **har** + **i**, like English." }
+  - compare:
+      title: Done in a day
+      big: "How long it took: [[på]] – {de:in einem Tag}."
+      md: "From now: [[om en timme]]. It took: [[på en timme]]."
+      rows:
+        - { sv: "Han läste boken på en dag.", de: "Er hat das Buch **in** einem Tag gelesen.", en: "He read the book **in** a day." }
+        - { sv: "Hon lärde sig svenska på ett år.", de: "Sie hat Schwedisch **in** einem Jahr gelernt.", en: "She learned Swedish **in** a year." }
+        - { sv: "Vi körde dit på tre timmar.", de: "Wir sind **in** drei Stunden dorthin gefahren.", en: "We drove there **in** three hours." }
+        - { sv: "Kan du göra det på en timme?", de: "Schaffst du das **in** einer Stunde?", en: "Can you do it **in** an hour?" }
+  - practice:
+      title: "i or på?"
+      items:
+        - type: { en: "I lived there for two years.", sv: "Jag bodde där i två år.", accept: ["Jag bodde där två år.", "Där bodde jag i två år.", "Där bodde jag två år.", "I två år bodde jag där."], note: "How long it lasted: **i** – *zwei Jahre lang*." }
+        - speak: { en: "We've been waiting for an hour.", sv: "Vi har väntat i en timme.", accept: ["Vi har väntat en timme."], note: "Not *väntar sedan* – **har väntat i**, like English." }
+        - type: { en: "He read the book in a day.", sv: "Han läste boken på en dag.", accept: ["Han läste ut boken på en dag."], note: "It took a day: **på**." }
+        - read: { sv: "Hon var sjuk i en vecka.", en: "She was sick for a week.", de: "Sie war eine Woche lang krank." }
+        - listen: { sv: "Vi körde dit på tre timmar.", en: "We drove there in three hours.", de: "Wir sind in drei Stunden dorthin gefahren." }
+
+  - compare:
+      title: Not in ages
+      big: "*not … in ages* = [[inte]] … [[på länge]]."
+      md: "German {de:seit … nicht} → [[inte]] … [[på]]."
+      rows:
+        - { sv: "Jag har inte sett henne på länge.", de: "Ich habe sie **lange nicht** gesehen.", en: "I haven't seen her **in ages**." }
+        - { sv: "Vi har inte pratat på ett år.", de: "Wir haben **seit einem Jahr nicht** geredet.", en: "We haven't talked **in a year**." }
+        - { sv: "Han har inte ringt på två veckor.", de: "Er hat **seit zwei Wochen nicht** angerufen.", en: "He hasn't called **in two weeks**." }
+        - { sv: "Jag har inte varit här på flera år.", de: "Ich war **seit Jahren nicht** mehr hier.", en: "I haven't been here **in years**." }
+  - compare:
+      title: Four little words
+      big: "{de:in zwei Jahren}? [[om]] or [[på]] – never [[i]]."
+      rows:
+        - { sv: "för två år sedan", de: "vor zwei Jahren", en: "two years ago" }
+        - { sv: "om två år", de: "in zwei Jahren", en: "in two years (from now)" }
+        - { sv: "på två år", de: "in zwei Jahren", en: "in two years (it took that long)" }
+        - { sv: "i två år", de: "zwei Jahre lang", en: "for two years" }
+        - { sv: "inte på två år", de: "seit zwei Jahren nicht", en: "not in two years" }
+  - practice:
+      title: Which word?
+      items:
+        - type: { en: "I'm leaving in a week.", sv: "Jag åker om en vecka.", accept: ["Jag reser om en vecka.", "Jag åker iväg om en vecka.", "Jag reser iväg om en vecka.", "Jag ska åka om en vecka.", "Jag ska resa om en vecka.", "Om en vecka åker jag.", "Om en vecka reser jag."], note: "*in einer Woche* = **om** – never **i**." }
+        - speak: { en: "I haven't seen her in ages.", sv: "Jag har inte sett henne på länge.", accept: ["Jag har inte träffat henne på länge."], note: "*not … in ages* = **inte … på länge**." }
+        - type: { en: "I'm away for a week.", sv: "Jag är borta i en vecka.", accept: ["Jag är borta en vecka.", "Jag ska vara borta i en vecka.", "Jag ska vara borta en vecka."], note: "Lasting a week: **i**. A week from now: **om**." }
+        - read: { sv: "Han har inte ringt på två veckor.", en: "He hasn't called in two weeks.", de: "Er hat seit zwei Wochen nicht angerufen." }
+        - listen: { sv: "Hon kommer om en kvart.", en: "She's coming in fifteen minutes.", de: "Sie kommt in einer Viertelstunde." }
+
+  - compare:
+      title: Monday – which one?
+      big: "Coming: [[på måndag]]. Gone: **i måndags**."
+      md: "{de:am Montag} and {en:on Monday} cover both."
+      rows:
+        - { sv: "På måndag jobbar jag hemma.", de: "**Am** Montag arbeite ich zu Hause.", en: "On Monday I'm working from home." }
+        - { sv: "I måndags@maandag jobbade jag hemma.", de: "**Am** Montag habe ich zu Hause gearbeitet.", en: "On Monday I worked from home.", note: "Gone by: **i** + the day + **-s**." }
+        - { sv: "På måndagar jobbar jag hemma.", de: "**Montags** arbeite ich zu Hause.", en: "On Mondays I work from home." }
+        - { sv: "Vad gjorde du i lördags@loerdag?", de: "Was hast du **am** Samstag gemacht?", en: "What did you do on Saturday?", note: "Every day works: **i fredags**, **i söndags** …" }
+  - compare:
+      title: This summer, last summer
+      big: "[[i sommar]]: this one. **i somras**: last one."
+      rows:
+        - { sv: "I sommar åker vi till @name:Italien.", de: "**Diesen** Sommer fahren wir nach Italien.", en: "**This** summer we're going to Italy." }
+        - { sv: "I somras@sommar var vi i @name:Spanien.", de: "**Letzten** Sommer waren wir in Spanien.", en: "**Last** summer we were in Spain." }
+        - { sv: "Vad gjorde du i somras@sommar?", de: "Was hast du **letzten** Sommer gemacht?", en: "What did you do **last** summer?" }
+        - { sv: "Vi firar jul hemma i år.", de: "**Dieses** Jahr feiern wir Weihnachten zu Hause.", en: "We're having Christmas at home **this** year.", note: "**i år** = this year. **i ett år** = for a year!" }
+  - compare:
+      title: Last, this, next
+      big: "[[förra veckan]] – but [[nästa vecka]]."
+      md: "[[förra]]: end article. [[nästa]]: none."
+      rows:
+        - { sv: "förra veckan, den här veckan, nästa vecka", de: "letzte, diese, nächste Woche", en: "last, this, next week" }
+        - { sv: "förra året, i år, nästa år", de: "letztes, dieses, nächstes Jahr", en: "last year, this year, next year" }
+        - { sv: "i somras@sommar, i sommar, nästa sommar", de: "letzten, diesen, nächsten Sommer", en: "last, this, next summer" }
+  - practice:
+      title: When?
+      items:
+        - type: { en: "Last Monday I worked from home.", sv: "I måndags@maandag jobbade jag hemma.", accept: ["I måndags@maandag arbetade jag hemma.", "Jag jobbade hemma i måndags@maandag", "Jag arbetade hemma i måndags@maandag"], note: "Gone by: **i måndags** – not **på måndag**." }
+        - speak: { en: "What did you do last summer?", sv: "Vad gjorde du i somras@sommar?", accept: ["Vad gjorde ni i somras@sommar?"], note: "Last summer: **i somras** – *letzten Sommer*." }
+        - type: { en: "This summer we're going to Italy.", sv: "I sommar åker vi till @name:Italien.", accept: ["Vi åker till @name:Italien i sommar.", "I sommar reser vi till @name:Italien.", "Vi reser till @name:Italien i sommar.", "I sommar ska vi åka till @name:Italien.", "Vi ska åka till @name:Italien i sommar.", "I sommar ska vi till @name:Italien.", "Vi ska till @name:Italien i sommar."], note: "This summer: just **i sommar**." }
+        - read: { sv: "I fredags@fredag var jag sjuk.", en: "Last Friday I was sick.", de: "Letzten Freitag war ich krank." }
+        - listen: { sv: "Skolan börjar nästa vecka.", en: "School starts next week.", de: "Die Schule fängt nächste Woche an." }
+
+practice:
+  - type: { en: "two years ago", sv: "för två år sedan", note: "*vor zwei Jahren* – plus **sedan** at the end." }
+  - type: { en: "in two years (from now)", sv: "om två år", note: "From now: **om** – not **i**." }
+  - type: { en: "for two years", sv: "i två år", accept: ["under två år"], note: "How long it lasts: **i**." }
+  - speak: { en: "I'll call in an hour.", sv: "Jag ringer om en timme.", accept: ["Jag ringer dig om en timme.", "Jag ringer er om en timme.", "Jag ska ringa om en timme.", "Om en timme ringer jag."], note: "From now: **om** – *in einer Stunde*." }
+  - read: { sv: "Hon flyttade hit för länge sedan.", en: "She moved here a long time ago.", de: "Sie ist vor langer Zeit hierhergezogen." }
+  - listen: { sv: "När kom du hit? – För två år sedan.", en: "When did you come here? – Two years ago.", de: "Wann bist du hergekommen? – Vor zwei Jahren." }
+  - type: { en: "We'll be home in ten minutes.", sv: "Vi är hemma om tio minuter.", accept: ["Om tio minuter är vi hemma.", "Vi kommer hem om tio minuter.", "Om tio minuter kommer vi hem."] }
+  - speak: { en: "We lived in Berlin for three years.", sv: "Vi bodde i @name:Berlin i tre år.", accept: ["Vi bodde i @name:Berlin tre år.", "I tre år bodde vi i @name:Berlin."], note: "Two **i**s: *in* Berlin, *for* three years." }
+  - listen: { sv: "Hur länge har du bott här? – I fem år.", en: "How long have you lived here? – For five years.", de: "Wie lange wohnst du schon hier? – Seit fünf Jahren.", note: "*seit* + present → **har bott** + **i**." }
+  - read: { sv: "Han sov i tio minuter.", en: "He slept for ten minutes.", de: "Er hat zehn Minuten lang geschlafen." }
+  - type: { en: "She was sick for a week.", sv: "Hon var sjuk i en vecka.", accept: ["Hon var sjuk en vecka."], note: "*eine Woche lang* = **i en vecka**." }
+  - speak: { en: "She learned Swedish in a year.", sv: "Hon lärde sig svenska på ett år.", note: "It took a year: **på**." }
+  - listen: { sv: "Kan du göra det på en timme?", en: "Can you do it in an hour?", de: "Schaffst du das in einer Stunde?" }
+  - type: { en: "We haven't talked in a year.", sv: "Vi har inte pratat på ett år.", accept: ["Vi har inte talat på ett år."], note: "*seit einem Jahr nicht* → **inte … på ett år**." }
+  - read: { sv: "Jag har inte varit här på flera år.", en: "I haven't been here in years.", de: "Ich war seit Jahren nicht mehr hier." }
+  - speak: { en: "He hasn't called in two weeks.", sv: "Han har inte ringt på två veckor.", accept: ["Han har inte hört av sig på två veckor."], note: "Not called: **inte … på** – *seit … nicht*." }
+  - type: { en: "On Monday I'm working from home.", sv: "På måndag jobbar jag hemma.", accept: ["På måndag arbetar jag hemma.", "Jag jobbar hemma på måndag.", "Jag arbetar hemma på måndag."], note: "Still to come: **på måndag**." }
+  - speak: { en: "Last Saturday I slept in.", sv: "I lördags@loerdag sov jag länge.", accept: ["Jag sov länge i lördags@loerdag"], note: "Gone by: **i lördags**. *sleep in* = **sova länge**." }
+  - listen: { sv: "Hon tränar på tisdagar.", en: "She works out on Tuesdays.", de: "Sie trainiert dienstags.", note: "Every Tuesday: **på tisdagar**." }
+  - type: { en: "What are you doing this summer?", sv: "Vad gör du i sommar?", accept: ["Vad ska du göra i sommar?", "Vad gör ni i sommar?", "Vad ska ni göra i sommar?"], note: "This summer: **i sommar**." }
+  - read: { sv: "I somras@sommar var vi i @name:Spanien.", en: "Last summer we were in Spain.", de: "Letzten Sommer waren wir in Spanien." }
+  - listen: { sv: "Vi firar jul hemma i år.", en: "We're having Christmas at home this year.", de: "Dieses Jahr feiern wir Weihnachten zu Hause.", note: "**i år** = this year – not *for a year*." }
+  - type: { en: "Last week I was sick.", sv: "Förra veckan var jag sjuk.", accept: ["Jag var sjuk förra veckan."], note: "**förra** + **veckan** – with the end article." }
+  - speak: { en: "School starts next week.", sv: "Skolan börjar nästa vecka.", accept: ["Nästa vecka börjar skolan."], note: "**nästa vecka** – no end article." }
+
+patterns:
+  - id: time-expressions
+    title: "för … sedan, om, i, på – i måndags, i somras"
+    md: "**för** två år **sedan** = ago · **om** en vecka = from now · **i** två år = for · **på** en dag = it took · **i måndags**, **i somras** = last."
+    sentences:
+      - { sv: "Vi flyttade hit för fem år sedan.", en: "We moved here five years ago.", accept: ["För fem år sedan flyttade vi hit."] }
+      - { sv: "Hon ringde för en timme sedan.", en: "She called an hour ago.", accept: ["För en timme sedan ringde hon."] }
+      - { sv: "Jag åker om en vecka.", en: "I'm leaving in a week.", accept: ["Jag reser om en vecka.", "Jag åker iväg om en vecka.", "Jag reser iväg om en vecka.", "Jag ska åka om en vecka.", "Jag ska resa om en vecka.", "Om en vecka åker jag.", "Om en vecka reser jag."] }
+      - { sv: "Filmen börjar om tio minuter.", en: "The film starts in ten minutes.", accept: ["Filmen startar om tio minuter.", "Om tio minuter börjar filmen."] }
+      - { sv: "Vi är hemma om tio minuter.", en: "We'll be home in ten minutes.", accept: ["Om tio minuter är vi hemma.", "Vi kommer hem om tio minuter.", "Om tio minuter kommer vi hem."] }
+      - { sv: "Jag ringer om en timme.", en: "I'll call in an hour.", accept: ["Jag ringer dig om en timme.", "Jag ringer er om en timme.", "Jag ska ringa om en timme.", "Om en timme ringer jag."] }
+      - { sv: "Jag bodde där i två år.", en: "I lived there for two years.", accept: ["Jag bodde där två år.", "Där bodde jag i två år.", "Där bodde jag två år.", "I två år bodde jag där."] }
+      - { sv: "Hon var sjuk i en vecka.", en: "She was sick for a week.", accept: ["Hon var sjuk en vecka."] }
+      - { sv: "Vi har väntat i en timme.", en: "We've been waiting for an hour.", accept: ["Vi har väntat en timme."] }
+      - { sv: "Jag är borta i en vecka.", en: "I'm away for a week.", accept: ["Jag är borta en vecka.", "Jag ska vara borta i en vecka.", "Jag ska vara borta en vecka."] }
+      - { sv: "Han läste boken på en dag.", en: "He read the book in a day.", accept: ["Han läste ut boken på en dag."] }
+      - { sv: "Hon lärde sig svenska på ett år.", en: "She learned Swedish in a year." }
+      - { sv: "Jag har inte sett henne på länge.", en: "I haven't seen her in ages.", accept: ["Jag har inte träffat henne på länge."] }
+      - { sv: "Han har inte ringt på två veckor.", en: "He hasn't called in two weeks.", accept: ["Han har inte hört av sig på två veckor."] }
+      - { sv: "På måndag jobbar jag hemma.", en: "On Monday I'm working from home.", accept: ["På måndag arbetar jag hemma.", "Jag jobbar hemma på måndag.", "Jag arbetar hemma på måndag."] }
+      - { sv: "I måndags@maandag jobbade jag hemma.", en: "Last Monday I worked from home.", accept: ["I måndags@maandag arbetade jag hemma.", "Jag jobbade hemma i måndags@maandag", "Jag arbetade hemma i måndags@maandag"] }
+      - { sv: "Vad gjorde du i lördags@loerdag?", en: "What did you do last Saturday?", accept: ["Vad gjorde ni i lördags@loerdag?"] }
+      - { sv: "Vad gör du i sommar?", en: "What are you doing this summer?", accept: ["Vad ska du göra i sommar?", "Vad gör ni i sommar?", "Vad ska ni göra i sommar?"] }
+      - { sv: "I somras@sommar var vi i @name:Spanien.", en: "Last summer we were in Spain.", accept: ["Vi var i @name:Spanien i somras@sommar"] }
+      - { sv: "Vi firar jul hemma i år.", en: "We're having Christmas at home this year.", accept: ["I år firar vi jul hemma.", "Vi ska fira jul hemma i år.", "I år ska vi fira jul hemma."] }

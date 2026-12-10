@@ -1,0 +1,164 @@
+id: G39
+introduces: []
+intro: "Say *would*, *could you…?* and *if I had…*: [[skulle]] = German *würde*."
+
+teach:
+  - compare:
+      title: "skulle = würde"
+      big: "[[skulle]] + verb = {de:würde}, {en:would}."
+      md: "Careful: advice *should* ({de:solltest}) = [[borde]] – not [[skulle]]."
+      rows:
+        - { sv: "Det skulle vara kul.", de: "Das **würde** Spaß machen.", en: "That **would** be fun." }
+        - { sv: "Jag skulle aldrig göra det.", de: "Ich **würde** das nie tun.", en: "I **would** never do that." }
+        - { sv: "Hon skulle bli så glad.", de: "Sie **würde** sich so freuen.", en: "She**'d** be so happy." }
+        - { sv: "Vad skulle du göra?", de: "Was **würdest** du tun?", en: "What **would** you do?" }
+        - { sv: "Han sa att han skulle ringa.", de: "Er sagte, er **würde** anrufen.", en: "He said he **would** call." }
+  - compare:
+      title: "I'd like"
+      big: "*I'd like* = [[jag skulle vilja]] – polite {de:möchte}."
+      rows:
+        - { sv: "Jag skulle vilja ha kaffe.", de: "Ich **hätte gern** Kaffee.", en: "I'd like some coffee." }
+        - { sv: "Jag skulle vilja prata med chefen.", de: "Ich **möchte** mit dem Chef sprechen.", en: "I'd like to speak to the boss." }
+        - { sv: "Skulle du vilja komma med?", de: "**Möchtest** du mitkommen?", en: "Would you like to come along?" }
+        - { sv: "Vad skulle du vilja göra?", de: "Was **möchtest** du machen?", en: "What would you like to do?" }
+        - { sv: "Jag skulle gärna vilja komma.", de: "Ich **würde gern** kommen.", en: "I'd love to come.", note: "[[gärna]] = {de:gern}." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "That would be fun.", sv: "Det skulle vara kul.", accept: ["Det skulle vara roligt.", "Det skulle bli kul.", "Det skulle bli roligt."], note: "**skulle** + verb = *würde*." }
+        - speak: { en: "I'd like some coffee.", sv: "Jag skulle vilja ha kaffe.", accept: ["Jag skulle vilja ha lite kaffe.", "Jag skulle gärna vilja ha kaffe.", "Jag skulle gärna vilja ha lite kaffe.", "Jag vill gärna ha kaffe.", "Jag vill gärna ha lite kaffe."], note: "*Ich hätte gern* = **skulle vilja ha**." }
+        - type: { en: "What would you do?", sv: "Vad skulle du göra?", accept: ["Vad skulle ni göra?"] }
+        - read: { sv: "Jag skulle aldrig göra det.", en: "I would never do that.", de: "Ich würde das nie tun." }
+        - listen: { sv: "Skulle du vilja komma med?", en: "Would you like to come along?", de: "Möchtest du mitkommen?" }
+
+  - compare:
+      title: Could you …?
+      big: "Polite: [[Skulle du kunna]] …? = {de:Könntest du …?}"
+      rows:
+        - { sv: "Kan du hjälpa mig?", de: "**Kannst** du mir helfen?", en: "**Can** you help me?" }
+        - { sv: "Skulle du kunna hjälpa mig?", de: "**Könntest** du mir helfen?", en: "**Could** you help me?" }
+        - { sv: "Skulle du kunna stänga dörren?", de: "**Könntest** du die Tür zumachen?", en: "**Could** you close the door?" }
+        - { sv: "Skulle jag kunna få lite vatten?", de: "**Könnte** ich etwas Wasser bekommen?", en: "**Could** I have some water?" }
+  - compare:
+      title: If I had …
+      big: "Not real? [[om]] + past, then [[skulle]]."
+      md: "No {de:Konjunktiv} needed: the normal past – [[hade]], [[var]], [[kunde]]."
+      rows:
+        - { sv: "Om jag hade pengar, skulle jag köpa en båt.", de: "Wenn ich Geld **hätte**, würde ich ein Boot kaufen.", en: "If I **had** money, I'd buy a boat." }
+        - { sv: "Om jag var rik, skulle jag sluta jobba.", de: "Wenn ich reich **wäre**, würde ich aufhören zu arbeiten.", en: "If I **were** rich, I'd stop working." }
+        - { sv: "Om jag kunde, skulle jag hjälpa dig.", de: "Wenn ich **könnte**, würde ich dir helfen.", en: "If I **could**, I'd help you." }
+        - { sv: "Om jag var du, skulle jag ringa henne.", de: "Wenn ich du **wäre**, würde ich sie anrufen.", en: "If I **were** you, I'd call her.", note: "A bit more formal: **om jag vore du** – **vore** = *wäre*." }
+        - { sv: "Om hon visste det, skulle hon bli arg.", de: "Wenn sie das **wüsste**, wäre sie sauer.", en: "If she **knew**, she'd be angry." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "Could you help me?", sv: "Skulle du kunna hjälpa mig?", accept: ["Skulle ni kunna hjälpa mig?", "Kan du hjälpa mig?", "Kan ni hjälpa mig?", "Kunde du hjälpa mig?", "Kunde ni hjälpa mig?"], note: "*Könntest du…?* = **Skulle du kunna…?**" }
+        - speak: { en: "If I had money, I'd buy a boat.", sv: "Om jag hade pengar, skulle jag köpa en båt.", accept: ["Om jag hade pengar, så skulle jag köpa en båt.", "Jag skulle köpa en båt om jag hade pengar."], note: "*hätte* = just **hade**: the normal past." }
+        - type: { en: "If I were you, I'd call her.", sv: "Om jag var du, skulle jag ringa henne.", accept: ["Om jag var du, så skulle jag ringa henne.", "Om jag var du, då skulle jag ringa henne.", "Om jag var du, skulle jag ringa till henne.", "Om jag vore@vara du, skulle jag ringa henne.", "Jag skulle ringa henne om jag var du.", "Jag skulle ringa till henne om jag var du.", "Jag skulle ringa henne om jag vore@vara du."], note: "*Wenn ich du wäre* – just **var**." }
+        - read: { sv: "Om jag kunde, skulle jag hjälpa dig.", en: "If I could, I'd help you.", de: "Wenn ich könnte, würde ich dir helfen." }
+        - listen: { sv: "Om hon visste det, skulle hon bli arg.", en: "If she knew, she'd be angry.", de: "Wenn sie das wüsste, wäre sie sauer." }
+
+  - compare:
+      title: Likely or a dream?
+      big: "Could happen: present. Just a dream: past + [[skulle]]."
+      rows:
+        - { sv: "Om jag har tid, kommer jag.", de: "Wenn ich Zeit **habe**, **komme** ich.", en: "If I **have** time, I'll come.", note: "Could happen: present – like German." }
+        - { sv: "Om jag hade tid, skulle jag komma.", de: "Wenn ich Zeit **hätte**, **würde** ich kommen.", en: "If I **had** time, I'd come.", note: "But I don't: past + **skulle**." }
+        - { sv: "Om hon kommer, blir jag glad.", de: "Wenn sie **kommt**, freue ich mich.", en: "If she **comes**, I'll be happy." }
+        - { sv: "Om hon kom, skulle jag bli glad.", de: "Wenn sie **käme**, würde ich mich freuen.", en: "If she **came**, I'd be happy." }
+  - compare:
+      title: Clause first
+      big: "[[om]] part first? Then [[skulle]] – like {de:würde ich}."
+      md: "Main clause first: normal order."
+      rows:
+        - { sv: "Om jag hade tid, skulle jag läsa mer.", de: "Wenn ich Zeit hätte, **würde ich** mehr lesen.", en: "If I had time, I'd read more." }
+        - { sv: "Jag skulle läsa mer om jag hade tid.", de: "Ich würde mehr lesen, wenn ich Zeit hätte.", en: "I'd read more if I had time." }
+        - { sv: "Om jag inte behövde jobba, skulle jag resa mer.", de: "Wenn ich nicht arbeiten müsste, **würde ich** mehr reisen.", en: "If I didn't have to work, I'd travel more.", note: "BIFF inside: **inte behövde**." }
+        - { sv: "Vad skulle du göra om du vann en miljon?", de: "Was würdest du tun, wenn du eine Million gewinnen würdest?", en: "What would you do if you won a million?", note: "If-part: plain past **vann**." }
+  - practice:
+      title: Likely or not?
+      items:
+        - type: { en: "If I have time, I'll come.", sv: "Om jag har tid, kommer jag.", accept: ["Om jag har tid, så kommer jag.", "Om jag har tid, då kommer jag.", "Jag kommer om jag har tid."], note: "Could happen: present – like *Wenn ich Zeit habe*." }
+        - type: { en: "If I had time, I'd come.", sv: "Om jag hade tid, skulle jag komma.", accept: ["Om jag hade tid, så skulle jag komma.", "Om jag hade tid, då skulle jag komma.", "Jag skulle komma om jag hade tid."], note: "Not real: **hade** … **skulle jag**." }
+        - speak: { en: "I'd read more if I had time.", sv: "Jag skulle läsa mer om jag hade tid.", accept: ["Om jag hade tid, skulle jag läsa mer.", "Om jag hade tid, så skulle jag läsa mer."] }
+        - read: { sv: "Om hon kom, skulle jag bli glad.", en: "If she came, I'd be happy.", de: "Wenn sie käme, würde ich mich freuen." }
+        - listen: { sv: "Om jag inte behövde jobba, skulle jag resa mer.", en: "If I didn't have to work, I'd travel more.", de: "Wenn ich nicht arbeiten müsste, würde ich mehr reisen." }
+
+  - compare:
+      title: Too late
+      big: "Too late? [[skulle ha]] + [[gjort]] = *would have done*."
+      md: "Always [[ha]] – even for {de:wäre gekommen}."
+      rows:
+        - { sv: "Jag skulle ha ringt.", de: "Ich **hätte** angerufen.", en: "I **would have** called." }
+        - { sv: "Det skulle ha varit kul.", de: "Das **hätte** Spaß gemacht.", en: "That **would have** been fun." }
+        - { sv: "Om jag hade vetat det, skulle jag ha kommit.", de: "Wenn ich das gewusst **hätte**, **wäre** ich gekommen.", en: "If I'd known, I **would have** come.", note: "The **om** part: **hade vetat** – the pluperfect." }
+        - { sv: "Om du hade frågat, skulle jag ha hjälpt dig.", de: "Wenn du gefragt **hättest**, **hätte** ich dir geholfen.", en: "If you'd asked, I'd have helped you." }
+        - { sv: "Om jag hade vetat det, hade jag kommit.", de: "Wenn ich das gewusst hätte, wäre ich gekommen.", en: "If I'd known, I'd have come.", note: "Very common too: **hade** in both halves." }
+  - practice:
+      title: Over to you
+      items:
+        - speak: { en: "I would have called.", sv: "Jag skulle ha ringt.", note: "*hätte angerufen* = **skulle ha ringt**." }
+        - type: { en: "That would have been fun.", sv: "Det skulle ha varit kul.", accept: ["Det skulle ha varit roligt.", "Det hade varit kul.", "Det hade varit roligt."], note: "*hätte Spaß gemacht* – **skulle ha varit**." }
+        - type: { en: "If I'd known, I would have come.", sv: "Om jag hade vetat det, skulle jag ha kommit.", accept: ["Om jag hade vetat det, så skulle jag ha kommit.", "Om jag hade vetat det, då skulle jag ha kommit.", "Om jag hade vetat det, hade jag kommit.", "Om jag hade vetat det, så hade jag kommit.", "Om jag hade vetat det, då hade jag kommit.", "Jag skulle ha kommit om jag hade vetat det.", "Jag hade kommit om jag hade vetat det.", "Hade jag vetat det, skulle jag ha kommit.", "Hade jag vetat det, hade jag kommit."], note: "**hade vetat**, then **skulle ha kommit**." }
+        - read: { sv: "Om du hade frågat, skulle jag ha hjälpt dig.", en: "If you'd asked, I'd have helped you.", de: "Wenn du gefragt hättest, hätte ich dir geholfen." }
+        - listen: { sv: "Om jag hade vetat det, hade jag kommit.", en: "If I'd known, I'd have come.", de: "Wenn ich das gewusst hätte, wäre ich gekommen.", note: "**hade** twice – very common." }
+
+practice:
+  - type: { en: "It would be easy.", sv: "Det skulle vara lätt.", accept: ["Det skulle vara enkelt.", "Det skulle bli lätt.", "Det skulle bli enkelt."], note: "*Das wäre leicht* – **skulle vara**." }
+  - speak: { en: "That would never work.", sv: "Det skulle aldrig fungera.", accept: ["Det skulle aldrig gå.", "Det där skulle aldrig fungera.", "Det där skulle aldrig gå."], note: "**aldrig** right after **skulle**." }
+  - listen: { sv: "Han sa att han skulle ringa.", en: "He said he would call.", de: "Er sagte, er würde anrufen." }
+  - type: { en: "She'd be so happy.", sv: "Hon skulle bli så glad.", accept: ["Hon skulle vara så glad."], note: "*sich freuen* = **bli glad**." }
+  - read: { sv: "Det skulle jag aldrig göra!", en: "I would never do that!", de: "Das würde ich nie tun!", note: "**Det** first – then **skulle jag**." }
+  - type: { en: "You should call her.", sv: "Du borde ringa henne.", accept: ["Du bör ringa henne.", "Ni borde ringa henne.", "Ni bör ringa henne.", "Du borde ringa till henne.", "Du bör ringa till henne."], note: "Advice *should* = **borde** – not **skulle**." }
+  - type: { en: "I'd like to speak to the boss.", sv: "Jag skulle vilja prata med chefen.", accept: ["Jag skulle vilja tala med chefen.", "Jag skulle gärna vilja prata med chefen.", "Jag skulle gärna vilja tala med chefen.", "Jag vill gärna prata med chefen.", "Jag vill gärna tala med chefen."], note: "Polite *möchte* = **skulle vilja**." }
+  - speak: { en: "I'd love to come.", sv: "Jag skulle gärna vilja komma.", accept: ["Jag skulle gärna komma.", "Jag kommer gärna.", "Jag vill gärna komma."], note: "**gärna** = *gern*." }
+  - listen: { sv: "Vad skulle du vilja göra?", en: "What would you like to do?", de: "Was möchtest du machen?" }
+  - type: { en: "Would you like to come along?", sv: "Skulle du vilja komma med?", accept: ["Skulle ni vilja komma med?", "Vill du komma med?", "Vill ni komma med?", "Skulle du vilja följa med?", "Skulle ni vilja följa med?", "Vill du följa med?", "Vill ni följa med?"], note: "*Möchtest du mitkommen?*" }
+  - speak: { en: "Could you close the door?", sv: "Skulle du kunna stänga dörren?", accept: ["Skulle ni kunna stänga dörren?", "Kan du stänga dörren?", "Kan ni stänga dörren?", "Kunde du stänga dörren?", "Kunde ni stänga dörren?"], note: "*Könntest du…?* – **skulle du kunna**." }
+  - read: { sv: "Skulle jag kunna få lite vatten?", en: "Could I have some water?", de: "Könnte ich etwas Wasser bekommen?" }
+  - speak: { en: "Could you wait a bit?", sv: "Skulle du kunna vänta lite?", accept: ["Skulle ni kunna vänta lite?", "Kan du vänta lite?", "Kan ni vänta lite?", "Kunde du vänta lite?", "Kunde ni vänta lite?"] }
+  - listen: { sv: "Om jag var rik, skulle jag sluta jobba.", en: "If I were rich, I'd stop working.", de: "Wenn ich reich wäre, würde ich aufhören zu arbeiten." }
+  - type: { en: "If I had a car, I'd drive to Berlin.", sv: "Om jag hade en bil, skulle jag köra till @name:Berlin.", accept: ["Om jag hade en bil, så skulle jag köra till @name:Berlin.", "Om jag hade en bil, då skulle jag köra till @name:Berlin.", "Om jag hade bil, skulle jag köra till @name:Berlin.", "Om jag hade en bil, skulle jag åka till @name:Berlin.", "Jag skulle köra till @name:Berlin om jag hade en bil.", "Jag skulle åka till @name:Berlin om jag hade en bil."], note: "*hätte* = just **hade**." }
+  - speak: { en: "If I could, I'd help you.", sv: "Om jag kunde, skulle jag hjälpa dig.", accept: ["Om jag kunde, så skulle jag hjälpa dig.", "Om jag kunde, skulle jag hjälpa er.", "Jag skulle hjälpa dig om jag kunde.", "Jag skulle hjälpa er om jag kunde."], note: "*könnte* = just **kunde**." }
+  - listen: { sv: "Om jag hade mer tid, skulle jag läsa fler böcker.", en: "If I had more time, I'd read more books.", de: "Wenn ich mehr Zeit hätte, würde ich mehr Bücher lesen." }
+  - type: { en: "What would you do if you won a million?", sv: "Vad skulle du göra om du vann en miljon?", accept: ["Vad skulle ni göra om ni vann en miljon?", "Om du vann en miljon, vad skulle du göra?", "Vad skulle du göra om du skulle vinna en miljon?", "Vad skulle ni göra om ni skulle vinna en miljon?", "Vad skulle du göra om du vann en miljon kronor?"], note: "If-part: plain past **vann**." }
+  - type: { en: "If she calls, I'll answer.", sv: "Om hon ringer, svarar jag.", accept: ["Om hon ringer, så svarar jag.", "Om hon ringer, då svarar jag.", "Jag svarar om hon ringer."], note: "Could happen: present – no **skulle**." }
+  - speak: { en: "If she called, I'd answer.", sv: "Om hon ringde, skulle jag svara.", accept: ["Om hon ringde, så skulle jag svara.", "Jag skulle svara om hon ringde."], note: "Not likely: past + **skulle**." }
+  - read: { sv: "Om hon kommer, blir jag glad.", en: "If she comes, I'll be happy.", de: "Wenn sie kommt, freue ich mich." }
+  - speak: { en: "If I didn't have to work, I'd travel more.", sv: "Om jag inte behövde jobba, skulle jag resa mer.", accept: ["Om jag inte behövde arbeta, skulle jag resa mer.", "Om jag inte behövde jobba, så skulle jag resa mer.", "Jag skulle resa mer om jag inte behövde jobba.", "Jag skulle resa mer om jag inte behövde arbeta."], note: "BIFF: **inte behövde** – then **skulle jag**." }
+  - type: { en: "We would have won.", sv: "Vi skulle ha vunnit.", note: "*hätten gewonnen* = **skulle ha vunnit**." }
+  - listen: { sv: "Jag skulle ha ringt, men jag hade inte tid.", en: "I would have called, but I didn't have time.", de: "Ich hätte angerufen, aber ich hatte keine Zeit." }
+  - speak: { en: "If you'd asked, I'd have helped you.", sv: "Om du hade frågat, skulle jag ha hjälpt dig.", accept: ["Om du hade frågat, så skulle jag ha hjälpt dig.", "Om du hade frågat, hade jag hjälpt dig.", "Om ni hade frågat, skulle jag ha hjälpt er.", "Om ni hade frågat, hade jag hjälpt er.", "Jag skulle ha hjälpt dig om du hade frågat.", "Jag hade hjälpt dig om du hade frågat."], note: "**hade frågat**, then **skulle ha hjälpt**." }
+  - read: { sv: "Om vi hade tagit bilen, skulle vi ha hunnit.", en: "If we'd taken the car, we would have made it.", de: "Wenn wir das Auto genommen hätten, hätten wir es geschafft.", note: "**hinna** = to make it in time." }
+  - type: { en: "If I'd had money, I would have bought it.", sv: "Om jag hade haft pengar, skulle jag ha köpt den.", accept: ["Om jag hade haft pengar, skulle jag ha köpt det.", "Om jag hade haft pengar, så skulle jag ha köpt den.", "Om jag hade haft pengar, så skulle jag ha köpt det.", "Om jag hade haft pengar, då skulle jag ha köpt den.", "Om jag hade haft pengar, då skulle jag ha köpt det.", "Om jag hade haft pengar, hade jag köpt den.", "Om jag hade haft pengar, hade jag köpt det.", "Jag skulle ha köpt den om jag hade haft pengar.", "Jag skulle ha köpt det om jag hade haft pengar.", "Jag hade köpt den om jag hade haft pengar.", "Jag hade köpt det om jag hade haft pengar."], note: "*hätte gehabt* = **hade haft**." }
+
+patterns:
+  - id: would
+    title: "would: skulle + verb · if: om + past"
+    md: "**skulle** + verb = *würde*: Det skulle vara kul · Skulle du kunna …? · Om jag **hade** tid, **skulle** jag komma · too late: **skulle ha** kommit."
+    sentences:
+      - { sv: "Det skulle vara kul.", en: "That would be fun.", accept: ["Det skulle vara roligt.", "Det skulle bli kul.", "Det skulle bli roligt."] }
+      - { sv: "Jag skulle aldrig göra det.", en: "I would never do that.", accept: ["Det skulle jag aldrig göra."] }
+      - { sv: "Vad skulle du göra?", en: "What would you do?", accept: ["Vad skulle ni göra?"] }
+      - { sv: "Hon skulle bli så glad.", en: "She'd be so happy.", accept: ["Hon skulle vara så glad."] }
+      - { sv: "Han sa att han skulle ringa.", en: "He said he would call.", accept: ["Han sade att han skulle ringa.", "Han sa han skulle ringa.", "Han sade han skulle ringa."] }
+      - { sv: "Jag skulle vilja ha kaffe.", en: "I'd like some coffee.", accept: ["Jag skulle vilja ha lite kaffe.", "Jag skulle vilja ha en kaffe.", "Jag skulle gärna vilja ha kaffe.", "Jag skulle gärna vilja ha lite kaffe."] }
+      - { sv: "Jag skulle gärna vilja komma.", en: "I'd love to come.", accept: ["Jag skulle gärna komma."] }
+      - { sv: "Skulle du vilja komma med?", en: "Would you like to come along?", accept: ["Skulle ni vilja komma med?", "Skulle du vilja följa med?", "Skulle ni vilja följa med?"] }
+      - { sv: "Skulle du kunna hjälpa mig?", en: "Could you help me?", accept: ["Skulle ni kunna hjälpa mig?"] }
+      - { sv: "Skulle du kunna stänga dörren?", en: "Could you close the door?", accept: ["Skulle ni kunna stänga dörren?"] }
+      - { sv: "Om jag hade pengar, skulle jag köpa en båt.", en: "If I had money, I'd buy a boat.", accept: ["Om jag hade pengar, så skulle jag köpa en båt.", "Om jag hade pengar, då skulle jag köpa en båt.", "Jag skulle köpa en båt om jag hade pengar."] }
+      - { sv: "Om jag var du, skulle jag ringa henne.", en: "If I were you, I'd call her.", accept: ["Om jag var du, så skulle jag ringa henne.", "Om jag var du, då skulle jag ringa henne.", "Om jag var du, skulle jag ringa till henne.", "Om jag vore@vara du, skulle jag ringa henne.", "Jag skulle ringa henne om jag var du.", "Jag skulle ringa till henne om jag var du.", "Jag skulle ringa henne om jag vore@vara du."] }
+      - { sv: "Om jag kunde, skulle jag hjälpa dig.", en: "If I could, I'd help you.", accept: ["Om jag kunde, så skulle jag hjälpa dig.", "Om jag kunde, då skulle jag hjälpa dig.", "Om jag kunde, skulle jag hjälpa er.", "Jag skulle hjälpa dig om jag kunde.", "Jag skulle hjälpa er om jag kunde."] }
+      - { sv: "Om jag hade tid, skulle jag komma.", en: "If I had time, I'd come.", accept: ["Om jag hade tid, så skulle jag komma.", "Om jag hade tid, då skulle jag komma.", "Jag skulle komma om jag hade tid."] }
+      - { sv: "Om hon visste det, skulle hon bli arg.", en: "If she knew, she'd be angry.", accept: ["Om hon visste det, så skulle hon bli arg.", "Om hon visste det, då skulle hon bli arg.", "Om hon visste det, skulle hon vara arg.", "Hon skulle bli arg om hon visste det."] }
+      - { sv: "Jag skulle läsa mer om jag hade tid.", en: "I'd read more if I had time.", accept: ["Om jag hade tid, skulle jag läsa mer.", "Om jag hade tid, så skulle jag läsa mer.", "Om jag hade tid, då skulle jag läsa mer."] }
+      - { sv: "Vad skulle du göra om du vann en miljon?", en: "What would you do if you won a million?", accept: ["Vad skulle ni göra om ni vann en miljon?", "Om du vann en miljon, vad skulle du göra?", "Vad skulle du göra om du skulle vinna en miljon?", "Vad skulle ni göra om ni skulle vinna en miljon?", "Vad skulle du göra om du vann en miljon kronor?"] }
+      - { sv: "Jag skulle ha ringt.", en: "I would have called." }
+      - { sv: "Det skulle ha varit kul.", en: "That would have been fun.", accept: ["Det skulle ha varit roligt.", "Det hade varit kul.", "Det hade varit roligt."] }
+      - { sv: "Om jag hade vetat det, skulle jag ha kommit.", en: "If I'd known, I would have come.", accept: ["Om jag hade vetat det, så skulle jag ha kommit.", "Om jag hade vetat det, då skulle jag ha kommit.", "Om jag hade vetat det, hade jag kommit.", "Om jag hade vetat det, så hade jag kommit.", "Om jag hade vetat det, då hade jag kommit.", "Jag skulle ha kommit om jag hade vetat det.", "Jag hade kommit om jag hade vetat det.", "Hade jag vetat det, skulle jag ha kommit.", "Hade jag vetat det, hade jag kommit."] }
+
+addSentences:
+  sub-first:
+    - { sv: "Om jag hade tid, skulle jag läsa mer.", en: "If I had time, I'd read more.", accept: ["Om jag hade tid, så skulle jag läsa mer.", "Om jag hade tid, då skulle jag läsa mer."] }
+    - { sv: "Om jag inte behövde jobba, skulle jag resa mer.", en: "If I didn't have to work, I'd travel more.", accept: ["Om jag inte behövde arbeta, skulle jag resa mer.", "Om jag inte behövde jobba, så skulle jag resa mer.", "Om jag inte behövde jobba, då skulle jag resa mer."] }

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="100" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-22 0)">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" stroke="#5A47B8"/>
+<path d="M120 170V188M136 170V188" stroke="#FFFFFF"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M111 110q6-5 12 0M133 110q6-5 12 0" stroke="#1B1F3B"/>
+<path d="M111 100q6-3 12 0M133 100q6-3 12 0" stroke="#22160F" stroke-width="2.5"/>
+<path d="M119 131q9 5 18 0" stroke="#5E3A22" stroke-width="2.5"/>
+<path d="M104 121Q110 112 118 117Q128 110 138 117Q146 112 152 121Q152 129 144 127Q136 131 128 127Q120 131 112 127Q104 129 104 121Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M147 128q4 6 0 9q-4-3 0-9Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+</g>
+<path d="M136 178Q182 182 196 150" stroke="#5A47B8" stroke-width="15"/>
+<path d="M136 178Q182 182 196 150" stroke="#8E7CF0" stroke-width="9"/>
+<g transform="translate(196 106) rotate(-15)">
+<path d="M-22-20H22V46H-22Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M-22-20L-14-40H14L22-20Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M-12-40V-48H12V-40" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M-22 0H22V28H-22Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M0 5Q9 16 0 22Q-9 16 0 5Z" fill="#FFFFFF" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<circle cx="198" cy="148" r="8" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M28 14H172Q186 14 186 28V38Q186 52 172 52H100L88 70L84 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="100" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Milchbart!</text>
+</svg>

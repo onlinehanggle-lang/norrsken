@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="92" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M48 76a16 16 0 1 0 14 26a13 13 0 1 1-14-26Z" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="216" cy="96" r="17" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M216 96V85M216 96h8" stroke="#1B1F3B"/>
+<g transform="translate(5 10) scale(.96)" stroke-width="3.1">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" fill="none" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M89 108C84 46 172 46 167 108" fill="none" stroke="#2A3366" stroke-width="6"/>
+<g fill="#FF6B81" stroke="#B83A50"><rect x="79" y="97" width="17" height="29" rx="7"/><rect x="160" y="97" width="17" height="29" rx="7"/></g>
+<path d="M88 125Q92 140 110 136" fill="none" stroke="#2A3366"/>
+<path d="M111 136h0" stroke="#2A3366" stroke-width="7"/>
+<g fill="#FFFFFF" stroke="#FF6B81" stroke-width="2.6"><circle cx="117" cy="110" r="8"/><circle cx="139" cy="110" r="8"/></g>
+<path d="M110 107l3 1.5M111 114l3-1M146 107l-3 1.5M145 114l-3-1" stroke="#FF6B81" stroke-width="1.8"/>
+<path d="M117 110h0M139 110h0" stroke="#1B1F3B" stroke-width="4.5"/>
+<path d="M110 120q7 3 14 0M132 120q7 3 14 0" fill="none" stroke="#B0538A" stroke-width="2.2"/>
+<path d="M120 128q9 6 18 0" fill="none" stroke="#B5835A" stroke-width="2.6"/>
+<path d="M134 131q1 7 7 5q1-4-3-7" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M92 170Q80 190 100 204M164 170Q176 190 156 204" fill="none" stroke="#1E8F70" stroke-width="15"/>
+<path d="M92 170Q80 190 100 204M164 170Q176 190 156 204" fill="none" stroke="#3DDBB0" stroke-width="9"/>
+<path d="M112 184H144Q156 184 157 194L161 206Q162 214 154 214Q148 214 145 207H111Q108 214 102 214Q94 214 95 206L99 194Q100 184 112 184Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M107 196h8M111 192v8" stroke="#2A3366"/>
+<path d="M142 194h0M149 199h0" stroke="#FF6B81" stroke-width="6"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="101" cy="205" r="8"/><circle cx="155" cy="205" r="8"/></g>
+</g>
+</g>
+<path d="M30 14H222Q236 14 236 28V40Q236 54 222 54H170L162 70L154 54H30Q16 54 16 40V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="126" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Noch ein Spiel!</text>
+</svg>

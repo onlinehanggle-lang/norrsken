@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="134" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="88" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M204 92V40" stroke="#8A5A2A" stroke-width="4"/>
+<path d="M205 40L228 47L205 54Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<rect x="56" y="170" width="144" height="38" rx="4" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#2A3366" stroke="#1B1F3B"><circle cx="76" cy="210" r="7"/><circle cx="180" cy="210" r="7"/></g>
+<path d="M98 154a16 16 0 0 1-26 18a18 18 0 0 1-28-14a22 22 0 0 1-8-40a26 26 0 0 1 24-38a30 30 0 0 1 46-16a30 30 0 0 1 50 0a28 28 0 0 1 44 18a24 24 0 0 1 16 40a20 20 0 0 1-4 36a18 18 0 0 1-26 14a16 16 0 0 1-24-18Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M64 118c-2-12 14-14 16-6s-10 10-10 2M118 92c0-12 16-12 16-3s-10 9-10 1M168 116c0-12 16-12 16-3s-10 9-10 1M108 134c0-12 16-12 16-3s-10 9-10 1" stroke="#F38BC2"/>
+<path d="M90 152H166Q164 180 128 180Q92 180 90 152Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M98 160H158" stroke="#FFFFFF" stroke-width="4"/>
+<rect x="72" y="184" width="112" height="20" rx="4" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<path d="M30 70l3 6 6 3-6 3-3 6-3-6-6-3 6-3ZM230 140l3 6 6 3-6 3-3 6-3-6-6-3 6-3Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<text x="128" y="199" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="14" fill="#B83A50" text-anchor="middle" letter-spacing="1">SOCKERVADD</text>
+<path d="M28 14H178Q192 14 192 28V36Q192 50 178 50H130L118 70L110 50H28Q14 50 14 36V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="103" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Zuckerwatte!</text>
+</svg>

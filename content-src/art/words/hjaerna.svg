@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-24.4 42.8) scale(.8)" stroke-width="3.8">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M115 112a2 2 0 1 1 4 0a4 4 0 1 1-8 0a6 6 0 1 1 12 0M137 112a2 2 0 1 1 4 0a4 4 0 1 1-8 0a6 6 0 1 1 12 0" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M116 127q4-4 8 0t8 0t8 0" stroke="#B5835A"/>
+<path d="M166 86q6 9 0 14q-6-5 0-14Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.5"/>
+</g>
+<g transform="rotate(-8 76 186)">
+<rect x="52" y="164" width="48" height="44" rx="3" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M68 166V206M84 166V206M54 179H98M54 193H98" stroke="#7680A8" stroke-width="2"/>
+<path d="M60 172h0M76 186h0M92 172h0M60 200h0M92 200h0" stroke="#2A3366" stroke-width="4"/>
+</g>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="52" cy="192" r="6.5"/><circle cx="100" cy="184" r="6.5"/></g>
+<path d="M98 96Q116 62 142 78" stroke="#FFFFFF" stroke-dasharray="1 7"/>
+<path d="M142 94h-12M138 106h-16M140 118h-10" stroke="#B8C0E0"/>
+<path d="M176 130L170 150M196 130L206 147M152 114l-10 8M214 110l10-6" stroke="#B0538A"/>
+<path d="M152 112C144 100 154 86 166 88C170 78 186 78 192 86C204 82 216 92 212 104C220 112 214 126 202 126C196 134 180 134 172 128C160 132 148 124 152 112Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M163 104q6 6 0 12M168 122q8-4 14 2M184 104q-4 6 2 12" stroke="#B0538A" stroke-width="2"/>
+<path d="M152 99Q182 82 212 97" stroke="#1E8F70" stroke-width="9"/>
+<path d="M152 99Q182 82 212 97" stroke="#3DDBB0" stroke-width="4"/>
+<path d="M195 110h0M206 110h0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M194 117q6 5 12 0" stroke="#B0538A" stroke-width="2.5"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="166" cy="153" rx="10" ry="5.5"/><ellipse cx="212" cy="149" rx="10" ry="5.5" transform="rotate(-20 212 149)"/></g>
+<path d="M159 156h13M206 154l11-4" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M28 14H211Q225 14 225 28V40Q225 54 211 54H190L184 72L174 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="119.5" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Gehirnjogging!</text>
+</svg>

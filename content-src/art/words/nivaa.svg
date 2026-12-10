@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(23 9.8) scale(.82)" stroke-width="3.7">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<g fill="#1B1F3B"><ellipse cx="117" cy="114" rx="3.5" ry="3"/><ellipse cx="139" cy="114" rx="3.5" ry="3"/></g>
+<path d="M111 110h12M133 110h12" stroke="#5E3A22"/>
+<path d="M110 100l12-6M146 100l-12-6" stroke="#22160F"/>
+<path d="M118 130q10-7 20 0" stroke="#5E3A22"/>
+<path d="M102 154Q128 168 154 154L158 204Q128 214 98 204Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g fill="#F38BC2"><circle cx="114" cy="176" r="4.5"/><circle cx="142" cy="176" r="4.5"/><circle cx="128" cy="192" r="4.5"/></g>
+</g>
+<path d="M100 150Q82 156 84 168M156 150Q176 156 178 164" stroke="#5A47B8" stroke-width="15"/>
+<path d="M100 150Q82 156 84 168M156 150Q176 156 178 164" stroke="#8E7CF0" stroke-width="9"/>
+<path d="M110 186L106 204M146 186L150 204" stroke="#2A86B5" stroke-width="17"/>
+<path d="M110 186L106 204M146 186L150 204" stroke="#5BC8F5" stroke-width="11"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="100" cy="209" rx="11" ry="6"/><ellipse cx="156" cy="209" rx="11" ry="6"/></g>
+<g fill="#5BC8F5" stroke="#2A86B5"><circle cx="110" cy="170" r="15"/><circle cx="146" cy="170" r="15"/></g>
+<rect x="44" y="176" width="168" height="10" rx="3" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M56 187V212M200 187V212" stroke="#B83A50" stroke-width="9"/>
+<path d="M56 187V212M200 187V212" stroke="#FF6B81" stroke-width="3.5"/>
+<path d="M206 158q9 0 9 7t-9 7" stroke="#2A86B5"/>
+<rect x="180" y="150" width="28" height="26" rx="6" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M190 144l2-8h4l2 8Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<rect x="178" y="143" width="32" height="9" rx="4" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g stroke-width="2"><path d="M48 172l24-7l7 1l-5 5l-24 7Z" fill="#FF6B81" stroke="#B83A50"/><path d="M46 164l24-3l6 3l-6 4l-24 3Z" fill="#6BCB77" stroke="#3A8A45"/></g>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="84" cy="172" r="7.5"/><circle cx="180" cy="164" r="7.5"/></g>
+<path d="M28 14H208Q222 14 222 28V40Q222 54 208 54H140L130 66L124 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="118" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">Unter Niveau!</text>
+</svg>

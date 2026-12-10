@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M174 140H188Q198 140 198 130V108" stroke="#3A8A45" stroke-width="15"/>
+<path d="M174 140H188Q198 140 198 130V108" stroke="#6BCB77" stroke-width="9"/>
+<path d="M140 192V104Q140 86 158 86Q176 86 176 104V192Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M146 136l-4 2M170 132l4 2M146 166l-4 2M170 160l4 2M158 146v4M152 180l-3 3M166 182l3 3M196 116l4-2M190 132l3 3" stroke="#FFF4E0" stroke-width="2"/>
+<path d="M149 108q4-5 8 0M161 108q4-5 8 0" stroke="#1B1F3B"/>
+<path d="M154 116q5 5 10 0" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M147 115h0M171 115h0" stroke="#F38BC2" stroke-width="7" opacity=".7"/>
+<circle cx="158" cy="85" r="7" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M158 85h0" stroke="#FFD66B" stroke-width="5"/>
+<rect x="130" y="182" width="56" height="10" rx="3" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M134 192H182L176 214H140Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M122 206L70 206L66 196L52 192L56 180L42 172L50 162L38 150L50 142L40 128L54 124L48 108L62 108L62 94L76 98L80 84L92 92L100 80L106 94Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<g fill="#FFF4E0" stroke="#C9B48F"><ellipse cx="108" cy="170" rx="20" ry="31"/><path d="M90 120Q90 98 110 96Q128 98 140 116Q130 130 112 132Q92 132 90 120Z"/></g>
+<g fill="#C98B4A" stroke="#8A5A2A"><circle cx="100" cy="97" r="6"/><ellipse cx="96" cy="208" rx="10" ry="5"/><ellipse cx="124" cy="208" rx="10" ry="5"/></g>
+<circle cx="138" cy="115" r="4" fill="#1B1F3B"/>
+<path d="M108 112q5-5 10 0" stroke="#1B1F3B"/>
+<path d="M118 123q5 3 9 0" stroke="#8A5A2A" stroke-width="2.5"/>
+<path d="M104 120h0" stroke="#F38BC2" stroke-width="8" opacity=".7"/>
+<path d="M141 166Q124 176 104 166" stroke="#3A8A45" stroke-width="15"/>
+<path d="M141 166Q124 176 104 166" stroke="#6BCB77" stroke-width="9"/>
+<path d="M114 150Q132 160 150 154" stroke="#C9B48F" stroke-width="11"/>
+<path d="M114 150Q132 160 150 154" stroke="#FFF4E0" stroke-width="5"/>
+<circle cx="151" cy="153" r="5" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<path d="M84 86q4 6 0 9q-4-3 0-9Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<g fill="#FF6B81" stroke="#B83A50" stroke-width="2">
+<path d="M126 78C119 73 115 69 117 65C119 61 124 62 126 66C128 62 133 61 135 65C137 69 133 73 126 78Z"/>
+<path d="M106 74C101 70 98 67 100 64C101 61 105 62 106 65C107 62 111 61 112 64C114 67 111 70 106 74Z"/>
+<path d="M146 68C141 64 138 61 140 58C141 55 145 56 146 59C147 56 151 55 152 58C154 61 151 64 146 68Z"/>
+</g>
+</g>
+<path d="M31 14H225Q239 14 239 28V38Q239 52 225 52H112L104 64L98 52H31Q17 52 17 38V28Q17 14 31 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="#1B1F3B" text-anchor="middle">Es ist kompliziert</text>
+</svg>

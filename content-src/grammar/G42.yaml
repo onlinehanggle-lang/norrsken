@@ -1,0 +1,167 @@
+id: G42
+introduces: []
+intro: "Adjectives that bend the rules: [[det lilla huset]], [[gamla vänner]], [[ett rött hus]], [[ett bra jobb]]."
+
+teach:
+  - table:
+      title: "liten, lilla, små"
+      big: "With *the*: [[lilla]]. More than one: [[små]]."
+      md: "{de:klein} only takes endings. [[små]] is a new word – think {en:small}."
+      head: ["", "a …", "the …"]
+      rows:
+        - ["en", "[[en liten stad]]", "[[den ==lilla== staden|den lilla staden]]"]
+        - ["ett", "[[ett lite==t== hus|ett litet hus]]", "[[det ==lilla== huset|det lilla huset]]"]
+        - ["plural", "[[==små== hus|små hus]]", "[[de ==små== husen|de små husen]]"]
+  - compare:
+      title: lilla or liten?
+      big: "After [[är]]: [[liten]], [[litet]], [[små]] – never [[lilla]]."
+      rows:
+        - { sv: "den lilla bilen", de: "der kleine Wagen", en: "the little car" }
+        - { sv: "Bilen är liten.", de: "Der Wagen ist klein.", en: "The car is small." }
+        - { sv: "mitt lilla rum", de: "mein kleines Zimmer", en: "my little room", note: "After **min**, **mitt**, **hennes** …: **lilla** too." }
+        - { sv: "Rummet är litet.", de: "Das Zimmer ist klein.", en: "The room is small.", note: "ett-word after **är**: **litet**." }
+        - { sv: "Barnen är små.", de: "Die Kinder sind klein.", en: "The children are small." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "the little room", sv: "det lilla rummet", note: "One thing, with *the*: **lilla**." }
+        - speak: { en: "The little children are playing outside.", sv: "De små barnen leker ute.", note: "More than one: **små** – with *the* too." }
+        - type: { en: "The room is small.", sv: "Rummet är litet.", note: "After **är**: **litet** – never *lilla*." }
+        - read: { sv: "Min lilla dotter heter @name:Anna.", en: "My little daughter is called Anna.", de: "Meine kleine Tochter heißt Anna." }
+        - listen: { sv: "Vi bor i en liten stad.", en: "We live in a small town.", de: "Wir wohnen in einer kleinen Stadt." }
+
+  - table:
+      title: Vowel out
+      big: "**-al**, **-el**, **-er** + **-a**: the last vowel drops."
+      md: "Like {de:dunkel → dunkle, teuer → teure}. Never *gammala*."
+      head: ["en word", "ett word", "plural / the"]
+      rows:
+        - ["[[gammal]]", "[[gammalt]]", "[[gam==la==|gamla]]"]
+        - ["[[enkel]]", "[[enkelt]]", "[[enk==la==|enkla]]"]
+        - ["[[vacker]]", "[[vackert]]", "[[vack==ra==|vackra]]"]
+        - ["[[säker]]", "[[säkert]]", "[[säk==ra==|säkra]]"]
+  - compare:
+      title: "Ending in -en"
+      big: "Ending in **-en**? **-et**, **-na** – like [[egen]], [[eget]], [[egna]]."
+      rows:
+        - { sv: "Affären är öppen.", de: "Der Laden ist offen.", en: "The shop is open." }
+        - { sv: "Är det öppet idag?", de: "Ist heute offen?", en: "Is it open today?", note: "**öppen** + **t** = **öppet**: the n goes." }
+        - { sv: "Affärerna är öppna.", de: "Die Läden sind offen.", en: "The shops are open.", note: "**öppen** + **a** = **öppna**: the e goes." }
+        - { sv: "Välkomna!", de: "Herzlich willkommen!", en: "Welcome, everyone!", note: "To one person: **Välkommen!**" }
+        - { sv: "Barnen är vuxna nu.", de: "Die Kinder sind jetzt erwachsen.", en: "The kids are grown up now." }
+        - { sv: "Varför är ni ledsna?", de: "Warum seid ihr traurig?", en: "Why are you (all) sad?" }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "old friends", sv: "gamla vänner", accept: ["gamla kompisar"], note: "**gammal** + **a** = **gamla**: one m, no second a." }
+        - speak: { en: "How old are the children?", sv: "Hur gamla är barnen?", accept: ["Hur gamla är ungarna?"], note: "Several children: **gamla**." }
+        - type: { en: "The shops are open.", sv: "Affärerna är öppna.", note: "**öppen** → **öppna**: the e drops out." }
+        - read: { sv: "Är ni säkra?", en: "Are you (all) sure?", de: "Seid ihr sicher?", note: "**säker** → **säkra**." }
+        - listen: { sv: "Välkomna hem!", en: "Welcome home, everyone!", de: "Willkommen zu Hause!", note: "To several people: **välkomna**." }
+
+  - compare:
+      title: Red, white, blue
+      big: "**ett** word: [[röd]] → [[rött]], [[blå]] → [[blått]]."
+      md: "Same **-tt** as [[nytt]], [[gott]] – and [[vit]] → [[vitt]]. But [[svart]] stays."
+      rows:
+        - { sv: "ett rött hus", de: "ein rotes Haus", en: "a red house" }
+        - { sv: "Huset är vitt.", de: "Das Haus ist weiß.", en: "The house is white." }
+        - { sv: "ett blått hus", de: "ein blaues Haus", en: "a blue house", note: "Vowel at the end: **-tt**, like **nytt**." }
+        - { sv: "ett svart hus", de: "ein schwarzes Haus", en: "a black house", note: "Consonant + **t** at the end: nothing to add." }
+        - { sv: "God jul och gott nytt år!", de: "Frohe Weihnachten und ein gutes neues Jahr!", en: "Merry Christmas and a happy New Year!", note: "**en** jul: **god**. **ett** år: **gott nytt**." }
+  - compare:
+      title: Never change
+      big: "[[bra]], [[kul]], [[extra]], [[rosa]]: no **-t**, no **-a**. Ever."
+      md: "Like {de:prima, rosa}. Same for most adjectives in **-a**: [[olika]]."
+      rows:
+        - { sv: "ett bra jobb", de: "ein guter Job", en: "a good job" }
+        - { sv: "Filmerna var bra.", de: "Die Filme waren gut.", en: "The films were good." }
+        - { sv: "Det var kul!", de: "Das hat Spaß gemacht!", en: "That was fun!", note: "**roligt** takes **-t** – **kul** never does." }
+        - { sv: "ett extra rum", de: "ein zusätzliches Zimmer", en: "an extra room" }
+        - { sv: "rosa skor", de: "rosa Schuhe", en: "pink shoes" }
+        - { sv: "olika länder", de: "verschiedene Länder", en: "different countries" }
+  - practice:
+      title: Colours and rebels
+      items:
+        - type: { en: "a red house", sv: "ett rött hus", note: "**röd** → **rött**, like **god** → **gott**." }
+        - speak: { en: "The house is white.", sv: "Huset är vitt.", note: "ett-word after **är**: **vitt**." }
+        - type: { en: "a good job", sv: "ett bra jobb", note: "**bra** never changes." }
+        - read: { sv: "Det var kul!", en: "That was fun!", de: "Das hat Spaß gemacht!", note: "No **-t**: **kul** never changes." }
+        - listen: { sv: "Hon köper rosa skor.", en: "She's buying pink shoes.", de: "Sie kauft rosa Schuhe." }
+
+  - compare:
+      title: "annan, annat, andra"
+      big: "*other*: [[annan]] · [[annat]] · [[andra]]."
+      md: "Like [[liten]] → [[litet]]. With *the*: [[andra]] – {de:die anderen}."
+      rows:
+        - { sv: "en annan dag", de: "ein ander**er** Tag", en: "another day" }
+        - { sv: "ett annat land", de: "ein ander**es** Land", en: "another country" }
+        - { sv: "andra länder", de: "ander**e** Länder", en: "other countries" }
+        - { sv: "den andra vägen", de: "der andere Weg", en: "the other way" }
+        - { sv: "Var@var~where är de andra?", de: "Wo sind die anderen?", en: "Where are the others?" }
+        - { sv: "något annat", de: "etwas anderes", en: "something else", note: "**något** is neuter, so **annat**." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "another country", sv: "ett annat land", note: "**land** is an ett-word: **annat**." }
+        - speak: { en: "Where are the others?", sv: "Var@var~where är de andra?", note: "*die anderen* = **de andra**." }
+        - type: { en: "Do you want something else?", sv: "Vill du ha något annat?", accept: ["Vill ni ha något annat?", "Vill du ha någonting annat?", "Vill ni ha någonting annat?"], note: "**något** is neuter: **annat**." }
+        - read: { sv: "Vi tar den andra vägen.", en: "We'll take the other road.", de: "Wir nehmen den anderen Weg." }
+        - listen: { sv: "Hon bor i en annan stad.", en: "She lives in another city.", de: "Sie wohnt in einer anderen Stadt." }
+
+practice:
+  - type: { en: "a small country", sv: "ett litet land", note: "**litet**, with a **t** – **lite** means *a bit*." }
+  - type: { en: "the little car", sv: "den lilla bilen", note: "One thing, with *the*: **lilla**." }
+  - speak: { en: "small children", sv: "små barn", accept: ["små ungar"], note: "More than one: **små** – think *small*." }
+  - type: { en: "The town is small.", sv: "Staden är liten.", note: "After **är**: **liten** – never *lilla*." }
+  - read: { sv: "Mitt lilla rum är fullt av böcker.", en: "My little room is full of books.", de: "Mein kleines Zimmer ist voller Bücher." }
+  - listen: { sv: "De små barnen leker ute.", en: "The little children are playing outside.", de: "Die kleinen Kinder spielen draußen." }
+  - speak: { en: "We're old friends.", sv: "Vi är gamla vänner.", accept: ["Vi är gamla kompisar."], note: "Plural: **gamla** – never *gammala*." }
+  - read: { sv: "Den gamla staden är vacker.", en: "The old town is beautiful.", de: "Die Altstadt ist schön.", note: "Stockholm's *Gamla stan* is just that: the old town." }
+  - type: { en: "simple questions", sv: "enkla frågor", note: "**enkel** + **a** = **enkla** – like *dunkel* → *dunkle*." }
+  - listen: { sv: "Det var en vacker dag.", en: "It was a beautiful day.", de: "Es war ein schöner Tag." }
+  - read: { sv: "Hon har vackra ögon.", en: "She has beautiful eyes.", de: "Sie hat schöne Augen.", note: "**vacker** + **a** = **vackra**." }
+  - type: { en: "Are you sure?", cue: "Ask several people.", sv: "Är ni säkra?", note: "**säker** + **a** = **säkra**." }
+  - speak: { en: "Is it open today?", sv: "Är det öppet idag?", accept: ["Är det öppet i dag?", "Har ni öppet idag?", "Har ni öppet i dag?"], note: "**det** → **öppet**: the n goes." }
+  - type: { en: "The shop is open.", sv: "Affären är öppen.", note: "en-word: **öppen**, no change." }
+  - listen: { sv: "De vuxna pratar och barnen leker.", en: "The adults are talking and the kids are playing.", de: "Die Erwachsenen reden, und die Kinder spielen.", note: "**de vuxna** = *the adults* – no noun needed." }
+  - speak: { en: "We're sad.", sv: "Vi är ledsna.", note: "**ledsen** → **ledsna**: the e drops." }
+  - read: { sv: "Ni är alltid välkomna.", en: "You're always welcome.", de: "Ihr seid immer willkommen." }
+  - type: { en: "The house is red.", sv: "Huset är rött.", note: "ett-word after **är**: **rött**." }
+  - read: { sv: "Vi har ett litet rött hus på landet.", en: "We have a little red house in the country.", de: "Wir haben ein kleines rotes Haus auf dem Land." }
+  - listen: { sv: "God jul och gott nytt år!", en: "Merry Christmas and a happy New Year!", de: "Frohe Weihnachten und ein gutes neues Jahr!" }
+  - speak: { en: "a blue house", sv: "ett blått hus", note: "Vowel at the end: **-tt**, like **nytt**." }
+  - type: { en: "a white car", sv: "en vit bil", note: "en-word: no ending at all." }
+  - speak: { en: "That was fun!", sv: "Det var kul!", accept: ["Det var roligt!"], note: "**kul** never takes **-t**." }
+  - type: { en: "an extra room", sv: "ett extra rum", note: "**extra** never changes." }
+  - read: { sv: "Vi kommer från olika länder.", en: "We come from different countries.", de: "Wir kommen aus verschiedenen Ländern.", note: "**olika** never changes either." }
+  - type: { en: "another day", sv: "en annan dag", note: "en-word: **annan**." }
+  - speak: { en: "I have a different idea.", sv: "Jag har en annan idé.", note: "**idé** is an en-word: **annan**." }
+  - listen: { sv: "De andra kommer senare.", en: "The others are coming later.", de: "Die anderen kommen später." }
+  - type: { en: "other countries", sv: "andra länder", note: "Plural: **andra** – *andere Länder*." }
+
+patterns:
+  - id: irregular-adjectives
+    title: "Odd adjectives: lilla, små, gamla, öppna, rött, bra, andra"
+    md: "liten · litet · **lilla** · **små** – gammal · **gamla** – öppen · **öppet** · **öppna** – röd · **rött** – **bra**, **kul** never change – annan · annat · **andra**."
+    sentences:
+      - { sv: "Vi bor i en liten stad.", en: "We live in a small town." }
+      - { sv: "Det lilla huset ligger vid vägen.", en: "The little house is by the road.", accept: ["Det lilla huset är vid vägen."] }
+      - { sv: "De små barnen leker ute.", en: "The little children are playing outside." }
+      - { sv: "Rummet är litet.", en: "The room is small." }
+      - { sv: "Min lilla dotter heter @name:Anna.", en: "My little daughter is called Anna." }
+      - { sv: "Den gamla staden är vacker.", en: "The old town is beautiful.", accept: ["Den gamla staden är fin."] }
+      - { sv: "Barnen är vuxna nu.", en: "The kids are grown up now.", accept: ["Ungarna är vuxna nu.", "Nu är barnen vuxna.", "Nu är ungarna vuxna."] }
+      - { sv: "Hon tar vackra bilder.", en: "She takes beautiful photos.", accept: ["Hon tar fina bilder."] }
+      - { sv: "Är ni säkra?", en: "Are you (all) sure?" }
+      - { sv: "Affärerna är öppna@oeppen nu.", en: "The shops are open now.", accept: ["Nu är affärerna öppna."] }
+      - { sv: "Är det öppet idag?", en: "Is it open today?", accept: ["Är det öppet i dag?", "Har ni öppet idag?", "Har ni öppet i dag?"] }
+      - { sv: "Välkomna hem!", en: "Welcome home, everyone!" }
+      - { sv: "Vi är ledsna.", en: "We're sad." }
+      - { sv: "Huset är rött.", en: "The house is red." }
+      - { sv: "Vi har ett litet rött hus på landet.", en: "We have a little red house in the country." }
+      - { sv: "God jul och gott nytt år!", en: "Merry Christmas and a happy New Year!" }
+      - { sv: "Det var kul!", en: "That was fun!", accept: ["Det var roligt!"] }
+      - { sv: "Det är ett bra jobb.", en: "It's a good job." }
+      - { sv: "Jag har en annan idé.", en: "I have a different idea." }
+      - { sv: "Var@var~where är de andra?", en: "Where are the others?" }

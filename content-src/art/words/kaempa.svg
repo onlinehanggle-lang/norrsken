@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M14 214V196Q120 176 242 118V214Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M222 98l8-4M224 110h9" stroke="#B8C0E0"/>
+<g transform="translate(82 146) rotate(-18) scale(1.2)">
+<path d="M-48 4Q-50-22-20-28Q12-34 38-22Q52-10 46 10Q40 30 6 30Q-40 32-48 4Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2.5"/>
+<path d="M-36-6q9-6 18 0t18 0t18 0t18 0M-32 10q9-6 18 0t18 0t18 0" stroke="#C79A2E" stroke-width="1.7"/>
+<path d="M-18-16h0M26-10h0M-6 22h0" stroke="#C98B4A" stroke-width="4"/>
+</g>
+<path d="M164 132L150 142L144 158M166 134L158 146L156 156M170 134L166 144L170 149M173 133L178 141L182 145M176 130L190 131L198 137" stroke="#B83A50"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="198" cy="116" rx="20" ry="14" transform="rotate(-22 198 116)"/><ellipse cx="171" cy="128" rx="10" ry="8" transform="rotate(-22 171 128)"/><circle cx="151" cy="131" r="12"/></g>
+<path d="M146 120Q142 106 132 102M154 120Q156 104 148 96" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M141 134l-6 2M141 139l-6 1" stroke="#B83A50"/>
+<circle cx="146" cy="128" r="5" fill="#FFFFFF" stroke="#B83A50" stroke-width="2"/>
+<path d="M144 129h0" stroke="#1B1F3B" stroke-width="4.5"/>
+<path d="M140 121l11 3M146 138h7" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M164 100q4 6 0 9q-4-3 0-9ZM176 110q4 6 0 9q-4-3 0-9Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M80 14H226Q240 14 240 28V40Q240 54 226 54H164L152 78L148 54H80Q66 54 66 40V28Q66 14 80 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="153" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Ich kämpfe!</text>
+</svg>

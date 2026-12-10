@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="170" y="182" width="16" height="28" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M178 80L204 114H192L218 148H204L230 186H126L152 148H138L164 114H152Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M156 122Q178 132 198 120M142 158Q178 170 214 154" stroke="#FFF4E0"/>
+<path d="M167 104a5 5 0 1 0 10 0a5 5 0 1 0-10 0M184 170a6 6 0 1 0 12 0a6 6 0 1 0-12 0" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M152 138a6 6 0 1 0 12 0a6 6 0 1 0-12 0M208 174a6 6 0 1 0 12 0a6 6 0 1 0-12 0" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.5"/>
+<path d="M188 136a6 6 0 1 0 12 0a6 6 0 1 0-12 0M146 174a6 6 0 1 0 12 0a6 6 0 1 0-12 0" fill="#F38BC2" stroke="#B0538A" stroke-width="2.5"/>
+<path d="M178 55L181.8 64.7L192.3 65.4L184.2 72L186.8 82.1L178 76.5L169.2 82.1L171.8 72L163.7 65.4L174.2 64.7Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M198 56l6-4M202 70h7M193 46l3-6" stroke="#FFD66B"/>
+<g transform="translate(-43.2 29) scale(.9)" stroke-width="3.3">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M122 105v3M144 105v3" stroke="#1B1F3B" stroke-width="7.5"/>
+<path d="M114 97q5-4 10-1M136 96q5-4 10 0" stroke="#B08F2E" stroke-width="2.8"/>
+<path d="M117 121q11 12 22 0Z" fill="#FF6B81" stroke="#B5835A" stroke-width="2.8"/>
+<path d="M108 121h0M148 121h0" stroke="#F38BC2" stroke-width="9" opacity=".45"/>
+</g>
+<path d="M100 178L142 152L163 95" stroke="#1E8F70" stroke-width="15"/>
+<path d="M100 178L142 152L163 95" stroke="#3DDBB0" stroke-width="9"/>
+<circle cx="166" cy="87" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M28 14H142Q156 14 156 28V42Q156 56 142 56H80L68 74L66 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="85" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">God jul!</text>
+</svg>

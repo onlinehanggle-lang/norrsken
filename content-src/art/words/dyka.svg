@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M40 110q-8-20 6-38M216 110q8-20-6-38" stroke="#B8C0E0"/>
+<path d="M110 180C114 152 120 128 124 110H132C136 128 142 152 146 180Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M128 112C104 110 72 98 54 72C78 80 108 72 122 80L128 86L134 80C148 72 178 80 202 72C184 98 152 110 128 112Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M76 90q20 8 40 6M180 90q-20 8-40 6" stroke="#B8C0E0" stroke-width="2.5"/>
+<path d="M54 78q-4 12 1 22M202 78q4 12-1 22" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M54 108q5 8 0 12q-5-4 0-12ZM203 108q5 8 0 12q-5-4 0-12ZM84 112q4 6 0 9q-4-3 0-9ZM172 112q4 6 0 9q-4-3 0-9ZM100 138q4 6 0 9q-4-3 0-9ZM158 136q4 6 0 9q-4-3 0-9Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M16 172q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0V204Q232 214 222 214H26Q16 214 16 204Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M96 172q6-10 16-2M144 170q10-8 16 2M84 190h20M150 196h24M40 196h14M196 186h18" stroke="#FFFFFF"/>
+<path d="M57 14H199Q213 14 213 28V40Q213 54 199 54H138L128 70L120 54H57Q43 54 43 40V28Q43 14 57 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Abtauchen!</text>
+</svg>

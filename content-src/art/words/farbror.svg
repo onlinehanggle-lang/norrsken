@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M186 170L182 206M202 170L206 206" stroke="#1B1F3B" stroke-width="15"/>
+<path d="M186 170L182 206M202 170L206 206" stroke="#2A3366" stroke-width="9"/>
+<g fill="#FFFFFF" stroke="#AEB6D9"><ellipse cx="177" cy="208" rx="10" ry="5"/><ellipse cx="211" cy="208" rx="10" ry="5"/></g>
+<rect x="188" y="100" width="12" height="22" rx="5" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M174 120Q194 112 214 120L210 172H178Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M212 126Q226 146 204 152M176 126Q160 142 148 138" stroke="#9A6A40" stroke-width="11"/>
+<path d="M212 126Q226 146 204 152M176 126Q160 142 148 138" stroke="#D9A273" stroke-width="6"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="202" cy="152" r="6"/><circle cx="145" cy="137" r="6"/><circle cx="213" cy="88" r="5"/><circle cx="194" cy="84" r="20"/></g>
+<path d="M175 80Q166 72 172 64Q168 52 180 50Q184 40 196 44Q206 38 212 48Q222 52 218 62Q222 72 213 78Q206 68 194 68Q182 68 175 80Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M179 84q4-3 8 0M193 84q4-3 8 0" stroke="#1B1F3B"/>
+<path d="M179 76q4-3 8-1M193 75q4-2 8 0" stroke="#22160F" stroke-width="2.5"/>
+<ellipse cx="189" cy="96" rx="6" ry="6.5" fill="#B83A50" stroke="#5E3A22" stroke-width="2.5"/>
+<path d="M170 104q-6 4-6 10M162 100q-8 6-8 16" stroke="#B8C0E0"/>
+<g transform="translate(-26.2 59.9) scale(.72)" stroke-width="4.2">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M109 124q8-7 16 0M135 124q8-7 16 0" stroke="#1B1F3B"/>
+<path d="M112 138q18 22 36 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M102 136h0M156 136h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+</g>
+<path d="M28 14H158Q172 14 172 28V38Q172 52 158 52H156L174 84L140 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="93" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Rülps-ABC!</text>
+</svg>

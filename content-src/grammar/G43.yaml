@@ -1,0 +1,179 @@
+id: G43
+introduces: []
+intro: "Say what people do – [[Hon är läkare]] – and where it hurts: [[Jag har ont i huvudet]]."
+
+teach:
+  - compare:
+      title: No en
+      big: "Jobs: no [[en]] – just like German."
+      rows:
+        - { sv: "Hon är läkare.", de: "Sie ist Ärztin.", en: "She's **a** doctor." }
+        - { sv: "Han är lärare.", de: "Er ist Lehrer.", en: "He's **a** teacher." }
+        - { sv: "Jag är polis.", de: "Ich bin Polizist.", en: "I'm **a** police officer." }
+        - { sv: "Min mamma är chef.", de: "Meine Mutter ist Chefin.", en: "My mom is **a** manager." }
+        - { sv: "Är du lärare?", de: "Bist du Lehrer?", en: "Are you **a** teacher?" }
+  - table:
+      title: No -in
+      big: "One word for women and men – no {de:-in}."
+      md: "Like {en:doctor, teacher}."
+      head: ["Swedish", "German"]
+      rows:
+        - ["[[läkare]]", "Arzt · Ärzt**in**"]
+        - ["[[lärare]]", "Lehrer · Lehrer**in**"]
+        - ["[[polis]]", "Polizist · Polizist**in**"]
+        - ["[[författare]]", "Autor · Autor**in**"]
+        - ["[[chef]]", "Chef · Chef**in**"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "She's a teacher.", sv: "Hon är lärare.", note: "No **en**, no *-in*: *Sie ist Lehrerin*." }
+        - speak: { en: "I'm a doctor.", sv: "Jag är läkare.", accept: ["Jag är doktor."], note: "No **en** – *Ich bin Arzt*." }
+        - type: { en: "My dad is a police officer.", sv: "Min pappa är polis.", accept: ["Min far är polis."] }
+        - read: { sv: "Hennes mamma är författare.", en: "Her mom is a writer.", de: "Ihre Mutter ist Autorin." }
+        - listen: { sv: "Hon är chef nu.", en: "She's a manager now.", de: "Sie ist jetzt Chefin." }
+
+  - compare:
+      title: Adjective? en is back
+      big: "Add an adjective – and [[en]] is back."
+      md: "German too: {de:eine gute Ärztin}."
+      rows:
+        - { sv: "Hon är läkare.", de: "Sie ist Ärztin.", en: "She's a doctor." }
+        - { sv: "Hon är en bra läkare.", de: "Sie ist **eine** gute Ärztin.", en: "She's a good doctor." }
+        - { sv: "Han är en duktig lärare.", de: "Er ist **ein** tüchtiger Lehrer.", en: "He's a skilled teacher.", note: "**duktig** = *tüchtig*." }
+        - { sv: "Hon är en känd författare.", de: "Sie ist **eine** bekannte Autorin.", en: "She's a famous writer." }
+        - { sv: "De är bra lärare.", de: "Sie sind gute Lehrer.", en: "They're good teachers.", note: "Plural: no article anyway." }
+  - compare:
+      title: som and bli
+      big: "After [[som]] and [[bli]]: no [[en]] either."
+      md: "[[som]] = {de:als}, {en:as a}."
+      rows:
+        - { sv: "Vad jobbar du med?", de: "Was machst du beruflich?", en: "What do you do for a living?", note: "Literally *what do you work with?*" }
+        - { sv: "Jag jobbar som lärare.", de: "Ich arbeite **als** Lehrer.", en: "I work **as a** teacher." }
+        - { sv: "Hon jobbar som polis.", de: "Sie arbeitet **als** Polizistin.", en: "She works **as a** police officer." }
+        - { sv: "Jag vill bli läkare.", de: "Ich will Arzt **werden**.", en: "I want to **be a** doctor." }
+        - { sv: "Han blev chef förra året.", de: "Er **wurde** letztes Jahr Chef.", en: "He became **a** manager last year." }
+        - { sv: "Som barn ville jag bli polis.", de: "**Als** Kind wollte ich Polizist werden.", en: "**As a** child, I wanted to be a police officer." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "She's a good doctor.", sv: "Hon är en bra läkare.", accept: ["Hon är en duktig läkare.", "Hon är en god läkare."], note: "Adjective? **en** is back – *eine gute Ärztin*." }
+        - speak: { en: "What do you do for a living?", sv: "Vad jobbar du med?", accept: ["Vad jobbar ni med?", "Vad arbetar du med?", "Vad arbetar ni med?", "Vad har du för jobb?", "Vad har ni för jobb?"], note: "Literally *what do you work with?*" }
+        - type: { en: "I work as a teacher.", sv: "Jag jobbar som lärare.", accept: ["Jag arbetar som lärare."], note: "*als Lehrer* = **som lärare** – no **en**." }
+        - read: { sv: "Han vill bli polis.", en: "He wants to be a police officer.", de: "Er will Polizist werden." }
+        - listen: { sv: "Som barn ville jag bli läkare.", en: "As a child, I wanted to be a doctor.", de: "Als Kind wollte ich Arzt werden." }
+
+  - compare:
+      title: Where it hurts
+      big: "Pain? [[ha ont i]] + *the* body part."
+      md: "German glues it on: {de:Kopfschmerzen}."
+      rows:
+        - { sv: "Jag har ont@ond i huvudet.", de: "Ich habe **Kopf**schmerzen.", en: "I have a headache." }
+        - { sv: "Jag har ont@ond i magen.", de: "Ich habe **Bauch**schmerzen.", en: "I have a stomachache." }
+        - { sv: "Han har ont@ond i ryggen.", de: "Er hat **Rücken**schmerzen.", en: "His back hurts." }
+        - { sv: "Hon har ont@ond i halsen.", de: "Sie hat **Hals**schmerzen.", en: "She has a sore throat.", note: "**hals** = neck and throat." }
+        - { sv: "Jag har ont@ond i tänderna.", de: "Ich habe **Zahn**schmerzen.", en: "I have a toothache." }
+  - compare:
+      title: It hurts!
+      big: "[[Det gör ont!]] = {de:Es tut weh!}"
+      rows:
+        - { sv: "Det gör ont@ond!", de: "Das tut weh!", en: "That hurts!" }
+        - { sv: "Gör det ont@ond?", de: "Tut es weh?", en: "Does it hurt?" }
+        - { sv: "Var@var~where gör det ont@ond?", de: "Wo tut es weh?", en: "Where does it hurt?" }
+        - { sv: "Det gör ont@ond i foten.", de: "Mir tut der Fuß weh.", en: "My foot hurts.", note: "Same as **Jag har ont i foten.**" }
+        - { sv: "Det gör inte ont@ond längre.", de: "Es tut nicht mehr weh.", en: "It doesn't hurt anymore." }
+  - compare:
+      title: The, not my
+      big: "Your own body: *the*, not [[min]] – like German."
+      rows:
+        - { sv: "Jag har ont@ond i fötterna.", de: "Mir tun **die** Füße weh.", en: "**My** feet hurt." }
+        - { sv: "Han bröt armen.", de: "Er hat sich **den** Arm gebrochen.", en: "He broke **his** arm." }
+        - { sv: "Hon skadade handen.", de: "Sie hat sich **die** Hand verletzt.", en: "She hurt **her** hand.", note: "Also right: **Hon skadade sig i handen.**" }
+        - { sv: "Öppna munnen!", de: "Mach **den** Mund auf!", en: "Open **your** mouth!" }
+        - { sv: "Vad har du i handen?", de: "Was hast du in **der** Hand?", en: "What have you got in **your** hand?" }
+        - { sv: "Jag har något i ögat.", de: "Ich habe etwas **im** Auge.", en: "I've got something in **my** eye." }
+  - practice:
+      title: Where does it hurt?
+      items:
+        - type: { en: "I have a headache.", sv: "Jag har ont@ond i huvudet.", note: "**ont i huvudet** – *the* head, not *my* head." }
+        - speak: { en: "Does it hurt?", sv: "Gör det ont@ond?", note: "*Tut es weh?* – verb first." }
+        - type: { en: "He broke his arm.", sv: "Han bröt armen.", note: "His own arm: **armen** – *sich den Arm brechen*." }
+        - read: { sv: "Var@var~where gör det ont@ond?", en: "Where does it hurt?", de: "Wo tut es weh?" }
+        - listen: { sv: "Hon har ont@ond i halsen.", en: "She has a sore throat.", de: "Sie hat Halsschmerzen." }
+
+practice:
+  - type: { en: "He's a teacher.", sv: "Han är lärare.", note: "No **en** – like *Er ist Lehrer*." }
+  - type: { en: "She's a police officer.", sv: "Hon är polis.", note: "Same word for her and him – no *-in*." }
+  - speak: { en: "My mom is a doctor.", sv: "Min mamma är läkare.", accept: ["Min mor är läkare.", "Min mamma är doktor.", "Min mor är doktor."] }
+  - read: { sv: "Han är chef på ett stort företag.", en: "He's a manager at a big company.", de: "Er ist Chef in einer großen Firma." }
+  - listen: { sv: "Vi är båda lärare.", en: "We're both teachers.", de: "Wir sind beide Lehrer." }
+  - type: { en: "She's a famous writer.", sv: "Hon är en känd författare.", note: "Adjective? Then **en** is back." }
+  - speak: { en: "He's a good teacher.", sv: "Han är en bra lärare.", accept: ["Han är en duktig lärare.", "Han är en god lärare."], note: "*ein guter Lehrer* – **en** comes with the adjective." }
+  - type: { en: "I work as a doctor.", sv: "Jag jobbar som läkare.", accept: ["Jag arbetar som läkare.", "Jag jobbar som doktor.", "Jag arbetar som doktor."], note: "*als Arzt* = **som läkare**." }
+  - listen: { sv: "Vad jobbar du med?", en: "What do you do for a living?", de: "Was machst du beruflich?" }
+  - speak: { en: "I want to be a writer.", sv: "Jag vill bli författare.", note: "*Ich will Autor werden* – no **en**." }
+  - read: { sv: "Hon blev läkare förra året.", en: "She became a doctor last year.", de: "Sie ist letztes Jahr Ärztin geworden." }
+  - type: { en: "I have a stomachache.", sv: "Jag har ont@ond i magen.", note: "*Bauchschmerzen* = **ont i magen**." }
+  - speak: { en: "My back hurts.", sv: "Jag har ont@ond i ryggen.", accept: ["Det gör ont@ond i ryggen."], note: "Not **min rygg** – just **ryggen**." }
+  - read: { sv: "Jag har lite ont@ond i halsen.", en: "I have a bit of a sore throat.", de: "Ich habe ein bisschen Halsschmerzen." }
+  - listen: { sv: "Barnet har ont@ond i öronen.", en: "The child has an earache.", de: "Das Kind hat Ohrenschmerzen." }
+  - type: { en: "That hurts!", sv: "Det gör ont@ond!", note: "*Das tut weh!* – **gör ont**." }
+  - speak: { en: "Where does it hurt?", sv: "Var@var~where gör det ont@ond?", accept: ["Var@var~where har du ont@ond?", "Var@var~where har ni ont@ond?"], note: "*Wo tut es weh?* – word for word." }
+  - listen: { sv: "Det gör inte ont@ond längre.", en: "It doesn't hurt anymore.", de: "Es tut nicht mehr weh." }
+  - type: { en: "My feet hurt.", sv: "Jag har ont@ond i fötterna.", accept: ["Det gör ont@ond i fötterna."], note: "Not **mina fötter** – just **fötterna**." }
+  - read: { sv: "Hon har haft ont@ond i huvudet hela dagen.", en: "She's had a headache all day.", de: "Sie hat den ganzen Tag Kopfschmerzen gehabt." }
+  - speak: { en: "I hurt all over.", sv: "Jag har ont@ond överallt.", accept: ["Det gör ont@ond överallt."], note: "*Mir tut alles weh.*" }
+  - type: { en: "She broke her leg.", sv: "Hon bröt benet.", note: "Her own leg: **benet** – *sich das Bein brechen*." }
+  - speak: { en: "Open your mouth!", sv: "Öppna munnen!", note: "Not **din mun** – *Mach den Mund auf!*" }
+  - read: { sv: "Vad har du i handen?", en: "What have you got in your hand?", de: "Was hast du in der Hand?" }
+  - listen: { sv: "Jag har något i ögat.", en: "I've got something in my eye.", de: "Ich habe etwas im Auge." }
+  - type: { en: "He hurt his knee.", sv: "Han skadade knät.", accept: ["Han skadade knäet.", "Han skadade sig i knät.", "Han skadade sig i knäet."], note: "Not **sitt knä** – just **knät**." }
+  - speak: { en: "I'm a doctor. Where does it hurt?", sv: "Jag är läkare. Var@var~where gör det ont@ond?", accept: ["Jag är doktor. Var@var~where gör det ont@ond?", "Jag är läkare. Var@var~where har du ont@ond?", "Jag är doktor. Var@var~where har du ont@ond?"] }
+  - read: { sv: "Du borde gå till läkaren.", en: "You should go to the doctor.", de: "Du solltest zum Arzt gehen.", note: "A person, not a job: **läkaren** – *the* doctor." }
+
+patterns:
+  - id: jobs
+    title: "Jobs without en: Hon är läkare · en bra läkare"
+    md: "Hon är **läkare** · Jag jobbar **som lärare** · Han vill **bli polis** – with an adjective: Hon är **en bra** läkare."
+    sentences:
+      - { sv: "Hon är läkare.", en: "She's a doctor.", accept: ["Hon är doktor."] }
+      - { sv: "Han är lärare.", en: "He's a teacher." }
+      - { sv: "Jag är polis.", en: "I'm a police officer." }
+      - { sv: "Min mamma är chef.", en: "My mom is a manager.", accept: ["Min mor är chef."] }
+      - { sv: "Hennes pappa är författare.", en: "Her dad is a writer.", accept: ["Hennes far är författare."] }
+      - { sv: "Vi är båda lärare.", en: "We're both teachers.", accept: ["Vi är båda två lärare.", "Vi är lärare båda två."] }
+      - { sv: "Är du lärare?", en: "Are you a teacher?", accept: ["Är ni lärare?"] }
+      - { sv: "Hon är chef nu.", en: "She's a manager now.", accept: ["Nu är hon chef."] }
+      - { sv: "Hon är en bra läkare.", en: "She's a good doctor.", accept: ["Hon är en duktig läkare.", "Hon är en god läkare."] }
+      - { sv: "Han är en duktig lärare.", en: "He's a skilled teacher.", accept: ["Han är en bra lärare."] }
+      - { sv: "Hon är en känd författare.", en: "She's a famous writer." }
+      - { sv: "Jag jobbar som lärare.", en: "I work as a teacher.", accept: ["Jag arbetar som lärare."] }
+      - { sv: "Hon jobbar som polis.", en: "She works as a police officer.", accept: ["Hon arbetar som polis."] }
+      - { sv: "Vad jobbar du med?", en: "What do you do for a living?", accept: ["Vad jobbar ni med?", "Vad arbetar du med?", "Vad arbetar ni med?", "Vad har du för jobb?", "Vad har ni för jobb?"] }
+      - { sv: "Jag vill bli författare.", en: "I want to be a writer." }
+      - { sv: "Hon blev läkare förra året.", en: "She became a doctor last year.", accept: ["Förra året blev hon läkare."] }
+      - { sv: "Som barn ville jag bli polis.", en: "As a child, I wanted to be a police officer.", accept: ["Jag ville bli polis som barn."] }
+      - { sv: "Han är chef på ett stort företag.", en: "He's a manager at a big company." }
+  - id: ont-i
+    title: "ont i huvudet, gör ont – the, not my"
+    md: "Jag har **ont i** huvud**et** · Det **gör ont**! · Han bröt arm**en** – your own body takes *the*, never **min**."
+    sentences:
+      - { sv: "Jag har ont@ond i huvudet.", en: "I have a headache." }
+      - { sv: "Jag har ont@ond i magen.", en: "I have a stomachache." }
+      - { sv: "Jag har ont@ond i ryggen.", en: "My back hurts.", accept: ["Det gör ont@ond i ryggen."] }
+      - { sv: "Hon har ont@ond i halsen.", en: "She has a sore throat." }
+      - { sv: "Jag har ont@ond i tänderna.", en: "I have a toothache.", accept: ["Jag har ont@ond i en tand."] }
+      - { sv: "Barnet har ont@ond i öronen.", en: "The child has an earache.", accept: ["Barnet har ont@ond i örat."] }
+      - { sv: "Jag har ont@ond i fötterna.", en: "My feet hurt.", accept: ["Det gör ont@ond i fötterna."] }
+      - { sv: "Har du ont@ond i foten?", en: "Does your foot hurt?", accept: ["Har ni ont@ond i foten?", "Gör det ont@ond i foten?"] }
+      - { sv: "Jag har ont@ond i nacken.", en: "My neck hurts.", accept: ["Det gör ont@ond i nacken."] }
+      - { sv: "Jag har ont@ond överallt.", en: "I hurt all over.", accept: ["Det gör ont@ond överallt."] }
+      - { sv: "Hon har haft ont@ond i huvudet hela dagen.", en: "She's had a headache all day.", accept: ["Hela dagen har hon haft ont@ond i huvudet."] }
+      - { sv: "Det gör ont@ond!", en: "That hurts!" }
+      - { sv: "Gör det ont@ond?", en: "Does it hurt?" }
+      - { sv: "Var@var~where gör det ont@ond?", en: "Where does it hurt?", accept: ["Var@var~where har du ont@ond?", "Var@var~where har ni ont@ond?"] }
+      - { sv: "Det gör inte ont@ond längre.", en: "It doesn't hurt anymore." }
+      - { sv: "Han bröt armen.", en: "He broke his arm." }
+      - { sv: "Hon bröt benet.", en: "She broke her leg." }
+      - { sv: "Öppna munnen!", en: "Open your mouth!" }
+      - { sv: "Vad har du i handen?", en: "What have you got in your hand?" }
+      - { sv: "Han skadade knät.", en: "He hurt his knee.", accept: ["Han skadade knäet.", "Han skadade sig i knät.", "Han skadade sig i knäet."] }

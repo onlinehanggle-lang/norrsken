@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="108" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M98 124L64 104M182 124L210 108" stroke="#AEB6D9" stroke-width="22"/>
+<path d="M98 124L64 104M182 124L210 108" stroke="#FFFFFF" stroke-width="16"/>
+<path d="M66 106L46 94M208 110L226 98" stroke="#3A8A45" stroke-width="20"/>
+<path d="M66 106L46 94M208 110L226 98" stroke="#6BCB77" stroke-width="14"/>
+<path d="M48 95L22 82M48 95L28 70M48 95L46 64M224 99L237 91M224 99L236 80M224 99L222 74" stroke="#3A8A45" stroke-width="11"/>
+<path d="M48 95L22 82M48 95L28 70M48 95L46 64M224 99L237 91M224 99L236 80M224 99L222 74" stroke="#6BCB77" stroke-width="6"/>
+<path d="M124 176Q120 198 106 210M158 176Q188 168 196 184" stroke="#3A8A45" stroke-width="17"/>
+<path d="M124 176Q120 198 106 210M158 176Q188 168 196 184" stroke="#6BCB77" stroke-width="11"/>
+<path d="M118 196h0M112 204h0M176 174h0M188 178h0" stroke="#3A8A45" stroke-width="4"/>
+<circle cx="140" cy="132" r="50" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M98 158Q92 112 140 98Q108 126 118 180Q104 174 98 158ZM182 158Q188 112 140 98Q172 126 162 180Q176 174 182 158Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M140 98V112M118 106Q140 92 162 106" stroke="#3A8A45" stroke-width="2"/>
+<g fill="#FFFFFF" stroke="#3A8A45"><ellipse cx="126" cy="128" rx="9" ry="10"/><ellipse cx="154" cy="128" rx="9" ry="10"/></g>
+<path d="M128 130h0M152 130h0" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M112 112L134 120M168 112L146 120" stroke="#3A8A45" stroke-width="5"/>
+<path d="M120 148Q140 170 160 148Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M126 150l4 6 4-6ZM146 150l4 6 4-6Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M184 196H218V214H184ZM194 214v-8h8v8" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M180 198L201 182L222 198Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M20 194H48V214H20Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M16 196L34 180L52 196Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M28 202h0M40 202h0M210 204h0" stroke="#FFD66B" stroke-width="7"/>
+<path d="M176 194l-6-4M210 176l6-6M222 184l8-2M60 216h12M132 216h14" stroke="#B8C0E0"/>
+<path d="M28 14h181q14 0 14 14v10q0 14-14 14h-77l4 22-20-22h-88q-14 0-14-14v-10q0-14 14-14z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="118" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">The Green Thing!</text>
+</g>
+</svg>

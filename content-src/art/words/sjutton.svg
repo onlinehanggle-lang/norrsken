@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="110" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M112 214V194H128V174H144V154H160V134H176V114H192V94H208V74H240V214Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M112 194H128M128 174H144M144 154H160M160 134H176M176 114H192M192 94H208" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M112 170L208 50" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M112 170L208 50" stroke="#C98B4A" stroke-width="4"/>
+<path d="M120 172V188M152 132V148M184 92V108" stroke="#8A5A2A" stroke-width="4"/>
+<rect x="16" y="92" width="58" height="122" rx="4" fill="#B8C0E0" stroke="#7680A8"/>
+<rect x="24" y="104" width="42" height="110" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M45 104V214" stroke="#AEB6D9"/>
+<path d="M24 112L66 200M66 112L24 200" stroke="#B83A50" stroke-width="11"/>
+<path d="M24 112L66 200M66 112L24 200" stroke="#FF6B81" stroke-width="6"/>
+<g transform="translate(100 136) scale(.74)" stroke-width="4">
+<path d="M-46 106Q-50 52 0 44Q50 52 46 106Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M0 48V106" stroke="#2A86B5"/>
+<path d="M-8 70h0M-8 88h0" stroke="#FFFFFF" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="-9" y="26" width="18" height="22" rx="7"/><circle cx="-30" cy="4" r="7"/><circle cx="30" cy="4" r="7"/><circle r="30"/></g>
+<path d="M-28-10C-28-26-16-32-10-28M28-10C28-26 16-32 10-28" stroke="#B8C0E0" stroke-width="8"/>
+<path d="M-24 10C-24 42 24 42 24 10C18 20 10 18 0 18C-10 18-18 20-24 10Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M-12 22q12-6 24 0" stroke="#7680A8"/>
+<path d="M-8-6h0M14-6h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M-20-16l13 6M20-16l-13 6" stroke="#7680A8" stroke-width="4"/>
+<path d="M-20-2a9 9 0 1 0 18 0a9 9 0 1 0-18 0M2-2a9 9 0 1 0 18 0a9 9 0 1 0-18 0M-2-2h4" stroke="#2A3366" stroke-width="2.7"/>
+</g>
+<path d="M134 98l6-8M142 108l9-4M130 92l1-9" stroke="#FF6B81"/>
+<path d="M28 14h83q14 0 14 14v34q0 14-14 14h-20l2 22-20-22h-45q-14 0-14-14v-34q0-14 14-14z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="214" cy="44" r="27" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="70" y="42" font-size="21">Sjutton</text>
+<text x="70" y="66" font-size="21">också!</text>
+<text x="214" y="54" font-size="30">17</text>
+</g>
+</svg>
