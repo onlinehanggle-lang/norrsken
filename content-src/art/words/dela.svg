@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-26.4 42.8) scale(.8)" stroke-width="3.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M120 128h0M146 128h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M122 125h0M148 125h0" stroke="#FFFFFF" stroke-width="3.2"/>
+<path d="M108 112l12 4M150 110l-12 5" stroke="#8F3A1C"/>
+<path d="M116 146q10 5 22 0" fill="none" stroke="#B83A50"/>
+<path d="M132 148q2 9 8 7q4-3 0-9" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<circle cx="104" cy="140" r="5" fill="#F38BC2" opacity=".5"/>
+</g>
+<ellipse cx="172" cy="211" rx="46" ry="7" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="172" cy="176" r="36" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M150 170h0M190 166h0M158 194h0M190 192h0M174 202h0M200 180h0M146 186h0" stroke="#3B2A20" stroke-width="7"/>
+<path d="M164 146L172 170L180 146Z" fill="#8A5A2A" stroke="#8A5A2A"/>
+<path d="M172 170l-3 8 4 6-3 8" fill="none" stroke="#8A5A2A" stroke-width="2.5"/>
+<path d="M124 128L212 138V150l-4 5-4-5-4 5-4-5-4 5-4-5-4 5-4-5-4 5-4-5-4 5-4-5-4 5-4-5-4 5-4-5-4 5-4-5-4 5-4-5-4 5-4-5Z" fill="#B8C0E0" stroke="#7680A8" stroke-width="2.5"/>
+<path d="M108 122H128V156H108Q100 156 100 148V130Q100 122 108 122Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M100 186Q112 168 112 148" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M100 186Q112 168 112 148" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+<circle cx="113" cy="143" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M158 120h0M186 116h0M196 124h0M150 128h0M172 110h0" stroke="#C98B4A" stroke-width="6"/>
+</g>
+<path d="M28 14H184Q198 14 198 28V40Q198 54 184 54H84L72 78L70 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="106" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Halbe-halbe!</text>
+</svg>

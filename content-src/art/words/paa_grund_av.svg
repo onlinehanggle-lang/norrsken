@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<g fill="#B8C0E0" stroke="#7680A8"><circle cx="200" cy="80" r="7"/><circle cx="212" cy="62" r="9"/></g>
+<path d="M30 206Q32 186 50 178Q66 166 86 176Q100 182 104 206ZM102 206Q106 192 116 190Q128 190 130 206Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M60 186l8 6M80 182l-4 8" stroke="#7680A8" stroke-width="2"/>
+<g transform="rotate(8 220 196)">
+<rect x="170" y="96" width="20" height="32" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M170 106H190" stroke="#FFFFFF" stroke-width="5"/>
+<g transform="translate(69.4 41.8) scale(.52)" stroke-width="5.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M116 124q12-6 24 0" stroke="#7680A8"/>
+<path d="M114 107h0M136 107h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M108 96l12 3M148 96l-12 3" stroke="#7680A8" stroke-width="4"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="3.8"/>
+<path d="M96 92Q94 60 128 60Q162 60 160 92Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M94 92Q128 102 162 92" stroke="#2A3366" stroke-width="9"/>
+<circle cx="128" cy="76" r="6" fill="#FFD66B" stroke="#C79A2E" stroke-width="3.8"/>
+</g>
+<rect x="100" y="124" width="104" height="28" rx="4" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M110 132h14v10h-14ZM180 132h14v10h-14Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M20 150H228L216 200H64Q38 186 20 150Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M30 166H222" stroke="#FF6B81" stroke-width="6"/>
+<path d="M96 182h0M122 182h0M148 182h0M174 182h0" stroke="#2A86B5" stroke-width="10"/>
+<path d="M96 182h0M122 182h0M148 182h0M174 182h0" stroke="#5BC8F5" stroke-width="5"/>
+</g>
+<path d="M172 62q5 8 0 11q-5-3 0-11Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M18 202q8-6 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0V210q0 4-4 4H22q-4 0-4-4Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M44 188l-8-4M96 190l6-6M120 186l2-8" stroke="#FFFFFF" stroke-width="2"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M28 14H162Q176 14 176 28V38Q176 52 162 52H146L140 68L132 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="95" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Auf Grund!</text>
+</g>
+</svg>

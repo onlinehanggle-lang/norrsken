@@ -1,0 +1,176 @@
+id: G21
+introduces: [igaar, foerra]
+intro: "Talk about yesterday: [[pratar]] → [[pratade]]. Like German *-te*, English *-ed*."
+
+teach:
+  - compare:
+      title: "-ar → -ade"
+      big: "Present **-ar** → past **-ade**."
+      rows:
+        - { sv: "Jag väntar.", de: "Ich warte.", en: "I'm waiting." }
+        - { sv: "Jag väntade.", de: "Ich warte**te**.", en: "I wait**ed**." }
+        - { sv: "Hon frågar.", de: "Sie fragt.", en: "She asks." }
+        - { sv: "Hon frågade.", de: "Sie frag**te**.", en: "She ask**ed**." }
+  - compare:
+      title: One form
+      big: "One form for everyone – no {de:-test}, no {de:-ten}."
+      rows:
+        - { sv: "jag pratade", de: "ich redete", en: "I talked" }
+        - { sv: "du pratade", de: "du rede**test**", en: "you talked" }
+        - { sv: "hon pratade", de: "sie redete", en: "she talked" }
+        - { sv: "vi pratade", de: "wir rede**ten**", en: "we talked" }
+        - { sv: "de pratade", de: "sie rede**ten**", en: "they talked", note: "**de** – said *dom*." }
+  - table:
+      title: German twins
+      big: "**-ar** verbs: German **-te** = Swedish **-ade**."
+      head: ["present", "past", "German"]
+      rows:
+        - ["[[arbet==ar==|arbetar]]", "[[arbet==ade==|arbetade]]", "arbeitete"]
+        - ["[[skick==ar==|skickar]]", "[[skick==ade==|skickade]]", "schickte"]
+        - ["[[spel==ar==|spelar]]", "[[spel==ade==|spelade]]", "spielte"]
+        - ["[[men==ar==|menar]]", "[[men==ade==|menade]]", "meinte"]
+        - ["[[verk==ar==|verkar]]", "[[verk==ade==|verkade]]", "wirkte"]
+        - ["[[kost==ar==|kostar]]", "[[kost==ade==|kostade]]", "kostete"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I waited.", sv: "Jag väntade.", note: "**väntar** → **väntade** – like *wartete*." }
+        - speak: { en: "We talked.", sv: "Vi pratade.", accept: ["Vi talade."] }
+        - type: { en: "It cost a lot.", sv: "Det kostade mycket.", accept: ["Den kostade mycket."], note: "*kostete* → **kostade**." }
+        - read: { sv: "De arbetade hela dagen.", en: "They worked all day.", de: "Sie arbeiteten den ganzen Tag." }
+        - listen: { sv: "Hon skickade en bild.", en: "She sent a picture.", de: "Sie schickte ein Bild." }
+
+  - words: [igaar]
+  - compare:
+      title: Yesterday
+      big: "[[igår]] first? Verb second – as always."
+      rows:
+        - { sv: "Jag jobbade igår.", de: "Ich habe gestern gearbeitet.", en: "I worked yesterday.", note: "German *habe … gearbeitet* – Swedish just **jobbade**." }
+        - { sv: "Igår jobbade jag.", de: "Gestern **habe ich** gearbeitet.", en: "Yesterday I worked." }
+        - { sv: "Igår stannade vi hemma.", de: "Gestern **sind wir** zu Hause geblieben.", en: "Yesterday we stayed home." }
+        - { sv: "Igår kväll tittade vi på en film.", de: "Gestern Abend **haben wir** einen Film angeschaut.", en: "Last night we watched a film.", note: "[[igår kväll]] = {de:gestern Abend}." }
+        - { sv: "Då jobbade jag på en skola.", de: "Damals **arbeitete ich** an einer Schule.", en: "Back then I worked at a school.", note: "[[då]] = {de:damals}." }
+  - words: [foerra]
+  - compare:
+      title: Last week
+      big: "[[förra veckan]] = {de:letzte Woche}."
+      md: "With the end article – unlike [[nästa vecka]]."
+      rows:
+        - { sv: "förra veckan", de: "letzte Woche", en: "last week" }
+        - { sv: "förra året", de: "letztes Jahr", en: "last year" }
+        - { sv: "förra månaden", de: "letzten Monat", en: "last month" }
+        - { sv: "förra gången", de: "letztes Mal", en: "last time" }
+        - { sv: "Förra året flyttade vi hit.", de: "Letztes Jahr sind wir hierhergezogen.", en: "Last year we moved here.", note: "**hit** = *hierher*." }
+  - compare:
+      title: Ago
+      big: "[[för två dagar sedan]] = {de:vor zwei Tagen}."
+      md: "[[sedan]] goes last, like *ago*. Said *sen*."
+      rows:
+        - { sv: "för en vecka sedan", de: "vor einer Woche", en: "a week ago" }
+        - { sv: "för ett år sedan", de: "vor einem Jahr", en: "a year ago" }
+        - { sv: "för länge sedan", de: "vor langer Zeit", en: "a long time ago" }
+        - { sv: "Jag träffade henne för tre år sedan.", de: "Ich habe sie vor drei Jahren kennengelernt.", en: "I met her three years ago." }
+  - practice:
+      title: When?
+      items:
+        - type: { en: "Yesterday we stayed home.", cue: "Start with **igår**.", sv: "Igår stannade vi hemma.", accept: ["I går stannade vi hemma."], note: "**igår** takes seat 1 – then the verb, then **vi**." }
+        - type: { en: "last week", sv: "förra veckan", note: "End article: **veckan**. But *next week*: **nästa vecka**." }
+        - speak: { en: "two days ago", sv: "för två dagar sedan", note: "*vor* in front, *ago* at the end." }
+        - read: { sv: "Förra året flyttade vi hit.", en: "Last year we moved here.", de: "Letztes Jahr sind wir hierhergezogen." }
+        - listen: { sv: "Vi flyttade hit för länge sedan.", en: "We moved here a long time ago.", de: "Wir sind vor langer Zeit hierhergezogen." }
+
+  - compare:
+      title: No did
+      big: "No *did*. Word order as always."
+      rows:
+        - { sv: "Jag väntade inte.", de: "Ich habe nicht gewartet.", en: "I **didn't** wait." }
+        - { sv: "Han svarade inte.", de: "Er hat nicht geantwortet.", en: "He **didn't** answer." }
+        - { sv: "Väntade du länge?", de: "Hast du lange gewartet?", en: "**Did** you wait long?" }
+        - { sv: "Pratade du med henne?", de: "Hast du mit ihr geredet?", en: "**Did** you talk to her?" }
+        - { sv: "Hur mycket kostade det?", de: "Wie viel hat das gekostet?", en: "How much **did** it cost?" }
+        - { sv: "Varför frågade du inte?", de: "Warum hast du nicht gefragt?", en: "Why **didn't** you ask?" }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "I didn't wait.", sv: "Jag väntade inte.", note: "No *did*: **väntade** + **inte**." }
+        - speak: { en: "Did you talk to her?", sv: "Pratade du med henne?", accept: ["Talade du med henne?", "Pratade ni med henne?", "Talade ni med henne?"], note: "Verb first – no *did*." }
+        - type: { en: "How much did it cost?", sv: "Hur mycket kostade det?", accept: ["Vad kostade det?", "Hur mycket kostade den?", "Vad kostade den?"] }
+        - read: { sv: "Varför svarade du inte?", en: "Why didn't you answer?", de: "Warum hast du nicht geantwortet?" }
+        - listen: { sv: "Vem betalade?", en: "Who paid?", de: "Wer hat bezahlt?" }
+
+  - compare:
+      title: "-s verbs"
+      big: "[[hoppas]] → [[hoppades]]: the **-s** stays last."
+      rows:
+        - { sv: "Jag hoppas det.", de: "Ich hoffe es.", en: "I hope so." }
+        - { sv: "Det hoppades jag.", de: "Das habe ich gehofft.", en: "That's what I was hoping." }
+        - { sv: "Hon hoppades på ett svar.", de: "Sie hoffte auf eine Antwort.", en: "She was hoping for an answer.", note: "[[hoppas på]] = {de:hoffen auf}." }
+        - { sv: "Vi hoppades på hjälp.", de: "Wir hofften auf Hilfe.", en: "We were hoping for help." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "She was hoping for an answer.", sv: "Hon hoppades på ett svar.", note: "**hoppas** → **hoppades**: the **-s** stays last." }
+        - speak: { en: "I missed you.", sv: "Jag saknade dig.", accept: ["Jag saknade er."], note: "**sakna** = *vermissen*." }
+        - read: { sv: "Han verkade trött.", en: "He seemed tired.", de: "Er wirkte müde." }
+        - listen: { sv: "Det fungerade!", en: "It worked!", de: "Es hat funktioniert!" }
+
+practice:
+  - type: { en: "I waited for an hour.", sv: "Jag väntade en timme.", accept: ["Jag väntade i en timme."], note: "Just **en timme** – like *eine Stunde lang*." }
+  - speak: { en: "She asked me.", sv: "Hon frågade mig.", note: "*Sie fragte mich* – **frågade**." }
+  - type: { en: "They worked all day.", sv: "De jobbade hela dagen.", accept: ["De arbetade hela dagen."], note: "**hela dagen** – no **den** in front." }
+  - read: { sv: "Han svarade inte.", en: "He didn't answer.", de: "Er hat nicht geantwortet." }
+  - listen: { sv: "Vi väntade ett tag utanför.", en: "We waited outside for a while.", de: "Wir haben eine Weile draußen gewartet.", note: "**ett tag** = *eine Weile*." }
+  - type: { en: "I worked yesterday.", sv: "Jag jobbade igår.", accept: ["Jag arbetade igår.", "Igår jobbade jag.", "Igår arbetade jag.", "Jag jobbade i går.", "Jag arbetade i går.", "I går jobbade jag.", "I går arbetade jag."] }
+  - speak: { en: "Yesterday I stayed home.", cue: "Start with **igår**.", sv: "Igår stannade jag hemma.", accept: ["I går stannade jag hemma."], note: "**igår** in seat 1, the verb in seat 2." }
+  - type: { en: "Last year we moved here.", sv: "Förra året flyttade vi hit.", accept: ["Vi flyttade hit förra året."], note: "**förra året** – with the end article." }
+  - speak: { en: "last month", sv: "förra månaden", note: "**förra** + end article, like **förra veckan**." }
+  - read: { sv: "Förra veckan jobbade jag inte.", en: "Last week I didn't work.", de: "Letzte Woche habe ich nicht gearbeitet." }
+  - type: { en: "a year ago", sv: "för ett år sedan", accept: ["för ett år sen"], note: "*vor einem Jahr* – plus **sedan** at the end." }
+  - listen: { sv: "Hon flyttade hit för två år sedan.", en: "She moved here two years ago.", de: "Sie ist vor zwei Jahren hierhergezogen." }
+  - speak: { en: "I met her two years ago.", sv: "Jag träffade henne för två år sedan.", accept: ["För två år sedan träffade jag henne.", "Jag träffade henne för två år sen."] }
+  - type: { en: "Did you wait long?", sv: "Väntade du länge?", accept: ["Väntade ni länge?"], note: "No *did*: verb first." }
+  - read: { sv: "Vad menade hon?", en: "What did she mean?", de: "Was hat sie gemeint?" }
+  - speak: { en: "Who paid?", sv: "Vem betalade?" }
+  - type: { en: "I missed you.", sv: "Jag saknade dig.", accept: ["Jag saknade er."] }
+  - listen: { sv: "Filmen började klockan åtta.", en: "The film started at eight.", de: "Der Film hat um acht angefangen.", note: "German *begann* – Swedish stays regular: **började**." }
+  - type: { en: "We were hoping for help.", sv: "Vi hoppades på hjälp.", note: "**hoppas på** = *hoffen auf*. The **-s** stays last." }
+  - read: { sv: "Det hoppades jag.", en: "That's what I was hoping.", de: "Das habe ich gehofft." }
+  - speak: { en: "I couldn't find the car.", sv: "Jag hittade inte bilen.", note: "*couldn't find* = simply **hittade inte**." }
+  - type: { en: "She told me everything.", sv: "Hon berättade allt för mig.", accept: ["Hon berättade allt."], note: "**berätta för** someone = *jemandem erzählen*." }
+  - read: { sv: "Han lämnade henne förra året.", en: "He left her last year.", de: "Er hat sie letztes Jahr verlassen." }
+  - speak: { en: "They showed us the house.", sv: "De visade oss huset.", accept: ["De visade huset för oss."] }
+  - listen: { sv: "Igår kväll tittade vi på en film.", en: "Last night we watched a film.", de: "Gestern Abend haben wir einen Film angeschaut." }
+  - type: { en: "I loved that film.", sv: "Jag älskade den filmen.", accept: ["Jag älskade [den där]@den_daer filmen."], note: "**den filmen** = *that film*." }
+  - listen: { sv: "Vi pratade hela kvällen.", en: "We talked all evening.", de: "Wir haben den ganzen Abend geredet." }
+
+patterns:
+  - id: past-ade
+    title: "Past tense: -ar → -ade"
+    md: "pratar → **pratade** · väntar → **väntade** · hoppas → **hoppades** – one form for everyone."
+    sentences:
+      - { sv: "Jag jobbade igår.", en: "I worked yesterday.", accept: ["Jag arbetade igår.", "Igår jobbade jag.", "Igår arbetade jag.", "Jag jobbade i går.", "Jag arbetade i går.", "I går jobbade jag.", "I går arbetade jag."] }
+      - { sv: "Vi väntade en timme.", en: "We waited for an hour.", accept: ["Vi väntade i en timme."] }
+      - { sv: "Hon frågade mig.", en: "She asked me." }
+      - { sv: "Han svarade inte.", en: "He didn't answer." }
+      - { sv: "Pratade du med henne?", en: "Did you talk to her?", accept: ["Talade du med henne?", "Pratade ni med henne?", "Talade ni med henne?"] }
+      - { sv: "Hur mycket kostade det?", en: "How much did it cost?", accept: ["Vad kostade det?", "Hur mycket kostade den?", "Vad kostade den?"] }
+      - { sv: "Förra året flyttade vi hit.", en: "Last year we moved here.", accept: ["Vi flyttade hit förra året."] }
+      - { sv: "Jag träffade henne för två år sedan.", en: "I met her two years ago.", accept: ["För två år sedan träffade jag henne.", "Jag träffade henne för två år sen.", "För två år sen@sedan träffade jag henne."] }
+      - { sv: "Jag saknade dig.", en: "I missed you.", accept: ["Jag saknade er."] }
+      - { sv: "Filmen började klockan åtta.", en: "The film started at eight.", accept: ["Filmen började klockan 8."] }
+      - { sv: "Igår stannade vi hemma.", en: "Yesterday we stayed home.", accept: ["I går stannade vi hemma.", "Vi stannade hemma igår.", "Vi stannade hemma i går."] }
+      - { sv: "Vem betalade?", en: "Who paid?" }
+      - { sv: "Hon hoppades på ett svar.", en: "She was hoping for an answer." }
+      - { sv: "Väntade du länge?", en: "Did you wait long?", accept: ["Väntade ni länge?"] }
+      - { sv: "De visade oss huset.", en: "They showed us the house.", accept: ["De visade huset för oss."] }
+      - { sv: "Vi tittade på en film igår kväll.", en: "We watched a film last night.", accept: ["Igår kväll tittade vi på en film.", "Vi tittade på en film i går kväll.", "I går kväll tittade vi på en film."] }
+      - { sv: "Hon berättade allt för mig.", en: "She told me everything.", accept: ["Hon berättade allt."] }
+      - { sv: "De pratade hela kvällen.", en: "They talked all evening.", accept: ["De talade hela kvällen."] }
+      - { sv: "Jag älskade den filmen.", en: "I loved that film.", accept: ["Jag älskade [den där]@den_daer filmen."] }
+      - { sv: "Varför frågade du inte?", en: "Why didn't you ask?", accept: ["Varför frågade ni inte?"] }
+
+addSentences:
+  v2-inversion:
+    - { sv: "Igår jobbade jag inte.", en: "Yesterday I didn't work.", accept: ["Igår arbetade jag inte.", "I går jobbade jag inte.", "I går arbetade jag inte."] }
+    - { sv: "Förra veckan stannade vi hemma.", en: "Last week we stayed home." }
+    - { sv: "Då jobbade jag på en skola.", en: "Back then I worked at a school.", accept: ["Då arbetade jag på en skola."] }

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="108" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(66 212)">
+<path d="M-42 0C-50-40-44-70-30-88C-42-104-40-150 0-150C40-150 42-104 30-88C44-70 50-40 42 0Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<ellipse cx="0" cy="-42" rx="28" ry="30" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M0-55h0M11-47h0M7-34h0M-7-34h0M-11-47h0" stroke="#FF6B81" stroke-width="10"/>
+<circle cx="0" cy="-44" r="5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<ellipse cx="0" cy="-112" rx="22" ry="20" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M-22-112C-22-138 22-138 22-112C14-122-14-122-22-112Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M-8-107h0M8-107h0" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M-15-107a7 7 0 1 0 14 0a7 7 0 1 0-14 0M1-107a7 7 0 1 0 14 0a7 7 0 1 0-14 0" stroke="#2A3366" stroke-width="2"/>
+<path d="M-6-99q6 5 12 0" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M-15-98h0M15-98h0" stroke="#F38BC2" stroke-width="7" opacity=".6"/>
+</g>
+<g transform="translate(154 212) scale(.7)" stroke-width="4.3">
+<path d="M-42 0C-50-40-44-70-30-88C-42-104-40-150 0-150C40-150 42-104 30-88C44-70 50-40 42 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<ellipse cx="0" cy="-42" rx="28" ry="30" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M0-28C-14-38-22-46-18-55C-14-62-5-62 0-54C5-62 14-62 18-55C22-46 14-38 0-28Z" fill="#F38BC2" stroke="#B0538A"/>
+<ellipse cx="0" cy="-112" rx="22" ry="20" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M-22-112C-22-138 22-138 22-112C14-122-14-122-22-112Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M-8-108h0M8-108h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M-7-99q7 6 14 0" stroke="#B83A50" stroke-width="3.5"/>
+<path d="M-15-99h0M15-99h0" stroke="#F38BC2" stroke-width="9" opacity=".6"/>
+</g>
+<g transform="translate(216 212) scale(.5)" stroke-width="6">
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="-25" cy="-140" r="12"/><circle cx="25" cy="-140" r="12"/></g>
+<path d="M-42 0C-50-40-44-70-30-88C-42-104-40-150 0-150C40-150 42-104 30-88C44-70 50-40 42 0Z" fill="#FFD66B" stroke="#C79A2E"/>
+<ellipse cx="0" cy="-42" rx="28" ry="30" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M0-58l5 9 10 2-7 7 2 10-10-5-10 5 2-10-7-7 10-2Z" fill="#FF6B81" stroke="#B83A50" stroke-width="4"/>
+<ellipse cx="0" cy="-112" rx="22" ry="20" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M-22-112C-22-138 22-138 22-112C14-122-14-122-22-112Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M-8-108h0M8-108h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M-8-100q8 10 16 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="4"/>
+</g>
+</g>
+<path d="M140 60H228Q242 60 242 74V82Q242 96 228 96H222L216 124L206 96H140Q126 96 126 82V74Q126 60 140 60Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="184" y="86" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Mormor!</text>
+</svg>

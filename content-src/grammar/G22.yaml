@@ -1,0 +1,155 @@
+id: G22
+introduces: []
+intro: "Say *bought, heard, lived*: **-de**, **-te**, **-dde**. Plus seven everyday rebels."
+
+teach:
+  - table:
+      title: "-er → -de"
+      big: "Most **-er** verbs: drop **-er**, add **-de**."
+      md: "[[hör]] → [[hörde]]: like {de:hörte}, just with a **d**."
+      head: ["present", "past", "German"]
+      rows:
+        - ["[[behöv==er==|behöver]]", "[[behöv==de==|behövde]]", "brauchte"]
+        - ["[[hör]]", "[[hör==de==|hörde]]", "hörte"]
+        - ["[[bygg==er==|bygger]]", "[[bygg==de==|byggde]]", "baute"]
+        - ["[[lev==er==|lever]]", "[[lev==de==|levde]]", "lebte"]
+        - ["[[följ==er==|följer]]", "[[följ==de==|följde]]", "folgte"]
+        - ["[[ställ==er==|ställer]]", "[[ställ==de==|ställde]]", "stellte"]
+  - table:
+      title: "k, p, s, t"
+      big: "**k, p, s, t** before **-er**? Then **-te**."
+      md: "Try saying *köpde* – it turns into **köpte**."
+      head: ["present", "past", "German"]
+      rows:
+        - ["[[köp==er==|köper]]", "[[köp==te==|köpte]]", "kaufte"]
+        - ["[[tänk==er==|tänker]]", "[[tänk==te==|tänkte]]", "dachte"]
+        - ["[[läs==er==|läser]]", "[[läs==te==|läste]]", "las"]
+        - ["[[hjälp==er==|hjälper]]", "[[hjälp==te==|hjälpte]]", "half"]
+        - ["[[sök==er==|söker]]", "[[sök==te==|sökte]]", "suchte"]
+        - ["[[åk==er==|åker]]", "[[åk==te==|åkte]]", "fuhr"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I bought a car.", sv: "Jag köpte en bil.", note: "**köp** ends in p → **-te**." }
+        - type: { en: "She needed help.", sv: "Hon behövde hjälp.", note: "**behöv** + **de** – like *brauchte*." }
+        - speak: { en: "We forgot the money.", sv: "Vi glömde pengarna.", note: "One **m** before **-de** – like **Glöm!**" }
+        - read: { sv: "Han läste hela boken.", en: "He read the whole book.", de: "Er hat das ganze Buch gelesen." }
+        - listen: { sv: "Hon ringde igår.", en: "She called yesterday.", de: "Sie hat gestern angerufen." }
+
+  - compare:
+      title: "-dde"
+      big: "[[bor]] → [[bodde]]. Short verbs take **-dde**."
+      md: "Short = no **-a**: [[bo]], [[tro]], [[må]]. But [[går]] has its own past."
+      rows:
+        - { sv: "Vi bodde i @name:Berlin.", de: "Wir wohnten in Berlin.", en: "We lived in Berlin.", note: "**bor** → **bodde**" }
+        - { sv: "Det trodde jag!", de: "Das dachte ich mir!", en: "I thought so!", note: "**tror** → **trodde**" }
+        - { sv: "Hur mådde hon?", de: "Wie ging es ihr?", en: "How was she doing?", note: "**mår** → **mådde**" }
+        - { sv: "Jag trodde inte på honom.", de: "Ich habe ihm nicht geglaubt.", en: "I didn't believe him." }
+  - table:
+      title: All four
+      big: "**-ar**, **-er** or short? That picks the ending."
+      head: ["present", "past", "rule"]
+      rows:
+        - ["[[pratar]]", "[[prat==ade==|pratade]]", "**-ar** → **-ade**"]
+        - ["[[behöver]]", "[[behöv==de==|behövde]]", "**-er** → **-de**"]
+        - ["[[köper]]", "[[köp==te==|köpte]]", "k, p, s, t → **-te**"]
+        - ["[[bor]]", "[[bo==dde==|bodde]]", "short → **-dde**"]
+  - practice:
+      title: Which ending?
+      items:
+        - type: { en: "We lived here.", sv: "Vi bodde här.", note: "Short verb: **bor** → **bodde**." }
+        - speak: { en: "I was thinking about you.", sv: "Jag tänkte på dig.", accept: ["Jag tänkte på er."], note: "**tänk** ends in k → **-te**. **tänka på** = *denken an*." }
+        - type: { en: "She asked, and he answered.", sv: "Hon frågade och han svarade.", note: "**-ar** verbs: still **-ade**." }
+        - read: { sv: "Hon hjälpte mig.", en: "She helped me.", de: "Sie hat mir geholfen." }
+        - listen: { sv: "Jag trodde inte på honom.", en: "I didn't believe him.", de: "Ich habe ihm nicht geglaubt." }
+
+  - table:
+      title: Rebels
+      big: "Learn these in pairs – like {de:hat, hatte}."
+      md: "[[gjorde]]: silent g. [[sa]], [[la]]: also written [[sade]], [[lade]]."
+      head: ["present", "past", "German"]
+      rows:
+        - ["[[har]]", "[[hade]]", "hatte"]
+        - ["[[vet]]", "[[visste]]", "wusste"]
+        - ["[[kan]]", "[[kunde]]", "konnte"]
+        - ["[[vill]]", "[[ville]]", "wollte"]
+        - ["[[gör]]", "[[gjorde]]", "machte"]
+        - ["[[säger]]", "[[sa]]", "sagte"]
+        - ["[[lägger]]", "[[la]]", "legte"]
+  - examples:
+      title: Rebels at work
+      big: "[[hade]], [[visste]], [[kunde]], [[ville]] – almost German."
+      items:
+        - { sv: "Vad gjorde du igår?", en: "What did you do yesterday?", de: "Was hast du gestern gemacht?" }
+        - { sv: "Jag hade inte tid.", en: "I didn't have time.", de: "Ich hatte keine Zeit." }
+        - { sv: "Vad sa du?", en: "What did you say?", de: "Was hast du gesagt?" }
+        - { sv: "Det visste jag inte!", en: "I didn't know that!", de: "Das wusste ich nicht!" }
+        - { sv: "Jag kunde inte sova.", en: "I couldn't sleep.", de: "Ich konnte nicht schlafen." }
+        - { sv: "Han ville inte vänta.", en: "He didn't want to wait.", de: "Er wollte nicht warten." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "I didn't have time.", sv: "Jag hade inte tid.", accept: ["Jag hade ingen tid."], note: "**hade** = *hatte*." }
+        - speak: { en: "What did she say?", sv: "Vad sa hon?", accept: ["Vad sade hon?"], note: "Said **sa** – also written **sade**." }
+        - type: { en: "I didn't know that.", sv: "Det visste jag inte.", accept: ["Jag visste inte det.", "Det där visste jag inte.", "Jag visste inte det där."], note: "**visste** = *wusste*." }
+        - read: { sv: "Hon la boken där.", en: "She put the book there.", de: "Sie hat das Buch dorthin gelegt." }
+        - listen: { sv: "Vi kunde inte komma.", en: "We couldn't come.", de: "Wir konnten nicht kommen." }
+
+practice:
+  - type: { en: "I bought a new car.", sv: "Jag köpte en ny bil.", note: "**köp** + **te**." }
+  - type: { en: "He needed money.", sv: "Han behövde pengar.", note: "**behöv** + **de** – *brauchte*." }
+  - speak: { en: "I heard it.", sv: "Jag hörde det.", accept: ["Det hörde jag."] }
+  - read: { sv: "Hon ringde igår kväll.", en: "She called last night.", de: "Sie hat gestern Abend angerufen.", note: "**ringer** → **ringde**." }
+  - listen: { sv: "De byggde ett hus förra året.", en: "They built a house last year.", de: "Sie haben letztes Jahr ein Haus gebaut." }
+  - type: { en: "We forgot the money.", sv: "Vi glömde pengarna.", note: "One **m**: **glömde**, like **Glöm!**" }
+  - speak: { en: "She read the whole book.", sv: "Hon läste hela boken.", note: "**läs** ends in s → **-te**." }
+  - type: { en: "He helped me.", sv: "Han hjälpte mig.", note: "German *half* – Swedish stays regular: **hjälpte**." }
+  - read: { sv: "Vi åkte hem klockan sex.", en: "We went home at six.", de: "Wir sind um sechs nach Hause gefahren.", note: "**åka** = go by car, bus or train." }
+  - listen: { sv: "Jag tänkte på dig.", en: "I was thinking about you.", de: "Ich habe an dich gedacht." }
+  - type: { en: "We lived in Berlin.", sv: "Vi bodde i @name:Berlin.", note: "Short verb: **bor** → **bodde**." }
+  - speak: { en: "I thought so!", sv: "Det trodde jag!", accept: ["Jag trodde det!"], note: "**tror** → **trodde**." }
+  - read: { sv: "Hur mådde han?", en: "How was he doing?", de: "Wie ging es ihm?" }
+  - type: { en: "What did you do yesterday?", sv: "Vad gjorde du igår?", accept: ["Vad gjorde ni igår?", "Vad gjorde du i går?", "Vad gjorde ni i går?"], note: "Silent g: *jorde*." }
+  - speak: { en: "What did he say?", sv: "Vad sa han?", accept: ["Vad sade han?"] }
+  - listen: { sv: "Det visste jag inte!", en: "I didn't know that!", de: "Das wusste ich nicht!" }
+  - type: { en: "I couldn't sleep.", sv: "Jag kunde inte sova.", note: "**kunde** = *konnte*." }
+  - speak: { en: "She didn't want to wait.", sv: "Hon ville inte vänta.", note: "**ville** = *wollte* – want, not *will*." }
+  - read: { sv: "Vi hade inte tid.", en: "We didn't have time.", de: "Wir hatten keine Zeit." }
+  - listen: { sv: "Vad hände?", en: "What happened?", de: "Was ist passiert?", note: "**händer** → **hände**: just one d." }
+  - type: { en: "We drove home.", sv: "Vi körde hem.", accept: ["Vi åkte hem."], note: "**kör** + **de**." }
+  - read: { sv: "Jag kände honom inte.", en: "I didn't know him.", de: "Ich kannte ihn nicht.", note: "**känner** → **kände**: one n." }
+  - speak: { en: "I learned Swedish.", sv: "Jag [lärde mig]@laera_sig svenska.", note: "**lär mig** → **lärde mig**." }
+  - type: { en: "Did you hear that?", sv: "Hörde du det?", accept: ["Hörde ni det?", "Hörde du det där?", "Hörde ni det där?"], note: "No *did* – verb first." }
+  - listen: { sv: "Förra veckan köpte jag många böcker.", en: "Last week I bought lots of books.", de: "Letzte Woche habe ich viele Bücher gekauft." }
+  - read: { sv: "Igår jobbade jag och sedan läste jag.", en: "Yesterday I worked, and then I read.", de: "Gestern habe ich gearbeitet und dann gelesen." }
+
+patterns:
+  - id: past-de-te
+    title: "Past tense: -de, -te, -dde"
+    md: "behöver → **behövde** · köper → **köpte** · bor → **bodde** · har → **hade** · gör → **gjorde** · säger → **sa**."
+    sentences:
+      - { sv: "Jag köpte en ny bil.", en: "I bought a new car." }
+      - { sv: "Hon behövde hjälp.", en: "She needed help." }
+      - { sv: "Jag hörde det.", en: "I heard it.", accept: ["Det hörde jag."] }
+      - { sv: "Hon ringde igår.", en: "She called yesterday.", accept: ["Igår ringde hon.", "Hon ringde i går.", "I går ringde hon."] }
+      - { sv: "Vi glömde pengarna.", en: "We forgot the money." }
+      - { sv: "Han läste hela boken.", en: "He read the whole book." }
+      - { sv: "Jag tänkte på dig.", en: "I was thinking about you.", accept: ["Jag tänkte på er."] }
+      - { sv: "Hon hjälpte mig.", en: "She helped me." }
+      - { sv: "Vi bodde i @name:Berlin.", en: "We lived in Berlin." }
+      - { sv: "Det trodde jag!", en: "I thought so!", accept: ["Jag trodde det!"] }
+      - { sv: "Jag hade inte tid.", en: "I didn't have time.", accept: ["Jag hade ingen tid."] }
+      - { sv: "Vad gjorde du igår?", en: "What did you do yesterday?", accept: ["Vad gjorde ni igår?", "Vad gjorde du i går?", "Vad gjorde ni i går?"] }
+      - { sv: "Vad sa hon?", en: "What did she say?", accept: ["Vad sade hon?"] }
+      - { sv: "Det visste jag inte.", en: "I didn't know that.", accept: ["Jag visste inte det.", "Det där visste jag inte.", "Jag visste inte det där."] }
+      - { sv: "Jag kunde inte sova.", en: "I couldn't sleep." }
+      - { sv: "Han ville inte vänta.", en: "He didn't want to wait." }
+      - { sv: "Vad hände?", en: "What happened?" }
+      - { sv: "Vi körde hem.", en: "We drove home.", accept: ["Vi åkte hem."] }
+      - { sv: "De byggde ett hus förra året.", en: "They built a house last year.", accept: ["Förra året byggde de ett hus."] }
+      - { sv: "Hur mådde hon?", en: "How was she doing?" }
+
+addSentences:
+  modal-inf:
+    - { sv: "Vi kunde inte komma.", en: "We couldn't come." }
+    - { sv: "De ville inte vänta.", en: "They didn't want to wait." }

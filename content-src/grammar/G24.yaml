@@ -1,0 +1,183 @@
+id: G24
+introduces: [naagonsin]
+intro: "Say *I've eaten, I've been*: always **har** – never like German *bin*."
+
+teach:
+  - compare:
+      title: Always har
+      big: "Always **har** – even where German says {de:bin}."
+      rows:
+        - { sv: "Jag har ätit.", de: "Ich **habe** gegessen.", en: "I've eaten." }
+        - { sv: "Hon har gått hem.", de: "Sie **ist** nach Hause gegangen.", en: "She's gone home." }
+        - { sv: "Vi har varit där.", de: "Wir **sind** dort gewesen.", en: "We've been there." }
+        - { sv: "Han har kommit hem.", de: "Er **ist** nach Hause gekommen.", en: "He's come home." }
+        - { sv: "Det har blivit sent.", de: "Es **ist** spät geworden.", en: "It's gotten late." }
+  - table:
+      title: "-de → -t"
+      big: "Past **-de**, **-te** → **-t**. Past **-dde** → **-tt**."
+      md: "Like German {de:gekauft} – minus the {de:ge-}."
+      head: ["past", "perfect", "German"]
+      rows:
+        - ["[[prata==de==|pratade]]", "[[har prata==t==|har pratat]]", "hat geredet"]
+        - ["[[köp==te==|köpte]]", "[[har köp==t==|har köpt]]", "hat gekauft"]
+        - ["[[hör==de==|hörde]]", "[[har hör==t==|har hört]]", "hat gehört"]
+        - ["[[gjor==de==|gjorde]]", "[[har gjor==t==|har gjort]]", "hat gemacht"]
+        - ["[[bo==dde==|bodde]]", "[[har bo==tt==|har bott]]", "hat gewohnt"]
+        - ["[[ha==de==|hade]]", "[[har ha==ft==|har haft]]", "hat gehabt (!)"]
+  - table:
+      title: "Strong: -it"
+      big: "Strong verbs: **-it** instead of {de:ge-…-en}."
+      md: "Usually the dictionary vowel: [[skriva]] → [[skrivit]]."
+      head: ["verb", "past", "perfect"]
+      rows:
+        - ["[[skriva]]", "[[skrev]]", "[[har skriv==it==|har skrivit]]"]
+        - ["[[komma]]", "[[kom]]", "[[har komm==it==|har kommit]]"]
+        - ["[[äta]]", "[[åt]]", "[[har ät==it==|har ätit]]"]
+        - ["[[vara]]", "[[var]]", "[[har var==it==|har varit]]"]
+        - ["[[bli]]", "[[blev]]", "[[har bliv==it==|har blivit]]"]
+        - ["[[ta]]", "[[tog]]", "[[har tag==it==|har tagit]]"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I've bought a car.", sv: "Jag har köpt en bil.", note: "**köpte** → **köpt**." }
+        - speak: { en: "We've talked to her.", sv: "Vi har pratat med henne.", accept: ["Vi har talat med henne."], note: "**pratade** → **pratat**." }
+        - type: { en: "She has written a book.", sv: "Hon har skrivit en bok.", note: "Strong: **skriva** → **skrivit**. *geschrieben* without *ge-*." }
+        - read: { sv: "Han har kommit hem.", en: "He's come home.", de: "Er ist nach Hause gekommen.", note: "German *ist* – Swedish **har**." }
+        - listen: { sv: "Vi har varit där.", en: "We've been there.", de: "Wir sind dort gewesen." }
+
+  - table:
+      title: "i – a – u"
+      big: "**i – a – u**, like {de:trinken – trank – getrunken}."
+      md: "English too: {en:drink – drank – drunk}."
+      head: ["verb", "past", "perfect"]
+      rows:
+        - ["[[dr==i==cka|dricka]]", "[[dr==a==ck|drack]]", "[[har dr==u==ckit|har druckit]]"]
+        - ["[[spr==i==nga|springa]]", "[[spr==a==ng|sprang]]", "[[har spr==u==ngit|har sprungit]]"]
+        - ["[[v==i==nna|vinna]]", "[[v==a==nn|vann]]", "[[har v==u==nnit|har vunnit]]"]
+        - ["[[s==i==tta|sitta]]", "[[s==a==tt|satt]]", "[[har s==u==ttit|har suttit]]"]
+  - table:
+      title: "Short verbs: -tt"
+      big: "Short verb? **-tt** – just like [[bott]]."
+      md: "Except [[ta]], [[dra]], [[slå]], [[bli]]: [[tagit]], [[dragit]], [[slagit]], [[blivit]]."
+      head: ["verb", "past", "perfect"]
+      rows:
+        - ["[[se]]", "[[såg]]", "[[har se==tt==|har sett]]"]
+        - ["[[gå]]", "[[gick]]", "[[har gå==tt==|har gått]]"]
+        - ["[[få]]", "[[fick]]", "[[har få==tt==|har fått]]"]
+        - ["[[stå]]", "[[stod]]", "[[har stå==tt==|har stått]]"]
+        - ["[[förstå]]", "[[förstod]]", "[[har förstå==tt==|har förstått]]"]
+        - ["[[ge]]", "[[gav]]", "[[har ge==tt==|har gett]]"]
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "He has drunk too much.", sv: "Han har druckit för mycket.", note: "**i – a – u**: like *getrunken*." }
+        - speak: { en: "We've won!", sv: "Vi har vunnit!", note: "*gewonnen* – Swedish **vunnit**." }
+        - type: { en: "I've seen the film.", sv: "Jag har sett filmen.", note: "Short verb: **se** → **sett**." }
+        - read: { sv: "Hon har gått hem.", en: "She's gone home.", de: "Sie ist nach Hause gegangen.", note: "*ist gegangen* – but **har gått**." }
+        - listen: { sv: "Jag har fått ett svar.", en: "I've received an answer.", de: "Ich habe eine Antwort bekommen." }
+
+  - compare:
+      title: Right after har
+      big: "Verb **right after** [[har]] – not at the end."
+      md: "Like [[kan komma]] – and like English."
+      rows:
+        - { sv: "Jag har läst boken.", de: "Ich habe das Buch **gelesen**.", en: "I've **read** the book." }
+        - { sv: "Hon har köpt en ny bil.", de: "Sie hat ein neues Auto **gekauft**.", en: "She's **bought** a new car." }
+        - { sv: "Vi har sett filmen.", de: "Wir haben den Film **gesehen**.", en: "We've **seen** the film." }
+        - { sv: "Jag har inte ätit.", de: "Ich habe **nicht** gegessen.", en: "I **haven't** eaten.", note: "[[inte]] slips in between – like [[kan inte]]." }
+        - { sv: "Har du ätit?", de: "**Hast** du gegessen?", en: "**Have** you eaten?", note: "Question: [[har]] first." }
+  - words: [naagonsin]
+  - compare:
+      title: Ever?
+      big: "[[någonsin]] = {en:ever}, {de:jemals}."
+      md: "Life experiences: perfect, like English."
+      rows:
+        - { sv: "Har du någonsin varit i @name:Stockholm?", de: "Warst du schon mal in Stockholm?", en: "Have you ever been to Stockholm?" }
+        - { sv: "Har du någonsin vunnit något?", de: "Hast du jemals etwas gewonnen?", en: "Have you ever won anything?" }
+        - { sv: "Nej, aldrig.", de: "Nein, nie.", en: "No, never." }
+        - { sv: "Jag har aldrig sett något sådant.", de: "So etwas habe ich noch nie gesehen.", en: "I've never seen anything like it." }
+        - { sv: "Vi har varit där en gång.", de: "Wir waren einmal dort.", en: "We've been there once." }
+  - compare:
+      title: "Yesterday? Past!"
+      big: "[[igår]], [[förra året]]? Past, not perfect."
+      md: "German says {de:habe gegessen} – Swedish follows English."
+      rows:
+        - { sv: "Jag har ätit.", de: "Ich habe gegessen.", en: "I've eaten." }
+        - { sv: "Igår åt jag hemma.", de: "Gestern habe ich zu Hause gegessen.", en: "Yesterday I **ate** at home." }
+        - { sv: "Jag har sett filmen.", de: "Ich habe den Film gesehen.", en: "I've seen the film." }
+        - { sv: "Jag såg filmen igår.", de: "Ich habe den Film gestern gesehen.", en: "I **saw** the film yesterday." }
+        - { sv: "Hon har flyttat.", de: "Sie ist umgezogen.", en: "She has moved." }
+        - { sv: "Hon flyttade förra året.", de: "Sie ist letztes Jahr umgezogen.", en: "She **moved** last year." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "I haven't eaten.", sv: "Jag har inte ätit.", note: "**inte** between **har** and **ätit**." }
+        - speak: { en: "Have you ever been to Stockholm?", sv: "Har du någonsin varit i @name:Stockholm?", accept: ["Har ni någonsin varit i @name:Stockholm?", "Har du varit i @name:Stockholm någon gång?", "Har ni varit i @name:Stockholm någon gång?"], note: "**någonsin** = *jemals*." }
+        - type: { en: "I saw the film yesterday.", sv: "Jag såg filmen igår.", accept: ["Igår såg jag filmen.", "Jag såg filmen i går.", "I går såg jag filmen."], note: "**igår** → past: **såg**, not **har sett**." }
+        - read: { sv: "Vi har redan ätit.", en: "We've already eaten.", de: "Wir haben schon gegessen." }
+        - listen: { sv: "Var@var~where har du varit?", en: "Where have you been?", de: "Wo bist du gewesen?" }
+
+practice:
+  - type: { en: "I've eaten.", sv: "Jag har ätit.", note: "Always **har** – *habe gegessen*." }
+  - speak: { en: "She's gone home.", sv: "Hon har gått hem.", accept: ["Hon har åkt hem."], note: "*ist gegangen* – but **har gått**." }
+  - type: { en: "We've been there.", sv: "Vi har varit där.", note: "*sind gewesen* → **har varit**." }
+  - listen: { sv: "Det har blivit sent.", en: "It's gotten late.", de: "Es ist spät geworden." }
+  - type: { en: "I've bought a new car.", sv: "Jag har köpt en ny bil.", note: "**köpte** → **köpt**." }
+  - speak: { en: "What have you done?", sv: "Vad har du gjort?", accept: ["Vad har ni gjort?"], note: "**gjorde** → **gjort**." }
+  - read: { sv: "De har bott här länge.", en: "They've lived here for a long time.", de: "Sie wohnen schon lange hier." }
+  - type: { en: "I've lived here for two years.", sv: "Jag har bott här i två år.", accept: ["Jag har bott här två år."], note: "German *wohne seit* – Swedish follows English." }
+  - listen: { sv: "Jag har hört det.", en: "I've heard that.", de: "Das habe ich gehört." }
+  - type: { en: "We've had a good day.", sv: "Vi har haft en bra dag.", accept: ["Vi har haft en fin dag."], note: "**ha** → **haft** – like *gehabt*." }
+  - read: { sv: "Vad har hon sagt?", en: "What has she said?", de: "Was hat sie gesagt?", note: "**säga** → **sagt** – like *gesagt*." }
+  - speak: { en: "She has written a book.", sv: "Hon har skrivit en bok." }
+  - type: { en: "Have you eaten?", sv: "Har du ätit?", accept: ["Har ni ätit?"], note: "Question: **har** first." }
+  - listen: { sv: "Han har druckit för mycket.", en: "He has drunk too much.", de: "Er hat zu viel getrunken." }
+  - speak: { en: "We've won!", sv: "Vi har vunnit!", note: "*gewonnen* – Swedish **vunnit**." }
+  - read: { sv: "Han har sprungit hela dagen.", en: "He's been running all day.", de: "Er ist den ganzen Tag gelaufen.", note: "*ist gelaufen* – but **har sprungit**." }
+  - type: { en: "I've seen the film.", sv: "Jag har sett filmen.", note: "Short verb: **se** → **sett**." }
+  - speak: { en: "He has given me a book.", sv: "Han har gett mig en bok.", accept: ["Han har givit mig en bok."], note: "Also written **givit**." }
+  - listen: { sv: "Jag har fått ett svar.", en: "I've received an answer.", de: "Ich habe eine Antwort bekommen." }
+  - type: { en: "She hasn't come yet.", sv: "Hon har inte kommit ännu.", accept: ["Hon har inte kommit än.", "Hon har ännu inte kommit."], note: "**inte** right after **har**." }
+  - speak: { en: "I haven't read the book.", sv: "Jag har inte läst boken." }
+  - read: { sv: "Har du någonsin varit i @name:Stockholm?", en: "Have you ever been to Stockholm?", de: "Warst du schon mal in Stockholm?" }
+  - type: { en: "Have you ever won anything?", sv: "Har du någonsin vunnit något?", accept: ["Har ni någonsin vunnit något?"], note: "**någonsin** = *jemals*." }
+  - speak: { en: "I've never seen anything like it.", sv: "Jag har aldrig sett något sådant.", note: "*So etwas habe ich noch nie gesehen.*" }
+  - listen: { sv: "Vi har redan ätit.", en: "We've already eaten.", de: "Wir haben schon gegessen." }
+  - type: { en: "I saw the film yesterday.", sv: "Jag såg filmen igår.", accept: ["Igår såg jag filmen.", "Jag såg filmen i går.", "I går såg jag filmen."], note: "**igår** = finished time → past: **såg**." }
+  - speak: { en: "She moved last year.", sv: "Hon flyttade förra året.", accept: ["Förra året flyttade hon."], note: "**förra året** → past, like English." }
+  - read: { sv: "Jag har glömt hans namn.", en: "I've forgotten his name.", de: "Ich habe seinen Namen vergessen." }
+  - listen: { sv: "Var@var~where har du varit?", en: "Where have you been?", de: "Wo bist du gewesen?" }
+  - type: { en: "Have you ever met a king?", sv: "Har du någonsin träffat en kung?", accept: ["Har ni någonsin träffat en kung?", "Har du någonsin mött en kung?", "Har ni någonsin mött en kung?"] }
+
+patterns:
+  - id: perfect-har
+    title: "Perfect: har + -t / -it"
+    md: "Always **har**: har prata**t** · har köp**t** · har bo**tt** · har skriv**it** · har ät**it** · har **gått**."
+    sentences:
+      - { sv: "Jag har ätit.", en: "I've eaten." }
+      - { sv: "Hon har gått hem.", en: "She's gone home.", accept: ["Hon har åkt hem."] }
+      - { sv: "Vi har varit där.", en: "We've been there." }
+      - { sv: "Det har blivit sent.", en: "It's gotten late." }
+      - { sv: "Jag har köpt en ny bil.", en: "I've bought a new car." }
+      - { sv: "Vad har du gjort?", en: "What have you done?", accept: ["Vad har ni gjort?"] }
+      - { sv: "De har bott här länge.", en: "They've lived here for a long time." }
+      - { sv: "Hon har skrivit en bok.", en: "She has written a book." }
+      - { sv: "Har du ätit?", en: "Have you eaten?", accept: ["Har ni ätit?"] }
+      - { sv: "Jag har sett filmen.", en: "I've seen the film." }
+      - { sv: "Vi har vunnit!", en: "We've won!" }
+      - { sv: "Han har druckit för mycket.", en: "He has drunk too much." }
+      - { sv: "Hon har inte kommit ännu.", en: "She hasn't come yet.", accept: ["Hon har inte kommit än.", "Hon har ännu inte kommit."] }
+      - { sv: "Jag har inte läst boken.", en: "I haven't read the book." }
+      - { sv: "Har du någonsin varit i @name:Stockholm?", en: "Have you ever been to Stockholm?", accept: ["Har ni någonsin varit i @name:Stockholm?", "Har du varit i @name:Stockholm någon gång?", "Har ni varit i @name:Stockholm någon gång?"] }
+      - { sv: "Jag har aldrig sett något sådant.", en: "I've never seen anything like it." }
+      - { sv: "Vi har redan ätit.", en: "We've already eaten.", accept: ["Vi har ätit redan."] }
+      - { sv: "Var@var~where har du varit?", en: "Where have you been?", accept: ["Var@var~where har ni varit?"] }
+      - { sv: "Jag har glömt hans namn.", en: "I've forgotten his name." }
+      - { sv: "Jag har bott här i två år.", en: "I've lived here for two years.", accept: ["Jag har bott här två år."] }
+
+addSentences:
+  strong-past:
+    - { sv: "Igår åt jag hemma.", en: "Yesterday I ate at home.", accept: ["Jag åt hemma igår.", "I går åt jag hemma.", "Jag åt hemma i går."] }
+    - { sv: "Jag såg filmen igår.", en: "I saw the film yesterday.", accept: ["Igår såg jag filmen.", "Jag såg filmen i går.", "I går såg jag filmen."] }
+  past-ade:
+    - { sv: "Hon flyttade förra året.", en: "She moved last year.", accept: ["Förra året flyttade hon."] }

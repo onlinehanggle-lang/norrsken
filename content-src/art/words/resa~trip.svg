@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M208 84L198 72L216 64L206 56M196 56H218M18 211H238" stroke="#7680A8"/>
+<path d="M122 202a8 8 0 1 0 16 0a8 8 0 1 0-16 0M142 202a8 8 0 1 0 16 0a8 8 0 1 0-16 0M194 202a8 8 0 1 0 16 0a8 8 0 1 0-16 0M214 202a8 8 0 1 0 16 0a8 8 0 1 0-16 0" fill="#B8C0E0" stroke="#7680A8"/>
+<rect x="106" y="84" width="134" height="110" rx="14" fill="#8E7CF0" stroke="#5A47B8"/>
+<rect x="196" y="98" width="32" height="34" rx="5" fill="#5BC8F5" stroke="#2A86B5"/>
+<rect x="126" y="94" width="58" height="100" rx="4" fill="#2A3366" stroke="#1B1F3B"/>
+<g transform="translate(155 126) scale(.44) translate(-128 -130)" stroke-width="6.8">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M77.5 110.8a16 9-25 1 0 29-13.6a16 9-25 1 0-29 13.6ZM149.5 97.2a16 9 25 1 0 29 13.6a16 9 25 1 0-29-13.6Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 162v4M139 162v4" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M116 108h0M140 108h0" stroke="#1B1F3B" stroke-width="12"/>
+<path d="M114 176q14 12 28 0" stroke="#5E3A22" stroke-width="5.7"/>
+</g>
+<path d="M142 154V142H170V154" stroke="#8A5A2A" stroke-width="5"/>
+<rect x="110" y="150" width="92" height="52" rx="8" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="132" cy="186" r="9" fill="#FF6B81" stroke="#B83A50"/>
+<rect x="162" y="176" width="26" height="18" rx="3" fill="#3DDBB0" stroke="#1E8F70"/>
+<g fill="#8A5A2A" stroke="#5E3A22"><ellipse cx="142" cy="148" rx="7" ry="6"/><ellipse cx="170" cy="148" rx="7" ry="6"/></g>
+<g transform="translate(-46.4 42.8) scale(.8)" stroke-width="3.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 156V214" stroke="#2A86B5"/>
+<path d="M120 178h0M120 196h0" stroke="#FFFFFF" stroke-width="7.5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="7.5"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M120 131q8 8 16 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="3.1"/>
+<path d="M116 124q12-6 24 0" stroke="#7680A8"/>
+<path d="M117 106h0M139 106h0" stroke="#1B1F3B" stroke-width="7.5"/>
+<path d="M110 95q7-4 13 0M133 95q7-4 13 0" stroke="#7680A8"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.5"/>
+</g>
+<path d="M82 182Q98 160 98 126" stroke="#2A86B5" stroke-width="15"/>
+<path d="M82 182Q98 160 98 126" stroke="#5BC8F5" stroke-width="9"/>
+<path d="M98 120Q100 104 106 92Q116 100 128 96Q120 108 120 122Q108 116 98 120Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="98" cy="122" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M28 14H170Q184 14 184 28V42Q184 56 170 56H70L56 78L54 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="99" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Gute Reise!</text>
+</svg>

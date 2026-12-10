@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M38 214v5M52 212v8M66 214v5" stroke="#B8C0E0"/>
+<path d="M44 182L32 192L38 204M60 182L72 192L66 204" stroke="#1B1F3B" stroke-width="13"/>
+<path d="M44 182L32 192L38 204M60 182L72 192L66 204" stroke="#2A3366" stroke-width="7"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="38" cy="206" rx="9" ry="5"/><ellipse cx="66" cy="206" rx="9" ry="5"/></g>
+<path d="M34 160Q20 152 18 130M70 160Q84 152 86 130" stroke="#B5835A" stroke-width="12"/>
+<path d="M34 160Q20 152 18 130M70 160Q84 152 86 130" stroke="#F6CFA8" stroke-width="6"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="18" cy="126" r="6.5"/><circle cx="86" cy="126" r="6.5"/></g>
+<g transform="translate(-37.6 34.2) scale(.7)" stroke-width="4.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 126v2M141 126v2" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M117 123h0M143 123h0" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M114 138h28q-2 18-14 18t-14-18Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M103 140h0M153 140h0" stroke="#F38BC2" stroke-width="12" opacity=".5"/>
+</g>
+<path d="M110 206V190Q110 176 124 174L136 156Q140 150 148 150H200Q208 150 212 156L224 174Q236 178 236 192V206Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M142 172L150 158H170V172ZM180 172V158H200L208 172Z" fill="#C98B4A" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M194 166Q218 162 226 142" stroke="#8A5A2A" stroke-width="12"/>
+<path d="M194 166Q218 162 226 142" stroke="#C98B4A" stroke-width="6"/>
+<circle cx="227" cy="138" r="6" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M175 176V200" stroke="#B83A50" stroke-width="2.5"/>
+<circle cx="231" cy="186" r="3.5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<g fill="#2A3366" stroke="#1B1F3B"><circle cx="138" cy="208" r="11"/><circle cx="210" cy="208" r="11"/></g>
+<path d="M138 208h0M210 208h0" stroke="#B8C0E0" stroke-width="8"/>
+<g transform="translate(107.4 39.8) scale(.52)" stroke-width="5.8">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/>
+<path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 160v6M139 160v6" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M106 110q10-10 20 0M130 110q10-10 20 0" stroke="#1B1F3B"/>
+<path d="M114 174q14 14 28 0" stroke="#5E3A22"/>
+<path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
+</g>
+<path d="M146 96q5 8 0 11q-5-3 0-11ZM204 94q4 7 0 10q-4-3 0-10Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<path d="M28 12H200Q214 12 214 26V36Q214 50 200 50H58L46 68L44 50H28Q14 50 14 36V26Q14 12 28 12Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="114" y="37" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="#1B1F3B" text-anchor="middle">Allt är möjligt!</text>
+</svg>

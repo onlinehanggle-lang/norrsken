@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M44 180V212M56 184V214M74 184V214M86 180V212" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M44 180V212M56 184V214M74 184V214M86 180V212" stroke="#C98B4A" stroke-width="4"/>
+<path d="M36 166q-9-7-3-14q7 3 7 12Z" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<ellipse cx="64" cy="172" rx="30" ry="16" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M52 166h0M64 161h0M76 167h0M60 177h0M44 172h0" stroke="#FFF4E0" stroke-width="5"/>
+<path d="M82 166Q92 150 100 132" stroke="#8A5A2A" stroke-width="18"/>
+<path d="M82 166Q92 150 100 132" stroke="#C98B4A" stroke-width="12"/>
+<path d="M95 118q-18-8-19 4q8 7 19 1ZM101 112q-2-19 12-19q0 13-10 21Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="106" cy="126" rx="15" ry="11" transform="rotate(30 106 126)" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M103 121h0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M117 134h0" stroke="#1B1F3B" stroke-width="7"/>
+<g transform="translate(43.2 37.1) scale(.85)" stroke-width="3.5">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M114 124v5M140 124v5" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M116 122h0M142 122h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M104 110q8-7 16-3M136 107q8-4 16 3" stroke="#8F3A1C"/>
+<ellipse cx="128" cy="147" rx="7" ry="8" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M102 138h0M154 138h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<circle cx="152" cy="100" r="10" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M160 98l8 3-8 3Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="2"/>
+<path d="M150 90q0-6 4-6M144 102q4 5 9 1" stroke="#C79A2E" stroke-width="2"/>
+<path d="M156 97h0" stroke="#1B1F3B" stroke-width="4"/>
+<path d="M100 186q-7-18 0-21q6 4 2 21M109 186q1-18 8-19q4 6-4 19" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<ellipse cx="106" cy="206" rx="11" ry="9" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="105" cy="192" r="8" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M108 190h0" stroke="#1B1F3B" stroke-width="3.5"/>
+<path d="M112 194h0" stroke="#F38BC2" stroke-width="3.5"/>
+<ellipse cx="214" cy="204" rx="22" ry="12" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M236 200q7-3 3-8q-5 1-1 6" stroke="#B0538A" stroke-width="2"/>
+<path d="M190 184l-4-11 11 5ZM206 181l7-9 1 12Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<circle cx="200" cy="194" r="13" fill="#F38BC2" stroke="#B0538A"/>
+<ellipse cx="198" cy="199" rx="6" ry="4.5" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M196 199h0M200 199h0" stroke="#B0538A" stroke-width="2.5"/>
+<path d="M194 190h0M205 190h0" stroke="#1B1F3B" stroke-width="4"/>
+</g>
+<path d="M104 14H230Q242 14 242 26V40Q242 52 230 52H166L152 72L150 52H104Q92 52 92 40V26Q92 14 104 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="167" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Oh, deer!</text>
+</svg>

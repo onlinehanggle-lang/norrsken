@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M150 168V126Q150 116 160 116H242V168Z" fill="#FFFFFF" fill-opacity=".2" stroke="#AEB6D9"/>
+<g stroke-width="2">
+<path d="M155 128a7 7 0 1 0 14 0a7 7 0 1 0-14 0M206 142a7 7 0 1 0 14 0a7 7 0 1 0-14 0" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M172 128a7 7 0 1 0 14 0a7 7 0 1 0-14 0M223 142a7 7 0 1 0 14 0a7 7 0 1 0-14 0" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M189 128a7 7 0 1 0 14 0a7 7 0 1 0-14 0M155 156a7 7 0 1 0 14 0a7 7 0 1 0-14 0" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M206 128a7 7 0 1 0 14 0a7 7 0 1 0-14 0M172 156a7 7 0 1 0 14 0a7 7 0 1 0-14 0" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M223 128a7 7 0 1 0 14 0a7 7 0 1 0-14 0M189 156a7 7 0 1 0 14 0a7 7 0 1 0-14 0" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M155 142a7 7 0 1 0 14 0a7 7 0 1 0-14 0M206 156a7 7 0 1 0 14 0a7 7 0 1 0-14 0" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M172 142a7 7 0 1 0 14 0a7 7 0 1 0-14 0M223 156a7 7 0 1 0 14 0a7 7 0 1 0-14 0" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M189 142a7 7 0 1 0 14 0a7 7 0 1 0-14 0" fill="#FFF4E0" stroke="#C9B48F"/>
+</g>
+<rect x="146" y="166" width="96" height="48" rx="4" fill="#FFF4E0" stroke="#C9B48F"/>
+<g transform="translate(-46.7 60.6) scale(.74)" stroke-width="4">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" stroke="#5A47B8"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M110 109h13a6.5 6.5 0 0 1-13 0ZM133 109h13a6.5 6.5 0 0 1-13 0Z" fill="#1B1F3B" stroke="#1B1F3B" stroke-width="3"/>
+<path d="M108 98l14 5M148 98l-14 5" stroke="#22160F"/>
+<path d="M114 134q14-16 28 0Z" fill="#5E3A22" stroke="#5E3A22" stroke-width="3"/>
+</g>
+<path d="M22 198L74 184M78 198L26 184" stroke="#5A47B8" stroke-width="14"/>
+<path d="M22 198L74 184M78 198L26 184" stroke="#8E7CF0" stroke-width="8"/>
+<g transform="translate(14.7 56.4) scale(.76)" stroke-width="4">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M121 124v5M147 124v5" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M108 111q7-4 14-1M136 103q8-4 16 2" stroke="#8F3A1C"/>
+<path d="M126 149q7-4 14 0" stroke="#B83A50"/>
+<path d="M104 138h0M154 138h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<path d="M134 204Q140 190 128 184" stroke="#B5835A" stroke-width="13"/>
+<path d="M134 204Q140 190 128 184" stroke="#F6CFA8" stroke-width="7"/>
+<circle cx="125" cy="182" r="6" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#FFD66B">
+<text x="66" y="126" font-size="22">?</text>
+<text x="146" y="110" font-size="28">?</text>
+<text x="102" y="102" font-size="18">?</text>
+</g>
+<path d="M26 14H174Q186 14 186 26V40Q186 52 174 52H58L44 72L42 52H26Q14 52 14 40V26Q14 14 26 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="100" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Bestäm dig!</text>
+</svg>

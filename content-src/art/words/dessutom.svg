@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-20.4 8.8) scale(.8)" stroke-width="3.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="116" cy="125" r="5.5" fill="#1B1F3B"/>
+<circle cx="142" cy="125" r="5.5" fill="#1B1F3B"/>
+<path d="M118 123h0M144 123h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M107 110q7-6 14-2M135 108q7-4 14 2" stroke="#8F3A1C"/>
+<path d="M113 139H143Q141 157 128 157Q115 157 113 139Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M104 140h0M152 140h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+</g>
+<path d="M62 156Q42 150 37 132M102 156Q122 150 125 132" stroke="#B5835A" stroke-width="12"/>
+<path d="M62 156Q42 150 37 132M102 156Q122 150 125 132" stroke="#F6CFA8" stroke-width="7"/>
+<path d="M20 124Q37 134 54 124L38 78Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M20 124Q37 134 54 124" stroke="#8A5A2A" stroke-width="11"/>
+<path d="M20 124Q37 134 54 124" stroke="#C98B4A" stroke-width="5"/>
+<g fill="#FF6B81" stroke="#B83A50" stroke-width="2"><circle cx="38" cy="98" r="4.5"/><circle cx="31" cy="112" r="4"/><circle cx="45" cy="113" r="4"/></g>
+<path d="M125 124V104" stroke="#7680A8" stroke-width="6"/>
+<path d="M125 124V104" stroke="#B8C0E0" stroke-width="2.5"/>
+<ellipse cx="125" cy="96" rx="6" ry="8" fill="#B8C0E0" stroke="#7680A8"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="37" cy="129" r="7"/><circle cx="125" cy="129" r="7"/></g>
+<rect x="16" y="176" width="224" height="10" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M34 188V212M222 188V212" stroke="#8A5A2A" stroke-width="8"/>
+<ellipse cx="182" cy="175" rx="42" ry="7" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M154 140V166Q182 176 210 166V140Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M156 156Q182 164 208 156" stroke="#FFF4E0" stroke-width="4"/>
+<path d="M151 139Q182 128 213 139V145Q209 152 204 145Q198 154 192 145Q186 152 180 145Q174 154 168 145Q162 152 157 145Q153 150 151 144Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M166 132Q166 112 182 110Q198 112 198 132Q190 138 182 132Q174 138 166 132Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M182 100Q184 92 192 90" stroke="#3A8A45" stroke-width="2.5"/>
+<circle cx="182" cy="104" r="6.5" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M180 102h0" stroke="#FFFFFF" stroke-width="2.5"/>
+</g>
+<path d="M31 14H225Q239 14 239 28V38Q239 52 225 52H92L84 68L76 52H31Q17 52 17 38V28Q17 14 31 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Dessert too, Mom!</text>
+</svg>

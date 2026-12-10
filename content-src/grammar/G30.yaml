@@ -1,0 +1,186 @@
+id: G30
+introduces: [sig, sin]
+intro: "Say *she sits down* and *his own car*: [[sig]] and [[sin]]."
+
+teach:
+  - words: [sig]
+  - table:
+      title: "sig = sich"
+      big: "{de:sich} = [[sig]]. The rest you know."
+      md: "Said *sej*."
+      head: ["subject", "-self", "German"]
+      rows:
+        - ["[[jag]]", "[[mig]]", "mich"]
+        - ["[[du]]", "[[dig]]", "dich"]
+        - ["[[han]], [[hon]]", "[[==sig==|sig]]", "**sich**"]
+        - ["[[vi]]", "[[oss]]", "uns"]
+        - ["[[ni]]", "[[er]]", "euch"]
+        - ["[[de]]", "[[==sig==|sig]]", "**sich**"]
+  - compare:
+      title: Just like German
+      big: "[[sätter sig]] = {de:setzt sich}."
+      rows:
+        - { sv: "Hon sätter sig.", de: "Sie setzt **sich**.", en: "She sits down." }
+        - { sv: "Jag [sätter mig]@saetta_sig här.", de: "Ich setze **mich** hierhin.", en: "I'll sit here." }
+        - { sv: "Han [känner sig]@kaenna_sig trött.", de: "Er fühlt **sich** müde.", en: "He feels tired." }
+        - { sv: "Hur [känner du dig]@kaenna_sig?", de: "Wie fühlst du **dich**?", en: "How do you feel?" }
+        - { sv: "Har ni [bestämt er]@bestaemma_sig?", de: "Habt ihr **euch** entschieden?", en: "Have you decided?" }
+        - { sv: "Varför [sätter du dig]@saetta_sig inte?", de: "Warum setzt du **dich** nicht?", en: "Why don't you sit down?" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "She sits down.", sv: "Hon sätter sig.", accept: ["Hon sätter sig ner."], note: "*Sie setzt sich* – word for word." }
+        - speak: { en: "How do you feel?", sv: "Hur [känner du dig]@kaenna_sig?", accept: ["Hur [känner ni er]@kaenna_sig?"], note: "*Wie fühlst du dich?*" }
+        - type: { en: "I'm sitting down.", sv: "Jag sätter mig.", accept: ["Jag sätter mig ner."], note: "**jag** → **mig**: *ich setze mich*." }
+        - read: { sv: "Han [känner sig]@kaenna_sig trött.", en: "He feels tired.", de: "Er fühlt sich müde." }
+        - listen: { sv: "Har ni [bestämt er]@bestaemma_sig?", en: "Have you decided?", de: "Habt ihr euch entschieden?", note: "**er** = *euch* here." }
+
+  - compare:
+      title: Extra sig
+      big: "Some verbs take [[sig]] only in Swedish."
+      rows:
+        - { sv: "De [gifte sig]@gifta_sig förra året.", de: "Sie haben letztes Jahr geheiratet.", en: "They got married last year." }
+        - { sv: "Hon [lär sig]@laera_sig svenska.", de: "Sie lernt Schwedisch.", en: "She's learning Swedish." }
+        - { sv: "[Lär du dig]@laera_sig svenska?", de: "Lernst du Schwedisch?", en: "Are you learning Swedish?" }
+        - { sv: "Hur [tar man sig]@ta_sig dit?", de: "Wie kommt man dahin?", en: "How do you get there?" }
+  - compare:
+      title: sig själv
+      big: "[[sig själv]] = {de:sich selbst}."
+      md: "After prepositions, too: {de:hinter sich} = [[bakom sig]]."
+      rows:
+        - { sv: "Han pratar med sig själv.", de: "Er redet mit **sich selbst**.", en: "He's talking to himself." }
+        - { sv: "Hon tänker bara på sig själv.", de: "Sie denkt nur an **sich selbst**.", en: "She only thinks about herself." }
+        - { sv: "Han tittade bakom sig.", de: "Er schaute hinter **sich**.", en: "He looked behind him." }
+        - { sv: "Hon tog med sig barnen.", de: "Sie hat die Kinder mitgenommen.", en: "She took the children with her." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "They got married last year.", sv: "De [gifte sig]@gifta_sig förra året.", accept: ["Förra året gifte@gifta_sig de sig."], note: "*heiraten* – but Swedish says **gifta sig**." }
+        - speak: { en: "She's learning Swedish.", sv: "Hon [lär sig]@laera_sig svenska.", note: "*Sie lernt* – Swedish adds **sig**." }
+        - type: { en: "He's talking to himself.", sv: "Han pratar med sig själv.", accept: ["Han talar med sig själv."], note: "*mit sich selbst* = **med sig själv**." }
+        - read: { sv: "Hur [tar man sig]@ta_sig dit?", en: "How do you get there?", de: "Wie kommt man dahin?", note: "**man** → **sig**, like *man → sich*." }
+        - listen: { sv: "Jag [ger mig]@ge_sig!", en: "I give up!", de: "Ich gebe auf!", note: "Like *ich gebe mich geschlagen*." }
+
+  - words: [sin]
+  - compare:
+      title: His own
+      big: "[[sin]] = his/her/their **own** – back to the subject."
+      md: "{de:sein} can mean both. [[hans]] = someone else's, like {de:dessen}."
+      rows:
+        - { sv: "Han tar sin bil.", de: "Er nimmt **sein** Auto.", en: "He takes his (own) car." }
+        - { sv: "Han tar hans bil.", de: "Er nimmt **dessen** Auto.", en: "He takes his car – another man's!" }
+        - { sv: "Han älskar sin fru.", de: "Er liebt **seine** Frau.", en: "He loves his (own) wife." }
+        - { sv: "Han älskar hans fru.", de: "Er liebt **dessen** Frau.", en: "He loves his wife – another man's!" }
+  - compare:
+      title: "sin, sitt, sina"
+      big: "Endings like [[min]]: [[sin]], [[sitt]], [[sina]]."
+      md: "Only for *he, she, it, they* – like {de:sich}."
+      rows:
+        - { sv: "Han säljer sin bil.", de: "Er verkauft **sein** Auto.", en: "He's selling his car." }
+        - { sv: "Hon säljer sitt hus.", de: "Sie verkauft **ihr** Haus.", en: "She's selling her house.", note: "ett-word: **sitt**, like **mitt**." }
+        - { sv: "De älskar sina barn.", de: "Sie lieben **ihre** Kinder.", en: "They love their children.", note: "Plural: **sina**, like **mina**." }
+        - { sv: "Jag säljer min bil.", de: "Ich verkaufe **mein** Auto.", en: "I'm selling my car.", note: "**jag**: **min**, as always – never **sin**." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "He's selling his car.", sv: "Han säljer sin bil.", note: "His **own** car: **sin**." }
+        - speak: { en: "She loves her children.", sv: "Hon älskar sina barn.", note: "Her own, plural: **sina**." }
+        - type: { en: "They're selling their house.", sv: "De säljer sitt hus.", note: "ett-word: **sitt** – like **mitt hus**." }
+        - read: { sv: "Han tar hans bil.", en: "He takes his car – another man's!", de: "Er nimmt dessen Auto.", note: "**hans** – not his own." }
+        - listen: { sv: "Hon ringer sin mamma varje dag.", en: "She calls her mom every day.", de: "Sie ruft jeden Tag ihre Mutter an." }
+
+  - compare:
+      title: Not in the subject
+      big: "In the subject itself? Never [[sin]]."
+      md: "There it's [[hans]], [[hennes]], [[deras]] – as always."
+      rows:
+        - { sv: "Hans bil är ny.", de: "**Sein** Auto ist neu.", en: "His car is new." }
+        - { sv: "Hennes mamma bor här.", de: "**Ihre** Mutter wohnt hier.", en: "Her mom lives here." }
+        - { sv: "Deras barn är små.", de: "**Ihre** Kinder sind klein.", en: "Their children are small." }
+        - { sv: "Han och hans fru bor här.", de: "Er und **seine** Frau wohnen hier.", en: "He and his wife live here.", note: "**hans fru** is part of the subject: no **sin**." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "His car is new.", sv: "Hans bil är ny.", note: "The subject itself: **hans** – never **sin**." }
+        - speak: { en: "He and his wife live here.", sv: "Han och hans fru bor här.", note: "Part of the subject: **hans**." }
+        - type: { en: "He's helping his brother.", sv: "Han hjälper sin bror.", note: "His own brother: **sin**." }
+        - read: { sv: "Hon bor hos sin syster.", en: "She lives with her sister.", de: "Sie wohnt bei ihrer Schwester." }
+        - listen: { sv: "De sålde sitt hus förra året.", en: "They sold their house last year.", de: "Sie haben letztes Jahr ihr Haus verkauft." }
+
+practice:
+  - type: { en: "Sit down!", sv: "[Sätt dig]@saetta_sig!", accept: ["[Sätt er]@saetta_sig!", "[Sätt dig]@saetta_sig ner!", "[Sätt er]@saetta_sig ner!"], note: "*Setz dich!* – word for word." }
+  - speak: { en: "We'll sit down here.", sv: "Vi [sätter oss]@saetta_sig här.", accept: ["Vi [sätter oss]@saetta_sig ner här."], note: "*Wir setzen uns* – **oss**." }
+  - type: { en: "He feels tired.", sv: "Han [känner sig]@kaenna_sig trött.", note: "*Er fühlt sich müde* – word for word." }
+  - listen: { sv: "Hur [känner du dig]@kaenna_sig idag?", en: "How do you feel today?", de: "Wie fühlst du dich heute?" }
+  - read: { sv: "Hon [kände sig]@kaenna_sig ensam.", en: "She felt lonely.", de: "Sie fühlte sich einsam.", note: "**ensam** = alone, or lonely." }
+  - speak: { en: "Yesterday I felt sick.", cue: "Start with **igår**.", sv: "Igår [kände jag mig]@kaenna_sig sjuk.", accept: ["I går [kände jag mig]@kaenna_sig sjuk."], note: "Verb second, then **jag**, then **mig**." }
+  - type: { en: "When did you get married?", sv: "När [gifte du dig]@gifta_sig?", accept: ["När [gifte ni er]@gifta_sig?"], note: "*heiraten* – but Swedish needs **dig**." }
+  - speak: { en: "Did you learn Swedish at school?", sv: "[Lärde du dig]@laera_sig svenska i skolan?", accept: ["[Lärde ni er]@laera_sig svenska i skolan?"], note: "Verb first, then **du**, then **dig**." }
+  - type: { en: "Have you decided? (to a couple)", sv: "Har ni [bestämt er]@bestaemma_sig?", note: "*Habt ihr euch entschieden?* – **er** = *euch*." }
+  - read: { sv: "Han [bestämde sig]@bestaemma_sig snabbt.", en: "He decided quickly.", de: "Er hat sich schnell entschieden." }
+  - speak: { en: "Why don't you sit down?", sv: "Varför [sätter du dig]@saetta_sig inte?", accept: ["Varför [sätter ni er]@saetta_sig inte?", "Varför [sätter du dig]@saetta_sig inte ner?", "Varför [sätter ni er]@saetta_sig inte ner?"], note: "**dig** before **inte** – like *dich nicht*." }
+  - listen: { sv: "Hon tänker bara på sig själv.", en: "She only thinks about herself.", de: "Sie denkt nur an sich selbst." }
+  - type: { en: "She took the children with her.", sv: "Hon tog med sig barnen.", accept: ["Hon tog barnen med sig."], note: "*with her* = **med sig** – back to **hon**." }
+  - read: { sv: "Han pratar med sig själv igen.", en: "He's talking to himself again.", de: "Er redet schon wieder mit sich selbst." }
+  - listen: { sv: "Hon tittade bakom sig.", en: "She looked behind her.", de: "Sie schaute hinter sich." }
+  - type: { en: "He's calling his mom.", sv: "Han ringer sin mamma.", accept: ["Han ringer till sin mamma."], note: "His own mom: **sin**." }
+  - speak: { en: "Anna's selling her house.", sv: "@name:Anna säljer sitt hus.", note: "Her own **hus** – an ett-word, so **sitt**." }
+  - read: { sv: "De älskar sina barn.", en: "They love their children.", de: "Sie lieben ihre Kinder." }
+  - speak: { en: "He loves his wife.", sv: "Han älskar sin fru.", note: "His own wife: **sin**. **hans fru** = another man's!" }
+  - type: { en: "They sold their house last year.", sv: "De sålde sitt hus förra året.", accept: ["Förra året sålde de sitt hus."] }
+  - read: { sv: "Han glömde sin telefon hemma.", en: "He forgot his phone at home.", de: "Er hat sein Handy zu Hause vergessen." }
+  - listen: { sv: "Hon pratar med sin dotter.", en: "She's talking to her daughter.", de: "Sie redet mit ihrer Tochter." }
+  - type: { en: "She has her own car.", sv: "Hon har sin egen bil.", accept: ["Hon har en egen bil."], note: "*ihr eigenes Auto* = **sin egen bil**." }
+  - speak: { en: "He's looking for his money.", sv: "Han letar efter sina pengar.", note: "**pengar** is plural: **sina**." }
+  - type: { en: "Her children are small.", sv: "Hennes barn är små.", note: "The subject itself: **hennes** – never **sina**." }
+  - listen: { sv: "@name:Erik är borta, så hon tar hans bil.", en: "Erik's away, so she's taking his car.", de: "Erik ist weg, also nimmt sie sein Auto.", note: "Erik's car, not hers: **hans**." }
+
+patterns:
+  - id: reflexive
+    title: "sig: myself, himself …"
+    md: "mig, dig, **sig**, oss, er, **sig** = *mich, dich, sich, uns, euch, sich*: Hon sätter **sig**. Jag känner **mig** trött."
+    sentences:
+      - { sv: "Hon sätter sig.", en: "She sits down.", accept: ["Hon sätter sig ner."] }
+      - { sv: "[Sätt dig]@saetta_sig här!", en: "Sit down here!", accept: ["[Sätt er]@saetta_sig här!", "[Sätt dig]@saetta_sig ner här!", "[Sätt er]@saetta_sig ner här!"] }
+      - { sv: "Vi [sätter oss]@saetta_sig här.", en: "We'll sit down here.", accept: ["Vi [sätter oss]@saetta_sig ner här."] }
+      - { sv: "Varför [sätter du dig]@saetta_sig inte?", en: "Why don't you sit down?", accept: ["Varför [sätter ni er]@saetta_sig inte?", "Varför [sätter du dig]@saetta_sig inte ner?", "Varför [sätter ni er]@saetta_sig inte ner?"] }
+      - { sv: "Han [känner sig]@kaenna_sig trött.", en: "He feels tired." }
+      - { sv: "Hur [känner du dig]@kaenna_sig?", en: "How do you feel?", accept: ["Hur [känner ni er]@kaenna_sig?"] }
+      - { sv: "Hon [kände sig]@kaenna_sig ensam.", en: "She felt lonely." }
+      - { sv: "Igår [kände jag mig]@kaenna_sig sjuk.", en: "Yesterday I felt sick.", accept: ["I går [kände jag mig]@kaenna_sig sjuk.", "Jag [kände mig]@kaenna_sig sjuk igår.", "Jag [kände mig]@kaenna_sig sjuk i går."] }
+      - { sv: "Har ni [bestämt er]@bestaemma_sig?", en: "Have you decided? (to a couple)" }
+      - { sv: "Han [bestämde sig]@bestaemma_sig snabbt.", en: "He decided quickly.", accept: ["Han [bestämde sig]@bestaemma_sig fort."] }
+      - { sv: "De [gifte sig]@gifta_sig förra året.", en: "They got married last year.", accept: ["Förra året gifte@gifta_sig de sig."] }
+      - { sv: "När [gifte du dig]@gifta_sig?", en: "When did you get married?", accept: ["När [gifte ni er]@gifta_sig?"] }
+      - { sv: "Hon [lär sig]@laera_sig svenska.", en: "She's learning Swedish." }
+      - { sv: "[Lärde du dig]@laera_sig svenska i skolan?", en: "Did you learn Swedish at school?", accept: ["[Lärde ni er]@laera_sig svenska i skolan?"] }
+      - { sv: "Han pratar med sig själv.", en: "He's talking to himself.", accept: ["Han talar med sig själv."] }
+      - { sv: "Hon tänker bara på sig själv.", en: "She only thinks about herself." }
+      - { sv: "Hon tog med sig barnen.", en: "She took the children with her.", accept: ["Hon tog barnen med sig."] }
+      - { sv: "Hur [tar man sig]@ta_sig dit?", en: "How do you get there?", accept: ["Hur [tar du dig]@ta_sig dit?", "Hur [tar jag mig]@ta_sig dit?"] }
+      - { sv: "Jag [ger mig]@ge_sig!", en: "I give up!" }
+  - id: sin
+    title: "sin: his/her/their own"
+    md: "Back to the subject: Han tar **sin** bil (his own) · Han tar **hans** bil (another man's) · **Hans** bil är ny – never sin in the subject."
+    sentences:
+      - { sv: "Han tar sin bil.", en: "He takes his (own) car.", accept: ["Han tar sin egen bil."] }
+      - { sv: "Hon ringer sin mamma varje dag.", en: "She calls her mom every day.", accept: ["Hon ringer till sin mamma varje dag.", "Varje dag ringer hon sin mamma.", "Varje dag ringer hon till sin mamma."] }
+      - { sv: "De älskar sina barn.", en: "They love their children." }
+      - { sv: "@name:Anna säljer sitt hus.", en: "Anna's selling her house." }
+      - { sv: "Han hjälper sin bror.", en: "He's helping his brother." }
+      - { sv: "Hon bor hos sin syster.", en: "She lives with her sister." }
+      - { sv: "Han älskar sin fru.", en: "He loves his wife." }
+      - { sv: "De sålde sitt hus förra året.", en: "They sold their house last year.", accept: ["Förra året sålde de sitt hus."] }
+      - { sv: "Han glömde sin telefon hemma.", en: "He forgot his phone at home." }
+      - { sv: "Hon har sin egen bil.", en: "She has her own car.", accept: ["Hon har en egen bil."] }
+      - { sv: "Hon pratar med sin dotter.", en: "She's talking to her daughter.", accept: ["Hon talar med sin dotter."] }
+      - { sv: "Han letar efter sina pengar.", en: "He's looking for his money." }
+      - { sv: "Hans bil är ny.", en: "His car is new." }
+      - { sv: "Hennes barn är små.", en: "Her children are small." }
+      - { sv: "Han och hans fru bor här.", en: "He and his wife live here." }
+      - { sv: "@name:Erik är borta, så hon tar hans bil.", en: "Erik's away, so she's taking his car." }
+
+addSentences:
+  som:
+    - { sv: "Han är en man som älskar sin familj.", en: "He's a man who loves his family." }
+    - { sv: "Jag känner en kvinna som säljer sitt hus.", en: "I know a woman who's selling her house." }

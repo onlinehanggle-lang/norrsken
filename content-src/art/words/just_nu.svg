@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".25"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="120" y="62" width="116" height="152" rx="3" fill="#FFF4E0" stroke="#C9B48F"/>
+<rect x="130" y="72" width="96" height="142" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M142 126H214V200H142Z" stroke="#2A86B5" stroke-width="2"/>
+<rect x="156" y="86" width="44" height="26" rx="5" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="214" cy="138" r="5" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<circle cx="214" cy="154" r="5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M140 100l8-6M144 116h10M140 132l8 6" stroke="#FFFFFF"/>
+<path d="M58 176Q82 196 76 208M80 176Q56 196 62 208" stroke="#2A86B5" stroke-width="13"/>
+<path d="M58 176Q82 196 76 208M80 176Q56 196 62 208" stroke="#5BC8F5" stroke-width="7"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="82" cy="210" rx="9" ry="5"/><ellipse cx="56" cy="210" rx="9" ry="5"/></g>
+<g transform="translate(-27 23) scale(.75)" stroke-width="4">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M108 120l10 6-10 6M148 120l-10 6 10 6" stroke="#1B1F3B"/>
+<path d="M114 144h28v4q-14 8-28 0z" fill="#FFFFFF" stroke="#B83A50"/>
+<path d="M102 140h0M154 140h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+</g>
+<path d="M28 92q4 6 0 9q-4-3 0-9zM104 92q4 6 0 9q-4-3 0-9z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M88 166Q114 152 128 120M46 166Q40 186 62 186" stroke="#B5835A" stroke-width="13"/>
+<path d="M88 166Q114 152 128 120M46 166Q40 186 62 186" stroke="#F6CFA8" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="130" cy="116" r="8"/><circle cx="64" cy="186" r="7"/></g>
+</g>
+<text x="178" y="105" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="17" fill="#1B1F3B" text-anchor="middle">WC</text>
+<path d="M66 14H228Q242 14 242 28V42Q242 56 228 56H196L186 80L178 56H66Q52 56 52 42V28Q52 14 66 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="147" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Inte just nu!</text>
+</svg>

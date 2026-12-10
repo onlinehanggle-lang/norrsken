@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="17" y="20" width="222" height="64" rx="6" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="25" y="28" width="206" height="48" rx="3" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<rect x="30" y="34" width="196" height="36" rx="2" stroke="#FF6B81" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="152" y="170" width="74" height="46" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M189 170V216" stroke="#FFF4E0" stroke-width="7"/>
+<path d="M152 180H226" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M189 150C177 140 172 124 180 116C188 126 191 140 189 150ZM189 150C197 134 209 128 215 132C211 142 201 148 189 150ZM189 150C181 140 167 138 163 142C167 150 179 152 189 150Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M174 150H204L200 170H178Z" fill="#FF6B81" stroke="#B83A50"/>
+<g transform="translate(-24.4 46.8) scale(.8)" stroke-width="3.8">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" stroke="#1E8F70"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="128" cy="110" r="29"/></g>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M111 113q6-6 12 0M133 113q6-6 12 0" stroke="#1B1F3B"/>
+<path d="M112 101q5-3 10 0M134 101q5-3 10 0" stroke="#B08F2E" stroke-width="3"/>
+<path d="M117 122q11 13 22 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/>
+<circle cx="108" cy="121" r="4.5" fill="#F38BC2" opacity=".5"/>
+<circle cx="148" cy="121" r="4.5" fill="#F38BC2" opacity=".5"/>
+</g>
+<path d="M115 166L127 122" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M115 166L127 122" stroke="#C98B4A" stroke-width="4"/>
+<rect x="116" y="112" width="26" height="11" rx="3" fill="#B8C0E0" stroke="#7680A8" transform="rotate(15 129 118)"/>
+<path d="M100 182Q114 174 118 156" stroke="#1E8F70" stroke-width="13"/>
+<path d="M100 182Q114 174 118 156" stroke="#3DDBB0" stroke-width="7"/>
+<circle cx="119" cy="152" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M146 108C140 103 136 100 138 96C139 93 143 93 146 97C149 93 153 93 154 96C156 100 152 103 146 108Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+</g>
+<text x="128" y="59.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Hem, ljuva hem</text>
+</svg>

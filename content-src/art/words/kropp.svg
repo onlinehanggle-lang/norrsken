@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="132" cy="222" rx="98" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M190 212H226" stroke="#7680A8" stroke-width="6"/>
+<g fill="#2A3366" stroke="#1B1F3B"><rect x="180" y="199" width="12" height="25" rx="4"/><rect x="224" y="199" width="12" height="25" rx="4"/></g>
+<path d="M114 202V212M142 202V212" stroke="#9A6A40" stroke-width="15"/>
+<path d="M114 202V212M142 202V212" stroke="#D9A273" stroke-width="9"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="110" cy="216" rx="12" ry="6.5"/><ellipse cx="146" cy="216" rx="12" ry="6.5"/></g>
+<path d="M104 180H152L156 206H132L128 194L124 206H100Z" fill="#2A3366" stroke="#1B1F3B"/>
+<g fill="#D9A273" stroke="#9A6A40">
+<path d="M104 150H62Q46 150 48 136L50 112H66L68 128C72 112 96 110 106 134Z"/>
+<path d="M152 150H194Q210 150 208 136L206 112H190L188 128C184 112 160 110 150 134Z"/>
+<circle cx="58" cy="106" r="10"/><circle cx="198" cy="106" r="10"/>
+<rect x="121.5" y="125" width="13" height="16" rx="5"/>
+</g>
+<path d="M98 140Q102 130 113 130Q128 140 143 130Q154 130 158 140L152 184H104Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<g transform="translate(35.8 28.8) scale(.72)" stroke-width="4.2">
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M111 113q6-6 12 0" stroke="#1B1F3B"/>
+<path d="M139 112h0" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M111 103q6-2 12 1M133 97q6-5 12-1" stroke="#22160F" stroke-width="3.5"/>
+<path d="M114 122q14 16 28 0Z" fill="#FFFFFF" stroke="#5E3A22" stroke-width="3.5"/>
+</g>
+<path d="M34 120l3 7 7 3-7 3-3 7-3-7-7-3 7-3ZM222 120l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M39 14H217Q231 14 231 28V40Q231 54 217 54H138L128 70L118 54H39Q25 54 25 40V28Q25 14 39 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Toller Körper!</text>
+</svg>

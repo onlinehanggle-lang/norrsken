@@ -117,11 +117,12 @@
   stage: 1
   title: "Past tense I: -ade"
   subtitle: "talade, arbetade – like German -te"
+  introduces: [igaar, foerra]
   unlocks: [vb.pret]
 - id: G22
   stage: 1
   title: "Past tense II: -de, -te, -dde"
-  subtitle: "stängde, köpte, bodde"
+  subtitle: "behövde, köpte, bodde"
 - id: G23
   stage: 1
   title: "Strong verbs"
@@ -130,6 +131,7 @@
   stage: 1
   title: "The perfect: always har"
   subtitle: "Jag har gått – never 'bin gegangen'"
+  introduces: [naagonsin]
   unlocks: [vb.sup]
 - id: G25
   stage: 1
@@ -157,7 +159,7 @@
 - id: G30
   stage: 1
   title: "sig and sin"
-  subtitle: "Han tvättar sig – and whose car is sin bil?"
+  subtitle: "Hon sätter sig – and whose car is sin bil?"
   introduces: [sig, sin]
 
 # ---------------- Stage 2 · Building (A2) – one lesson every 2 vocab levels
@@ -170,6 +172,7 @@
   stage: 2
   title: "Adverbs, home and where to"
   subtitle: "hem/hemma, dit/där – like wohin/wo"
+  introduces: [vart, uppe, nere]
   needs: [hem, hemma, dit]
 - id: G33
   stage: 2
@@ -190,6 +193,7 @@
   stage: 2
   title: "Particle verbs"
   subtitle: "tycka om, gå ut – the particle is stressed"
+  introduces: [tycka_om]
 - id: G37
   stage: 2
   title: "lie, lay, sit, set, stand, put"

@@ -1,0 +1,134 @@
+id: G27
+introduces: []
+intro: "Say *…that he isn't coming*. No verb at the end – only [[inte]] moves."
+
+teach:
+  - compare:
+      title: Verb stays put
+      big: "[[att]] = {de:dass} – but **no verb at the end**."
+      md: "Side clause ({de:Nebensatz}): normal order – subject, verb, rest."
+      rows:
+        - { sv: "Han kommer idag.", de: "Er kommt heute.", en: "He's coming today." }
+        - { sv: "Jag vet att han kommer idag.", de: "Ich weiß, dass er heute **kommt**.", en: "I know that he's coming today." }
+        - { sv: "Hon säger att hon är sjuk.", de: "Sie sagt, dass sie krank **ist**.", en: "She says that she's sick." }
+        - { sv: "Jag tror att det är rätt.", de: "Ich glaube, dass es richtig **ist**.", en: "I think it's right.", note: "Spoken, [[att]] often drops – like English *that*." }
+  - examples:
+      title: Same after these
+      big: "[[om]], [[när]], [[eftersom]] …: same normal order."
+      md: "*if* = [[om]], *when* = [[när]] – follow English, not {de:wenn}."
+      items:
+        - { sv: "Ring om du behöver hjälp!", en: "Call **if** you need help!", de: "Ruf an, **wenn** du Hilfe brauchst!" }
+        - { sv: "Jag vet inte om hon kommer.", en: "I don't know **if** she's coming.", de: "Ich weiß nicht, **ob** sie kommt." }
+        - { sv: "Ring när du är hemma!", en: "Call **when** you're home!", de: "Ruf an, **wenn** du zu Hause bist!" }
+        - { sv: "Vi åker hem eftersom det är sent.", en: "We're going home **because** it's late.", de: "Wir fahren heim, **weil** es spät ist." }
+        - { sv: "Jag läser medan jag väntar.", en: "I read **while** I wait.", de: "Ich lese, **während** ich warte." }
+        - { sv: "Ät något innan du går!", en: "Eat something **before** you go!", de: "Iss etwas, **bevor** du gehst!" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I know she's coming today.", sv: "Jag vet att hon kommer idag.", accept: ["Jag vet att hon kommer i dag.", "Jag vet hon kommer idag.", "Jag vet hon kommer i dag."], note: "Not *att hon idag kommer* – the verb stays put." }
+        - speak: { en: "She says she's tired.", sv: "Hon säger att hon är trött.", accept: ["Hon säger hon är trött."] }
+        - type: { en: "I don't know if he's coming.", sv: "Jag vet inte om han kommer.", note: "*if* → **om** – here it's German *ob*." }
+        - read: { sv: "Ring när du är hemma!", en: "Call when you're home!", de: "Ruf an, wenn du zu Hause bist!" }
+        - listen: { sv: "Hon sover medan jag jobbar.", en: "She sleeps while I work.", de: "Sie schläft, während ich arbeite." }
+
+  - compare:
+      title: BIFF
+      big: "Side clause: [[inte]] goes **before** the verb."
+      md: "Remember **BIFF**: *Bisats – Inte Före Finit verb*."
+      rows:
+        - { sv: "Han kommer inte.", de: "Er kommt **nicht**.", en: "He isn't coming." }
+        - { sv: "Jag vet att han inte kommer.", de: "Ich weiß, dass er **nicht kommt**.", en: "I know he isn't coming.", note: "Word for word the German!" }
+        - { sv: "Hon kommer inte, för hon har inte tid.", de: "Sie kommt nicht, **denn** sie hat keine Zeit.", en: "She isn't coming, because she doesn't have time.", note: "[[för]] = {de:denn}: main clause – **har inte**." }
+        - { sv: "Hon kommer inte eftersom hon inte har tid.", de: "Sie kommt nicht, **weil** sie keine Zeit hat.", en: "She isn't coming because she doesn't have time.", note: "[[eftersom]] = {de:weil}: side clause – **inte har**." }
+        - { sv: "Jag skriver upp det [så att]@saa_att jag inte glömmer det.", de: "Ich schreibe es auf, damit ich es **nicht** vergesse.", en: "I'll write it down so I don't forget it.", note: "[[så att]] = *so that*: side clause. [[så]] = *that's why*: main clause." }
+  - table:
+      title: Only one word moves
+      big: "Main → side clause: only the little word moves."
+      head: ["main clause", "side clause"]
+      rows:
+        - ["[[Han kommer ==inte==.|Han kommer inte.]]", "[[…att han ==inte== kommer|att han inte kommer]]"]
+        - ["[[Hon ringer ==aldrig==.|Hon ringer aldrig.]]", "[[…eftersom hon ==aldrig== ringer|eftersom hon aldrig ringer]]"]
+        - ["[[Du har ==alltid== rätt.|Du har alltid rätt.]]", "[[…att du ==alltid== har rätt|att du alltid har rätt]]"]
+        - ["[[Hon kommer ==också==.|Hon kommer också.]]", "[[…om hon ==också== kommer|om hon också kommer]]"]
+        - ["[[Han jobbar ==ofta== sent.|Han jobbar ofta sent.]]", "[[…att han ==ofta== jobbar sent|att han ofta jobbar sent]]"]
+        - ["[[Jag tittar ==bara==.|Jag tittar bara.]]", "[[…att jag ==bara== tittar|att jag bara tittar]]"]
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "I know he isn't coming.", sv: "Jag vet att han inte kommer.", accept: ["Jag vet han inte kommer."], note: "**inte** before **kommer** – *dass er nicht kommt*." }
+        - speak: { en: "He says he's always tired.", sv: "Han säger att han alltid är trött.", accept: ["Han säger han alltid är trött."] }
+        - type: { en: "I hope you're not sick.", sv: "Jag hoppas att du inte är sjuk.", accept: ["Jag hoppas du inte är sjuk.", "Jag hoppas att ni inte är sjuka.", "Jag hoppas ni inte är sjuka."] }
+        - read: { sv: "Hon säger att hon också kommer.", en: "She says she's coming too.", de: "Sie sagt, dass sie auch kommt." }
+        - listen: { sv: "Jag ringer inte eftersom han aldrig svarar.", en: "I'm not calling because he never answers.", de: "Ich rufe nicht an, weil er nie rangeht." }
+
+  - compare:
+      title: Two verbs
+      big: "Side clause, two verbs? Little word before the **first**."
+      md: "[[inte kan komma]] – German: {de:nicht kommen kann}."
+      rows:
+        - { sv: "Jag kan inte komma.", de: "Ich kann nicht kommen.", en: "I can't come." }
+        - { sv: "Hon säger att hon inte kan komma.", de: "Sie sagt, dass sie nicht kommen **kann**.", en: "She says she can't come." }
+        - { sv: "Jag tror att han aldrig har varit här.", de: "Ich glaube, dass er noch nie hier gewesen **ist**.", en: "I think he's never been here." }
+        - { sv: "Han sa att han inte ville vänta.", de: "Er sagte, dass er nicht warten **wollte**.", en: "He said he didn't want to wait." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "She says she can't come.", sv: "Hon säger att hon inte kan komma.", accept: ["Hon säger hon inte kan komma."], note: "**inte** before the first verb: **inte kan komma**." }
+        - speak: { en: "He said he didn't want to wait.", sv: "Han sa att han inte ville vänta.", accept: ["Han sade att han inte ville vänta.", "Han sa han inte ville vänta.", "Han sade han inte ville vänta."] }
+        - read: { sv: "Jag tror att han aldrig har varit här.", en: "I think he's never been here.", de: "Ich glaube, dass er noch nie hier war." }
+        - listen: { sv: "Jag lovar att jag aldrig ska göra det igen.", en: "I promise I'll never do it again.", de: "Ich verspreche, dass ich es nie wieder tun werde." }
+
+practice:
+  - type: { en: "I know it's true.", sv: "Jag vet att det är sant.", accept: ["Jag vet det är sant."] }
+  - type: { en: "She says she isn't tired.", sv: "Hon säger att hon inte är trött.", accept: ["Hon säger hon inte är trött."], note: "Side clause: **inte** before **är**." }
+  - speak: { en: "I hope you can come.", sv: "Jag hoppas att du kan komma.", accept: ["Jag hoppas du kan komma.", "Jag hoppas att ni kan komma.", "Jag hoppas ni kan komma."] }
+  - type: { en: "I'm not coming because I don't have time.", cue: "Use **eftersom**.", sv: "Jag kommer inte eftersom jag inte har tid.", accept: ["Jag kommer inte eftersom jag inte har någon tid."], note: "**kommer inte** – but **inte har**." }
+  - read: { sv: "Han säger att han aldrig dricker.", en: "He says he never drinks.", de: "Er sagt, dass er nie trinkt." }
+  - listen: { sv: "Vet du om han är hemma?", en: "Do you know if he's home?", de: "Weißt du, ob er zu Hause ist?" }
+  - type: { en: "Wait here until I come back.", sv: "Vänta här tills jag kommer tillbaka.", accept: ["Vänta här tills jag är tillbaka."], note: "**tills** = *bis*: subject, then verb." }
+  - speak: { en: "I'll call you when I'm home.", sv: "Jag ringer dig när jag är hemma.", accept: ["Jag ringer när jag är hemma.", "Jag ringer er när jag är hemma.", "Jag ringer dig när jag kommer hem.", "Jag ringer när jag kommer hem.", "Jag ringer er när jag kommer hem."] }
+  - read: { sv: "Hon läser medan barnen sover.", en: "She reads while the children are sleeping.", de: "Sie liest, während die Kinder schlafen." }
+  - listen: { sv: "Jag måste äta innan jag går.", en: "I have to eat before I go.", de: "Ich muss essen, bevor ich gehe." }
+  - type: { en: "She says she might come.", sv: "Hon säger att hon kanske kommer.", accept: ["Hon säger hon kanske kommer."], note: "**kanske** before the verb, like **inte**." }
+  - speak: { en: "I know you're always right.", sv: "Jag vet att du alltid har rätt.", accept: ["Jag vet du alltid har rätt.", "Jag vet att ni alltid har rätt.", "Jag vet ni alltid har rätt."], note: "*be right* = **ha rätt**. **alltid** before **har**." }
+  - read: { sv: "Jag tar bilen eftersom det är sent.", en: "I'm taking the car because it's late.", de: "Ich nehme das Auto, weil es spät ist." }
+  - type: { en: "I don't know if it's true.", sv: "Jag vet inte om det är sant.", note: "*if* (*ob*) = **om**." }
+  - listen: { sv: "Han säger att han ofta jobbar sent.", en: "He says he often works late.", de: "Er sagt, dass er oft spät arbeitet." }
+  - type: { en: "Come here so I can see you!", cue: "Use **så att**.", sv: "Kom hit [så att]@saa_att jag kan se dig!", accept: ["Kom hit så jag kan se dig!", "Kom hit [så att]@saa_att jag kan se er!", "Kom hit så jag kan se er!"], note: "**så att** = *damit, sodass* – no verb at the end." }
+  - speak: { en: "I'm taking the car so I won't be late.", cue: "Use **så att**.", sv: "Jag tar bilen [så att]@saa_att jag inte kommer för sent.", accept: ["Jag tar bilen så jag inte kommer för sent.", "Jag tar bilen [så att]@saa_att jag inte blir sen.", "Jag tar bilen så jag inte blir sen."], note: "*be late* = **komma för sent**." }
+  - read: { sv: "Ring mig om du inte hittar huset.", en: "Call me if you can't find the house.", de: "Ruf mich an, wenn du das Haus nicht findest." }
+  - listen: { sv: "Hon är glad eftersom hon inte behöver jobba idag.", en: "She's happy because she doesn't have to work today.", de: "Sie ist froh, weil sie heute nicht arbeiten muss." }
+  - type: { en: "He said he couldn't sleep.", sv: "Han sa att han inte kunde sova.", accept: ["Han sade att han inte kunde sova.", "Han sa han inte kunde sova.", "Han sade han inte kunde sova."], note: "**inte** before the first verb: **inte kunde sova**." }
+  - speak: { en: "I think she's never been here.", sv: "Jag tror att hon aldrig har varit här.", accept: ["Jag tror hon aldrig har varit här.", "Jag tror att hon aldrig varit här.", "Jag tror hon aldrig varit här."] }
+  - read: { sv: "Jag kommer, [även om]@aeven_om jag inte har tid.", en: "I'll come, even if I don't have time.", de: "Ich komme, auch wenn ich keine Zeit habe." }
+  - listen: { sv: "Säg till om du behöver något!", en: "Let me know if you need anything!", de: "Sag Bescheid, wenn du etwas brauchst!" }
+  - type: { en: "I'm happy that you're here.", sv: "Jag är glad att du är här.", accept: ["Jag är glad över att du är här.", "Jag är glad att ni är här.", "Jag är glad över att ni är här.", "Jag är glad du är här.", "Jag är glad ni är här."] }
+  - speak: { en: "She works while I sleep.", sv: "Hon jobbar medan jag sover.", accept: ["Hon arbetar medan jag sover."] }
+  - read: { sv: "Han förstår inte att hon bara är trött.", en: "He doesn't understand that she's just tired.", de: "Er versteht nicht, dass sie nur müde ist." }
+
+patterns:
+  - id: biff
+    title: "BIFF: …att han inte kommer"
+    md: "Side clause: **inte, aldrig, alltid, också, bara, ofta, kanske** go **before** the verb – …att han **inte kommer**. No verb at the end."
+    sentences:
+      - { sv: "Jag vet att han inte kommer.", en: "I know he isn't coming.", accept: ["Jag vet han inte kommer."] }
+      - { sv: "Hon säger att hon inte är trött.", en: "She says she isn't tired.", accept: ["Hon säger hon inte är trött."] }
+      - { sv: "Jag hoppas att du inte är sjuk.", en: "I hope you're not sick.", accept: ["Jag hoppas du inte är sjuk.", "Jag hoppas att ni inte är sjuka.", "Jag hoppas ni inte är sjuka."] }
+      - { sv: "Jag kommer inte eftersom jag inte har tid.", en: "I'm not coming because I don't have time.", accept: ["Jag kommer inte eftersom jag inte har någon tid."] }
+      - { sv: "Han säger att han aldrig dricker.", en: "He says he never drinks.", accept: ["Han säger han aldrig dricker."] }
+      - { sv: "Jag vet att du alltid har rätt.", en: "I know you're always right.", accept: ["Jag vet du alltid har rätt.", "Jag vet att ni alltid har rätt.", "Jag vet ni alltid har rätt."] }
+      - { sv: "Hon säger att hon också kommer.", en: "She says she's coming too.", accept: ["Hon säger hon också kommer.", "Hon säger att hon kommer också.", "Hon säger hon kommer också."] }
+      - { sv: "Han säger att han ofta jobbar sent.", en: "He says he often works late.", accept: ["Han säger han ofta jobbar sent.", "Han säger att han ofta arbetar sent."] }
+      - { sv: "Hon säger att hon kanske kommer.", en: "She says she might come.", accept: ["Hon säger hon kanske kommer."] }
+      - { sv: "Hon säger att hon inte kan komma.", en: "She says she can't come.", accept: ["Hon säger hon inte kan komma."] }
+      - { sv: "Han sa att han inte ville vänta.", en: "He said he didn't want to wait.", accept: ["Han sade att han inte ville vänta.", "Han sa han inte ville vänta.", "Han sade han inte ville vänta."] }
+      - { sv: "Jag tror att han aldrig har varit här.", en: "I think he's never been here.", accept: ["Jag tror han aldrig har varit här.", "Jag tror att han aldrig varit här.", "Jag tror han aldrig varit här."] }
+      - { sv: "Ring mig om du inte hittar huset.", en: "Call me if you can't find the house.", accept: ["Ring mig om ni inte hittar huset.", "Ring mig om du inte kan hitta huset.", "Ring mig om ni inte kan hitta huset."] }
+      - { sv: "Jag skriver upp det [så att]@saa_att jag inte glömmer det.", en: "I'll write it down so I don't forget it.", accept: ["Jag skriver upp det så jag inte glömmer det.", "Jag skriver upp det [så att]@saa_att jag inte glömmer.", "Jag skriver upp det så jag inte glömmer."] }
+      - { sv: "Jag ringer inte eftersom han aldrig svarar.", en: "I'm not calling because he never answers." }
+      - { sv: "Jag kommer, [även om]@aeven_om jag inte har tid.", en: "I'll come, even if I don't have time.", accept: ["Jag kommer, [även om]@aeven_om jag inte har någon tid."] }
+      - { sv: "Han sa att han inte kunde sova.", en: "He said he couldn't sleep.", accept: ["Han sade att han inte kunde sova.", "Han sa han inte kunde sova.", "Han sade han inte kunde sova."] }
+      - { sv: "Jag tar bilen [så att]@saa_att jag inte kommer för sent.", en: "I'm taking the car so I won't be late.", accept: ["Jag tar bilen så jag inte kommer för sent.", "Jag tar bilen [så att]@saa_att jag inte blir sen.", "Jag tar bilen så jag inte blir sen."] }
+      - { sv: "Hon är glad eftersom hon inte behöver jobba idag.", en: "She's happy because she doesn't have to work today.", accept: ["Hon är glad eftersom hon inte behöver jobba i dag.", "Hon är glad eftersom hon inte behöver arbeta idag.", "Hon är glad eftersom hon inte behöver arbeta i dag.", "Hon är glad eftersom hon inte måste jobba idag.", "Hon är glad eftersom hon inte måste jobba i dag."] }
+      - { sv: "Han förstår inte att hon bara är trött.", en: "He doesn't understand that she's just tired." }

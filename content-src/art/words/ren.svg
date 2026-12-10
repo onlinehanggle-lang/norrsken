@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M44 112a8 8 0 1 0 16 0a8 8 0 1 0-16 0M28 132a5 5 0 1 0 10 0a5 5 0 1 0-10 0M204 92a7 7 0 1 0 14 0a7 7 0 1 0-14 0M222 112a4 4 0 1 0 8 0a4 4 0 1 0-8 0" fill="#FFFFFF" fill-opacity=".25" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M70 86l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM188 78l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<g transform="translate(-12.8 -6.6) scale(1.1)" stroke-width="2.7">
+<path d="M118 94C114 82 104 72 88 70M110 80L108 62M98 72L94 58M138 94C142 82 152 72 168 70M146 80L148 62M158 72L162 58" fill="none" stroke="#8A5A2A" stroke-width="10"/>
+<path d="M118 94C114 82 104 72 88 70M110 80L108 62M98 72L94 58M138 94C142 82 152 72 168 70M146 80L148 62M158 72L162 58" fill="none" stroke="#C98B4A" stroke-width="4"/>
+<path d="M112 168Q112 146 116 136H140Q144 146 144 168ZM108 98Q92 86 84 96Q94 108 108 106ZM148 98Q164 86 172 96Q162 108 148 106Z" fill="#9C6440" stroke="#5E3A22"/>
+<ellipse cx="128" cy="116" rx="22" ry="26" fill="#9C6440" stroke="#5E3A22"/>
+<ellipse cx="128" cy="130" rx="15" ry="11" fill="#FFF4E0" stroke="#C9B48F"/>
+<ellipse cx="128" cy="122" rx="7" ry="4.5" fill="#3B2A20" stroke="#22160F"/>
+<path d="M121 133q7 5 14 0" fill="none" stroke="#5E3A22" stroke-width="2.5"/>
+<path d="M111 110q5-5 10 0M135 110q5-5 10 0" fill="none" stroke="#1B1F3B"/>
+<path d="M108 121h0M148 121h0" stroke="#F38BC2" stroke-width="8" opacity=".6"/>
+</g>
+<path d="M34 166Q26 156 38 150Q40 136 54 138Q62 124 74 136Q88 130 92 144Q102 140 110 150Q118 144 128 153Q138 144 146 150Q154 140 164 146Q168 130 182 136Q194 124 202 138Q216 136 218 150Q230 156 222 166Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<ellipse cx="198" cy="134" rx="12" ry="8" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="190" cy="124" r="7" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M183 123l-7 2 7 3Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<circle cx="189" cy="122" r="1.8" fill="#1B1F3B"/>
+<path d="M40 164H216V184Q216 208 190 208H66Q40 208 40 184Z" fill="#F38BC2" stroke="#B0538A"/>
+<rect x="32" y="158" width="192" height="12" rx="6" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M58 212a8 5 0 1 0 16 0a8 5 0 1 0-16 0M182 212a8 5 0 1 0 16 0a8 5 0 1 0-16 0" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<path d="M37 10H219Q233 10 233 24V34Q233 48 219 48H150L136 64L136 48H37Q23 48 23 34V24Q23 10 37 10Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="36" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Porentief rein!</text>
+</svg>

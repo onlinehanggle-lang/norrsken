@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g fill="#FFD66B" stroke="#C79A2E"><circle cx="113" cy="77" r="6"/><circle cx="139" cy="77" r="6"/><circle cx="126" cy="94" r="17"/></g>
+<circle cx="126" cy="94" r="11.5" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M126 94V85M126 94l7 4" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M16 214V124Q16 112 28 112H32Q44 112 44 124V214Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="74" cy="168" rx="30" ry="12" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g transform="translate(-30.4 58) scale(.8)" stroke-width="3.8">
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M106 80l-8-10M124 70l-2-12M142 72l6-10" stroke="#22160F" stroke-width="5"/>
+<path d="M110 113h14M134 113h14M108 100l14 5M148 100l-14 5" stroke="#22160F"/>
+<path d="M118 117h0M140 117h0" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M116 130q12-8 24 0" stroke="#5E3A22"/>
+</g>
+<path d="M44 176Q70 166 100 170T180 178T238 172V204Q238 212 230 212H52Q44 212 44 204Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 186Q160 196 224 186" stroke="#1E8F70" stroke-width="2"/>
+<path d="M174 166v12M186 166v12" stroke="#C79A2E"/>
+<path d="M194 150Q220 132 210 106M196 158Q228 150 226 122" stroke="#1E8F70" stroke-width="11"/>
+<path d="M194 150Q220 132 210 106M196 158Q228 150 226 122" stroke="#3DDBB0" stroke-width="5"/>
+<ellipse cx="180" cy="150" rx="22" ry="18" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M172 150q10 12 22 2" stroke="#AEB6D9"/>
+<path d="M172 140Q168 128 154 122L162 110Q180 120 184 136Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="158" cy="120" r="12" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M150 108q-2-10 6-10q2-8 10-4q8-2 8 8z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M148 116L131 118L146 122L133 128L148 127Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M150 130q-2 9 4 10q3-6 0-10z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M157 116h0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M124 112l-10-6M122 123h-12M124 134l-10 6" stroke="#FFD66B"/>
+</g>
+<path d="M28 14H200Q214 14 214 28V42Q214 56 200 56H84L66 102L64 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="114" y="41.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Viel zu zeitig!</text>
+</svg>

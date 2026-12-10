@@ -1,0 +1,160 @@
+id: G23
+introduces: []
+intro: "Say *came, saw, wrote*: new vowel, no ending – like German *kam, sah, schrieb*."
+
+teach:
+  - compare:
+      title: New vowel
+      big: "New vowel, **no ending** – like German and English."
+      rows:
+        - { sv: "Jag skriver.", de: "Ich schreibe.", en: "I write." }
+        - { sv: "Jag skrev.", de: "Ich schr**ie**b.", en: "I wr**o**te." }
+        - { sv: "Vi dricker vatten.", de: "Wir trinken Wasser.", en: "We drink water." }
+        - { sv: "Vi drack vatten.", de: "Wir tr**a**nken Wasser.", en: "We dr**a**nk water." }
+        - { sv: "Hon kommer.", de: "Sie kommt.", en: "She's coming." }
+        - { sv: "Hon kom.", de: "Sie k**a**m.", en: "She c**a**me." }
+  - table:
+      title: Short i, long i
+      big: "Short **i** → **a**. Long **i** → **e**."
+      md: "German has both groups: {de:trinken – trank}, {de:schreiben – schrieb}."
+      head: ["verb", "past", "German"]
+      rows:
+        - ["[[dr==i==cka|dricka]]", "[[dr==a==ck|drack]]", "trank"]
+        - ["[[s==i==tta|sitta]]", "[[s==a==tt|satt]]", "saß"]
+        - ["[[v==i==nna|vinna]]", "[[v==a==nn|vann]]", "gewann"]
+        - ["[[f==i==nnas|finnas]]", "[[f==a==nns|fanns]]", "gab es"]
+        - ["[[skr==i==va|skriva]]", "[[skr==e==v|skrev]]", "schrieb"]
+        - ["[[bl==i==|bli]]", "[[bl==e==v|blev]]", "wurde (!)"]
+  - compare:
+      title: "blev = wurde"
+      big: "[[blev]] looks like {de:blieb} – but means {de:wurde}."
+      rows:
+        - { sv: "Det blev sent.", de: "Es **wurde** spät.", en: "It got late." }
+        - { sv: "Han blev polis.", de: "Er **wurde** Polizist.", en: "He became a police officer.", note: "No **en** – like German." }
+        - { sv: "Barnen blev trötta.", de: "Die Kinder **wurden** müde.", en: "The children got tired." }
+        - { sv: "Det blev bra!", de: "Es ist gut **geworden**!", en: "It turned out well!" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I wrote a book.", sv: "Jag skrev en bok.", note: "Long **i** → **e**: **skriva** → **skrev**." }
+        - speak: { en: "We drank water.", sv: "Vi drack vatten.", note: "Short **i** → **a** – like *trank*." }
+        - type: { en: "Who won?", sv: "Vem vann?", note: "**vinna** → **vann** – like *gewann*." }
+        - read: { sv: "Hon satt bredvid mig.", en: "She sat next to me.", de: "Sie saß neben mir.", note: "**satt** = *saß*. But **satte** = *setzte*." }
+        - listen: { sv: "Det blev sent.", en: "It got late.", de: "Es wurde spät.", note: "**blev** = *wurde*, not *blieb*." }
+
+  - table:
+      title: Almost German
+      big: "{de:sah, lag, aß} → [[såg]], [[låg]], [[åt]]."
+      md: "German **a** is often Swedish **å**: {de:Jahr} → [[år]]."
+      head: ["verb", "past", "German"]
+      rows:
+        - ["[[se]]", "[[s==å==g|såg]]", "sah"]
+        - ["[[ligga]]", "[[l==å==g|låg]]", "lag"]
+        - ["[[äta]]", "[[==å==t|åt]]", "aß"]
+        - ["[[ge]]", "[[g==a==v|gav]]", "gab"]
+        - ["[[vara]]", "[[v==a==r|var]]", "war"]
+        - ["[[komma]]", "[[k==o==m|kom]]", "kam"]
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "I saw her yesterday.", sv: "Jag såg henne igår.", accept: ["Igår såg jag henne.", "Jag såg henne i går.", "I går såg jag henne."], note: "**såg** ≈ *sah*." }
+        - speak: { en: "We ate at home.", sv: "Vi åt hemma.", note: "**åt** ≈ *aß*." }
+        - type: { en: "He gave me a book.", sv: "Han gav mig en bok.", note: "**gav** ≈ *gab*." }
+        - read: { sv: "Huset låg vid vägen.", en: "The house was by the road.", de: "Das Haus lag an der Straße.", note: "**låg** = *lag*. But **la** = *legte*." }
+        - listen: { sv: "Var@var~where var du igår?", en: "Where were you yesterday?", de: "Wo warst du gestern?", note: "**Var var du?** – *where* + *were*." }
+
+  - table:
+      title: took, stood
+      big: "Here **o** sounds *oo*: [[tog]] ≈ {en:took}."
+      head: ["verb", "past", "twin"]
+      rows:
+        - ["[[ta]]", "[[t==o==g|tog]]", "{en:took}"]
+        - ["[[stå]]", "[[st==o==d|stod]]", "{en:stood}"]
+        - ["[[förstå]]", "[[först==o==d|förstod]]", "{en:understood}"]
+        - ["[[dra]]", "[[dr==o==g|drog]]", "{de:zog}"]
+        - ["[[slå]]", "[[sl==o==g|slog]]", "{de:schlug}"]
+        - ["[[dö]]", "[[d==o==g|dog]]", "{en:died} – not a dog!"]
+  - table:
+      title: The odd ones
+      big: "Odd ones – German has them too: {de:ging, hielt}."
+      md: "[[gick]] sounds *yick*. [[fick]] = *got* – innocent in Swedish!"
+      head: ["verb", "past", "German"]
+      rows:
+        - ["[[gå]]", "[[gick]]", "ging"]
+        - ["[[få]]", "[[fick]]", "bekam (≈ fing)"]
+        - ["[[hålla]]", "[[höll]]", "hielt"]
+        - ["[[låta]]", "[[lät]]", "ließ · klang"]
+        - ["[[sova]]", "[[sov]]", "schlief"]
+        - ["[[be]]", "[[bad]]", "bat"]
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "We took the car.", sv: "Vi tog bilen.", note: "**ta** → **tog** – *take, took*." }
+        - speak: { en: "We went home.", sv: "Vi gick hem.", accept: ["Vi åkte hem."], note: "**gick** – soft g: *yick*." }
+        - type: { en: "I got an answer.", sv: "Jag fick ett svar.", accept: ["Jag fick svar."], note: "**fick** = *got*, *bekam*." }
+        - read: { sv: "Jag förstod inte frågan.", en: "I didn't understand the question.", de: "Ich habe die Frage nicht verstanden." }
+        - listen: { sv: "Hur gick det?", en: "How did it go?", de: "Wie ist es gelaufen?" }
+
+practice:
+  - type: { en: "She came home late.", sv: "Hon kom hem sent.", accept: ["Hon kom sent hem."], note: "**kommer** → **kom** – like *kam*." }
+  - speak: { en: "I saw him yesterday.", sv: "Jag såg honom igår.", accept: ["Igår såg jag honom.", "Jag såg honom i går.", "I går såg jag honom."] }
+  - type: { en: "We walked to school.", sv: "Vi gick till skolan.", note: "**gå** → **gick** – like *ging*." }
+  - read: { sv: "Det tog en timme.", en: "It took an hour.", de: "Es hat eine Stunde gedauert.", note: "**ta** = *take* – for time, too." }
+  - listen: { sv: "Han gav mig pengar.", en: "He gave me money.", de: "Er hat mir Geld gegeben." }
+  - type: { en: "She got a job.", sv: "Hon fick ett jobb.", accept: ["Hon fick jobb.", "Hon fick ett arbete."], note: "**fick** = *got*, *bekam*." }
+  - speak: { en: "What did you get?", sv: "Vad fick du?", accept: ["Vad fick ni?"] }
+  - type: { en: "I ate too much.", sv: "Jag åt för mycket.", note: "**för mycket** = *zu viel*." }
+  - listen: { sv: "Hon drack bara vatten.", en: "She only drank water.", de: "Sie hat nur Wasser getrunken." }
+  - read: { sv: "Vi vann!", en: "We won!", de: "Wir haben gewonnen!" }
+  - type: { en: "He wrote to me.", sv: "Han skrev till mig.", note: "Long **i** → **e**: like *schrieb*." }
+  - speak: { en: "He became a police officer.", sv: "Han blev polis.", note: "No **en** – *Er wurde Polizist*." }
+  - read: { sv: "Barnen blev trötta.", en: "The children got tired.", de: "Die Kinder wurden müde.", note: "**blev** = *wurde*." }
+  - type: { en: "I was tired.", sv: "Jag var trött.", note: "**var** = *war*." }
+  - speak: { en: "Where were you yesterday?", sv: "Var@var~where var du igår?", accept: ["Var@var~where var ni igår?", "Var@var~where var du i går?", "Var@var~where var ni i går?"], note: "**Var var du?** Two different words!" }
+  - listen: { sv: "Det fanns ingen mat.", en: "There was no food.", de: "Es gab nichts zu essen.", note: "**det fanns** = *es gab*." }
+  - type: { en: "We sat there all evening.", sv: "Vi satt där hela kvällen.", note: "**sitta** → **satt** = *saß*." }
+  - read: { sv: "Bilen stod utanför huset.", en: "The car was outside the house.", de: "Das Auto stand vor dem Haus.", note: "Cars *stand*: **stod** = *stand*." }
+  - speak: { en: "I didn't understand.", sv: "Jag förstod inte.", accept: ["Jag förstod inte det."], note: "**förstod** – like *understood*." }
+  - listen: { sv: "Jag sov hela natten.", en: "I slept all night.", de: "Ich habe die ganze Nacht geschlafen." }
+  - type: { en: "Did you sleep well?", sv: "Sov du gott?", accept: ["Sov du bra?", "Sov ni gott?", "Sov ni bra?"], note: "No *did*. **gott** = well, as in **Sov gott!**" }
+  - read: { sv: "Hon höll min hand.", en: "She held my hand.", de: "Sie hielt meine Hand." }
+  - speak: { en: "That sounded good!", sv: "Det lät bra!", accept: ["Det där lät bra!"], note: "**låta** = *to sound*: **lät** = *klang*." }
+  - listen: { sv: "Han bad om hjälp.", en: "He asked for help.", de: "Er bat um Hilfe.", note: "**be om** = *bitten um*." }
+  - type: { en: "The clock struck twelve.", sv: "Klockan slog tolv.", note: "**slå** → **slog** = *schlagen* → *schlug*." }
+  - read: { sv: "Det var en gång en kung.", en: "Once upon a time there was a king.", de: "Es war einmal ein König." }
+  - listen: { sv: "Han dog förra året.", en: "He died last year.", de: "Er ist letztes Jahr gestorben.", note: "**dog** = *died*. Said *doog*." }
+  - speak: { en: "How did it go?", sv: "Hur gick det?", note: "*Wie lief es?* – Swedish uses **gå**: **gick**." }
+
+patterns:
+  - id: strong-past
+    title: "Strong verbs: new vowel, no ending"
+    md: "skriva → **skrev** · dricka → **drack** · komma → **kom** · se → **såg** · gå → **gick** · ta → **tog**."
+    sentences:
+      - { sv: "Jag skrev en bok.", en: "I wrote a book." }
+      - { sv: "Vi drack vatten.", en: "We drank water." }
+      - { sv: "Hon kom hem sent.", en: "She came home late.", accept: ["Hon kom sent hem."] }
+      - { sv: "Vi gick hem.", en: "We went home.", accept: ["Vi åkte hem."] }
+      - { sv: "Jag såg honom igår.", en: "I saw him yesterday.", accept: ["Igår såg jag honom.", "Jag såg honom i går.", "I går såg jag honom."] }
+      - { sv: "Han gav mig en bok.", en: "He gave me a book." }
+      - { sv: "Jag fick ett svar.", en: "I got an answer.", accept: ["Jag fick svar."] }
+      - { sv: "Vi åt hemma.", en: "We ate at home." }
+      - { sv: "Vem vann?", en: "Who won?" }
+      - { sv: "Det blev sent.", en: "It got late." }
+      - { sv: "Jag var trött.", en: "I was tired." }
+      - { sv: "Var@var~where var du igår?", en: "Where were you yesterday?", accept: ["Var@var~where var ni igår?", "Var@var~where var du i går?", "Var@var~where var ni i går?"] }
+      - { sv: "Det fanns inga pengar.", en: "There was no money.", accept: ["Det fanns inte några pengar."] }
+      - { sv: "Vi tog bilen.", en: "We took the car." }
+      - { sv: "Hon satt bredvid mig.", en: "She sat next to me." }
+      - { sv: "Jag förstod inte frågan.", en: "I didn't understand the question." }
+      - { sv: "Jag sov hela natten.", en: "I slept all night." }
+      - { sv: "Hon höll min hand.", en: "She held my hand.", accept: ["Hon höll mig i handen."] }
+      - { sv: "Hur gick det?", en: "How did it go?" }
+      - { sv: "Det tog en timme.", en: "It took an hour." }
+
+addSentences:
+  v2-inversion:
+    - { sv: "Igår såg jag en bra film.", en: "Yesterday I saw a good film.", accept: ["I går såg jag en bra film.", "Jag såg en bra film igår.", "Jag såg en bra film i går."] }
+    - { sv: "Då var jag ung.", en: "Back then I was young." }
+  wh-question:
+    - { sv: "När kom du hem?", en: "When did you get home?", accept: ["När kom ni hem?"] }
+    - { sv: "Vad såg du?", en: "What did you see?", accept: ["Vad såg ni?"] }

@@ -1,0 +1,129 @@
+id: G26
+introduces: []
+intro: "Join sentences with [[och]], [[men]], [[eller]], [[för]], [[så]] – and say {de:sondern}: [[utan]]."
+
+teach:
+  - compare:
+      title: Glue words
+      big: "[[och]], [[men]], [[eller]] = {de:und, aber, oder}."
+      md: "No seat – both halves keep their normal order."
+      rows:
+        - { sv: "Jag läser och hon sover.", de: "Ich lese **und** sie schläft.", en: "I'm reading **and** she's sleeping." }
+        - { sv: "Hon är trött, men hon jobbar.", de: "Sie ist müde, **aber** sie arbeitet.", en: "She's tired, **but** she's working." }
+        - { sv: "Ska vi gå ut, eller ska vi stanna hemma?", de: "Gehen wir aus, **oder** bleiben wir zu Hause?", en: "Shall we go out, **or** shall we stay home?" }
+        - { sv: "Idag jobbar jag, men imorgon stannar jag hemma.", de: "Heute arbeite ich, **aber** morgen bleibe ich zu Hause.", en: "Today I'm working, **but** tomorrow I'm staying home.", note: "After **men**, [[imorgon]] takes seat 1 – verb next." }
+  - compare:
+      title: "för = denn"
+      big: "[[för]] = {de:denn} = *because*. Normal order."
+      md: "So [[inte]] goes right after the verb."
+      rows:
+        - { sv: "Jag stannar hemma, för jag är sjuk.", de: "Ich bleibe zu Hause, **denn** ich bin krank.", en: "I'm staying home, **because** I'm ill." }
+        - { sv: "Vi tar bilen, för det är långt dit.", de: "Wir nehmen das Auto, **denn** es ist weit.", en: "We're taking the car, **because** it's a long way." }
+        - { sv: "Hon kommer inte, för hon har inte tid.", de: "Sie kommt nicht, **denn** sie hat keine Zeit.", en: "She isn't coming, **because** she doesn't have time.", note: "A main clause, so [[inte]] comes after [[har]]." }
+        - { sv: "Jag gick hem, för jag var trött.", de: "Ich ging nach Hause, **denn** ich war müde.", en: "I went home, **because** I was tired." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "She's tired, but she's working.", sv: "Hon är trött, men hon jobbar.", accept: ["Hon är trött, men hon arbetar."], note: "**men** = *aber*: normal order after it." }
+        - speak: { en: "Shall we go out, or shall we stay home?", sv: "Ska vi gå ut, eller ska vi stanna hemma?", accept: ["Ska vi gå ut eller stanna hemma?"] }
+        - type: { en: "She isn't coming, because she doesn't have time.", sv: "Hon kommer inte, för hon har inte tid.", accept: ["Hon kommer inte, för hon har ingen tid."], note: "After **för**: **inte** right after the verb." }
+        - read: { sv: "Vi tar bilen, för det är långt dit.", en: "We're taking the car, because it's a long way.", de: "Wir nehmen das Auto, denn es ist weit." }
+        - listen: { sv: "Jag läser och hon sover.", en: "I'm reading and she's sleeping.", de: "Ich lese und sie schläft." }
+
+  - compare:
+      title: "så = so"
+      big: "[[så]] = *so*. Normal order – no flip."
+      md: "Unlike {de:also}: [[så]] takes no seat."
+      rows:
+        - { sv: "Jag är sjuk, så jag stannar hemma.", de: "Ich bin krank, **also bleibe ich** zu Hause.", en: "I'm ill, **so I'm** staying home." }
+        - { sv: "Det är sent, så vi går hem.", de: "Es ist spät, **also gehen wir** nach Hause.", en: "It's late, **so we're** going home." }
+        - { sv: "Jag var trött, så jag gick hem.", de: "Ich war müde, **also bin ich** nach Hause gegangen.", en: "I was tired, **so I** went home." }
+        - { sv: "Jag hade inte tid, så jag ringde inte.", de: "Ich hatte keine Zeit, **also habe ich** nicht angerufen.", en: "I didn't have time, **so I** didn't call.", note: "[[jag ringde inte]]: **inte** after the verb." }
+  - compare:
+      title: så or därför?
+      big: "[[därför]] = {de:deshalb}: seat 1, then the verb."
+      rows:
+        - { sv: "Jag är sjuk, så jag stannar hemma.", de: "Ich bin krank, **also** bleibe ich zu Hause.", en: "I'm ill, so I'm staying home.", note: "[[så]]: no seat – [[jag]] comes next." }
+        - { sv: "Jag är sjuk. Därför stannar jag hemma.", de: "Ich bin krank. **Deshalb bleibe ich** zu Hause.", en: "I'm ill. That's why I'm staying home.", note: "[[därför]] takes seat 1 – like {de:deshalb}." }
+        - { sv: "Det är sent. Därför går vi hem.", de: "Es ist spät. **Deshalb gehen wir** nach Hause.", en: "It's late. That's why we're going home." }
+        - { sv: "Varför? – Därför!", de: "Warum? – Darum!", en: "Why? – Because!" }
+  - practice:
+      title: So!
+      items:
+        - type: { en: "It's late, so we're going home.", sv: "Det är sent, så vi går hem.", accept: ["Det är sent, så vi åker hem."], note: "**så** takes no seat: **vi går**." }
+        - speak: { en: "I didn't have time, so I didn't call.", sv: "Jag hade inte tid, så jag ringde inte.", accept: ["Jag hade ingen tid, så jag ringde inte."], note: "**inte** after the verb – in both halves." }
+        - type: { en: "I'm ill. That's why I'm staying home.", cue: "Use **därför**.", sv: "Jag är sjuk. Därför stannar jag hemma.", accept: ["Jag är sjuk och därför stannar jag hemma.", "Jag är sjuk. Jag stannar därför hemma.", "Jag är sjuk och stannar därför hemma."], note: "**därför** takes seat 1 – like *deshalb bleibe ich*." }
+        - read: { sv: "Jag var trött, så jag gick hem.", en: "I was tired, so I went home.", de: "Ich war müde, also bin ich nach Hause gegangen." }
+        - listen: { sv: "Han var sjuk, så han kom inte.", en: "He was ill, so he didn't come.", de: "Er war krank, also ist er nicht gekommen." }
+
+  - compare:
+      title: "utan = sondern"
+      big: "After a *not*: [[utan]] = {de:sondern}."
+      md: "English says *but* for both. Swedish splits them – like German."
+      rows:
+        - { sv: "inte idag utan imorgon", de: "nicht heute, **sondern** morgen", en: "not today **but** tomorrow" }
+        - { sv: "Jag bor inte i @name:Stockholm utan i @name:Malmö.", de: "Ich wohne nicht in Stockholm, **sondern** in Malmö.", en: "I don't live in Stockholm **but** in Malmö." }
+        - { sv: "Det är inte min hund, utan hans.", de: "Das ist nicht mein Hund, **sondern** seiner.", en: "It's not my dog – it's his." }
+        - { sv: "Hon är inte sjuk, utan trött.", de: "Sie ist nicht krank, **sondern** müde.", en: "She's not ill **but** tired." }
+        - { sv: "Hon är inte sjuk, men hon är trött.", de: "Sie ist nicht krank, **aber** sie ist müde.", en: "She isn't ill, **but** she is tired.", note: "Both true? Then [[men]] – like {de:aber}." }
+  - practice:
+      title: Not this – that
+      items:
+        - type: { en: "I don't live in Stockholm but in Malmö.", sv: "Jag bor inte i @name:Stockholm utan i @name:Malmö.", note: "After **inte**: **utan** = *sondern*." }
+        - speak: { en: "It's not my dog, it's his.", sv: "Det är inte min hund, utan hans.", accept: ["Det är inte min hund, det är hans."], note: "Correcting? **utan** – like *sondern*." }
+        - read: { sv: "Hon är inte sjuk, men hon är trött.", en: "She isn't ill, but she is tired.", de: "Sie ist nicht krank, aber sie ist müde.", note: "Both true: **men**." }
+        - listen: { sv: "Hon är inte sjuk, utan trött.", en: "She's not ill but tired.", de: "Sie ist nicht krank, sondern müde." }
+
+practice:
+  - type: { en: "Mom is working and Dad is at home.", sv: "Mamma jobbar och pappa är hemma.", accept: ["Mamma arbetar och pappa är hemma."] }
+  - speak: { en: "She's tired, but she's coming.", sv: "Hon är trött, men hon kommer.", note: "**men** takes no seat: **hon kommer**." }
+  - type: { en: "Are you coming today or tomorrow?", sv: "Kommer du idag eller imorgon?", accept: ["Kommer ni idag eller imorgon?", "Kommer du i dag eller i morgon?", "Kommer ni i dag eller i morgon?"] }
+  - read: { sv: "Vill du följa med, eller stannar du hemma?", en: "Do you want to come along, or are you staying home?", de: "Willst du mitkommen, oder bleibst du zu Hause?" }
+  - listen: { sv: "Vi har inte mycket pengar, men vi har tid.", en: "We don't have much money, but we have time.", de: "Wir haben nicht viel Geld, aber wir haben Zeit." }
+  - type: { en: "Today I'm working, but tomorrow I'm staying home.", cue: "Start both halves with the time word.", sv: "Idag jobbar jag, men imorgon stannar jag hemma.", accept: ["I dag jobbar jag, men i morgon stannar jag hemma.", "Idag arbetar jag, men imorgon stannar jag hemma.", "I dag arbetar jag, men i morgon stannar jag hemma."], note: "After **men**, **imorgon** is seat 1 – verb next." }
+  - speak: { en: "I'm staying home, because I'm ill.", sv: "Jag stannar hemma, för jag är sjuk.", accept: ["Jag stannar hemma, eftersom jag är sjuk."], note: "**för** = *denn*: normal order." }
+  - type: { en: "We're not coming, because we don't have time.", sv: "Vi kommer inte, för vi har inte tid.", accept: ["Vi kommer inte, för vi har ingen tid."], note: "A main clause after **för**: **har inte**." }
+  - read: { sv: "Jag gick hem, för jag var trött.", en: "I went home, because I was tired.", de: "Ich ging nach Hause, denn ich war müde." }
+  - listen: { sv: "Han kommer inte, för han är sjuk.", en: "He isn't coming, because he's ill.", de: "Er kommt nicht, denn er ist krank." }
+  - type: { en: "He's ill, so he isn't coming.", sv: "Han är sjuk, så han kommer inte.", note: "**så** + normal order: **han kommer inte**." }
+  - speak: { en: "We were tired, so we went home.", sv: "Vi var trötta, så vi gick hem.", accept: ["Vi var trötta, så vi åkte hem."], note: "Like English *so we went*: **så** takes no seat." }
+  - read: { sv: "Hon var sjuk, så hon stannade hemma.", en: "She was ill, so she stayed home.", de: "Sie war krank, also ist sie zu Hause geblieben." }
+  - listen: { sv: "Jag var sjuk igår, så jag jobbade inte.", en: "I was ill yesterday, so I didn't work.", de: "Ich war gestern krank, also habe ich nicht gearbeitet." }
+  - type: { en: "It's late. That's why we're going home.", cue: "Use **därför**.", sv: "Det är sent. Därför går vi hem.", accept: ["Det är sent och därför går vi hem.", "Det är sent. Vi går därför hem."], note: "**därför** = *deshalb*: the verb comes next." }
+  - read: { sv: "Varför? – Därför!", en: "Why? – Because!", de: "Warum? – Darum!" }
+  - type: { en: "not today but tomorrow", sv: "inte idag utan imorgon", accept: ["inte i dag utan i morgon", "inte idag utan i morgon", "inte i dag utan imorgon"], note: "After **inte**: **utan** = *sondern*." }
+  - speak: { en: "We're not leaving today but tomorrow.", sv: "Vi åker inte idag utan imorgon.", accept: ["Vi åker inte i dag utan i morgon."], note: "Correcting **idag**? **utan** – *sondern*." }
+  - type: { en: "He isn't Swedish, but he speaks Swedish.", sv: "Han är inte svensk, men han pratar svenska.", accept: ["Han är inte svensk, men han talar svenska."], note: "Both true: **men** – *aber*." }
+  - read: { sv: "Han heter inte @name:Erik utan @name:Johan.", en: "His name isn't Erik but Johan.", de: "Er heißt nicht Erik, sondern Johan." }
+  - listen: { sv: "Det är inte min bil, utan hennes.", en: "It's not my car – it's hers.", de: "Das ist nicht mein Auto, sondern ihres." }
+  - speak: { en: "He isn't ill, but he is tired.", sv: "Han är inte sjuk, men han är trött.", note: "Both true? **men** – like *aber*." }
+  - type: { en: "I like him, because he's kind.", sv: "Jag gillar honom, för han är snäll.", accept: ["Jag gillar honom, eftersom han är snäll."] }
+  - read: { sv: "Hunden är gammal, men den är glad.", en: "The dog is old, but it's happy.", de: "Der Hund ist alt, aber er ist fröhlich.", note: "**hund** is an en-word: **den**." }
+  - listen: { sv: "Boken var intressant, men lång.", en: "The book was interesting, but long.", de: "Das Buch war interessant, aber lang." }
+  - speak: { en: "I'm ill, so I'm staying home.", sv: "Jag är sjuk, så jag stannar hemma.", accept: ["Jag är sjuk. Därför stannar jag hemma.", "Jag är sjuk och därför stannar jag hemma."], note: "**så** + normal order: **jag stannar**." }
+
+patterns:
+  - id: conjunctions
+    title: "och, men, eller, för, så, utan"
+    md: "**och, men, eller, för, så** take no seat – normal order after them · after **inte**: **utan** = *sondern*."
+    sentences:
+      - { sv: "Jag läser och hon sover.", en: "I'm reading and she's sleeping." }
+      - { sv: "Hon är trött, men hon jobbar.", en: "She's tired, but she's working.", accept: ["Hon är trött, men hon arbetar."] }
+      - { sv: "Ska vi gå ut, eller ska vi stanna hemma?", en: "Shall we go out, or shall we stay home?", accept: ["Ska vi gå ut eller stanna hemma?"] }
+      - { sv: "Idag jobbar jag, men imorgon stannar jag hemma.", en: "Today I'm working, but tomorrow I'm staying home.", accept: ["I dag jobbar jag, men i morgon stannar jag hemma.", "Jag jobbar idag, men imorgon stannar jag hemma.", "Jag jobbar idag, men jag stannar hemma imorgon.", "Idag arbetar jag, men imorgon stannar jag hemma."] }
+      - { sv: "Kommer du idag eller imorgon?", en: "Are you coming today or tomorrow?", accept: ["Kommer ni idag eller imorgon?", "Kommer du i dag eller i morgon?", "Kommer ni i dag eller i morgon?"] }
+      - { sv: "Jag stannar hemma, för jag är sjuk.", en: "I'm staying home, because I'm ill.", accept: ["Jag stannar hemma, eftersom jag är sjuk."] }
+      - { sv: "Hon kommer inte, för hon har inte tid.", en: "She isn't coming, because she doesn't have time.", accept: ["Hon kommer inte, för hon har ingen tid."] }
+      - { sv: "Vi tar bilen, för det är långt dit.", en: "We're taking the car, because it's a long way.", accept: ["Vi tar bilen, för det är långt."] }
+      - { sv: "Jag gick hem, för jag var trött.", en: "I went home, because I was tired.", accept: ["Jag åkte hem, för jag var trött.", "Jag gick hem, eftersom jag var trött.", "Jag åkte hem, eftersom jag var trött."] }
+      - { sv: "Jag är sjuk, så jag stannar hemma.", en: "I'm ill, so I'm staying home.", accept: ["Jag är sjuk. Därför stannar jag hemma.", "Jag är sjuk och därför stannar jag hemma."] }
+      - { sv: "Det är sent, så vi går hem.", en: "It's late, so we're going home.", accept: ["Det är sent, så vi åker hem."] }
+      - { sv: "Jag var trött, så jag gick hem.", en: "I was tired, so I went home.", accept: ["Jag var trött, så jag åkte hem."] }
+      - { sv: "Jag hade inte tid, så jag ringde inte.", en: "I didn't have time, so I didn't call.", accept: ["Jag hade ingen tid, så jag ringde inte."] }
+      - { sv: "Han är sjuk, så han kommer inte.", en: "He's ill, so he isn't coming." }
+      - { sv: "Det är sent. Därför går vi hem.", en: "It's late. That's why we're going home.", accept: ["Det är sent och därför går vi hem.", "Det är sent. Vi går därför hem."] }
+      - { sv: "Vi åker inte idag utan imorgon.", en: "We're not leaving today but tomorrow.", accept: ["Vi åker inte i dag utan i morgon."] }
+      - { sv: "Jag bor inte i @name:Stockholm utan i @name:Malmö.", en: "I don't live in Stockholm but in Malmö." }
+      - { sv: "Det är inte min hund, utan hans.", en: "It's not my dog – it's his.", accept: ["Det är inte min hund, det är hans."] }
+      - { sv: "Hon är inte sjuk, utan trött.", en: "She's not ill but tired.", accept: ["Hon är inte sjuk, utan hon är trött.", "Hon är inte sjuk, hon är trött."] }
+      - { sv: "Han är inte sjuk, men han är trött.", en: "He isn't ill, but he is tired." }

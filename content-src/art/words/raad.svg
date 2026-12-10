@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(30.8 16.8) scale(.9)" stroke-width="3.3">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="6.7"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M121 131q7 9 14 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.8"/>
+<path d="M116 124q12-6 24 0" stroke="#7680A8"/>
+<path d="M112 108q5-5 10 0M134 108q5-5 10 0" stroke="#1B1F3B"/>
+<path d="M109 93q7-7 14-2M133 97q7-3 13 0" stroke="#7680A8"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.2"/>
+</g>
+<path d="M178 168Q206 164 204 128" stroke="#2A86B5" stroke-width="15"/>
+<path d="M178 168Q206 164 204 128" stroke="#5BC8F5" stroke-width="9"/>
+<path d="M204 118V100" stroke="#B5835A" stroke-width="10"/>
+<path d="M204 118V100" stroke="#F6CFA8" stroke-width="4"/>
+<circle cx="204" cy="122" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M218 98l6-4M220 110h7M190 96l-5-5" stroke="#FFD66B"/>
+<rect x="32" y="170" width="192" height="44" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="24" y="160" width="208" height="12" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="78" y="180" width="100" height="28" rx="5" fill="#FFF4E0" stroke="#C9B48F"/>
+<circle cx="97" cy="191" r="7" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M94 200h6" stroke="#7680A8"/>
+<g fill="#FFD66B" stroke="#C79A2E">
+<path d="M38 126V154a14 4.5 0 0 0 28 0V126"/>
+<ellipse cx="52" cy="126" rx="14" ry="4.5"/>
+<path d="M70 142V154a12 4 0 0 0 24 0V142"/>
+<ellipse cx="82" cy="142" rx="12" ry="4"/>
+</g>
+<path d="M38 135a14 4.5 0 0 0 28 0M38 144a14 4.5 0 0 0 28 0M70 149a12 4 0 0 0 24 0" stroke="#C79A2E" stroke-width="2"/>
+<path d="M30 92l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="140" y="201" font-size="20">RÅD</text>
+<path d="M28 14H200Q214 14 214 28V42Q214 56 200 56H160L150 74L144 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="114" y="42" font-size="20">Rat ist teuer!</text>
+</g>
+</svg>

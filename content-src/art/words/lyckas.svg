@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="220" rx="96" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M186 198q14-10 10-28M198 206q22-14 16-40" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M104 134Q86 116 74 90M136 134Q154 116 166 90" stroke="#B5835A" stroke-width="13"/>
+<path d="M104 134Q86 116 74 90M136 134Q154 116 166 90" stroke="#F6CFA8" stroke-width="7.5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="72" cy="85" r="8"/><circle cx="168" cy="85" r="8"/></g>
+<path d="M110 168Q98 178 100 192M130 168Q142 178 140 192" stroke="#B5835A" stroke-width="13"/>
+<path d="M110 168Q98 178 100 192M130 168Q142 178 140 192" stroke="#F6CFA8" stroke-width="7.5"/>
+<path d="M100 156H140L143 172H123L120 165L117 172H97Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M100 158Q98 126 120 122Q142 126 140 158Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="97" cy="193" rx="11" ry="6"/><ellipse cx="143" cy="193" rx="11" ry="6"/></g>
+<path d="M64 192Q68 201 80 201H160Q172 201 176 192" stroke="#2A86B5" stroke-width="11"/>
+<path d="M64 192Q68 201 80 201H160Q172 201 176 192" stroke="#5BC8F5" stroke-width="5"/>
+<g fill="#FFD66B" stroke="#C79A2E"><circle cx="90" cy="209" r="6"/><circle cx="150" cy="209" r="6"/></g>
+<g transform="translate(27.8 8.7) scale(.72)" stroke-width="4.2">
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118c-1-26 17-34 35-34s36 8 35 34c-7-14-19-18-35-18s-28 4-35 18z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M107 128q8-9 16 0M133 128q8-9 16 0" stroke="#1B1F3B"/>
+<path d="M110 138q18 24 36 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#F38BC2" opacity=".5"><circle cx="102" cy="138" r="5"/><circle cx="154" cy="138" r="5"/></g>
+</g>
+<g fill="#FFD66B" stroke="#C79A2E" stroke-width="2">
+<path d="M38 118l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/>
+<path d="M206 110l3.5 9 9 3.5-9 3.5-3.5 9-3.5-9-9-3.5 9-3.5Z"/>
+<path d="M52 166l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+<path d="M196 70l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+</g>
+</g>
+<path d="M58 14H190Q204 14 204 28V40Q204 54 190 54H130L122 68L112 54H58Q44 54 44 40V28Q44 14 58 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="124" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Geglückt!</text>
+</svg>

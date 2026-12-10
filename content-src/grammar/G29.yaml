@@ -1,0 +1,152 @@
+id: G29
+introduces: []
+intro: "Say *the man who lives here*. One word for *der, die, das, who, which*: [[som]]."
+
+teach:
+  - compare:
+      title: One word
+      big: "{de:der, die, das, den, dem} – all just [[som]]."
+      md: "Also *who, which, that*. Never [[vem]] here."
+      rows:
+        - { sv: "mannen som bor här", de: "der Mann, **der** hier wohnt", en: "the man **who** lives here" }
+        - { sv: "kvinnan som bor här", de: "die Frau, **die** hier wohnt", en: "the woman **who** lives here" }
+        - { sv: "huset som ligger vid vägen", de: "das Haus, **das** an der Straße liegt", en: "the house **that**'s by the road" }
+        - { sv: "barnen som bor här", de: "die Kinder, **die** hier wohnen", en: "the children **who** live here" }
+        - { sv: "mannen som jag känner", de: "der Mann, **den** ich kenne", en: "the man (**that**) I know" }
+        - { sv: "mannen som jag hjälper", de: "der Mann, **dem** ich helfe", en: "the man (**that**) I'm helping" }
+  - compare:
+      title: Normal order
+      big: "No verb at the end – unlike {de:der hier wohnt}."
+      md: "Usually no comma, either."
+      rows:
+        - { sv: "Mannen som bor här heter @name:Erik.", de: "Der Mann, der hier **wohnt**, heißt Erik.", en: "The man who lives here is called Erik." }
+        - { sv: "Jag har en vän som jobbar i @name:Berlin.", de: "Ich habe einen Freund, der in Berlin **arbeitet**.", en: "I have a friend who works in Berlin." }
+        - { sv: "Det är en film som alla har sett.", de: "Das ist ein Film, den alle gesehen **haben**.", en: "It's a film everyone has seen." }
+        - { sv: "Var är bilen som stod här?", de: "Wo ist das Auto, das hier **stand**?", en: "Where's the car that was parked here?" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "the man who lives here", sv: "mannen som bor här", note: "*who* = **som** – never **vem** here." }
+        - speak: { en: "the man I know", sv: "mannen som jag känner", accept: ["mannen jag känner"], note: "*der Mann, **den** ich kenne* – just **som**." }
+        - type: { en: "I have a friend who works in Berlin.", sv: "Jag har en vän som jobbar i @name:Berlin.", accept: ["Jag har en vän som arbetar i @name:Berlin.", "Jag har en kompis som jobbar i @name:Berlin.", "Jag har en kompis som arbetar i @name:Berlin."], note: "**som jobbar** – the verb stays put, not at the end." }
+        - read: { sv: "Det är en film som alla har sett.", en: "It's a film everyone has seen.", de: "Das ist ein Film, den alle gesehen haben." }
+        - listen: { sv: "Var är bilen som stod här?", en: "Where's the car that was parked here?", de: "Wo ist das Auto, das hier stand?" }
+
+  - compare:
+      title: Drop it
+      big: "[[som]] + subject? You can drop [[som]]."
+      md: "Like English *that*. But before a verb, [[som]] stays."
+      rows:
+        - { sv: "boken som jag läser", de: "das Buch, das ich lese", en: "the book **that** I'm reading" }
+        - { sv: "boken jag läser", de: "das Buch, das ich lese", en: "the book I'm reading" }
+        - { sv: "Filmen vi såg var bra.", de: "Der Film, den wir gesehen haben, war gut.", en: "The film we saw was good." }
+        - { sv: "Människorna vi träffade var trevliga.", de: "Die Leute, die wir getroffen haben, waren nett.", en: "The people we met were nice." }
+        - { sv: "mannen som bor här", de: "der Mann, der hier wohnt", en: "the man who lives here", note: "**som** + verb: it has to stay." }
+  - compare:
+      title: Preposition last
+      big: "Preposition? It goes **last** – like English."
+      md: "German puts it first: {de:das Haus, in dem ich wohne}."
+      rows:
+        - { sv: "huset som jag bor i", de: "das Haus, **in dem** ich wohne", en: "the house I live **in**" }
+        - { sv: "mannen som hon pratar med", de: "der Mann, **mit dem** sie redet", en: "the man she's talking **to**" }
+        - { sv: "filmen som vi pratade om", de: "der Film, **über den** wir geredet haben", en: "the film we talked **about**" }
+        - { sv: "boken som du letar efter", de: "das Buch, **nach dem** du suchst", en: "the book you're looking **for**" }
+        - { sv: "staden som hon kommer ifrån", de: "die Stadt, **aus der** sie kommt", en: "the city she comes **from**", note: "At the end: **ifrån** – as in **Var kommer du ifrån?**" }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "the house I live in", sv: "huset som jag bor i", accept: ["huset jag bor i"], note: "**i** goes last – never *i som*." }
+        - speak: { en: "The film we saw was good.", sv: "Filmen vi såg var bra.", accept: ["Filmen som vi såg var bra."], note: "*the film (that) we saw* – drop **som** if you like." }
+        - type: { en: "the man she's talking to", sv: "mannen som hon pratar med", accept: ["mannen hon pratar med", "mannen som hon talar med", "mannen hon talar med"], note: "*talk to* = **prata med** – and **med** goes last." }
+        - read: { sv: "Är det boken du letar efter?", en: "Is that the book you're looking for?", de: "Ist das das Buch, das du suchst?" }
+        - listen: { sv: "Det är staden hon kommer ifrån.", en: "That's the city she comes from.", de: "Das ist die Stadt, aus der sie kommt." }
+
+  - compare:
+      title: BIFF again
+      big: "In a [[som]]-clause, [[inte]] goes **before** the verb."
+      md: "BIFF – like after [[att]]. Same for [[aldrig]], [[alltid]]."
+      rows:
+        - { sv: "Bilen startar inte.", de: "Das Auto springt nicht an.", en: "The car won't start." }
+        - { sv: "bilen som inte startar", de: "das Auto, das **nicht** anspringt", en: "the car that won't start" }
+        - { sv: "en film som jag inte har sett", de: "ein Film, den ich **nicht** gesehen habe", en: "a film I haven't seen" }
+        - { sv: "en vän som alltid hjälper mig", de: "ein Freund, der mir **immer** hilft", en: "a friend who always helps me" }
+        - { sv: "folk som aldrig lyssnar", de: "Leute, die **nie** zuhören", en: "people who never listen" }
+  - compare:
+      title: "alles, was"
+      big: "{de:alles, was} = [[allt som]]. {de:das, was} = [[det som]]."
+      rows:
+        - { sv: "allt som jag behöver", de: "alles, **was** ich brauche", en: "everything (that) I need" }
+        - { sv: "Allt hon sa var sant.", de: "Alles, **was** sie gesagt hat, war wahr.", en: "Everything she said was true." }
+        - { sv: "Det som hände var konstigt.", de: "**Das, was** passiert ist, war seltsam.", en: "**What** happened was strange." }
+        - { sv: "Det är det enda som hjälper.", de: "Das ist das Einzige, **was** hilft.", en: "That's the only thing that helps." }
+  - compare:
+      title: "som or att?"
+      big: "English *that*? {de:das} → [[som]]. {de:dass} → [[att]]."
+      rows:
+        - { sv: "Det är huset som vi köpte.", de: "Das ist das Haus, **das** wir gekauft haben.", en: "That's the house **that** we bought." }
+        - { sv: "Jag vet att ni köpte huset.", de: "Ich weiß, **dass** ihr das Haus gekauft habt.", en: "I know **that** you bought the house." }
+        - { sv: "Hon gillar filmen som jag valde.", de: "Sie mag den Film, **den** ich ausgesucht habe.", en: "She likes the film **that** I chose." }
+        - { sv: "Hon säger att filmen är bra.", de: "Sie sagt, **dass** der Film gut ist.", en: "She says **that** the film is good." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "a film I haven't seen", sv: "en film som jag inte har sett", accept: ["en film jag inte har sett"], note: "BIFF: **inte** before **har**." }
+        - speak: { en: "people who never listen", sv: "folk som aldrig lyssnar", accept: ["människor som aldrig lyssnar"], note: "**aldrig** before the verb – BIFF." }
+        - type: { en: "Everything she said was true.", sv: "Allt hon sa var sant.", accept: ["Allt som hon sa var sant.", "Allt hon sade var sant.", "Allt som hon sade var sant."], note: "*alles, was* = **allt (som)**." }
+        - listen: { sv: "Det som hände var konstigt.", en: "What happened was strange.", de: "Das, was passiert ist, war seltsam." }
+        - type: { en: "She says that the film is good.", sv: "Hon säger att filmen är bra.", note: "*dass* → **att**. *das* → **som**." }
+
+practice:
+  - type: { en: "the woman who lives here", sv: "kvinnan som bor här", note: "*die Frau, **die*** – Swedish: just **som**." }
+  - speak: { en: "the children who live here", sv: "barnen som bor här", note: "Plural? Still **som**." }
+  - type: { en: "the man I'm helping", sv: "mannen som jag hjälper", accept: ["mannen jag hjälper"], note: "*dem ich helfe* – no case in Swedish: **som**." }
+  - read: { sv: "Han har en bror som bor i @name:Oslo.", en: "He has a brother who lives in Oslo.", de: "Er hat einen Bruder, der in Oslo wohnt." }
+  - listen: { sv: "Hon är den enda som förstår mig.", en: "She's the only one who understands me.", de: "Sie ist die Einzige, die mich versteht." }
+  - type: { en: "I know someone who works there.", sv: "Jag känner någon som jobbar där.", accept: ["Jag känner någon som arbetar där."], note: "*jemanden, der* = **någon som**." }
+  - speak: { en: "Is there anyone who can help me?", sv: "Finns det någon som kan hjälpa mig?", accept: ["Är det någon som kan hjälpa mig?"], note: "*Gibt es jemanden, der …?* – **någon som**." }
+  - read: { sv: "Var är pengarna som låg här?", en: "Where's the money that was here?", de: "Wo ist das Geld, das hier lag?", note: "**pengarna** is plural – **som** doesn't care." }
+  - listen: { sv: "Alla som bor här känner varandra.", en: "Everyone who lives here knows each other.", de: "Alle, die hier wohnen, kennen sich." }
+  - type: { en: "Do you know the man who lives there?", sv: "Känner du mannen som bor där?", accept: ["Känner ni mannen som bor där?"] }
+  - speak: { en: "The car that was parked here is gone.", sv: "Bilen som stod här är borta.", accept: ["Bilen som var här är borta."], note: "Cars *stand*: **stod** = German *stand*." }
+  - type: { en: "Is that the book you're reading?", sv: "Är det boken du läser?", accept: ["Är det boken som du läser?", "Är det där boken du läser?", "Är det där boken som du läser?", "Är det boken ni läser?", "Är det boken som ni läser?"], note: "No **som** needed – like English." }
+  - read: { sv: "Hon har ett jobb som hon älskar.", en: "She has a job she loves.", de: "Sie hat einen Job, den sie liebt." }
+  - listen: { sv: "Boken jag läser nu är svår.", en: "The book I'm reading now is difficult.", de: "Das Buch, das ich gerade lese, ist schwer.", note: "No **som**: *the book I'm reading*." }
+  - type: { en: "the house we live in", sv: "huset som vi bor i", accept: ["huset vi bor i"], note: "*in* last – like English." }
+  - speak: { en: "Who was the guy you were talking to?", sv: "Vem var killen du pratade med?", accept: ["Vem var killen som du pratade med?", "Vem var killen du talade med?", "Vem var killen som du talade med?", "Vem är killen du pratade med?", "Vem är killen som du pratade med?"], note: "**med** goes last – like *to*." }
+  - type: { en: "That's the country he comes from.", sv: "Det är landet han kommer ifrån.", accept: ["Det är landet som han kommer ifrån.", "Det är landet han kommer från.", "Det är landet som han kommer från."], note: "*aus dem er kommt* → **han kommer ifrån**." }
+  - read: { sv: "Jag hittade boken som du letade efter.", en: "I found the book you were looking for.", de: "Ich habe das Buch gefunden, das du gesucht hast." }
+  - listen: { sv: "Vi pratade om filmen som vi såg igår.", en: "We talked about the film we saw yesterday.", de: "Wir haben über den Film geredet, den wir gestern gesehen haben." }
+  - type: { en: "a friend who always helps me", sv: "en vän som alltid hjälper mig", accept: ["en kompis som alltid hjälper mig"], note: "BIFF: **alltid** before the verb." }
+  - speak: { en: "That's something I don't understand.", sv: "Det är något som jag inte förstår.", accept: ["Det är något jag inte förstår.", "Det är någonting som jag inte förstår.", "Det är någonting jag inte förstår.", "Det är en sak som jag inte förstår.", "Det är en sak jag inte förstår."], note: "BIFF: **inte** before **förstår**." }
+  - read: { sv: "Bilen som inte startar är min.", en: "The car that won't start is mine.", de: "Das Auto, das nicht anspringt, ist meins." }
+  - listen: { sv: "Hon gjorde allt som hon kunde.", en: "She did everything she could.", de: "Sie hat alles getan, was sie konnte." }
+  - type: { en: "What happened was strange.", sv: "Det som hände var konstigt.", note: "*what* here = **det som** – *das, was*." }
+  - speak: { en: "Everything I need is here.", sv: "Allt jag behöver finns här.", accept: ["Allt som jag behöver finns här.", "Allt jag behöver är här.", "Allt som jag behöver är här."], note: "*alles, was ich brauche* – **som** optional." }
+  - read: { sv: "Mannen som ringde igår var hennes pappa.", en: "The man who called yesterday was her dad.", de: "Der Mann, der gestern angerufen hat, war ihr Vater." }
+  - speak: { en: "That's the house that we bought.", sv: "Det är huset som vi köpte.", accept: ["Det är huset vi köpte.", "Det där är huset som vi köpte.", "Det där är huset vi köpte."], note: "*das Haus, das* → **som** – not **att**." }
+
+patterns:
+  - id: som
+    title: "som: who, which, that"
+    md: "One word for all: mannen **som** bor här · boken (**som**) jag läser · huset jag bor **i** · som jag **inte** har sett."
+    sentences:
+      - { sv: "Mannen som bor här heter @name:Erik.", en: "The man who lives here is called Erik." }
+      - { sv: "Jag har en vän som jobbar i @name:Berlin.", en: "I have a friend who works in Berlin.", accept: ["Jag har en vän som arbetar i @name:Berlin.", "Jag har en kompis som jobbar i @name:Berlin.", "Jag har en kompis som arbetar i @name:Berlin."] }
+      - { sv: "Känner du mannen som bor där?", en: "Do you know the man who lives there?", accept: ["Känner ni mannen som bor där?"] }
+      - { sv: "Hon är den enda som förstår mig.", en: "She's the only one who understands me." }
+      - { sv: "Finns det någon som kan hjälpa mig?", en: "Is there anyone who can help me?", accept: ["Är det någon som kan hjälpa mig?"] }
+      - { sv: "Var är pengarna som låg här?", en: "Where's the money that was here?", accept: ["Var är pengarna som var här?"] }
+      - { sv: "Bilen som stod här är borta.", en: "The car that was parked here is gone.", accept: ["Bilen som var här är borta."] }
+      - { sv: "Det är en film som jag inte har sett.", en: "It's a film I haven't seen.", accept: ["Det är en film jag inte har sett."] }
+      - { sv: "Jag har en vän som alltid hjälper mig.", en: "I have a friend who always helps me.", accept: ["Jag har en kompis som alltid hjälper mig."] }
+      - { sv: "Boken jag läser är bra.", en: "The book I'm reading is good.", accept: ["Boken som jag läser är bra."] }
+      - { sv: "Filmen vi såg igår var fantastisk.", en: "The film we saw yesterday was fantastic.", accept: ["Filmen som vi såg igår var fantastisk.", "Filmen vi såg i går var fantastisk.", "Filmen som vi såg i går var fantastisk."] }
+      - { sv: "Hon har ett jobb som hon älskar.", en: "She has a job she loves.", accept: ["Hon har ett jobb hon älskar."] }
+      - { sv: "Huset som vi bor i är gammalt.", en: "The house we live in is old.", accept: ["Huset vi bor i är gammalt."] }
+      - { sv: "Vem var killen du pratade med?", en: "Who was the guy you were talking to?", accept: ["Vem var killen som du pratade med?", "Vem var killen du talade med?", "Vem var killen som du talade med?", "Vem är killen du pratade med?", "Vem är killen som du pratade med?"] }
+      - { sv: "Det är staden hon kommer ifrån.", en: "That's the city she comes from.", accept: ["Det är staden som hon kommer ifrån.", "Det är staden hon kommer från.", "Det är staden som hon kommer från."] }
+      - { sv: "Jag hittade boken som du letade efter.", en: "I found the book you were looking for.", accept: ["Jag hittade boken du letade efter."] }
+      - { sv: "Allt hon sa var sant.", en: "Everything she said was true.", accept: ["Allt som hon sa var sant.", "Allt hon sade var sant.", "Allt som hon sade var sant."] }
+      - { sv: "Det som hände var konstigt.", en: "What happened was strange." }
+      - { sv: "Alla som bor här känner varandra.", en: "Everyone who lives here knows each other." }
+      - { sv: "Allt jag behöver finns här.", en: "Everything I need is here.", accept: ["Allt som jag behöver finns här.", "Allt jag behöver är här.", "Allt som jag behöver är här."] }

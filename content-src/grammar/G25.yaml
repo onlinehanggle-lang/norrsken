@@ -1,0 +1,154 @@
+id: G25
+introduces: []
+intro: "Talk about tomorrow: plans with [[ska]], forecasts with [[kommer att]] – or just the present."
+
+teach:
+  - compare:
+      title: kommer att
+      big: "What **will happen**? [[kommer att]] + verb."
+      md: "= {de:werden} + verb. Spoken Swedish often drops [[att]]."
+      rows:
+        - { sv: "Det kommer att bli bra.", de: "Das **wird** gut.", en: "It's **going to** be fine." }
+        - { sv: "Du kommer att gilla henne.", de: "Du **wirst** sie mögen.", en: "You**'ll** like her." }
+        - { sv: "Det kommer att ta tid.", de: "Das **wird** dauern.", en: "It**'ll** take time." }
+        - { sv: "Hon kommer att bli glad.", de: "Sie **wird** sich freuen.", en: "She**'ll** be happy." }
+        - { sv: "Vi kommer att sakna dig.", de: "Wir **werden** dich vermissen.", en: "We**'ll** miss you." }
+  - compare:
+      title: Plan or forecast?
+      big: "Your plan: [[ska]]. A forecast: [[kommer att]]."
+      md: "A rule of thumb – German says {de:werden} for both."
+      rows:
+        - { sv: "Jag ska resa till @name:Italien.", de: "Ich **werde** nach Italien reisen.", en: "I'm going to travel to Italy.", note: "My plan: **ska**." }
+        - { sv: "Du kommer att gilla @name:Italien.", de: "Italien **wird** dir gefallen.", en: "You'll like Italy.", note: "A forecast: **kommer att**." }
+        - { sv: "Vi ska köpa ett hus.", de: "Wir **werden** ein Haus kaufen.", en: "We're going to buy a house.", note: "Our plan." }
+        - { sv: "Det kommer att kosta mycket.", de: "Das **wird** viel kosten.", en: "It's going to cost a lot.", note: "A forecast." }
+  - practice:
+      title: Plan or forecast?
+      items:
+        - type: { en: "We're going to buy a house.", sv: "Vi ska köpa ett hus.", note: "Your plan: **ska** + verb." }
+        - type: { en: "It's going to take time.", sv: "Det kommer att ta tid.", accept: ["Det kommer ta tid."], note: "A forecast: **kommer att** + verb." }
+        - speak: { en: "You'll like Italy.", sv: "Du kommer att gilla @name:Italien.", accept: ["Du kommer gilla @name:Italien.", "Ni kommer att gilla @name:Italien.", "Ni kommer gilla @name:Italien."], note: "Spoken, the **att** often disappears." }
+        - read: { sv: "Jag ska resa till @name:Italien.", en: "I'm going to travel to Italy.", de: "Ich werde nach Italien reisen." }
+        - listen: { sv: "Hon kommer att bli glad.", en: "She'll be happy.", de: "Sie wird sich freuen." }
+
+  - compare:
+      title: Just the present
+      big: "Time word + present = future. Like German."
+      md: "No *will* needed: {de:Morgen arbeite ich}."
+      rows:
+        - { sv: "Imorgon jobbar jag.", de: "Morgen **arbeite** ich.", en: "Tomorrow I**'m working**." }
+        - { sv: "Vi åker på fredag.", de: "Wir **fahren** am Freitag.", en: "We**'re leaving** on Friday." }
+        - { sv: "Nästa år flyttar vi.", de: "Nächstes Jahr **ziehen** wir um.", en: "Next year we**'re moving**." }
+        - { sv: "Jag hämtar dig klockan sex.", de: "Ich **hole** dich um sechs **ab**.", en: "I**'ll pick** you **up** at six." }
+        - { sv: "Vänta, jag hjälper dig!", de: "Warte, ich **helfe** dir!", en: "Wait, I**'ll help** you!", note: "Quick offers, too: just the present." }
+  - practice:
+      title: Present for later
+      items:
+        - type: { en: "I'm working tomorrow.", sv: "Jag jobbar imorgon.", accept: ["Jag arbetar imorgon.", "Imorgon jobbar jag.", "Imorgon arbetar jag.", "Jag ska jobba imorgon.", "Jag jobbar i morgon.", "Jag arbetar i morgon.", "I morgon jobbar jag."], note: "Time word + present – just like *Ich arbeite morgen*." }
+        - speak: { en: "We're leaving on Friday.", sv: "Vi åker på fredag.", accept: ["På fredag åker vi.", "Vi ska åka på fredag.", "På fredag ska vi åka."] }
+        - read: { sv: "Jag hämtar dig klockan sex.", en: "I'll pick you up at six.", de: "Ich hole dich um sechs ab." }
+        - listen: { sv: "Vänta, jag hjälper dig!", en: "Wait, I'll help you!", de: "Warte, ich helfe dir!" }
+
+  - compare:
+      title: "blir = will be"
+      big: "A future **state**? Just [[blir]]."
+      md: "[[kommer att bli]] works too – [[blir]] is shorter."
+      rows:
+        - { sv: "Det blir svårt.", de: "Das **wird** schwer.", en: "That's **going to be** hard." }
+        - { sv: "Det blir en lång dag.", de: "Das **wird** ein langer Tag.", en: "It's **going to be** a long day." }
+        - { sv: "Jag blir trettio i år.", de: "Ich **werde** dieses Jahr dreißig.", en: "I**'ll be** thirty this year.", note: "[[i år]] = {de:dieses Jahr}." }
+        - { sv: "Det blir hundra kronor.", de: "Das **macht** hundert Kronen.", en: "That**'ll be** a hundred kronor.", note: "Heard at every till." }
+  - compare:
+      title: "Careful: werden"
+      big: "{de:werden} + infinitive? **Never** [[bli]]."
+      md: "[[bli]] = {de:werden} as in *become*."
+      rows:
+        - { sv: "Det blir sent.", de: "Es **wird** spät.", en: "It's going to be late.", note: "*werden* + adjective → **bli**." }
+        - { sv: "Han blir trött.", de: "Er **wird** müde.", en: "He's getting tired." }
+        - { sv: "Jag ska åka hem.", de: "Ich **werde** nach Hause fahren.", en: "I'm going to go home.", note: "*werden* + verb → **ska**. Never *blir åka*." }
+        - { sv: "Det kommer att gå bra.", de: "Es **wird** gut gehen.", en: "It'll go fine.", note: "… or **kommer att**." }
+  - practice:
+      title: bli or not?
+      items:
+        - type: { en: "That's going to be hard.", sv: "Det blir svårt.", accept: ["Det kommer att bli svårt.", "Det kommer bli svårt."], note: "*Das wird schwer* – just **blir**." }
+        - speak: { en: "I'm going to go home.", cue: "Think *Ich werde nach Hause fahren*.", sv: "Jag ska åka hem.", accept: ["Jag ska gå hem.", "Jag kommer att åka hem.", "Jag kommer åka hem.", "Jag åker hem.", "Jag går hem."], note: "*werde fahren* → **ska åka**. Never *blir åka*." }
+        - type: { en: "It's going to be late.", sv: "Det blir sent.", accept: ["Det kommer att bli sent.", "Det kommer bli sent."], note: "*werden* + adjective: here **blir** is right." }
+        - read: { sv: "Jag blir trettio i år.", en: "I'll be thirty this year.", de: "Ich werde dieses Jahr dreißig." }
+        - listen: { sv: "Det blir hundra kronor.", en: "That'll be a hundred kronor.", de: "Das macht hundert Kronen." }
+
+  - compare:
+      title: "won't and questions"
+      big: "*won't* = [[kommer inte att]] – {de:wird nicht}."
+      md: "Questions: [[kommer]] goes first."
+      rows:
+        - { sv: "Det kommer inte att fungera.", de: "Das **wird nicht** funktionieren.", en: "That **won't** work." }
+        - { sv: "Han kommer aldrig att förstå det.", de: "Er **wird** das **nie** verstehen.", en: "He'll **never** understand that.", note: "[[aldrig]] sits where [[inte]] sits." }
+        - { sv: "Vi ska inte stanna länge.", de: "Wir bleiben **nicht** lange.", en: "We're **not** going to stay long." }
+        - { sv: "Kommer det att gå bra?", de: "**Wird** es gut gehen?", en: "**Will** it go well?" }
+        - { sv: "Ska du åka imorgon?", de: "Fährst du morgen?", en: "**Are** you leaving tomorrow?" }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "That won't work.", sv: "Det kommer inte att fungera.", accept: ["Det kommer inte fungera.", "Det där kommer inte att fungera.", "Det där kommer inte fungera."], note: "*won't* = **kommer inte att** – *wird nicht*." }
+        - speak: { en: "Will it go well?", sv: "Kommer det att gå bra?", accept: ["Kommer det gå bra?"], note: "Question: **kommer** goes first." }
+        - read: { sv: "Han kommer aldrig att förstå det.", en: "He'll never understand that.", de: "Er wird das nie verstehen." }
+        - listen: { sv: "Vi ska inte stanna länge.", en: "We're not going to stay long.", de: "Wir bleiben nicht lange." }
+
+practice:
+  - type: { en: "It's going to be fine.", sv: "Det kommer att bli bra.", accept: ["Det kommer bli bra.", "Det blir bra."], note: "A forecast: **kommer att** – or simply **blir**." }
+  - type: { en: "We're going to move next year.", sv: "Vi ska flytta nästa år.", accept: ["Nästa år ska vi flytta.", "Vi flyttar nästa år.", "Nästa år flyttar vi."], note: "Your plan: **ska** + verb." }
+  - speak: { en: "We'll miss you.", sv: "Vi kommer att sakna dig.", accept: ["Vi kommer sakna dig.", "Vi kommer att sakna er.", "Vi kommer sakna er."], note: "*Wir werden dich vermissen* – **kommer att**." }
+  - read: { sv: "Du kommer att gilla henne.", en: "You'll like her.", de: "Du wirst sie mögen." }
+  - listen: { sv: "Det kommer att bli kul!", en: "It's going to be fun!", de: "Das wird Spaß machen!" }
+  - type: { en: "What are you going to do tomorrow?", sv: "Vad ska du göra imorgon?", accept: ["Vad ska ni göra imorgon?", "Vad gör du imorgon?", "Vad gör ni imorgon?", "Vad ska du göra i morgon?", "Vad ska ni göra i morgon?", "Vad gör du i morgon?", "Vad gör ni i morgon?"], note: "A plan: **ska** – *Was hast du morgen vor?*" }
+  - speak: { en: "She's going to start a new job.", sv: "Hon ska börja ett nytt jobb.", accept: ["Hon ska börja på ett nytt jobb.", "Hon börjar ett nytt jobb.", "Hon börjar på ett nytt jobb."], note: "**jobb** is an ett-word: **ett nytt jobb**." }
+  - read: { sv: "Det kommer att kosta mycket.", en: "It's going to cost a lot.", de: "Das wird viel kosten." }
+  - listen: { sv: "Vi ska träffa några vänner i kväll.", en: "We're going to meet some friends tonight.", de: "Wir treffen heute Abend ein paar Freunde." }
+  - type: { en: "Tomorrow we're leaving.", cue: "Start with **imorgon**.", sv: "Imorgon åker vi.", accept: ["I morgon åker vi.", "Imorgon ska vi åka.", "I morgon ska vi åka."], note: "Time word in seat 1 – the verb next, as always." }
+  - speak: { en: "Next year we're moving.", cue: "Start with **nästa år**.", sv: "Nästa år flyttar vi.", accept: ["Nästa år ska vi flytta."] }
+  - read: { sv: "Jag ringer dig i kväll.", en: "I'll call you tonight.", de: "Ich rufe dich heute Abend an.", note: "No *will* needed – like German." }
+  - listen: { sv: "Nästa vecka börjar jag ett nytt jobb.", en: "Next week I'm starting a new job.", de: "Nächste Woche fange ich einen neuen Job an." }
+  - type: { en: "It's going to be a long day.", sv: "Det blir en lång dag.", accept: ["Det kommer att bli en lång dag.", "Det kommer bli en lång dag."], note: "*Das wird ein langer Tag* – **blir**." }
+  - speak: { en: "I'll be thirty this year.", sv: "Jag blir trettio i år.", accept: ["I år blir jag trettio.", "Jag blir 30 i år.", "I år blir jag 30."], note: "*Ich werde dreißig* – **blir**, like *werde*." }
+  - read: { sv: "Vad ska du bli när du blir stor?", en: "What do you want to be when you grow up?", de: "Was willst du werden, wenn du groß bist?", note: "Literally *What shall you become when you become big?*" }
+  - listen: { sv: "Barnen blir trötta.", en: "The children are getting tired.", de: "Die Kinder werden müde." }
+  - type: { en: "It'll go fine.", sv: "Det kommer att gå bra.", accept: ["Det kommer gå bra.", "Det går bra."], note: "*Es wird gut gehen* – **kommer att gå**, never *blir gå*." }
+  - speak: { en: "I'm going to drive.", cue: "Think *Ich werde fahren*.", sv: "Jag ska köra.", accept: ["Jag kommer att köra.", "Jag kommer köra.", "Jag kör."], note: "*werde fahren* → **ska köra**. Never *blir köra*." }
+  - type: { en: "It won't be easy.", sv: "Det kommer inte att bli lätt.", accept: ["Det kommer inte bli lätt.", "Det blir inte lätt."], note: "*won't* = **kommer inte att**." }
+  - speak: { en: "He'll never understand that.", sv: "Han kommer aldrig att förstå det.", accept: ["Han kommer aldrig förstå det.", "Det kommer han aldrig att förstå.", "Det kommer han aldrig förstå."], note: "**aldrig** sits where **inte** sits." }
+  - read: { sv: "Kommer du att vara hemma i kväll?", en: "Will you be home tonight?", de: "Wirst du heute Abend zu Hause sein?" }
+  - listen: { sv: "Det kommer inte att ta lång tid.", en: "It won't take long.", de: "Es wird nicht lange dauern." }
+  - type: { en: "We're going to win!", sv: "Vi kommer att vinna!", accept: ["Vi kommer vinna!", "Vi ska vinna!"], note: "Forecast: **kommer att**. Determined: **ska** works too." }
+  - speak: { en: "Are you going to call her?", sv: "Ska du ringa henne?", accept: ["Ska ni ringa henne?", "Ska du ringa till henne?", "Ska ni ringa till henne?"], note: "Your plan? **ska** – first in the question." }
+  - listen: { sv: "Det blir svårt, men det kommer att gå.", en: "It'll be hard, but it'll work out.", de: "Es wird schwer, aber es wird schon gehen." }
+
+patterns:
+  - id: future
+    title: "The future: ska, kommer att, present"
+    md: "Plan: **ska** resa · forecast: **kommer att** bli · time word + present: jobbar imorgon · state: **blir**."
+    sentences:
+      - { sv: "Jag ska resa till @name:Italien.", en: "I'm going to travel to Italy.", accept: ["Jag ska åka till @name:Italien.", "Jag reser till @name:Italien.", "Jag åker till @name:Italien."] }
+      - { sv: "Vi ska flytta nästa år.", en: "We're going to move next year.", accept: ["Nästa år ska vi flytta.", "Vi flyttar nästa år.", "Nästa år flyttar vi."] }
+      - { sv: "Vad ska du göra imorgon?", en: "What are you going to do tomorrow?", accept: ["Vad ska ni göra imorgon?", "Vad gör du imorgon?", "Vad gör ni imorgon?", "Vad ska du göra i morgon?", "Vad ska ni göra i morgon?", "Vad gör du i morgon?", "Vad gör ni i morgon?"] }
+      - { sv: "Hon ska börja ett nytt jobb.", en: "She's going to start a new job.", accept: ["Hon ska börja på ett nytt jobb.", "Hon börjar ett nytt jobb.", "Hon börjar på ett nytt jobb."] }
+      - { sv: "Det kommer att bli bra.", en: "It's going to be fine.", accept: ["Det kommer bli bra.", "Det blir bra."] }
+      - { sv: "Du kommer att gilla henne.", en: "You'll like her.", accept: ["Du kommer gilla henne.", "Ni kommer att gilla henne.", "Ni kommer gilla henne."] }
+      - { sv: "Det kommer att ta tid.", en: "It'll take time.", accept: ["Det kommer ta tid.", "Det tar tid."] }
+      - { sv: "Vi kommer att sakna dig.", en: "We'll miss you.", accept: ["Vi kommer sakna dig.", "Vi kommer att sakna er.", "Vi kommer sakna er."] }
+      - { sv: "Det kommer inte att fungera.", en: "That won't work.", accept: ["Det kommer inte fungera.", "Det där kommer inte att fungera.", "Det där kommer inte fungera."] }
+      - { sv: "Han kommer aldrig att förstå det.", en: "He'll never understand that.", accept: ["Han kommer aldrig förstå det.", "Det kommer han aldrig att förstå.", "Det kommer han aldrig förstå."] }
+      - { sv: "Kommer det att gå bra?", en: "Will it go well?", accept: ["Kommer det gå bra?"] }
+      - { sv: "Jag jobbar imorgon.", en: "I'm working tomorrow.", accept: ["Jag arbetar imorgon.", "Imorgon jobbar jag.", "Imorgon arbetar jag.", "Jag ska jobba imorgon.", "Jag jobbar i morgon.", "Jag arbetar i morgon.", "I morgon jobbar jag."] }
+      - { sv: "Vi åker på fredag.", en: "We're leaving on Friday.", accept: ["På fredag åker vi.", "Vi ska åka på fredag.", "På fredag ska vi åka."] }
+      - { sv: "Jag ringer dig i kväll.", en: "I'll call you tonight.", accept: ["Jag ska ringa dig i kväll.", "I kväll ringer jag dig.", "Jag ringer er i kväll.", "Jag ska ringa er i kväll.", "Jag ringer dig i+kväll.", "Jag ska ringa dig i+kväll."] }
+      - { sv: "Vänta, jag hjälper dig!", en: "Wait, I'll help you!", accept: ["Vänta, jag ska hjälpa dig!", "Vänta, jag hjälper er!", "Vänta, jag ska hjälpa er!"] }
+      - { sv: "Det blir en lång dag.", en: "It's going to be a long day.", accept: ["Det kommer att bli en lång dag.", "Det kommer bli en lång dag."] }
+      - { sv: "Jag blir trettio i år.", en: "I'll be thirty this year.", accept: ["I år blir jag trettio.", "Jag blir 30 i år.", "I år blir jag 30."] }
+      - { sv: "Det blir svårt.", en: "That's going to be hard.", accept: ["Det kommer att bli svårt.", "Det kommer bli svårt."] }
+      - { sv: "Jag ska åka hem.", en: "I'm going to go home.", accept: ["Jag ska gå hem.", "Jag kommer att åka hem.", "Jag kommer åka hem.", "Jag åker hem.", "Jag går hem."] }
+      - { sv: "Vi kommer att vinna!", en: "We're going to win!", accept: ["Vi kommer vinna!", "Vi ska vinna!"] }
+
+addSentences:
+  v2-inversion:
+    - { sv: "Nästa år flyttar vi.", en: "Next year we're moving.", accept: ["Nästa år ska vi flytta."] }
+    - { sv: "Imorgon åker vi.", en: "Tomorrow we're leaving.", accept: ["I morgon åker vi.", "Imorgon ska vi åka.", "I morgon ska vi åka."] }

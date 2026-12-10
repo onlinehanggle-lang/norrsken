@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M32 60V168M224 60V168" stroke="#8A5A2A" stroke-width="10"/>
+<path d="M32 60V168M224 60V168" stroke="#C98B4A" stroke-width="4"/>
+<path d="M38 30H218L232 60H24Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M62 30H86L84 60H56ZM110 30H134L136 60H110ZM158 30H182L188 60H164ZM206 30H218L232 60H212Z" fill="#FF6B81"/>
+<path d="M24 60q13 14 26 0t26 0t26 0t26 0t26 0t26 0t26 0t26 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<g transform="translate(25.6 20.8) scale(.8)" stroke-width="3.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 126h0M141 126h0" stroke="#1B1F3B" stroke-width="10.5"/>
+<path d="M117 123.5h0M143 123.5h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M108 110q6-5 12-2M136 108q6-3 12 2" stroke="#8F3A1C"/>
+<path d="M114 138q14 20 28 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="3.2"/>
+<circle cx="102" cy="137" r="5" fill="#F38BC2" opacity=".5"/>
+<circle cx="154" cy="137" r="5" fill="#F38BC2" opacity=".5"/>
+</g>
+<path d="M38 134H62L59 166H41Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M62 140q9 2 6 14" stroke="#C79A2E"/>
+<path d="M38 134h24" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M200 146H216L214 166H202Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M210 146l6-14" stroke="#FF6B81"/>
+<rect x="20" y="164" width="216" height="11" rx="4" fill="#FFF4E0" stroke="#C9B48F"/>
+<rect x="28" y="175" width="200" height="40" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M30 195H226" stroke="#8A5A2A" stroke-width="2"/>
+<rect x="72" y="150" width="112" height="46" rx="8" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="74" cy="156" r="7.5"/><circle cx="182" cy="156" r="7.5"/></g>
+<path d="M60 128l3 6 6 3-6 3-3 6-3-6-6-3 6-3ZM196 112l3 6 6 3-6 3-3 6-3-6-6-3 6-3Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<text x="128" y="182" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">ÖPPET</text>
+</svg>

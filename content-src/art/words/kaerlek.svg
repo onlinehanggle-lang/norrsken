@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M186 200C152 176 132 152 138 126C144 104 172 100 186 122C200 100 228 104 234 126C240 152 220 176 186 200Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M216 116q10 4 12 14" stroke="#FFFFFF" stroke-width="5"/>
+<g transform="translate(-28.4 47.6) scale(.8)" stroke-width="3.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 156V214" stroke="#2A86B5"/>
+<path d="M120 178h0M120 196h0" stroke="#FFFFFF" stroke-width="6"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M116 125q12-6 24 0" stroke="#7680A8"/>
+<path d="M121 106h0M143 106h0" stroke="#1B1F3B" stroke-width="7.5"/>
+<path d="M110 99q7-2 13 1M133 92q7-5 13-1" stroke="#7680A8"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.5"/>
+<g fill="#C98B4A" stroke="#8A5A2A">
+<path d="M104 88Q82 86 76 100Q92 96 104 98ZM152 88Q174 86 182 100Q164 96 152 98Z"/>
+<path d="M97 95Q95 62 128 62Q161 62 159 95Z"/>
+</g>
+<path d="M112 68V94M128 62V94M144 68V94M98 80H158" stroke="#8A5A2A" stroke-width="2.4"/>
+<circle cx="128" cy="62" r="4" fill="#8A5A2A" stroke="#5E3A22" stroke-width="2.4"/>
+</g>
+<path d="M96 182Q114 176 122 160" stroke="#2A86B5" stroke-width="13"/>
+<path d="M96 182Q114 176 122 160" stroke="#5BC8F5" stroke-width="7"/>
+<path d="M122 160L138 142" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M122 160L138 142" stroke="#C98B4A" stroke-width="4"/>
+<circle cx="152" cy="127" r="20" fill="#FFFFFF" fill-opacity=".35" stroke="#7680A8" stroke-width="5"/>
+<path d="M140 122q3-9 12-10" stroke="#FFFFFF" stroke-width="3"/>
+<circle cx="123" cy="158" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<path d="M28 14H210Q224 14 224 28V40Q224 54 210 54H82L70 76L68 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="119" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Kärlek, Watson!</text>
+</svg>

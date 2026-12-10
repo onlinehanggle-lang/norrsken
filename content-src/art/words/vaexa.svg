@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="30" y="26" width="24" height="190" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M35 196h14M35 178h14M35 160h14" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M26 130h32M26 93h32" stroke="#FF6B81" stroke-width="4"/>
+<path d="M78 126V102M70 110l8-8 8 8" stroke="#3A8A45" stroke-width="9"/>
+<path d="M78 126V102M70 110l8-8 8 8" stroke="#6BCB77" stroke-width="4"/>
+<path d="M176 190Q214 178 212 126" stroke="#B5835A" stroke-width="14"/>
+<path d="M176 190Q214 178 212 126" stroke="#F6CFA8" stroke-width="8"/>
+<circle cx="212" cy="118" r="9" fill="#F6CFA8" stroke="#B5835A"/>
+<g transform="translate(32.2 22.1) scale(.92)" stroke-width="3.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M107 128q8-8 16 0M133 128q8-8 16 0" stroke="#1B1F3B"/>
+<path d="M112 140q16 20 32 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M102 138h0M154 138h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<rect x="56" y="87" width="110" height="10" rx="2" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M68 87v4M80 87v4M92 87v4M104 87v4M116 87v4M128 87v4M140 87v4M152 87v4" stroke="#C79A2E" stroke-width="2"/>
+<path d="M100 160l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5ZM228 90l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M84 14H230Q242 14 242 26V40Q242 52 230 52H164L152 72L150 52H84Q72 52 72 40V26Q72 14 84 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="157" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Gewachsen!</text>
+</svg>

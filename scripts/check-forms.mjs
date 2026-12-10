@@ -30,9 +30,10 @@ const split = (v) =>
 const RARE_BUT_RIGHT = new Set([
   'svenskan', 'svenskor', 'svenskorna', 'kronorna', 'brukat', 'arbetena', 'turerna', 'rätterna',
   'måndagarna', 'tisdagarna', 'onsdagarna', 'torsdagarna', 'fredagarna', 'kvartar', 'kvartarna',
+  'mints', 'hjärtana', 'ledset', 'samhällena', 'situationerna', 'tv:n', 'tv:ar', 'tv:arna', 'tv-apparaterna',
 ]);
 // Adjectives that never take -t or -a.
-const INDECLINABLE = new Set(['bra', 'udda', 'extra', 'olika', 'nära', 'enda', 'nästa', 'sista', 'fel']);
+const INDECLINABLE = new Set(['bra', 'udda', 'extra', 'olika', 'nära', 'enda', 'nästa', 'sista', 'fel', 'förra', 'kul', 'vidare']);
 
 let issues = 0;
 for (const L of levels) {
@@ -53,14 +54,19 @@ for (const L of levels) {
     const f = w.forms ?? {};
     const lemma = w.lemma.toLowerCase();
     if (w.pos === 'verb' && w.cls === 'v1') {
-      // -s verbs (hoppas – hoppades – hoppats) keep the -s in every form.
-      const s = /as$/.test(lemma) ? 's' : '';
-      const base = s ? lemma.slice(0, -1) : lemma;
+      // Multi-word verbs (visa sig) inflect their first word; -s verbs (hoppas – hoppades – hoppats)
+      // keep the -s in every form.
+      const [head, ...restWords] = lemma.split(' ');
+      const rest = restWords.length ? ` ${restWords.join(' ')}` : '';
+      const s = /as$/.test(head) ? 's' : '';
+      const base = s ? head.slice(0, -1) : head;
       const stem = base.replace(/a$/, '');
-      const pres = s ? lemma : `${lemma}r`;
+      const pres = `${s ? head : `${head}r`}${rest}`;
+      const pret = `${stem}ade${s}${rest}`;
+      const sup = `${stem}at${s}${rest}`;
       if (f.pres && f.pres !== pres) problems.push(`v1 present should be ${pres}, got ${f.pres}`);
-      if (f.pret && f.pret !== `${stem}ade${s}`) problems.push(`v1 past should be ${stem}ade${s}, got ${f.pret}`);
-      if (f.sup && f.sup !== `${stem}at${s}`) problems.push(`v1 supine should be ${stem}at${s}, got ${f.sup}`);
+      if (f.pret && f.pret !== pret) problems.push(`v1 past should be ${pret}, got ${f.pret}`);
+      if (f.sup && f.sup !== sup) problems.push(`v1 supine should be ${sup}, got ${f.sup}`);
     }
     if (w.pos === 'noun' && w.gender === 'ett' && f.sgDef && !/t$/.test(split(f.sgDef)[0])) problems.push(`ett-noun definite "${f.sgDef}" should end in -t`);
     if (w.pos === 'noun' && w.gender === 'en' && f.sgDef && !/n$/.test(split(f.sgDef)[0])) problems.push(`en-noun definite "${f.sgDef}" should end in -n`);

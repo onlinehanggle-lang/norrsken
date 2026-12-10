@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M38 176V212M218 176V212" stroke="#8A5A2A" stroke-width="12"/>
+<path d="M38 176V212M218 176V212" stroke="#C98B4A" stroke-width="6"/>
+<g transform="translate(8.5 9.8) scale(.84)" stroke-width="3.6">
+<path d="M96 192Q94 172 128 166Q162 172 160 192Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M104 94L100 62L116 76L128 54L140 76L156 62L152 94Q128 100 104 94Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M116 86h0" stroke="#FF6B81" stroke-width="7"/>
+<path d="M140 86h0" stroke="#3DDBB0" stroke-width="7"/>
+<path d="M104 112l15 6M152 112l-15 6" stroke="#8F3A1C" stroke-width="4"/>
+<path d="M115 126v2M141 126v2" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M112 140q16 20 32 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M102 138h0M154 138h0" stroke="#F38BC2" stroke-width="10" opacity=".55"/>
+</g>
+<path d="M96 158L74 140L66 110M138 158L166 128L180 158" stroke="#B5835A" stroke-width="13"/>
+<path d="M96 158L74 140L66 110M138 158L166 128L180 158" stroke="#F6CFA8" stroke-width="7"/>
+<path d="M65 100V86" stroke="#B5835A" stroke-width="8"/>
+<path d="M65 100V86" stroke="#F6CFA8" stroke-width="3"/>
+<circle cx="65" cy="106" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
+<rect x="20" y="162" width="216" height="14" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
+<circle cx="181" cy="158" r="9" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M196 146l9-8M200 160h13M196 174l9 7M166 140l-5-8" stroke="#FFD66B" stroke-width="4"/>
+<g transform="rotate(14 222 126)">
+<path d="M210 112h22v20q0 6-6 6h-10q-6 0-6-6Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M232 117q8 0 8 7t-8 7" stroke="#B83A50" stroke-width="4"/>
+</g>
+<path d="M214 148l-2 6M226 148v6" stroke="#B8C0E0" stroke-width="3"/>
+<path d="M40 12H216Q230 12 230 26V36Q230 50 216 50H164L154 66L148 50H40Q26 50 26 36V26Q26 12 40 12Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Jag bestämmer!</text>
+</svg>

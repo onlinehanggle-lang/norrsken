@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".3"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="40" y="66" width="176" height="112" rx="4" fill="#FFFFFF" stroke="#AEB6D9"/>
+<rect x="50" y="76" width="156" height="92" fill="#B8C0E0" stroke="#AEB6D9"/>
+<path d="M62 84h0M84 94h0M104 82h0M150 82h0M168 92h0M196 84h0M116 100h0M142 98h0M120 140h0M138 150h0" stroke="#FFFFFF" stroke-width="5"/>
+<path d="M50 126Q84 110 118 124T186 118Q198 116 206 120V168H50Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M58 128l14-36 14 36ZM88 124l10-28 10 28Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g fill="#FFFFFF" stroke="#AEB6D9"><circle cx="182" cy="130" r="11"/><circle cx="182" cy="112" r="8"/></g>
+<path d="M182 113h7" stroke="#D9653B" stroke-width="3"/>
+<path d="M179 109h0M185 109h0" stroke="#1B1F3B" stroke-width="3"/>
+<path d="M128 76V168" stroke="#FFFFFF" stroke-width="5"/>
+<rect x="16" y="56" width="224" height="8" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
+<g fill="#F38BC2" stroke="#B0538A"><path d="M18 62H54Q44 118 60 196H18Z"/><path d="M238 62H202Q212 118 196 196H238Z"/></g>
+<path d="M30 68Q26 130 32 194M42 68Q36 130 46 194M226 68Q230 130 224 194M214 68Q220 130 210 194" stroke="#B0538A" stroke-width="2"/>
+<path d="M110 200Q78 196 58 160M146 200Q178 196 198 160" stroke="#B5835A" stroke-width="13"/>
+<path d="M110 200Q78 196 58 160M146 200Q178 196 198 160" stroke="#F6CFA8" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="57" cy="155" r="7"/><circle cx="199" cy="155" r="7"/></g>
+<g transform="translate(48.6 86.3) scale(.62)" stroke-width="4.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 122v6M141 122v6" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M117 120h0M143 120h0" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M112 140q16 22 32 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M102 138h0M154 138h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+</g>
+<path d="M56 14H200Q212 14 212 26V38Q212 50 200 50H136L124 62L122 50H56Q44 50 44 38V26Q44 14 56 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Alles weiß!</text>
+</svg>

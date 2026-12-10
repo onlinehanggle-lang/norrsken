@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M34 98Q92 94 112 146Q130 196 218 200" stroke="#2A86B5" stroke-width="34"/>
+<path d="M34 98Q92 94 112 146Q130 196 218 200" stroke="#5BC8F5" stroke-width="26"/>
+<path d="M34 98Q92 94 112 146Q130 196 218 200" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="12 14"/>
+<path d="M120 174L152 188M130 176L160 194" stroke="#B5835A" stroke-width="13"/>
+<path d="M120 174L152 188M130 176L160 194" stroke="#F6CFA8" stroke-width="7.5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="155" cy="189" r="6"/><circle cx="163" cy="196" r="6"/></g>
+<path d="M110 154Q98 140 92 118M142 154Q154 140 160 118" stroke="#B5835A" stroke-width="13"/>
+<path d="M110 154Q98 140 92 118M142 154Q154 140 160 118" stroke="#F6CFA8" stroke-width="7.5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="91" cy="113" r="7"/><circle cx="161" cy="113" r="7"/></g>
+<g transform="translate(46.6 43.1) scale(.62)" stroke-width="4.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118c-1-26 17-34 35-34s36 8 35 34c-7-14-19-18-35-18s-28 4-35 18z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M107 128q8-9 16 0M133 128q8-9 16 0" stroke="#1B1F3B"/>
+<path d="M110 138q18 26 36 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#F38BC2" opacity=".5"><circle cx="102" cy="138" r="5"/><circle cx="154" cy="138" r="5"/></g>
+</g>
+<path d="M76 110q5 8 0 12q-5-4 0-12ZM180 128q5 8 0 12q-5-4 0-12ZM190 156q5 8 0 12q-5-4 0-12ZM226 176q5 8 0 12q-5-4 0-12ZM236 196q4 6 0 10q-4-4 0-10Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<path d="M54 14H226Q240 14 240 28V42Q240 56 226 56H134L124 76L114 56H54Q40 56 40 42V28Q40 14 54 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="140" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Cool! Så kul!</text>
+</svg>

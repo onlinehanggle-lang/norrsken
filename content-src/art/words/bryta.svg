@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M136 40L104 196H200L166 40Z" fill="#FFF4E0" opacity=".12"/>
+<rect x="14" y="196" width="228" height="18" rx="2" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M14 62Q42 64 48 108Q38 156 52 196H14ZM242 62Q220 64 216 108Q224 156 214 196H242Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M28 70Q34 130 30 194M230 70Q224 130 228 194" stroke="#B83A50" stroke-width="2"/>
+<path d="M132 124L113 194" stroke="#8A5A2A" stroke-width="7"/>
+<path d="M132 124L113 194" stroke="#C98B4A" stroke-width="3"/>
+<path d="M144 164V192" stroke="#B5835A" stroke-width="11"/>
+<path d="M144 164V192" stroke="#F6CFA8" stroke-width="5"/>
+<ellipse cx="141" cy="195" rx="8" ry="4.5" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M158 164L191 182" stroke="#AEB6D9" stroke-width="21"/>
+<path d="M158 164L191 182" stroke="#FFFFFF" stroke-width="15"/>
+<path d="M175 163l3 7-6 3 3 8" stroke="#FF6B81" stroke-width="2.5"/>
+<circle cx="198" cy="186" r="5" fill="#F6CFA8" stroke="#B5835A" stroke-width="2"/>
+<path d="M204 172l6-4M207 183h6M203 194l5 4" stroke="#FFD66B"/>
+<rect x="145" y="104" width="10" height="14" rx="4" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M134 158Q132 122 150 116Q168 122 166 158Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<ellipse cx="150" cy="158" rx="28" ry="8" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M126 121l12 5" stroke="#8A5A2A" stroke-width="7"/>
+<path d="M139 124Q128 136 124 150M161 124Q176 116 178 98" stroke="#1E8F70" stroke-width="11"/>
+<path d="M139 124Q128 136 124 150M161 124Q176 116 178 98" stroke="#3DDBB0" stroke-width="5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="123" cy="152" r="5.5"/><circle cx="179" cy="94" r="5.5"/></g>
+<g transform="translate(70.6 23.8) scale(.62)" stroke-width="4.8">
+<path d="M92 118C88 72 114 60 128 60S170 72 164 118L166 140Q150 142 146 128H110Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76S158 86 158 102C148 92 136 90 124 92S104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M117 111h0M139 111h0" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M110 102l10-4M146 102l-10-4" stroke="#B08F2E"/>
+<path d="M117 124q5-4 11 0t11 0" stroke="#B5835A"/>
+<g fill="#F38BC2" opacity=".45"><circle cx="107" cy="120" r="5"/><circle cx="149" cy="120" r="5"/></g>
+</g>
+<path d="M172 70q5 8 0 11q-5-3 0-11Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M44 146Q60 146 70 140" stroke="#5A47B8" stroke-width="13"/>
+<path d="M44 146Q60 146 70 140" stroke="#8E7CF0" stroke-width="7"/>
+<path d="M74 130v-8" stroke="#9A6A40" stroke-width="8"/>
+<path d="M74 130v-8" stroke="#D9A273" stroke-width="3"/>
+<circle cx="74" cy="136" r="6.5" fill="#D9A273" stroke="#9A6A40"/>
+<g transform="translate(-12 59) scale(.5)" stroke-width="6">
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70S162 84 159 102C152 92 140 88 126 88S104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M112 112q5-6 10 0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M141 112h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M116 122q12 14 24 0Z" fill="#FFFFFF" stroke="#5E3A22" stroke-width="5"/>
+</g>
+</g>
+<g stroke-linejoin="round">
+<path d="M28 14H188Q202 14 202 28V42Q202 56 188 56H60L46 80L44 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="108" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Break a leg!</text>
+</g>
+</svg>

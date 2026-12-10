@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M212 66L238 56V220L212 210Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M216 120L234 114M216 170L234 166" stroke="#AEB6D9"/>
+<rect x="118" y="62" width="94" height="150" rx="8" fill="#FFFFFF" stroke="#AEB6D9"/>
+<rect x="126" y="70" width="78" height="134" rx="4" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M126 104H204M126 162H204" stroke="#C9B48F"/>
+<path d="M134 100H162V82Z" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="186" cy="91" r="9" fill="#6BCB77" stroke="#3A8A45"/>
+<rect x="176" y="174" width="20" height="28" rx="4" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M151 160V136Q151 128 158 124V116H170V124Q177 128 177 136V160Z" fill="#3B2A20" stroke="#22160F"/>
+<rect x="157" y="108" width="14" height="8" rx="2" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<rect x="151" y="138" width="26" height="12" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M155 144q4-3 9 0t9 0" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M186 124l5-5M190 138h7M184 152l5 4" stroke="#FFD66B"/>
+<g transform="rotate(8 72 214) translate(-25.3 51.4) scale(.76)" stroke-width="3.9">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" fill="none" stroke="#5A47B8"/>
+<path d="M120 170V188M136 170V188" stroke="#FFFFFF"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<g fill="#FFFFFF" stroke="#9A6A40" stroke-width="3.2"><circle cx="116" cy="111" r="7.5"/><circle cx="140" cy="111" r="7.5"/></g>
+<path d="M119 111h0M143 111h0" stroke="#1B1F3B" stroke-width="7.5"/>
+<path d="M107 96q6-6 13-4M134 92q7-2 13 4" fill="none" stroke="#22160F"/>
+<path d="M116 124q12 14 24 0Z" fill="#FFFFFF" stroke="#5E3A22"/>
+</g>
+<path d="M108 180Q130 166 138 142" fill="none" stroke="#5A47B8" stroke-width="15"/>
+<path d="M108 180Q130 166 138 142" fill="none" stroke="#8E7CF0" stroke-width="9"/>
+<path d="M141 134l6-8" stroke="#9A6A40" stroke-width="9"/>
+<path d="M141 134l6-8" stroke="#D9A273" stroke-width="4"/>
+<circle cx="139" cy="138" r="7.5" fill="#D9A273" stroke="#9A6A40"/>
+</g>
+<path d="M28 14H192Q206 14 206 28V40Q206 54 192 54H96L82 78L78 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="110" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Kolla – Cola!</text>
+</svg>

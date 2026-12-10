@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="132" cy="221" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="186" y="76" width="48" height="48" rx="10" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="210" cy="100" r="16" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M203 100h0M217 100h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M106 214Q106 190 118 180H152Q164 190 164 214Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<g transform="translate(41.7 42.4) scale(.76) rotate(15 128 135)" stroke-width="3.9">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M116 76l-5-12M128 74V60M140 76l5-12" stroke="#8A5A2A"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M120 196C118 214 138 214 136 196"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 156v4M139 156v4" stroke="#1B1F3B" stroke-width="10"/>
+<g fill="#FFFFFF" stroke="#C9B48F"><circle cx="115" cy="108" r="10"/><circle cx="141" cy="108" r="10"/></g>
+<path d="M115 108h0M141 108h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M114 170q14 24 28 0Z" fill="#FF6B81" stroke="#5E3A22"/>
+<path d="M118 172h20" stroke="#FFFFFF" stroke-width="3.9"/>
+</g>
+<path d="M201 91l2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M176 66l9 9-6 2 9 9M232 60l-9 6 5 3-9 6M230 134l-5 9 6 0-5 9M90 104l-12-4M86 128h-13M92 150l-12 5M178 126l9 4M168 146l9 6" stroke="#FFD66B"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M28 14H152Q166 14 166 28V44Q166 58 152 58H94L80 78L78 58H28Q14 58 14 44V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="90" y="46" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Kontakt!</text>
+</g>
+</svg>

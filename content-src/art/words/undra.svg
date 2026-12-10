@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M24 50l2 5 5 2-5 2-2 5-2-5-5-2 5-2ZM228 26l3 7 7 3-7 3-3 7-3-7-7-3 7-3ZM226 100l2 5 5 2-5 2-2 5-2-5-5-2 5-2ZM150 124l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M118 122h0M196 110h0M30 104h0M236 66h0" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M14 214Q14 190 44 184Q128 176 212 184Q242 190 242 214Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M30 186l4-9 3 8M132 180l3-8 3 8" stroke="#3A8A45"/>
+<path d="M104 164L98 132L76 150" stroke="#B5835A" stroke-width="13"/>
+<path d="M104 164L98 132L76 150" stroke="#F6CFA8" stroke-width="7"/>
+<path d="M160 182L188 150L204 182M162 178L190 150L222 158" stroke="#1B1F3B" stroke-width="17"/>
+<path d="M160 182L188 150L204 182M162 178L190 150L222 158" stroke="#2A3366" stroke-width="11"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="210" cy="184" rx="11" ry="7"/><ellipse cx="228" cy="160" rx="10" ry="7" transform="rotate(-20 228 160)"/></g>
+<path d="M88 180Q86 160 104 158Q134 154 160 160Q174 164 172 178Q170 192 156 192H100Q88 192 88 180Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M106 170Q120 182 136 174" stroke="#B5835A" stroke-width="13"/>
+<path d="M106 170Q120 182 136 174" stroke="#F6CFA8" stroke-width="7"/>
+<circle cx="139" cy="172" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+<g transform="translate(68 166) rotate(-75) scale(.7) translate(-128 -124)" stroke-width="4.3">
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M119 128v1M145 128v1" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M121 125h0M147 125h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M120 144q8 6 16 0" stroke="#B83A50" stroke-width="3.5"/>
+<path d="M104 138h0M152 138h0" stroke="#F38BC2" stroke-width="10" opacity=".55"/>
+</g>
+<path d="M58 46Q60 26 84 30Q96 14 120 22Q140 10 160 24Q186 18 192 40Q214 46 206 66Q212 90 184 90Q172 104 148 96Q128 106 108 96Q90 106 74 94Q46 98 48 76Q32 62 58 46Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="78" cy="112" r="7" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="70" cy="129" r="4.5" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="126" y="69" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">I wonder…</text>
+</svg>

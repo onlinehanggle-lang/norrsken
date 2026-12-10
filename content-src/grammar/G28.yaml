@@ -1,0 +1,129 @@
+id: G28
+introduces: []
+intro: "Start with *when, if, because*: the clause is seat 1 – then verb, subject. Like German."
+
+teach:
+  - compare:
+      title: Clause in seat 1
+      big: "Side clause first? **Verb next**, then subject."
+      rows:
+        - { sv: "Jag åt när jag kom hem.", de: "Ich aß, als ich nach Hause kam.", en: "I ate when I got home." }
+        - { sv: "När jag kom hem, åt jag.", de: "Als ich nach Hause kam, **aß ich**.", en: "When I got home, I ate." }
+        - { sv: "Vi kan gå om du vill.", de: "Wir können gehen, wenn du willst.", en: "We can go if you want." }
+        - { sv: "Om du vill, kan vi gå.", de: "Wenn du willst, **können wir** gehen.", en: "If you want, we can go." }
+  - table:
+      title: The seats
+      big: "Seat 1 can hold a whole clause."
+      head: ["1", "2 · verb", "3 · subject", "rest"]
+      rows:
+        - ["[[Idag]]", "[[åt]]", "[[jag]]", "[[hemma]]"]
+        - ["[[När jag kom hem]]", "[[åt]]", "[[jag]]", "–"]
+        - ["[[Om du vill]]", "[[kan]]", "[[vi]]", "[[gå]]"]
+        - ["[[Eftersom det var sent]]", "[[åkte]]", "[[vi]]", "[[hem]]"]
+        - ["[[Innan vi går]]", "[[måste]]", "[[vi]]", "[[äta]]"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "When I got home, I ate.", sv: "När jag kom hem, åt jag.", accept: ["När jag kom hem, så åt jag.", "När jag kom hem, då åt jag."], note: "Clause = seat 1. Then **åt jag** – *aß ich*." }
+        - speak: { en: "If you want, we can go.", sv: "Om du vill, kan vi gå.", accept: ["Om du vill, så kan vi gå.", "Om du vill, då kan vi gå.", "Om ni vill, kan vi gå.", "Om ni vill, så kan vi gå.", "Om ni vill, då kan vi gå."] }
+        - read: { sv: "Eftersom det var sent, åkte vi hem.", en: "Since it was late, we went home.", de: "Da es spät war, fuhren wir nach Hause." }
+        - listen: { sv: "Innan vi går, måste vi äta.", en: "Before we go, we have to eat.", de: "Bevor wir gehen, müssen wir essen." }
+        - type: { en: "When she called, I was at home.", sv: "När hon ringde, var jag hemma.", accept: ["När hon ringde, så var jag hemma.", "När hon ringde, då var jag hemma."], note: "Not *jag var* – the clause took seat 1." }
+
+  - compare:
+      title: Careful, English brain
+      big: "English doesn't flip here. **Follow German.**"
+      md: "Same after [[om]], [[eftersom]], [[medan]], [[innan]]."
+      rows:
+        - { sv: "Om du är trött, kan du sova här.", de: "Wenn du müde bist, **kannst du** hier schlafen.", en: "If you're tired, **you can** sleep here." }
+        - { sv: "Eftersom jag var sjuk, stannade jag hemma.", de: "Da ich krank war, **blieb ich** zu Hause.", en: "Since I was sick, **I stayed** home." }
+        - { sv: "Medan du sov, läste jag.", de: "Während du schliefst, **las ich**.", en: "While you were sleeping, **I read**." }
+        - { sv: "Innan vi åker, måste vi äta.", de: "Bevor wir fahren, **müssen wir** essen.", en: "Before we leave, **we have to** eat." }
+        - { sv: "Om du inte kommer, går jag.", de: "Wenn du nicht kommst, **gehe ich**.", en: "If you don't come, **I'll leave**.", note: "BIFF inside: **inte kommer**." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "Since I was sick, I stayed home.", sv: "Eftersom jag var sjuk, stannade jag hemma.", accept: ["Eftersom jag var sjuk, så stannade jag hemma."], note: "English keeps *I stayed*. Swedish flips: **stannade jag**." }
+        - speak: { en: "While you were sleeping, I read.", sv: "Medan du sov, läste jag.", accept: ["Medan du sov, så läste jag.", "Medan ni sov, läste jag.", "Medan ni sov, så läste jag."] }
+        - type: { en: "If you don't come, I'll leave.", sv: "Om du inte kommer, går jag.", accept: ["Om du inte kommer, så går jag.", "Om du inte kommer, då går jag.", "Om ni inte kommer, går jag.", "Om ni inte kommer, så går jag.", "Om ni inte kommer, då går jag."], note: "**inte kommer** inside – then **går jag**." }
+        - read: { sv: "Om du är trött, kan du sova här.", en: "If you're tired, you can sleep here.", de: "Wenn du müde bist, kannst du hier schlafen." }
+        - listen: { sv: "Medan jag väntade, läste jag en bok.", en: "While I was waiting, I read a book.", de: "Während ich wartete, las ich ein Buch." }
+
+  - compare:
+      title: Question or not?
+      big: "Question: **verb** after [[när]]. Clause: **subject**."
+      md: "[[när]] = *when*: {de:wann}, {de:wenn} or {de:als}."
+      rows:
+        - { sv: "När kommer du?", de: "**Wann** kommst du?", en: "When are you coming?" }
+        - { sv: "När du kommer, äter vi.", de: "**Wenn** du kommst, essen wir.", en: "When you come, we'll eat." }
+        - { sv: "När kom hon hem?", de: "**Wann** kam sie nach Hause?", en: "When did she get home?" }
+        - { sv: "När hon kom hem, åt vi.", de: "**Als** sie nach Hause kam, aßen wir.", en: "When she got home, we ate." }
+  - compare:
+      title: "Spoken: så"
+      big: "Spoken: [[så]] after the clause = {de:dann}."
+      md: "Like {de:dann}, it's followed by the verb: [[så kan vi]]."
+      rows:
+        - { sv: "Om du vill, så kan vi gå.", de: "Wenn du willst, **dann können wir** gehen.", en: "If you want, we can go." }
+        - { sv: "När du är klar, så kan vi äta.", de: "Wenn du fertig bist, **dann können wir** essen.", en: "When you're done, we can eat." }
+        - { sv: "Om det inte går, så ringer jag.", de: "Wenn es nicht geht, **dann rufe ich** an.", en: "If it doesn't work, I'll call." }
+        - { sv: "Jag var trött, så jag gick hem.", de: "Ich war müde, **also** bin ich heimgegangen.", en: "I was tired, **so** I went home.", note: "The other [[så]] (*so*) joins two sentences: no flip." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "When are you coming home?", sv: "När kommer du hem?", accept: ["När kommer ni hem?"], note: "A question: verb right after **när**." }
+        - type: { en: "When you come home, we'll eat.", sv: "När du kommer hem, äter vi.", accept: ["När du kommer hem, så äter vi.", "När du kommer hem, då äter vi.", "När ni kommer hem, äter vi.", "När ni kommer hem, så äter vi.", "När ni kommer hem, då äter vi."], note: "Not a question: **när du kommer**. Then **äter vi**." }
+        - listen: { sv: "Om du vill, så kan vi gå.", en: "If you want, we can go.", de: "Wenn du willst, dann können wir gehen.", note: "**så** ≈ *dann* – the verb still comes next." }
+        - read: { sv: "När du är klar, så kan vi äta.", en: "When you're done, we can eat.", de: "Wenn du fertig bist, dann können wir essen." }
+
+practice:
+  - type: { en: "When I was little, we lived in Berlin.", sv: "När jag var liten, bodde vi i @name:Berlin.", accept: ["När jag var liten, så bodde vi i @name:Berlin.", "När jag var barn, bodde vi i @name:Berlin."], note: "*Als ich klein war, wohnten wir* – same flip." }
+  - speak: { en: "If you have time, you can help me.", sv: "Om du har tid, kan du hjälpa mig.", accept: ["Om du har tid, så kan du hjälpa mig.", "Om du har tid, då kan du hjälpa mig.", "Om ni har tid, kan ni hjälpa mig.", "Om ni har tid, så kan ni hjälpa mig."] }
+  - type: { en: "When she called, I was asleep.", sv: "När hon ringde, sov jag.", accept: ["När hon ringde, så sov jag.", "När hon ringde, då sov jag."], note: "*I was asleep* = just **sov jag**." }
+  - read: { sv: "Om han ringer, är jag inte hemma.", en: "If he calls, I'm not home.", de: "Wenn er anruft, bin ich nicht zu Hause.", note: "Verb, subject, **inte** – as after **idag**." }
+  - listen: { sv: "När vi kom hem, var det sent.", en: "When we got home, it was late.", de: "Als wir nach Hause kamen, war es spät." }
+  - type: { en: "Because it was late, we took the car.", sv: "Eftersom det var sent, tog vi bilen.", accept: ["Eftersom det var sent, så tog vi bilen."], note: "Not *vi tog* – the clause already took seat 1." }
+  - speak: { en: "Before we eat, I have to call Mom.", sv: "Innan vi äter, måste jag ringa mamma.", accept: ["Innan vi äter, så måste jag ringa mamma."] }
+  - read: { sv: "Medan jag jobbade, sov barnen.", en: "While I was working, the children slept.", de: "Während ich arbeitete, schliefen die Kinder.", note: "**barnen** is the subject – it goes after the verb too." }
+  - listen: { sv: "Om du inte vill, behöver du inte komma.", en: "If you don't want to, you don't have to come.", de: "Wenn du nicht willst, musst du nicht kommen." }
+  - type: { en: "If you're sick, you have to stay home.", sv: "Om du är sjuk, måste du stanna hemma.", accept: ["Om du är sjuk, så måste du stanna hemma.", "Om du är sjuk, då måste du stanna hemma.", "Om ni är sjuka, måste ni stanna hemma.", "Om ni är sjuka, så måste ni stanna hemma."] }
+  - speak: { en: "When I'm tired, I sleep.", sv: "När jag är trött, sover jag.", accept: ["När jag är trött, så sover jag.", "När jag är trött, då sover jag."] }
+  - read: { sv: "Eftersom hon inte hade tid, kom hon inte.", en: "Since she didn't have time, she didn't come.", de: "Da sie keine Zeit hatte, kam sie nicht." }
+  - listen: { sv: "Innan jag åker, ringer jag dig.", en: "Before I leave, I'll call you.", de: "Bevor ich fahre, rufe ich dich an." }
+  - type: { en: "While you work, I'll read.", sv: "Medan du jobbar, läser jag.", accept: ["Medan du arbetar, läser jag.", "Medan du jobbar, så läser jag.", "Medan du arbetar, så läser jag.", "Medan ni jobbar, läser jag.", "Medan ni arbetar, läser jag."] }
+  - speak: { en: "Since I didn't have any money, I stayed home.", sv: "Eftersom jag inte hade några pengar, stannade jag hemma.", accept: ["Eftersom jag inte hade pengar, stannade jag hemma.", "Eftersom jag inte hade några pengar, så stannade jag hemma.", "Eftersom jag inte hade pengar, så stannade jag hemma."], note: "BIFF inside: **inte hade**. Then **stannade jag**." }
+  - read: { sv: "När barnen sover, är det lugnt här.", en: "When the children are asleep, it's quiet here.", de: "Wenn die Kinder schlafen, ist es hier ruhig." }
+  - listen: { sv: "Om du vill, kan du komma med.", en: "If you want, you can come along.", de: "Wenn du willst, kannst du mitkommen." }
+  - listen: { sv: "När jag såg honom, blev jag glad.", en: "When I saw him, I was happy.", de: "Als ich ihn sah, freute ich mich." }
+  - speak: { en: "When I was a child, I read a lot.", sv: "När jag var barn, läste jag mycket.", accept: ["När jag var barn, så läste jag mycket.", "När jag var liten, läste jag mycket.", "När jag var liten, så läste jag mycket."] }
+  - read: { sv: "Om du har frågor, kan du ringa mig.", en: "If you have questions, you can call me.", de: "Wenn du Fragen hast, kannst du mich anrufen." }
+  - type: { en: "Before I go, I have to eat.", sv: "Innan jag går, måste jag äta.", accept: ["Innan jag går, så måste jag äta.", "Innan jag åker, måste jag äta.", "Innan jag åker, så måste jag äta."] }
+  - read: { sv: "Om du inte förstår, kan jag förklara.", en: "If you don't understand, I can explain.", de: "Wenn du es nicht verstehst, kann ich es erklären." }
+  - listen: { sv: "Medan vi åt, pratade vi om resan.", en: "While we were eating, we talked about the trip.", de: "Während wir aßen, sprachen wir über die Reise." }
+  - speak: { en: "If it's too late, I'll take the car.", sv: "Om det är för sent, tar jag bilen.", accept: ["Om det är för sent, så tar jag bilen.", "Om det är för sent, då tar jag bilen."] }
+  - type: { en: "When we got home, the children were asleep.", sv: "När vi kom hem, sov barnen.", accept: ["När vi kom hem, så sov barnen.", "När vi kom hem, då sov barnen."], note: "The subject **barnen** goes after the verb, too." }
+
+patterns:
+  - id: sub-first
+    title: "Side clause first: När jag kom hem, åt jag"
+    md: "The side clause fills seat 1 – then **verb**, then subject: Om du vill, **kan vi** gå. English doesn't flip – German does."
+    sentences:
+      - { sv: "När jag kom hem, åt jag.", en: "When I got home, I ate.", accept: ["När jag kom hem, så åt jag.", "När jag kom hem, då åt jag."] }
+      - { sv: "Om du vill, kan vi gå.", en: "If you want, we can go.", accept: ["Om du vill, så kan vi gå.", "Om du vill, då kan vi gå.", "Om ni vill, kan vi gå.", "Om ni vill, så kan vi gå.", "Om ni vill, då kan vi gå."] }
+      - { sv: "Eftersom det var sent, åkte vi hem.", en: "Since it was late, we went home.", accept: ["Eftersom det var sent, så åkte vi hem.", "Eftersom det var sent, gick vi hem.", "Eftersom det var sent, så gick vi hem."] }
+      - { sv: "Innan vi går, måste vi äta.", en: "Before we go, we have to eat.", accept: ["Innan vi går, så måste vi äta.", "Innan vi åker, måste vi äta.", "Innan vi åker, så måste vi äta."] }
+      - { sv: "Medan du sov, läste jag.", en: "While you were sleeping, I read.", accept: ["Medan du sov, så läste jag.", "Medan ni sov, läste jag.", "Medan ni sov, så läste jag."] }
+      - { sv: "Om du är trött, kan du sova här.", en: "If you're tired, you can sleep here.", accept: ["Om du är trött, så kan du sova här.", "Om du är trött, då kan du sova här.", "Om ni är trötta, kan ni sova här.", "Om ni är trötta, så kan ni sova här."] }
+      - { sv: "Eftersom jag var sjuk, stannade jag hemma.", en: "Since I was sick, I stayed home.", accept: ["Eftersom jag var sjuk, så stannade jag hemma."] }
+      - { sv: "När hon ringde, var jag hemma.", en: "When she called, I was at home.", accept: ["När hon ringde, så var jag hemma.", "När hon ringde, då var jag hemma."] }
+      - { sv: "Om du inte kommer, går jag.", en: "If you don't come, I'll leave.", accept: ["Om du inte kommer, så går jag.", "Om du inte kommer, då går jag.", "Om ni inte kommer, går jag.", "Om ni inte kommer, så går jag.", "Om ni inte kommer, då går jag."] }
+      - { sv: "När jag var liten, bodde vi i @name:Berlin.", en: "When I was little, we lived in Berlin.", accept: ["När jag var liten, så bodde vi i @name:Berlin.", "När jag var barn, bodde vi i @name:Berlin."] }
+      - { sv: "Om han ringer, är jag inte hemma.", en: "If he calls, I'm not home.", accept: ["Om han ringer, så är jag inte hemma.", "Om han ringer, då är jag inte hemma."] }
+      - { sv: "När du kommer hem, äter vi.", en: "When you come home, we'll eat.", accept: ["När du kommer hem, så äter vi.", "När du kommer hem, då äter vi.", "När ni kommer hem, äter vi.", "När ni kommer hem, så äter vi.", "När ni kommer hem, då äter vi."] }
+      - { sv: "Om du har tid, kan du hjälpa mig.", en: "If you have time, you can help me.", accept: ["Om du har tid, så kan du hjälpa mig.", "Om du har tid, då kan du hjälpa mig.", "Om ni har tid, kan ni hjälpa mig.", "Om ni har tid, så kan ni hjälpa mig."] }
+      - { sv: "Innan jag åker, ringer jag dig.", en: "Before I leave, I'll call you.", accept: ["Innan jag åker, så ringer jag dig.", "Innan jag går, ringer jag dig.", "Innan jag går, så ringer jag dig.", "Innan jag åker, ringer jag er.", "Innan jag går, ringer jag er.", "Innan jag åker, ringer jag till dig.", "Innan jag går, ringer jag till dig."] }
+      - { sv: "Medan jag väntade, läste jag en bok.", en: "While I was waiting, I read a book.", accept: ["Medan jag väntade, så läste jag en bok."] }
+      - { sv: "Om du inte vill, behöver du inte komma.", en: "If you don't want to, you don't have to come.", accept: ["Om du inte vill, så behöver du inte komma.", "Om ni inte vill, behöver ni inte komma.", "Om ni inte vill, så behöver ni inte komma.", "Om du inte vill, måste du inte komma.", "Om ni inte vill, måste ni inte komma."] }
+      - { sv: "När jag är trött, sover jag.", en: "When I'm tired, I sleep.", accept: ["När jag är trött, så sover jag.", "När jag är trött, då sover jag."] }
+      - { sv: "Eftersom hon inte hade tid, kom hon inte.", en: "Since she didn't have time, she didn't come.", accept: ["Eftersom hon inte hade tid, så kom hon inte.", "Eftersom hon inte hade någon tid, kom hon inte."] }
+      - { sv: "När vi kom hem, sov barnen.", en: "When we got home, the children were asleep.", accept: ["När vi kom hem, så sov barnen.", "När vi kom hem, då sov barnen."] }
+      - { sv: "Om du har frågor, kan du ringa mig.", en: "If you have questions, you can call me.", accept: ["Om du har frågor, så kan du ringa mig.", "Om ni har frågor, kan ni ringa mig.", "Om ni har frågor, så kan ni ringa mig."] }

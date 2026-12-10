@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="34" y="74" width="100" height="140" rx="2" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="44" y="84" width="80" height="130" fill="#2A3366" stroke="#8A5A2A"/>
+<path d="M134 76L162 86V204L134 214Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M140 96L156 101V134L140 131ZM140 154L156 155V190L140 194Z" stroke="#B83A50" stroke-width="2"/>
+<circle cx="157" cy="142" r="3.5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M68 176Q62 196 60 214H108Q106 196 100 176Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<g transform="translate(-8.2 40.3) scale(.72)" stroke-width="4.2">
+<path d="M75.2 96C46.4 92 36.8 70 48.8 56C53.6 70 65.6 74 75.2 70C70.4 58 75.2 48 84.8 44C84.8 58 92 66 101.6 66L99.2 84ZM180.8 96C209.6 92 219.2 70 207.2 56C202.4 70 190.4 74 180.8 70C185.6 58 180.8 48 171.2 44C171.2 58 164 66 154.4 66L156.8 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M120 196C118 214 138 214 136 196"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<g fill="#1B1F3B"><ellipse cx="117" cy="162" rx="5" ry="7"/><ellipse cx="139" cy="162" rx="5" ry="7"/></g>
+<path d="M109 101l11 7-11 7M147 101l-11 7 11 7" stroke="#1B1F3B" stroke-width="4.6"/>
+<path d="M104 92l14 3M152 92l-14 3" stroke="#5E3A22"/>
+<path d="M114 180q3.5-5 7 0t7 0t7 0t7 0" stroke="#5E3A22" stroke-width="3.6"/>
+</g>
+<path d="M22 118l-6 5M30 122l-2 8M146 118l6 5M138 122l2 8" stroke="#B8C0E0"/>
+<g fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"><path d="M56 108q5 8 0 11q-5-3 0-11Z"/><path d="M112 102q5 8 0 11q-5-3 0-11Z"/></g>
+<g transform="translate(101.6 42.8) scale(.8)" stroke-width="3.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 156V214" stroke="#2A86B5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="7.5"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<ellipse cx="128" cy="134" rx="7" ry="6" fill="#5E3A22" stroke="#5E3A22"/>
+<path d="M116 124q12-6 24 0" stroke="#7680A8"/>
+<ellipse cx="117" cy="107" rx="3" ry="3.8" fill="#1B1F3B"/>
+<ellipse cx="139" cy="107" rx="3" ry="3.8" fill="#1B1F3B"/>
+<path d="M107 92l15 6M149 92l-15 6" stroke="#7680A8"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.5"/>
+</g>
+<path d="M176 184Q152 184 146 164" stroke="#2A86B5" stroke-width="15"/>
+<path d="M176 184Q152 184 146 164" stroke="#5BC8F5" stroke-width="9"/>
+<path d="M142 156l-6-8" stroke="#B5835A" stroke-width="9"/>
+<path d="M142 156l-6-8" stroke="#F6CFA8" stroke-width="3.5"/>
+<circle cx="145" cy="160" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M126 14H228Q242 14 242 28V42Q242 56 228 56H212L204 76L196 56H126Q112 56 112 42V28Q112 14 126 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="177" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Tür zu!</text>
+</g>
+</svg>

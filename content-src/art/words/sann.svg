@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(19.2 18.5) scale(.85)" stroke-width="3.5">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" fill="none" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 112C86 70 112 56 128 56C144 56 170 70 164 112C156 96 144 92 128 92C112 92 100 96 92 112Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M164 94q18-8 20 6q-10 6-20-6ZM166 98q8 12 2 26" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M97 104h0M104 98h0M114 94h0M128 92h0M142 94h0M152 98h0M159 104h0" stroke="#C79A2E" stroke-width="9"/>
+<path d="M97 104h0M104 98h0M114 94h0M128 92h0M142 94h0M152 98h0M159 104h0" stroke="#FFD66B" stroke-width="4.5"/>
+<path d="M117 114v2M139 114v2" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M111 106q6-4 12-1M133 105q6-3 12 1" fill="none" stroke="#B08F2E"/>
+<path d="M118 124q10 8 20 0" fill="none" stroke="#B5835A"/>
+</g>
+<path d="M98 170Q82 162 92 150M158 170Q174 162 164 150" fill="none" stroke="#1E8F70" stroke-width="15"/>
+<path d="M98 170Q82 162 92 150M158 170Q174 162 164 150" fill="none" stroke="#3DDBB0" stroke-width="9"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="92" cy="147" r="7.5"/><circle cx="164" cy="147" r="7.5"/></g>
+<path d="M28 216V198Q28 188 38 188H218Q228 188 228 198V216Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M50 204h0M80 208h0M176 208h0M206 204h0" stroke="#FFD66B" stroke-width="6"/>
+<path d="M108 198H148L142 186H114Z" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="128" cy="158" r="30" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M108 150q2-13 16-18" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M113 160l10 10 19-21" fill="none" stroke="#3A8A45" stroke-width="12"/>
+<path d="M113 160l10 10 19-21" fill="none" stroke="#6BCB77" stroke-width="6"/>
+<path d="M72 128l3 7 7 3-7 3-3 7-3-7-7-3 7-3zM186 118l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM190 160l2 4 4 2-4 2-2 4-2-4-4-2 4-2z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M31 12H225Q239 12 239 26V36Q239 50 225 50H122L112 66L108 50H31Q17 50 17 36V26Q17 12 31 12Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="38" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">In sooth – sant!</text>
+</svg>
