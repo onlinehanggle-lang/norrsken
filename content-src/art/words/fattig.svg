@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="136" cy="219" rx="100" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M28 204V114Q28 82 70 62Q112 82 112 114V204Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M38 198V116Q38 90 70 74Q102 90 102 116V198Z" fill="#5BC8F5" stroke="#2A3366"/>
+<path d="M40 146H69V196H40ZM71 146H100V196H71Z" fill="#FF6B81"/>
+<path d="M71 146H100V196H71Z" fill="#FFD66B"/>
+<circle cx="70" cy="112" r="14" fill="#8E7CF0" stroke="#2A3366"/>
+<path d="M70 126V198M38 146H102M70 98V126M56 112H84" stroke="#2A3366"/>
+<path d="M188 204Q214 206 222 192Q228 178 214 174" stroke="#B0538A"/>
+<path d="M124 208Q120 162 158 156Q196 162 192 208Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M158 160V206" stroke="#8A5A2A" stroke-width="2"/>
+<rect x="131" y="176" width="16" height="15" rx="2" fill="#FFD66B" stroke="#C79A2E" transform="rotate(-8 139 183)"/>
+<rect x="168" y="168" width="14" height="13" rx="2" fill="#3DDBB0" stroke="#1E8F70" transform="rotate(10 175 174)"/>
+<path d="M133 175l14-2M134 192l14-2M168 167l13 2M166 181l13 2" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="2 3"/>
+<g fill="#B8C0E0" stroke="#7680A8"><circle cx="132" cy="100" r="16"/><circle cx="184" cy="100" r="16"/></g>
+<path d="M132 100h0M184 100h0" stroke="#F38BC2" stroke-width="16"/>
+<circle cx="158" cy="128" r="28" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M141 120a7 8 0 1 0 14 0a7 8 0 1 0-14 0M161 120a7 8 0 1 0 14 0a7 8 0 1 0-14 0" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M148 124h0M168 124h0" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M147 121h0M167 121h0" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M140 110l11-4M176 110l-11-4" stroke="#7680A8"/>
+<path d="M143 131q-3 6 0 9q3-3 0-9Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<ellipse cx="158" cy="138" rx="5" ry="4" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M152 148q6-4 12 0M146 138l-16-2M146 142l-15 4M170 138l16-2M170 142l15 4" stroke="#7680A8" stroke-width="2"/>
+<path d="M128 170Q118 184 126 196M188 170Q198 184 190 196" stroke="#8A5A2A" stroke-width="13"/>
+<path d="M128 170Q118 184 126 196M188 170Q198 184 190 196" stroke="#C98B4A" stroke-width="7"/>
+<path d="M190 196V170M184 170v8q0 6 6 6t6-6v-8" stroke="#7680A8" stroke-width="3"/>
+<g fill="#B8C0E0" stroke="#7680A8"><circle cx="126" cy="197" r="6"/><circle cx="190" cy="197" r="6"/></g>
+<ellipse cx="158" cy="207" rx="30" ry="8" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M157 205h3" stroke="#8A5A2A" stroke-width="4"/>
+<path d="M66 14H224Q238 14 238 28V38Q238 52 224 52H172L162 70L154 52H66Q52 52 52 38V28Q52 14 66 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="145" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Kirchenmaus!</text>
+</svg>

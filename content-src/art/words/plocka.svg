@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient>
+<path id="t" d="M-9-7Q-10 9 0 10Q10 9 9-7L4.5-2L0-9L-4.5-2Z"/></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="160" y="192" width="80" height="20" rx="6" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M226 192V140" stroke="#8A5A2A" stroke-width="6"/>
+<path d="M226 192V140" stroke="#C98B4A" stroke-width="2"/>
+<path d="M180 192V170M196 192V162M212 192V172M180 180l-6-4M212 182l6-5M196 176l6-4M78 178L36 84M78 178L56 72M78 178L78 68M78 178L100 78M78 178L32 110M78 178L54 98M78 178L76 94M78 178L94 104M78 178L44 132M172 194L172 168" stroke="#3A8A45" stroke-width="7"/>
+<path d="M180 192V170M196 192V162M212 192V172M180 180l-6-4M212 182l6-5M196 176l6-4M78 178L36 84M78 178L56 72M78 178L78 68M78 178L100 78M78 178L32 110M78 178L54 98M78 178L76 94M78 178L94 104M78 178L44 132M172 194L172 168" stroke="#6BCB77" stroke-width="3"/>
+<g stroke-width="2.5">
+<use href="#t" x="36" y="82" fill="#FF6B81" stroke="#B83A50"/>
+<use href="#t" x="78" y="66" fill="#FF6B81" stroke="#B83A50"/>
+<use href="#t" x="94" y="102" fill="#FF6B81" stroke="#B83A50"/>
+<use href="#t" x="56" y="70" fill="#F38BC2" stroke="#B0538A"/>
+<use href="#t" x="44" y="130" fill="#F38BC2" stroke="#B0538A"/>
+<use href="#t" x="100" y="76" fill="#8E7CF0" stroke="#5A47B8"/>
+<use href="#t" x="54" y="96" fill="#FFD66B" stroke="#C79A2E"/>
+<use href="#t" x="172" y="162" fill="#8E7CF0" stroke="#5A47B8"/>
+<g fill="#FFFFFF" stroke="#AEB6D9"><circle cx="32" cy="108" r="9"/><circle cx="76" cy="92" r="9"/></g>
+<path d="M32 108h0M76 92h0" stroke="#FFD66B" stroke-width="7"/>
+</g>
+<path d="M214 132l12 20l12-20M220 136l6 20l6-20" stroke="#B83A50" stroke-width="7"/>
+<path d="M214 132l12 20l12-20M220 136l6 20l6-20" stroke="#FF6B81" stroke-width="3"/>
+<circle cx="226" cy="128" r="13" fill="#5BC8F5" stroke="#2A86B5" stroke-dasharray="5 2.5"/>
+<circle cx="226" cy="128" r="6" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<g transform="translate(44.6 79.3) scale(.62)" stroke-width="4.8">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M122 112h0M144 112h0" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M112 98q6-6 12-2M136 96q6-4 12 2" stroke="#B08F2E"/>
+<path d="M116 122h24q-2 10-12 10q-10 0-12-10Z" fill="#FFFFFF" stroke="#B5835A"/>
+<path d="M116 122h24" stroke="#B5835A"/>
+<circle cx="108" cy="122" r="4" fill="#F38BC2" stroke="none" opacity=".45"/>
+</g>
+<path d="M102 186L80 178M152 188L170 172" stroke="#1E8F70" stroke-width="13"/>
+<path d="M102 186L80 178M152 188L170 172" stroke="#3DDBB0" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="78" cy="177" r="7"/><circle cx="172" cy="170" r="7"/></g>
+<path d="M166 108q6 8 0 12q-6-4 0-12Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M30 14H226Q240 14 240 28V40Q240 54 226 54H150L136 110L128 54H30Q16 54 16 40V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Blumen pflücken!</text>
+</svg>

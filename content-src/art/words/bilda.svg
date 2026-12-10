@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient>
+<g id="a" stroke-width="2"><path d="M-6-9L0 0L-6 9M0-10V10M6-9L0 0L6 9M11-4q4-5 8-3M11 4q4 5 8 3" stroke="#B83A50"/><path d="M-16 0a7 5.5 0 1 0 14 0a7 5.5 0 1 0-14 0M-3.5 0a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0M3 0a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0-9.6 0" fill="#FF6B81" stroke="#B83A50"/><path d="M9-1.5h0" stroke="#FFFFFF" stroke-width="2.5"/></g></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="128" cy="206" rx="62" ry="9" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M98 204h14M140 208h10" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M14 214Q16 194 40 192Q66 192 76 214ZM180 214Q190 192 216 192Q240 194 242 214Z" fill="#6BCB77" stroke="#3A8A45"/>
+<use href="#a" transform="translate(66 180.1) rotate(-71.1)"/>
+<use href="#a" transform="translate(77.4 159) rotate(-51.7)"/>
+<use href="#a" transform="translate(95 143.4) rotate(-31.5)"/>
+<use href="#a" transform="translate(116.5 135.1) rotate(-10.6)"/>
+<use href="#a" transform="translate(139.5 135.1) rotate(10.6)"/>
+<use href="#a" transform="translate(161 143.4) rotate(31.5)"/>
+<use href="#a" transform="translate(178.6 159) rotate(51.7)"/>
+<use href="#a" transform="translate(190 180.1) rotate(71.1)"/>
+<use href="#a" transform="translate(49.2 189.1) rotate(-80.7)"/>
+<use href="#a" transform="translate(57.4 163.6) rotate(-63.7)"/>
+<use href="#a" transform="translate(72.4 142.1) rotate(-46.1)"/>
+<use href="#a" transform="translate(92.9 126.7) rotate(-27.7)"/>
+<use href="#a" transform="translate(116.9 118.8) rotate(-8.6)"/>
+<use href="#a" transform="translate(139.1 118.8) rotate(8.6)"/>
+<use href="#a" transform="translate(163.1 126.7) rotate(27.7)"/>
+<use href="#a" transform="translate(183.6 142.1) rotate(46.1)"/>
+<use href="#a" transform="translate(198.6 163.6) rotate(63.7)"/>
+<use href="#a" transform="translate(206.8 189.1) rotate(80.7)"/>
+<use href="#a" transform="translate(31 198)"/>
+</g>
+<path d="M41 14H215Q229 14 229 28V42Q229 56 215 56H136L128 78L120 56H41Q27 56 27 42V28Q27 14 41 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="42.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Brücke bilden!</text>
+</svg>

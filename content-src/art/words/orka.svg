@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".4"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M196 146Q210 120 236 112Q230 134 214 146Q232 154 238 172Q214 166 196 156Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M126 112Q136 84 152 64Q156 94 164 116Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M30 156C30 124 70 108 120 108C160 108 192 124 208 148C190 170 150 182 110 182C64 182 30 176 30 156Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M122 112Q160 112 190 132" stroke="#5BC8F5" stroke-width="2.5" opacity=".6"/>
+<ellipse cx="100" cy="126" rx="14" ry="6.5" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2" transform="rotate(-12 100 126)"/>
+<path d="M66 128q6 5 12 0" stroke="#FFFFFF"/>
+<ellipse cx="52" cy="152" rx="15" ry="13" fill="#F38BC2" stroke="#B0538A" transform="rotate(-12 52 152)"/>
+<path d="M43 159q9-6 18-1q-8 6-18 1Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M22 140l-6-3M20 152h-6M22 164l-6 3" stroke="#B8C0E0" stroke-width="2.5"/>
+<path d="M112 154Q94 178 54 176Q70 152 102 146Z" fill="#2A3366" stroke="#1B1F3B"/>
+<g transform="translate(82 163) rotate(-26)">
+<path d="M3-23l3-5" stroke="#B83A50" stroke-width="6"/>
+<ellipse rx="9" ry="17" stroke="#B83A50" stroke-width="15"/>
+<ellipse rx="9" ry="17" stroke="#FF6B81" stroke-width="9"/>
+<path d="M-8-9q1-6 5-9" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+<path d="M14 214V180q9.5-7 19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0V214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M40 194h14M120 198h18M190 192h14" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M28 14H178Q192 14 192 28V40Q192 54 178 54H78L62 74L64 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="103" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">Orkar inte…</text>
+</svg>

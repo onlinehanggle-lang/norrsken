@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="219" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M190 126V178M226 116V178" stroke="#7680A8" stroke-width="4"/>
+<circle cx="198" cy="96" r="28" stroke="#7680A8" stroke-width="10"/>
+<circle cx="198" cy="96" r="28" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M150 136Q176 124 198 124Q222 124 234 108" stroke="#7680A8" stroke-width="10"/>
+<path d="M150 136Q176 124 198 124Q222 124 234 108" stroke="#B8C0E0" stroke-width="4"/>
+<rect x="187" y="56" width="22" height="11" rx="4" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M192 56h0M204 56h0" stroke="#2A3366" stroke-width="6"/>
+<path d="M110 128L72 198M138 128L176 198" stroke="#8A5A2A" stroke-width="19"/>
+<path d="M110 128L72 198M138 128L176 198" stroke="#C98B4A" stroke-width="13"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="124" cy="124" rx="24" ry="13"/><ellipse cx="68" cy="204" rx="16" ry="9"/><ellipse cx="180" cy="204" rx="16" ry="9"/></g>
+<path d="M84 186Q86 146 106 128Q124 116 142 128Q162 146 164 186Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M90 178Q86 194 86 205M158 178Q162 194 162 205" stroke="#2A86B5" stroke-width="15"/>
+<path d="M90 178Q86 194 86 205M158 178Q162 194 162 205" stroke="#5BC8F5" stroke-width="9"/>
+<g fill="#F6CFA8" stroke="#B5835A"><ellipse cx="85" cy="209" rx="9" ry="5"/><ellipse cx="163" cy="209" rx="9" ry="5"/></g>
+<g transform="translate(8.8 82.4) scale(.9)" stroke-width="3.3">
+<g fill="#6BCB77" stroke="#3A8A45"><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="6.7"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M116 124q12-6 24 0" stroke="#7680A8"/>
+<path d="M111 106q6 4 12 0M133 106q6 4 12 0" stroke="#1B1F3B"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.2"/>
+<ellipse cx="128" cy="141" rx="8" ry="6" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M124 141h8" stroke="#B83A50" stroke-width="2.2"/>
+</g>
+<path d="M164 168l-8-9a4.5 4.5 0 0 1 8-4.5a4.5 4.5 0 0 1 8 4.5ZM176 150l-5-6a3 3 0 0 1 5-3a3 3 0 0 1 5 3Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M28 14H198Q212 14 212 28V40Q212 54 198 54H124L114 74L108 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="113" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Fester Boden!</text>
+</svg>

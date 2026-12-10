@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+<g id="w"><path d="M0-8V8" stroke="#2A3366" stroke-width="5"/><circle r="6" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/><circle r="3.3" fill="#FFFFFF"/><path d="M0-2.2V0H2" stroke="#1B1F3B" stroke-width="1.2"/></g></defs>
+<circle cx="134" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="140" cy="221" rx="100" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M120 150L62 140Q52 176 58 212L118 214ZM160 150L218 140Q228 176 222 212L162 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M62 140Q52 176 58 212M218 140Q228 176 222 212" stroke="#C9B48F" stroke-width="11"/>
+<path d="M62 140Q52 176 58 212M218 140Q228 176 222 212" stroke="#FFF4E0" stroke-width="6"/>
+<path d="M118 150Q140 144 162 150L164 214H116Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<use href="#w" x="80" y="160"/><use href="#w" x="102" y="163"/><use href="#w" x="78" y="182"/><use href="#w" x="101" y="185"/><use href="#w" x="80" y="203"/><use href="#w" x="102" y="205"/>
+<use href="#w" x="200" y="160"/><use href="#w" x="178" y="163"/><use href="#w" x="202" y="182"/><use href="#w" x="179" y="185"/><use href="#w" x="200" y="203"/><use href="#w" x="178" y="205"/>
+<path d="M112 158L120 134L140 148L160 134L168 158Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M122 156Q92 144 66 140M158 156Q188 144 214 140" stroke="#C9B48F" stroke-width="15"/>
+<path d="M122 156Q92 144 66 140M158 156Q188 144 214 140" stroke="#FFF4E0" stroke-width="9"/>
+<g fill="#3B2A20" stroke="#22160F"><circle cx="62" cy="139" r="7.5"/><circle cx="218" cy="139" r="7.5"/></g>
+<g transform="translate(68.3 41.4) scale(.56)" stroke-width="5.4">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 150v4M139 150v4" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M116 108h0" stroke="#1B1F3B" stroke-width="12"/>
+<path d="M118 105h0" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M132 110q8-7 16 0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M105 95q11-8 21-2M131 101q10 0 19-4" stroke="#5E3A22" stroke-width="5"/>
+<path d="M111 168q17 18 34 0Z" fill="#FFFFFF" stroke="#5E3A22" stroke-width="4.5"/>
+</g>
+</g>
+<path d="M28 14H170Q184 14 184 28V40Q184 54 170 54H100L88 70L86 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="99" y="42.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Gute Ware!</text>
+</svg>

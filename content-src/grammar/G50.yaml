@@ -1,0 +1,153 @@
+id: G50
+introduces: []
+intro: "Say *it's being built*, *it was written*: add **-s** – like German *wird gebaut*."
+
+teach:
+  - compare:
+      title: "-s = passive"
+      big: "Verb + **-s** = passive: {de:wird gemacht}."
+      md: "The action counts – not who does it."
+      rows:
+        - { sv: "Här byggs@bygga ett nytt hus.", de: "Hier **wird** ein neues Haus **gebaut**.", en: "A new house is being built here." }
+        - { sv: "Här talas@tala svenska.", de: "Hier **wird** Schwedisch **gesprochen**.", en: "Swedish is spoken here." }
+        - { sv: "Filmen visas@visa på tv ikväll.", de: "Der Film **wird** heute Abend im Fernsehen **gezeigt**.", en: "The film is being shown on TV tonight." }
+        - { sv: "Glass säljs@saelja överallt.", de: "Eis **wird** überall **verkauft**.", en: "Ice cream is sold everywhere." }
+        - { sv: "Rummet städas@staeda varje dag.", de: "Das Zimmer **wird** jeden Tag **geputzt**.", en: "The room is cleaned every day." }
+  - table:
+      title: "Present: -s"
+      big: "Present: command form + **-s**."
+      md: "Command ends in **s**? Then **-es**: **läses**."
+      head: ["command", "passive", "German"]
+      rows:
+        - ["[[Tala!]]", "**tala==s==**", "wird gesprochen"]
+        - ["[[Bygg!]]", "**bygg==s==**", "wird gebaut"]
+        - ["[[Skriv!]]", "**skriv==s==**", "wird geschrieben"]
+        - ["[[Hör!]]", "**hör==s==**", "wird gehört"]
+        - ["[[Gör!]]", "**gör==s==**", "wird gemacht"]
+        - ["[[Läs!]]", "**läs==es==**", "wird gelesen"]
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "Swedish is spoken here.", sv: "Här talas@tala svenska.", accept: ["Svenska talas@tala här."], note: "*wird gesprochen* = **talas**." }
+        - speak: { en: "A new house is being built here.", sv: "Här byggs@bygga ett nytt hus.", accept: ["Ett nytt hus byggs@bygga här."], note: "**Bygg!** + **s** = **byggs**: *wird gebaut*." }
+        - type: { en: "This book is read in every school.", sv: "Den här boken läses@laesa i alla skolor.", accept: ["Boken läses@laesa i alla skolor.", "Denna bok läses@laesa i alla skolor."], note: "**Läs!** ends in **s**, so **-es**: **läses**." }
+        - read: { sv: "Så görs@goera det!", en: "That's how it's done!", de: "So wird das gemacht!", note: "**Gör!** + **s** = **görs**." }
+        - listen: { sv: "Glass säljs@saelja överallt.", en: "Ice cream is sold everywhere.", de: "Eis wird überall verkauft." }
+
+  - compare:
+      title: "Past: + -s"
+      big: "Past: the normal past + **-s**."
+      md: "[[byggde]] → **byggdes**, [[skrev]] → **skrevs**, [[åt]] → **åts**."
+      rows:
+        - { sv: "Huset byggdes@bygga för hundra år sedan.", de: "Das Haus **wurde** vor hundert Jahren **gebaut**.", en: "The house was built a hundred years ago." }
+        - { sv: "Bilen stals@stjaela i natt.", de: "Das Auto **wurde** heute Nacht **gestohlen**.", en: "The car was stolen last night." }
+        - { sv: "Hon föddes@foeda i maj.", de: "Sie **wurde** im Mai **geboren**.", en: "She was born in May.", note: "Same as [[hon är född i maj]]." }
+        - { sv: "Brevet skickades@skicka igår.", de: "Der Brief **wurde** gestern **geschickt**.", en: "The letter was sent yesterday." }
+        - { sv: "Allt åts@aeta upp direkt.", de: "Alles **wurde** sofort **aufgegessen**.", en: "Everything was eaten right away." }
+  - compare:
+      title: "av = von"
+      big: "By whom? [[av]] = {de:von}."
+      rows:
+        - { sv: "Kakan åts@aeta av @name:Elsa.", de: "Der Kuchen wurde **von** Elsa gegessen.", en: "The cake was eaten by Elsa." }
+        - { sv: "Huset byggdes@bygga av min farfar.", de: "Das Haus wurde **von** meinem Opa gebaut.", en: "The house was built by my grandpa." }
+        - { sv: "Boken skrevs@skriva av en känd författare.", de: "Das Buch wurde **von** einer bekannten Autorin geschrieben.", en: "The book was written by a famous writer." }
+        - { sv: "Han kallas@kalla @name:Lasse av alla.", de: "Er wird **von** allen Lasse genannt.", en: "He's called Lasse by everyone." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "The house was built a hundred years ago.", sv: "Huset byggdes@bygga för hundra år sedan.", accept: ["För hundra år sedan byggdes@bygga huset."], note: "**byggde** + **s** = *wurde gebaut*." }
+        - speak: { en: "She was born in May.", sv: "Hon föddes@foeda i maj.", accept: ["Hon är född i maj."], note: "*wurde geboren* = **föddes**." }
+        - type: { en: "The cake was eaten by Elsa.", sv: "Kakan åts@aeta av @name:Elsa.", accept: ["Kakan åts@aeta upp av @name:Elsa."], note: "**åt** + **s**. *von* = **av**." }
+        - read: { sv: "Boken skrevs@skriva av en känd författare.", en: "The book was written by a famous writer.", de: "Das Buch wurde von einer bekannten Autorin geschrieben." }
+        - listen: { sv: "Bilen stals@stjaela i natt.", en: "The car was stolen last night.", de: "Das Auto wurde heute Nacht gestohlen." }
+
+  - compare:
+      title: After a modal
+      big: "After [[måste]], [[kan]], [[ska]]: infinitive + **-s**."
+      md: "[[stänga]] → **stängas** – {de:geschlossen werden}."
+      rows:
+        - { sv: "Dörren måste stängas@staenga varje kväll.", de: "Die Tür **muss** jeden Abend **geschlossen werden**.", en: "The door has to be closed every evening." }
+        - { sv: "Det kan göras@goera bättre.", de: "Das **kann** besser **gemacht werden**.", en: "It can be done better." }
+        - { sv: "Det här måste göras@goera idag.", de: "Das **muss** heute **gemacht werden**.", en: "This has to be done today." }
+        - { sv: "En ny skola ska byggas@bygga här.", de: "Hier **soll** eine neue Schule **gebaut werden**.", en: "A new school is going to be built here." }
+  - compare:
+      title: "Det sägs …"
+      big: "**Det sägs att** … = {de:Man sagt, dass} …"
+      md: "German says {de:man} – Swedish often uses **-s**."
+      rows:
+        - { sv: "Det sägs@saega att han är rik.", de: "**Man sagt**, dass er reich ist.", en: "They say he's rich.", note: "Also fine: [[man säger att han är rik]]." }
+        - { sv: "Det sägs@saega att det ska bli kallt.", de: "**Es heißt**, es soll kalt werden.", en: "They say it's going to be cold." }
+        - { sv: "Det behövs@behoeva mer tid.", de: "**Man braucht** mehr Zeit.", en: "More time is needed." }
+        - { sv: "Det behövs@behoeva inte!", de: "Das ist nicht nötig!", en: "There's no need!" }
+        - { sv: "Det märks@maerka att du är trött.", de: "**Man merkt**, dass du müde bist.", en: "You can tell you're tired." }
+  - compare:
+      title: Three kinds of -s
+      big: "Always **-s**, *each other* – or passive."
+      rows:
+        - { sv: "Jag hoppas det.", de: "Ich hoffe es.", en: "I hope so.", note: "Always **-s**." }
+        - { sv: "Vi ses@se imorgon!", de: "Wir sehen uns morgen!", en: "See you tomorrow!", note: "*Each other*." }
+        - { sv: "Huset byggs@bygga just nu.", de: "Das Haus wird gerade gebaut.", en: "The house is being built right now.", note: "Passive." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "The door has to be closed every evening.", sv: "Dörren måste stängas@staenga varje kväll.", accept: ["Varje kväll måste dörren stängas@staenga"], note: "After **måste**: **stängas** – *geschlossen werden*." }
+        - speak: { en: "It can be done better.", sv: "Det kan göras@goera bättre.", note: "*kann gemacht werden* = **kan göras**." }
+        - type: { en: "They say he's rich.", sv: "Det sägs@saega att han är rik.", accept: ["Det sägs@saega han är rik.", "Man säger att han är rik.", "Man säger han är rik."], note: "*Man sagt* = **det sägs**." }
+        - read: { sv: "Det behövs@behoeva inte!", en: "There's no need!", de: "Das ist nicht nötig!" }
+        - listen: { sv: "Huset byggs@bygga just nu.", en: "The house is being built right now.", de: "Das Haus wird gerade gebaut." }
+
+practice:
+  - type: { en: "Swedish is spoken in Finland too.", sv: "Svenska talas@tala i @name:Finland också.", accept: ["Svenska talas@tala också i @name:Finland.", "I @name:Finland talas@tala svenska också.", "Man talar svenska i @name:Finland också."], note: "*wird gesprochen* = **talas**." }
+  - speak: { en: "The room is cleaned every day.", sv: "Rummet städas@staeda varje dag.", accept: ["Varje dag städas@staeda rummet."], note: "**Städa!** + **s** = **städas**." }
+  - read: { sv: "Ordet används@anvaenda inte längre.", en: "The word isn't used anymore.", de: "Das Wort wird nicht mehr benutzt." }
+  - listen: { sv: "Brevet skickades@skicka igår.", en: "The letter was sent yesterday.", de: "Der Brief wurde gestern geschickt." }
+  - type: { en: "The car is washed every week.", sv: "Bilen tvättas@tvaetta varje vecka.", accept: ["Varje vecka tvättas@tvaetta bilen."], note: "**Tvätta!** + **s** = **tvättas**." }
+  - speak: { en: "Is Swedish spoken here?", sv: "Talas@tala svenska här?", note: "Question: verb first – **talas** too." }
+  - type: { en: "That's how it's done!", sv: "Så görs@goera det!", accept: ["Så gör man det!", "Så gör man!"], note: "**Gör!** + **s** = **görs**." }
+  - type: { en: "The film was shown on TV.", sv: "Filmen visades@visa på tv.", note: "**visade** + **s**." }
+  - read: { sv: "Han hittades@hitta i skogen.", en: "He was found in the forest.", de: "Er wurde im Wald gefunden." }
+  - type: { en: "The car was stolen last night.", sv: "Bilen stals@stjaela i natt.", accept: ["I natt stals@stjaela bilen."], note: "**stal** + **s** – *wurde gestohlen*." }
+  - listen: { sv: "Huset målades@maala rött förra året.", en: "The house was painted red last year.", de: "Das Haus wurde letztes Jahr rot gestrichen." }
+  - type: { en: "The house was built by my grandpa.", sv: "Huset byggdes@bygga av min farfar.", accept: ["Huset byggdes@bygga av min morfar."], note: "*von* = **av**." }
+  - speak: { en: "Everything was eaten right away.", sv: "Allt åts@aeta upp direkt.", accept: ["Allt åts@aeta upp med en gång."], note: "**åt** + **s** – and **upp**, like *auf*gegessen." }
+  - read: { sv: "Han heter @name:Lars, men han kallas@kalla @name:Lasse.", en: "His name is Lars, but he's called Lasse.", de: "Er heißt Lars, wird aber Lasse genannt." }
+  - type: { en: "A new school is going to be built here.", sv: "En ny skola ska byggas@bygga här.", accept: ["Här ska det byggas@bygga en ny skola.", "Här ska en ny skola byggas@bygga"], note: "After **ska**: **byggas**." }
+  - listen: { sv: "Det här måste göras@goera idag.", en: "This has to be done today.", de: "Das muss heute gemacht werden." }
+  - speak: { en: "More time is needed.", sv: "Det behövs@behoeva mer tid.", accept: ["Det behövs@behoeva mera tid."], note: "*Man braucht mehr Zeit* – **det behövs**." }
+  - type: { en: "You can tell you're tired.", sv: "Det märks@maerka att du är trött.", accept: ["Det märks@maerka du är trött.", "Det märks@maerka att ni är trötta.", "Man märker att du är trött.", "Man märker att ni är trötta."], note: "*Man merkt* = **det märks**." }
+  - read: { sv: "Det sägs@saega att det ska bli kallt.", en: "They say it's going to be cold.", de: "Es heißt, es soll kalt werden." }
+  - listen: { sv: "Huset såldes@saelja för två år sedan.", en: "The house was sold two years ago.", de: "Das Haus wurde vor zwei Jahren verkauft." }
+  - read: { sv: "Boken lästes@laesa av miljoner.", en: "The book was read by millions.", de: "Das Buch wurde von Millionen gelesen.", note: "Now **läses**, past **lästes**: just **läste** + **s**." }
+  - type: { en: "She was born in Berlin.", sv: "Hon föddes@foeda i @name:Berlin.", accept: ["Hon är född i @name:Berlin."], note: "*wurde geboren* = **föddes** – or **är född**." }
+  - read: { sv: "Kakorna åts@aeta upp av barnen.", en: "The cookies were eaten by the kids.", de: "Die Kekse wurden von den Kindern aufgegessen." }
+  - type: { en: "The letter was written by a child.", sv: "Brevet skrevs@skriva av ett barn.", note: "**skrev** + **s**, then **av**." }
+  - speak: { en: "The door is opened at nine.", sv: "Dörren öppnas@oeppna klockan nio.", accept: ["Klockan nio öppnas@oeppna dörren."], note: "**Öppna!** + **s** = **öppnas**." }
+  - listen: { sv: "Det kan inte göras@goera på en dag.", en: "It can't be done in one day.", de: "Das kann nicht an einem Tag gemacht werden." }
+  - type: { en: "We met at a party.", sv: "Vi träffades@traeffa på en fest.", note: "Not passive – *each other*: **träffades**." }
+  - read: { sv: "Vi ses@se på fredag!", en: "See you on Friday!", de: "Wir sehen uns am Freitag!", note: "Not passive – *each other*." }
+
+patterns:
+  - id: s-passive
+    title: "Passive -s: byggs · byggdes · måste byggas · av = by"
+    md: "Present: command form + **-s**: talas, byggs, görs – **läses** · past + **s**: byggdes, skrevs, åts · after a modal: **måste stängas** · *by* = **av** · **Det sägs att** …"
+    sentences:
+      - { sv: "Här talas@tala svenska.", en: "Swedish is spoken here.", accept: ["Svenska talas@tala här."] }
+      - { sv: "Här byggs@bygga ett nytt hus.", en: "A new house is being built here.", accept: ["Ett nytt hus byggs@bygga här."] }
+      - { sv: "Glass säljs@saelja överallt.", en: "Ice cream is sold everywhere.", accept: ["Överallt säljs@saelja glass."] }
+      - { sv: "Rummet städas@staeda varje dag.", en: "The room is cleaned every day.", accept: ["Varje dag städas@staeda rummet."] }
+      - { sv: "Filmen visas@visa på tv ikväll.", en: "The film is being shown on TV tonight.", accept: ["Filmen visas@visa på tv i kväll.", "Ikväll visas@visa filmen på tv.", "I kväll visas@visa filmen på tv."] }
+      - { sv: "Ordet används@anvaenda inte längre.", en: "The word isn't used anymore." }
+      - { sv: "Så görs@goera det!", en: "That's how it's done!", accept: ["Så gör man det!", "Så gör man!"] }
+      - { sv: "Huset byggdes@bygga för hundra år sedan.", en: "The house was built a hundred years ago.", accept: ["För hundra år sedan byggdes@bygga huset."] }
+      - { sv: "Bilen stals@stjaela i natt.", en: "The car was stolen last night.", accept: ["I natt stals@stjaela bilen."] }
+      - { sv: "Hon föddes@foeda i maj.", en: "She was born in May.", accept: ["Hon är född i maj."] }
+      - { sv: "Brevet skickades@skicka igår.", en: "The letter was sent yesterday.", accept: ["Brevet skickades@skicka i går.", "Igår skickades@skicka brevet.", "I går skickades@skicka brevet."] }
+      - { sv: "Kakan åts@aeta av @name:Elsa.", en: "The cake was eaten by Elsa.", accept: ["Kakan åts@aeta upp av @name:Elsa."] }
+      - { sv: "Boken skrevs@skriva av en känd författare.", en: "The book was written by a famous writer." }
+      - { sv: "Huset byggdes@bygga av min farfar.", en: "The house was built by my grandpa.", accept: ["Huset byggdes@bygga av min morfar."] }
+      - { sv: "Dörren måste stängas@staenga varje kväll.", en: "The door has to be closed every evening.", accept: ["Varje kväll måste dörren stängas@staenga"] }
+      - { sv: "Det kan göras@goera bättre.", en: "It can be done better." }
+      - { sv: "En ny skola ska byggas@bygga här.", en: "A new school is going to be built here.", accept: ["Här ska det byggas@bygga en ny skola.", "Här ska en ny skola byggas@bygga"] }
+      - { sv: "Det sägs@saega att han är rik.", en: "They say he's rich.", accept: ["Det sägs@saega han är rik.", "Man säger att han är rik.", "Man säger han är rik."] }
+      - { sv: "Det behövs@behoeva mer tid.", en: "More time is needed.", accept: ["Det behövs@behoeva mera tid."] }
+      - { sv: "Det märks@maerka att du är trött.", en: "You can tell you're tired.", accept: ["Det märks@maerka du är trött.", "Det märks@maerka att ni är trötta.", "Man märker att du är trött.", "Man märker att ni är trötta."] }

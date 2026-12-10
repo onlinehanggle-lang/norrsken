@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="220" rx="84" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-4 -2)">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M114 126h0M140 126h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M112 123h0M138 123h0" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M106 111q7-5 14-2M134 109q7-3 14 2" fill="none" stroke="#8F3A1C" stroke-width="2.5"/>
+<path d="M134 146q2 12 10 6q2-4-2-8" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M114 144q12 6 26 0" fill="none" stroke="#B5835A" stroke-width="2.5"/>
+<path d="M104 138h0M152 138h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+</g>
+<path d="M100 172L68 122L104 88" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M100 172L68 122L104 88" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+<circle cx="106" cy="86" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M150 174Q184 182 172 200Q162 206 140 198" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M150 174Q184 182 172 200Q162 206 140 198" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+<circle cx="138" cy="197" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M116 196A22 14 0 1 0 128 183M134 178l-6 5 6 5" fill="none" stroke="#FFFFFF"/>
+<path d="M96 72l-3-6M107 69v-7M118 72l3-6" stroke="#B8C0E0"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M50 14H222Q236 14 236 28V38Q236 52 222 52H178L170 68L162 52H50Q36 52 36 38V28Q36 14 50 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="136" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Gleichzeitig!</text>
+</g>
+</svg>

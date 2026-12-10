@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="221" rx="96" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-17.6 12.7) scale(.95)" stroke-width="3.2">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 156V214" stroke="#2A86B5"/>
+<path d="M120 178h0M120 196h0" stroke="#FFFFFF" stroke-width="6.3"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="6.3"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<ellipse cx="129" cy="134" rx="4" ry="5" fill="#FF6B81" stroke="#B83A50" stroke-width="2.6"/>
+<path d="M116 124q12-6 24 0" stroke="#7680A8"/>
+<path d="M121 106h0M143 106h0" stroke="#1B1F3B" stroke-width="8.4"/>
+<path d="M108 88q7-6 14-2M134 86q7-4 14 2" stroke="#7680A8"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.1"/>
+</g>
+<g transform="matrix(1.25 0 0 1.25 -35.5 -41.3)" stroke-width="2.4">
+<path d="M180 142l14-8l-3 14Z" fill="#C98B4A" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M170 138Q170 110 192 106Q190 126 180 142Z" fill="#C98B4A" stroke="#8A5A2A" stroke-width="2"/>
+<ellipse cx="168" cy="146" rx="16" ry="13" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="159" cy="150" rx="9" ry="8" fill="#FF6B81" stroke="#B83A50" stroke-width="1.6"/>
+<circle cx="158" cy="128" r="11" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M148 125l-9 2l8 4Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="1.6"/>
+<path d="M155 125h0" stroke="#1B1F3B" stroke-width="4.4"/>
+<path d="M168 140Q156 128 146 134Q150 146 166 147Z" fill="#C98B4A" stroke="#8A5A2A" stroke-width="2"/>
+</g>
+<path d="M214 132h12M212 144h9" stroke="#B8C0E0"/>
+<path d="M28 14H204Q218 14 218 28V40Q218 54 204 54H106L92 72L88 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="56" y="128" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="40" fill="#FFD66B" text-anchor="middle">!</text>
+<text x="116" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Ein Vögelchen…</text>
+</svg>

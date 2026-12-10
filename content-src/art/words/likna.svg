@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="221" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M28 214Q28 166 86 158Q144 166 144 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M86 162V214" stroke="#2A86B5"/>
+<path d="M78 184h0M78 202h0" stroke="#FFFFFF" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="76" y="138" width="20" height="24" rx="8"/><circle cx="53" cy="120" r="8"/><circle cx="119" cy="120" r="8"/><circle cx="86" cy="116" r="33"/></g>
+<path d="M56 104C56 86 70 78 76 82M116 104C116 86 102 78 96 82" stroke="#B8C0E0" stroke-width="8"/>
+<path d="M58 126C58 164 114 164 114 126C108 136 96 134 86 134C76 134 64 136 58 126Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M72 134q14-8 28 0" stroke="#7680A8"/>
+<path d="M78 148q8-7 16 0" stroke="#5E3A22"/>
+<path d="M74 113v4M98 113v4" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M64 115a10 10 0 1 0 20 0a10 10 0 1 0-20 0M88 115a10 10 0 1 0 20 0a10 10 0 1 0-20 0M84 115h4" stroke="#2A3366" stroke-width="2"/>
+<path d="M58 99L63 90L68 95L72 88L76 95L81 92L84 101L82 107ZM114 99L109 90L104 95L100 88L96 95L91 92L88 101L90 107Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M132 152Q130 128 172 126Q214 128 212 156Q212 200 172 206Q132 200 132 152Z" fill="#F38BC2" stroke="#B0538A"/>
+<circle cx="172" cy="132" r="22" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M144 152Q172 166 200 152" stroke="#B0538A"/>
+<path d="M164 111q2-8 8-8M174 110q3-7 9-5" stroke="#B8C0E0" stroke-width="5"/>
+<path d="M154 125L157 118L160 122L163 116L166 121L169 119L170 126L168 130ZM190 125L187 118L184 122L181 116L178 121L175 119L174 126L176 130Z" fill="#B8C0E0" stroke="#7680A8" stroke-width="2"/>
+<path d="M163 134v2M181 134v2" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M166 146q6-5 12 0" stroke="#5E3A22" stroke-width="2.5"/>
+<path d="M156 140h0M188 140h0" stroke="#F38BC2" stroke-width="7" opacity=".6"/>
+<path d="M126 180Q160 206 198 194" stroke="#2A86B5" stroke-width="15"/>
+<path d="M126 180Q160 206 198 194" stroke="#5BC8F5" stroke-width="9"/>
+<circle cx="201" cy="192" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<path d="M42 14H212Q226 14 226 28V38Q226 52 212 52H104L90 70L88 52H42Q28 52 28 38V28Q28 14 42 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="127" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Ganz der Opa!</text>
+</svg>

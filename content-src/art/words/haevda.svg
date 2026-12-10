@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M196 104v-8M172 114l-6-6M220 114l6-6M162 132h-8M230 132h8" stroke="#FFD66B" stroke-width="4"/>
+<path d="M170 140A26 26 0 0 1 222 140Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M24 140H236V170Q236 176 230 176H30Q24 176 24 170Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M40 156q6-4 12 0t12 0M120 152q6-4 12 0t12 0M196 160q6-4 12 0t12 0" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M110 186V208M188 186V208M214 160L222 208" stroke="#7680A8" stroke-width="8"/>
+<path d="M110 186V208M188 186V208M214 160L222 208" stroke="#B8C0E0" stroke-width="3"/>
+<path d="M100 184H194L222 148" stroke="#AEB6D9" stroke-width="13"/>
+<path d="M100 184H194L222 148" stroke="#FFFFFF" stroke-width="7"/>
+<path d="M104 172H190L214 142L226 152L198 186H104Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M124 172v14M144 172v14M164 172v14M184 172v14M204 160l9 8" stroke="#FFFFFF" stroke-width="5"/>
+<path d="M22 214Q20 176 64 168Q108 176 106 214Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<g transform="translate(-6.4 52) scale(.55)" stroke-width="5.5">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M106 110q10-6 20 0M130 110q10-6 20 0" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M106 96l18 4M150 96l-18 4" stroke="#5E3A22" stroke-width="5"/>
+<g fill="#1B1F3B"><ellipse cx="117" cy="156" rx="4" ry="6"/><ellipse cx="139" cy="156" rx="4" ry="6"/></g>
+<path d="M112 176q16 12 32-2" stroke="#5E3A22" stroke-width="5"/>
+<path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
+</g>
+<path d="M90 186Q104 176 116 178" stroke="#8A5A2A" stroke-width="15"/>
+<path d="M90 186Q104 176 116 178" stroke="#C98B4A" stroke-width="9"/>
+<ellipse cx="120" cy="177" rx="9" ry="7" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M30 14H226Q240 14 240 28V40Q240 54 226 54H80L72 74L62 54H30Q16 54 16 40V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="#1B1F3B" text-anchor="middle">I have the sunbed!</text>
+</svg>

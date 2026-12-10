@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M38 170q-5-9 0-16M52 168q-5-9 0-16" stroke="#B8C0E0"/>
+<path d="M22 182H82M18 188h4M82 188h4" stroke="#7680A8" stroke-width="5"/>
+<path d="M24 182h56v22q0 8-8 8H32q-8 0-8-8Z" fill="#B8C0E0" stroke="#7680A8"/>
+<ellipse cx="52" cy="182" rx="26" ry="4" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M66 174q10-30 52-50" stroke="#FFFFFF" stroke-dasharray="1 8"/>
+<g transform="translate(31 20) scale(.9)" stroke-width="3.3">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" stroke="#5A47B8"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M108 106l8 4-8 4M148 106l-8 4 8 4" stroke="#1B1F3B"/>
+<path d="M106 98l12-4M150 98l-12-4" stroke="#22160F"/>
+<ellipse cx="128" cy="118" rx="7" ry="6" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M98 100q-8 6-10 2q2-6 10-2ZM158 100q8 6 10 2q-2-6-10-2Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.2"/>
+</g>
+<path d="M104 174Q84 152 88 118M190 174Q210 152 206 118" stroke="#5A47B8" stroke-width="14"/>
+<path d="M104 174Q84 152 88 118M190 174Q210 152 206 118" stroke="#8E7CF0" stroke-width="8"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="88" cy="114" r="7.5"/><circle cx="206" cy="114" r="7.5"/></g>
+<path d="M78 104l-6-6M84 98l-2-8M216 104l6-6M210 98l2-8" stroke="#FFD66B" stroke-width="2.5"/>
+<g fill="#FF6B81" stroke="#B83A50">
+<path d="M126 158l-12 4M126 152l-12-2M166 158l12 4M166 152l12-2M168 146q8-4 12-12" stroke-width="5"/>
+<path d="M142 148l2-10" stroke-width="5"/>
+<path d="M138 139q-5-11 3-14l3 7 3-7q8 3 3 14Z"/>
+<path d="M176 134q-6-8 0-12l4 4 4-4q4 8-2 12Z"/>
+<ellipse cx="146" cy="155" rx="21" ry="13"/>
+</g>
+<path d="M138 152v1M154 152v1" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M140 160q6 4 12 0" stroke="#B83A50" stroke-width="2.5"/>
+</g>
+<path d="M34 14H222Q236 14 236 28V36Q236 50 222 50H140L128 70L122 50H34Q20 50 20 36V28Q20 14 34 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="38" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Autsch – Krabbe!</text>
+</svg>

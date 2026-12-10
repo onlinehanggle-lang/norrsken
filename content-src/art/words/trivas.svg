@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<ellipse cx="128" cy="194" rx="106" ry="22" fill="#9C6440" stroke="#5E3A22"/>
+<path d="M80 200Q76 146 128 142Q180 146 176 200Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M98 160Q70 172 48 176M158 160Q186 172 208 176" stroke="#B0538A" stroke-width="15"/>
+<path d="M98 160Q70 172 48 176M158 160Q186 172 208 176" stroke="#F38BC2" stroke-width="9"/>
+<g fill="#F38BC2" stroke="#B0538A"><circle cx="45" cy="176" r="8"/><circle cx="211" cy="176" r="8"/></g>
+<path d="M39 176h5M212 176h5" stroke="#B0538A" stroke-width="2"/>
+<path d="M62 192Q96 180 128 188Q160 180 194 192Q178 210 128 210Q78 210 62 192Z" fill="#9C6440" stroke="#5E3A22"/>
+<path d="M44 204q8-5 16 0M196 206q8-5 16 0M120 200q8-4 16 0" stroke="#5E3A22" stroke-width="2"/>
+<path d="M102 90L76 70Q74 84 82 96ZM154 90L180 70Q182 84 174 96Z" fill="#F38BC2" stroke="#B0538A"/>
+<circle cx="128" cy="110" r="34" fill="#F38BC2" stroke="#B0538A"/>
+<g fill="#FF6B81" opacity=".5"><circle cx="103" cy="120" r="6"/><circle cx="153" cy="120" r="6"/></g>
+<ellipse cx="128" cy="118" rx="16" ry="11" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M122 116v4M134 116v4" stroke="#B0538A" stroke-width="4"/>
+<path d="M104 102q7-8 14 0M138 102q7-8 14 0" stroke="#1B1F3B"/>
+<path d="M110 132q18 15 36 0Z" fill="#FF6B81" stroke="#B0538A" stroke-width="2.5"/>
+<path d="M98 166h0M150 176h0M162 92h0" stroke="#9C6440" stroke-width="8"/>
+<path d="M190 120l4-8 4 8-4 8ZM62 130l3-6 3 6-3 6Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M28 14H150Q164 14 164 28V44Q164 58 150 58H126L116 72L106 58H28Q14 58 14 44V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="89" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Sauwohl!</text>
+</svg>

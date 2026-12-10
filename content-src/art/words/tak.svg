@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M40 214V138L128 80L216 138V214Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M16 138L128 64L240 138H216L128 80L40 138Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M44 122l10 6M76 101l10 6M108 80l8 6M148 80l-8 6M180 101l-10 6M212 122l-10 6" stroke="#B83A50" stroke-width="2"/>
+<path d="M60 108l5 5-4 4 4 5M102 82l4 5-4 4 3 5M152 82l-3 4 4 4-3 4M198 112l-4 5 4 4-3 5" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M63 130q5 7 0 11q-5-4 0-11ZM63 158q5 7 0 11q-5-4 0-11ZM105 104q5 7 0 11q-5-4 0-11ZM105 146q5 7 0 11q-5-4 0-11ZM150 108q5 7 0 11q-5-4 0-11ZM150 152q5 7 0 11q-5-4 0-11ZM196 140q5 7 0 11q-5-4 0-11ZM196 168q5 7 0 11q-5-4 0-11Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M50 186h28v20q0 6-6 6H56q-6 0-6-6Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M46 186h36M46 194h-4M82 194h4" stroke="#B83A50"/>
+<path d="M92 192h26v14q0 6-6 6H98q-6 0-6-6Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M90 192h30M92 198L80 188" stroke="#5A47B8" stroke-width="4"/>
+<path d="M134 204h34q0 8-8 8h-18q-8 0-8-8Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M168 206l16-6" stroke="#2A3366" stroke-width="5"/>
+<path d="M184 188h24l-3 24h-18Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M58 180l-4-5M68 180l4-5M100 186l-4-5M110 186l4-5M146 198l-4-5M156 198l4-5M190 182l-4-5M202 182l4-5" stroke="#5BC8F5" stroke-width="2.5"/>
+<path d="M28 14H184Q198 14 198 28V40Q198 54 184 54H112L100 74L94 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="106" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Dach undicht!</text>
+</svg>

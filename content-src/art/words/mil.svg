@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M14 200V146Q62 120 118 124Q180 128 242 110V200Q242 214 228 214H28Q14 214 14 200Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M52 214L116 124H120L172 214Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M113 210L115 196M116 184L117 174M118 164L118.5 157M119 149V145M119 139V137" stroke="#FFFFFF" stroke-width="4"/>
+<rect x="34" y="112" width="9" height="102" rx="2" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M16 94H86L102 111L86 128H16Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<rect x="166" y="106" width="54" height="58" rx="12" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M182 182L172 208M204 182L212 206" stroke="#B5835A" stroke-width="11"/>
+<path d="M182 182L172 208M204 182L212 206" stroke="#F6CFA8" stroke-width="6"/>
+<g fill="#3B2A20" stroke="#22160F"><ellipse cx="168" cy="210" rx="10" ry="6"/><ellipse cx="216" cy="208" rx="10" ry="6"/></g>
+<path d="M172 166H214L216 186H195L193 178L191 186H170Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M172 126Q193 118 214 126L214 168H172Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M180 126V164M206 126V164" stroke="#8A5A2A" stroke-width="4"/>
+<path d="M152 132L142 212" stroke="#8A5A2A" stroke-width="8"/>
+<path d="M152 132L142 212" stroke="#C98B4A" stroke-width="3"/>
+<path d="M174 132Q160 140 154 148M212 132Q224 148 226 164" stroke="#B83A50" stroke-width="12"/>
+<path d="M174 132Q160 140 154 148M212 132Q224 148 226 164" stroke="#FF6B81" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="152" cy="148" r="7"/><circle cx="227" cy="168" r="7"/><circle cx="193" cy="102" r="22"/></g>
+<path d="M166 86Q193 78 220 86M174 84Q176 64 193 64Q210 64 212 84" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M180 95l9-4M206 95l-9-4" stroke="#B5835A" stroke-width="2.5"/>
+<path d="M181 100h9a4.5 4.5 0 0 1-9 0ZM197 100h9a4.5 4.5 0 0 1-9 0Z" fill="#1B1F3B" stroke="#1B1F3B" stroke-width="2"/>
+<ellipse cx="193" cy="113" rx="6" ry="5" fill="#5E3A22" stroke="#5E3A22" stroke-width="2"/>
+<path d="M190 115q0 8 5 7q3-1 1-7Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M166 96q6 9 0 13q-6-4 0-13ZM222 90q6 9 0 13q-6-4 0-13Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M54 14H228Q242 14 242 28V38Q242 52 228 52H202L194 65L184 52H54Q40 52 40 38V28Q40 14 54 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="141" y="40" font-size="22">Only a mile?!</text>
+<text x="55" y="119" font-size="21">1 mil</text>
+</g>
+</svg>

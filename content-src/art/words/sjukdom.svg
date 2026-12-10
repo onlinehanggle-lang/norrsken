@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="84" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(0 -6)">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 128h0M141 128h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M104 116l12-5M152 116l-12-5" fill="none" stroke="#8F3A1C" stroke-width="2.5"/>
+<path d="M116 150q4-6 8 0t8 0t8 0" fill="none" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M103 138h0M152 136h0M124 142h0M136 110h0M112 114h0M146 146h0M98 124h0" stroke="#FF6B81" stroke-width="7"/>
+</g>
+<path d="M98 172Q104 202 126 194Q144 186 152 168" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M98 172Q104 202 126 194Q144 186 152 168" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+<path d="M158 172Q152 204 130 198Q112 190 104 168" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M158 172Q152 204 130 198Q112 190 104 168" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="153" cy="166" r="7.5"/><circle cx="103" cy="166" r="7.5"/></g>
+<path d="M102 186h0M118 196h0M140 196h0M152 186h0M128 190h0" stroke="#FF6B81" stroke-width="5"/>
+<path d="M166 152l6 4-4 5 6 4M90 152l-6 4 4 5-6 4" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M76 116q-8 10 0 20M68 110q-12 16 0 32M180 116q8 10 0 20M188 110q12 16 0 32" fill="none" stroke="#B8C0E0"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M30 14H174Q188 14 188 28V38Q188 52 174 52H130L120 68L114 52H30Q16 52 16 38V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="102" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Windpocken!</text>
+</g>
+</svg>

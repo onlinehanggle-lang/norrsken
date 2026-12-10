@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M16 214V122Q16 86 50 86Q84 86 84 122V214Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M28 214V124Q28 100 50 100Q72 100 72 124V214Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M38 214V130Q38 116 50 116Q62 116 62 130V214Z" fill="#1B1F3B"/>
+<path d="M44 86l2 14h8l2-14M16 150h12M72 150h12M16 184h12M72 184h12" stroke="#7680A8" stroke-width="2"/>
+<rect x="166" y="82" width="60" height="74" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M166 106h60M166 130h60M186 82v24M206 106v24M186 130v24" stroke="#7680A8" stroke-width="2"/>
+<rect x="156" y="164" width="80" height="50" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M172 214V192Q172 178 196 178Q220 178 220 192V214Z" fill="#1B1F3B" stroke="#7680A8"/>
+<path d="M182 212Q176 200 188 188Q188 198 194 196Q192 186 200 182Q206 194 206 198Q212 194 210 188Q220 200 212 212Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M190 212Q188 204 194 200Q198 206 202 204Q206 208 204 212Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<rect x="150" y="154" width="90" height="12" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M152 96h8M146 112h14M152 128h8" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M144 146l-5-6M151 143v-8M158 146l5-6" stroke="#FFD66B"/>
+<g transform="translate(112 151) scale(.7) translate(-128 -124)" stroke-width="4.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84S164 92 163 118C156 104 144 100 128 100S100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<g fill="#1B1F3B"><circle cx="110" cy="128" r="6"/><circle cx="136" cy="128" r="6"/></g>
+<g fill="#FFFFFF"><circle cx="108" cy="126" r="2"/><circle cx="134" cy="126" r="2"/></g>
+<path d="M100 110q8-6 16-2M128 108q8-4 16 2" stroke="#8F3A1C"/>
+<ellipse cx="121" cy="148" rx="5" ry="7" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#F38BC2" opacity=".5"><circle cx="100" cy="140" r="5"/><circle cx="152" cy="140" r="5"/></g>
+</g>
+<path d="M132 190Q146 184 150 166" stroke="#B5835A" stroke-width="11"/>
+<path d="M132 190Q146 184 150 166" stroke="#F6CFA8" stroke-width="6"/>
+<circle cx="151" cy="161" r="6" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M28 14H190Q204 14 204 28V42Q204 56 190 56H118L108 74L100 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="109" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Geheimgang!</text>
+</svg>

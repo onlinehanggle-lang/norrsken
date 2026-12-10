@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(86 126) scale(.8)" stroke-width="3.8">
+<path d="M-44 104Q-48 50 0 42Q48 50 44 104Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M-18 46Q0 60 18 46" stroke="#1E8F70"/>
+<rect x="-9" y="26" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M-36 8C-40-38-14-50 0-50C18-50 42-38 36 8L38 30Q22 32 18 18L-18 18Q-22 32-38 30Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M-30-6C-28-30-10-36 4-34C18-32 30-24 30-8C20-18 8-20-4-18C-16-16-24-12-30-6Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<g fill="#FFFFFF" stroke="#1B1F3B" stroke-width="2.5"><circle cx="-11" cy="2" r="6.5"/><circle cx="11" cy="2" r="6.5"/></g>
+<path d="M-8 2h0M14 2h0" stroke="#1B1F3B" stroke-width="6"/>
+<ellipse cy="18" rx="5" ry="6.5" fill="#B83A50" stroke="#B5835A" stroke-width="3"/>
+<path d="M-44-34l-8-6M-48-18l-10-1" stroke="#FFD66B" stroke-width="4"/>
+</g>
+<path d="M60 174Q38 160 40 134M114 172Q128 172 136 162" stroke="#1E8F70" stroke-width="15"/>
+<path d="M60 174Q38 160 40 134M114 172Q128 172 136 162" stroke="#3DDBB0" stroke-width="9"/>
+<circle cx="40" cy="130" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M136 162Q156 124 178 162" stroke="#B0538A" stroke-width="10"/>
+<path d="M136 162Q156 124 178 162" stroke="#F38BC2" stroke-width="4"/>
+<path d="M124 162H190L198 208H116Z" fill="#F38BC2" stroke="#B0538A"/>
+<ellipse cx="157" cy="162" rx="31" ry="6" fill="#2A3366" stroke="#B0538A"/>
+<path d="M150 180h14" stroke="#C79A2E" stroke-width="9"/>
+<path d="M150 180h14" stroke="#FFD66B" stroke-width="4"/>
+<circle cx="137" cy="161" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M160 156C140 130 178 116 172 136C166 150 154 128 184 106" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="5 6"/>
+<g transform="translate(202 92) rotate(-30)">
+<g fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"><ellipse cx="-4" cy="-13" rx="7" ry="11" transform="rotate(-20 -4 -13)"/><ellipse cx="6" cy="-13" rx="7" ry="11" transform="rotate(20 6 -13)"/></g>
+<path d="M-26 0h-8" stroke="#1B1F3B" stroke-width="3"/>
+<path d="M6 0C6-10-8-11-28 0C-8 11 6 10 6 0Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M-4-8v16M-14-5v10" stroke="#2A3366" stroke-width="4"/>
+<ellipse cx="9" rx="6" ry="6" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="21" r="9" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M19-8l-3-10M25-7l4-9" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M18-4l4 2M28-4l-4 2" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M18 4q4 3 8 0" stroke="#FFFFFF" stroke-width="2"/>
+</g>
+</g>
+<path d="M28 14H178Q192 14 192 28V40Q192 54 178 54H82L70 74L64 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="103" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">Eine Wespe!</text>
+</svg>

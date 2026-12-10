@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M120 160L110 126L104 96M140 160L150 126L156 96" stroke="#1B1F3B" stroke-width="20"/>
+<path d="M120 160L110 126L104 96M140 160L150 126L156 96" stroke="#2A3366" stroke-width="14"/>
+<path d="M104 100l-1-5M156 100l1-5" stroke="#FFFFFF" stroke-width="13"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="95" cy="86" rx="17" ry="10" transform="rotate(-14 95 86)"/><ellipse cx="165" cy="86" rx="17" ry="10" transform="rotate(14 165 86)"/></g>
+<path d="M72 92q-8-2-10-10M76 78q-4-6-4-12M184 78q4-6 4-12M188 92q8-2 10-10" stroke="#FFD66B" stroke-width="3"/>
+<path d="M28 144a10 10 0 1 0 20 0a10 10 0 1 0-20 0M128 141a10 10 0 1 0 20 0a10 10 0 1 0-20 0M198 160a10 10 0 1 0 20 0a10 10 0 1 0-20 0M98 160a10 10 0 1 0 20 0a10 10 0 1 0-20 0M188 106a10 10 0 1 0 20 0a10 10 0 1 0-20 0" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M48 140a10 10 0 1 0 20 0a10 10 0 1 0-20 0M148 143a10 10 0 1 0 20 0a10 10 0 1 0-20 0M118 160a10 10 0 1 0 20 0a10 10 0 1 0-20 0M218 160a10 10 0 1 0 20 0a10 10 0 1 0-20 0M26 100a10 10 0 1 0 20 0a10 10 0 1 0-20 0" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M68 143a10 10 0 1 0 20 0a10 10 0 1 0-20 0M168 139a10 10 0 1 0 20 0a10 10 0 1 0-20 0M38 160a10 10 0 1 0 20 0a10 10 0 1 0-20 0M138 160a10 10 0 1 0 20 0a10 10 0 1 0-20 0M208 124a10 10 0 1 0 20 0a10 10 0 1 0-20 0" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M88 139a10 10 0 1 0 20 0a10 10 0 1 0-20 0M188 142a10 10 0 1 0 20 0a10 10 0 1 0-20 0M58 160a10 10 0 1 0 20 0a10 10 0 1 0-20 0M158 160a10 10 0 1 0 20 0a10 10 0 1 0-20 0M212 90a10 10 0 1 0 20 0a10 10 0 1 0-20 0" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 142a10 10 0 1 0 20 0a10 10 0 1 0-20 0M208 144a10 10 0 1 0 20 0a10 10 0 1 0-20 0M78 160a10 10 0 1 0 20 0a10 10 0 1 0-20 0M178 160a10 10 0 1 0 20 0a10 10 0 1 0-20 0" fill="#F38BC2" stroke="#B0538A"/>
+<rect x="24" y="166" width="208" height="46" rx="8" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M66 170V208M108 170V208M150 170V208M192 170V208" stroke="#2A86B5" stroke-width="2"/>
+<path d="M28 14H168Q182 14 182 28V40Q182 54 168 54H64L66 124L46 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="98" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Bällebad!</text>
+</svg>

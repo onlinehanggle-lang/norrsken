@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="88" y="140" width="24" height="74" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M84 142L100 116L116 142Z" fill="#F38BC2" stroke="#B0538A"/>
+<rect x="24" y="110" width="66" height="104" rx="3" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M18 112L57 64L96 112Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M57 64V50M100 116V108" stroke="#C79A2E"/>
+<path d="M57 50L71 55L57 60Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M43 214V190Q43 176 57 176Q71 176 71 190V214Z" fill="#2A3366" stroke="#1B1F3B"/>
+<circle cx="57" cy="138" r="9" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M24 160H90" stroke="#FFD66B" stroke-width="4"/>
+<path d="M104 82l3 7l7 3l-7 3l-3 7l-3-7l-7-3l7-3ZM24 74l2 5l5 2l-5 2l-2 5l-2-5l-5-2l5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<rect x="212" y="134" width="24" height="54" rx="2" fill="#C98B4A" stroke="#8A5A2A" transform="rotate(10 224 161)"/>
+<ellipse cx="178" cy="168" rx="48" ry="20" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M162 124L160 102L176 114ZM194 124L196 102L180 114Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M164 116L163 108L170 113ZM192 116L193 108L186 113Z" fill="#F38BC2" stroke="#F38BC2" stroke-width="2"/>
+<circle cx="178" cy="138" r="24" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M172 118l2 7M178 116v8M184 118l-2 7" stroke="#7680A8" stroke-width="2.5"/>
+<path d="M166 137h7a3.5 3.5 0 0 1-7 0ZM183 137h7a3.5 3.5 0 0 1-7 0Z" fill="#1B1F3B" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M163 135h13M180 135h13" stroke="#7680A8"/>
+<path d="M175 144h6l-3 4Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M172 151q3 3 6 0q3 3 6 0M156 144h-12M156 149l-11 4M200 144h12M200 149l11 4" stroke="#7680A8" stroke-width="2"/>
+<rect x="140" y="172" width="76" height="42" rx="2" fill="#C98B4A" stroke="#8A5A2A"/>
+<g fill="#B8C0E0" stroke="#7680A8"><ellipse cx="164" cy="173" rx="8" ry="6"/><ellipse cx="192" cy="173" rx="8" ry="6"/></g>
+<path d="M144 174Q134 184 140 198Q144 206 138 210" stroke="#7680A8" stroke-width="12"/>
+<path d="M144 174Q134 184 140 198Q144 206 138 210" stroke="#B8C0E0" stroke-width="7"/>
+<path d="M30 14H226Q240 14 240 28V35Q240 49 226 49H194L184 68L176 49H30Q16 49 16 35V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="38" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Ich weigere mich!</text>
+</svg>

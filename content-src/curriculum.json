@@ -2163,18 +2163,18 @@
         "verklighet",
         "avsloeja",
         "traed",
-        "roesta",
-        "aatervaenda"
+        "roesta"
       ],
-      "subtitle": "18 words · most common #1039–1056"
+      "subtitle": "17 words · most common #1039–1055"
     },
     {
       "id": "L108",
       "n": 108,
       "kind": "vocab",
       "stage": 2,
-      "title": "kontroll · samtidigt · universitet",
+      "title": "återvända · kontroll · samtidigt",
       "words": [
+        "aatervaenda",
         "kontroll",
         "samtidigt",
         "universitet",
@@ -2190,10 +2190,9 @@
         "drottning",
         "klara_sig",
         "sjukdom",
-        "svag",
-        "ingaa"
+        "svag"
       ],
-      "subtitle": "17 words · most common #1057–1073"
+      "subtitle": "17 words · most common #1056–1072"
     },
     {
       "id": "L109",
@@ -2201,7 +2200,12 @@
       "kind": "grammar",
       "stage": 2,
       "title": "Dates and ordinals",
-      "words": [],
+      "words": [
+        "fylla_aar",
+        "datum",
+        "foedd",
+        "foedelsedag"
+      ],
       "ref": "G45",
       "subtitle": "första, andra, tredje – den tredje maj"
     },
@@ -2210,8 +2214,9 @@
       "n": 110,
       "kind": "vocab",
       "stage": 2,
-      "title": "nämligen · rida · politik",
+      "title": "ingå · nämligen · rida",
       "words": [
+        "ingaa",
         "naemligen",
         "rida",
         "politik",
@@ -2227,19 +2232,19 @@
         "aasikt",
         "eld",
         "bevis",
-        "skit",
-        "intresserad",
-        "koek"
+        "skit"
       ],
-      "subtitle": "18 words · most common #1074–1091"
+      "subtitle": "17 words · most common #1073–1089"
     },
     {
       "id": "L111",
       "n": 111,
       "kind": "vocab",
       "stage": 2,
-      "title": "restaurang · blomma · vid",
+      "title": "intresserad · kök · restaurang",
       "words": [
+        "intresserad",
+        "koek",
         "restaurang",
         "blomma",
         "vid~wide",
@@ -2254,11 +2259,9 @@
         "vaegg",
         "varken",
         "graata",
-        "kyssa",
-        "ring",
-        "jobbig"
+        "kyssa"
       ],
-      "subtitle": "17 words · most common #1092–1108"
+      "subtitle": "17 words · most common #1090–1106"
     },
     {
       "id": "L112",
@@ -2275,8 +2278,10 @@
       "n": 113,
       "kind": "vocab",
       "stage": 2,
-      "title": "ovanlig · berättelse · ordentlig",
+      "title": "ring · jobbig · ovanlig",
       "words": [
+        "ring",
+        "jobbig",
         "ovanlig",
         "beraettelse",
         "ordentlig",
@@ -2291,20 +2296,20 @@
         "noedvaendig",
         "maengd",
         "ta_reda_paa",
-        "hopp",
-        "fiende",
-        "besluta",
-        "ledare"
+        "hopp"
       ],
-      "subtitle": "18 words · most common #1109–1126"
+      "subtitle": "17 words · most common #1107–1123"
     },
     {
       "id": "L114",
       "n": 114,
       "kind": "vocab",
       "stage": 2,
-      "title": "punkt · tillstånd · gömma",
+      "title": "fiende · besluta · ledare",
       "words": [
+        "fiende",
+        "besluta",
+        "ledare",
         "punkt",
         "tillstaand",
         "goemma",
@@ -2318,12 +2323,9 @@
         "undan",
         "sjael",
         "igaang",
-        "saekerhet",
-        "misstag",
-        "maensklig",
-        "trots_att"
+        "saekerhet"
       ],
-      "subtitle": "17 words · most common #1127–1143"
+      "subtitle": "17 words · most common #1124–1140"
     },
     {
       "id": "L115",
@@ -2340,8 +2342,11 @@
       "n": 116,
       "kind": "vocab",
       "stage": 2,
-      "title": "förtjäna · ledig · kring",
+      "title": "misstag · mänsklig · trots att",
       "words": [
+        "misstag",
+        "maensklig",
+        "trots_att",
         "foertjaena",
         "ledig",
         "kring",
@@ -2355,21 +2360,21 @@
         "soet",
         "nyckel",
         "genast",
-        "prova",
-        "skraemma",
-        "skatt",
-        "ej",
-        "haendelse"
+        "prova"
       ],
-      "subtitle": "18 words · most common #1144–1161"
+      "subtitle": "17 words · most common #1141–1157"
     },
     {
       "id": "L117",
       "n": 117,
       "kind": "vocab",
       "stage": 2,
-      "title": "orm · påminna · täcka",
+      "title": "skrämma · skatt · ej",
       "words": [
+        "skraemma",
+        "skatt",
+        "ej",
+        "haendelse",
         "orm",
         "paaminna",
         "taecka",
@@ -2382,13 +2387,9 @@
         "bestaa",
         "tak",
         "sten",
-        "teknik",
-        "granne",
-        "jaemfoera",
-        "internet",
-        "forskare"
+        "teknik"
       ],
-      "subtitle": "17 words · most common #1162–1178"
+      "subtitle": "17 words · most common #1158–1174"
     },
     {
       "id": "L118",
@@ -2405,8 +2406,12 @@
       "n": 119,
       "kind": "vocab",
       "stage": 2,
-      "title": "övrig · riskera · professor",
+      "title": "granne · jämföra · internet",
       "words": [
+        "granne",
+        "jaemfoera",
+        "internet",
+        "forskare",
         "oevrig",
         "riskera",
         "professor",
@@ -2419,22 +2424,22 @@
         "naet",
         "via",
         "spela_roll",
-        "foerbereda",
-        "foeraendring",
-        "anmaela",
-        "daerifraan",
-        "respekt",
-        "foervaenta"
+        "foerbereda"
       ],
-      "subtitle": "18 words · most common #1179–1196"
+      "subtitle": "17 words · most common #1175–1191"
     },
     {
       "id": "L120",
       "n": 120,
       "kind": "vocab",
       "stage": 2,
-      "title": "tillåta · myndighet · hota",
+      "title": "förändring · anmäla · därifrån",
       "words": [
+        "foeraendring",
+        "anmaela",
+        "daerifraan",
+        "respekt",
+        "foervaenta",
         "tillaata",
         "myndighet",
         "hota",
@@ -2446,14 +2451,9 @@
         "oavsett",
         "antingen",
         "helvete",
-        "fart",
-        "hemlig",
-        "knappt",
-        "mil",
-        "maala",
-        "gaard"
+        "fart"
       ],
-      "subtitle": "17 words · most common #1197–1213"
+      "subtitle": "17 words · most common #1192–1208"
     },
     {
       "id": "L121",
@@ -2461,7 +2461,10 @@
       "kind": "grammar",
       "stage": 3,
       "title": "Verbs ending in -s",
-      "words": [],
+      "words": [
+        "trivas",
+        "andas"
+      ],
       "ref": "G49",
       "subtitle": "hoppas, finnas, träffas, ses"
     },
@@ -2470,8 +2473,13 @@
       "n": 122,
       "kind": "vocab",
       "stage": 3,
-      "title": "journalist · långsam · negativ",
+      "title": "hemlig · knappt · mil",
       "words": [
+        "hemlig",
+        "knappt",
+        "mil",
+        "maala",
+        "gaard",
         "journalist",
         "laangsam",
         "negativ",
@@ -2483,23 +2491,23 @@
         "begaa",
         "skott",
         "lura",
-        "snacka",
-        "strid",
-        "poaeng",
-        "ursaekt",
-        "liknande",
-        "semester",
-        "golv"
+        "snacka"
       ],
-      "subtitle": "18 words · most common #1214–1231"
+      "subtitle": "17 words · most common #1209–1225"
     },
     {
       "id": "L123",
       "n": 123,
       "kind": "vocab",
       "stage": 3,
-      "title": "sällskap · därmed · drabba",
+      "title": "strid · poäng · ursäkt",
       "words": [
+        "strid",
+        "poaeng",
+        "ursaekt",
+        "liknande",
+        "semester",
+        "golv",
         "saellskap",
         "daermed",
         "drabba",
@@ -2510,24 +2518,23 @@
         "orsaka",
         "arme",
         "bevisa",
-        "projekt",
-        "maerklig",
-        "syn",
-        "enhet",
-        "akta",
-        "staeda",
-        "tvaetta"
+        "projekt"
       ],
-      "subtitle": "17 words · most common #1232–1248"
+      "subtitle": "17 words · most common #1226–1242"
     },
     {
       "id": "L124",
       "n": 124,
       "kind": "vocab",
       "stage": 3,
-      "title": "fylla år · ha ont · vind",
+      "title": "märklig · syn · enhet",
       "words": [
-        "fylla_aar",
+        "maerklig",
+        "syn",
+        "enhet",
+        "akta",
+        "staeda",
+        "tvaetta",
         "ha_ont",
         "vind",
         "ropa",
@@ -2539,22 +2546,22 @@
         "staendig",
         "boll",
         "allra",
-        "saang",
-        "verksamhet",
-        "skuld",
-        "energi",
-        "braenna",
-        "satsa"
+        "saang"
       ],
-      "subtitle": "18 words · most common #1249–1266"
+      "subtitle": "18 words · most common #1243–1261"
     },
     {
       "id": "L125",
       "n": 125,
       "kind": "vocab",
       "stage": 3,
-      "title": "teori · få reda på · låsa",
+      "title": "verksamhet · skuld · energi",
       "words": [
+        "verksamhet",
+        "skuld",
+        "energi",
+        "braenna",
+        "satsa",
         "teori",
         "faa_reda_paa",
         "laasa",
@@ -2566,14 +2573,9 @@
         "utredning",
         "gissa",
         "patient",
-        "jude",
-        "knappast",
-        "besoek",
-        "karta",
-        "smaka",
-        "gratis"
+        "jude"
       ],
-      "subtitle": "17 words · most common #1267–1283"
+      "subtitle": "17 words · most common #1262–1278"
     },
     {
       "id": "L126",
@@ -2590,8 +2592,13 @@
       "n": 127,
       "kind": "vocab",
       "stage": 3,
-      "title": "därefter · populär · locka",
+      "title": "knappast · besök · karta",
       "words": [
+        "knappast",
+        "besoek",
+        "karta",
+        "smaka",
+        "gratis",
         "daerefter",
         "populaer",
         "locka",
@@ -2604,22 +2611,22 @@
         "raettighet",
         "mobil",
         "byggnad",
-        "hantera",
-        "befinna",
-        "stiga_upp",
-        "saellan",
-        "dyka_upp",
-        "undersoekning"
+        "hantera"
       ],
-      "subtitle": "18 words · most common #1284–1302"
+      "subtitle": "18 words · most common #1279–1296"
     },
     {
       "id": "L128",
       "n": 128,
       "kind": "vocab",
       "stage": 3,
-      "title": "engelska · sjö · post",
+      "title": "befinna · stiga upp · sällan",
       "words": [
+        "befinna",
+        "stiga_upp",
+        "saellan",
+        "dyka_upp",
+        "undersoekning",
         "engelska",
         "sjoe",
         "post",
@@ -2631,22 +2638,22 @@
         "bestaella",
         "i_saa_fall",
         "sist",
-        "medborgare",
-        "park",
-        "stil",
-        "guld",
-        "kort~card",
-        "faagel"
+        "medborgare"
       ],
-      "subtitle": "17 words · most common #1303–1319"
+      "subtitle": "17 words · most common #1297–1314"
     },
     {
       "id": "L129",
       "n": 129,
       "kind": "vocab",
       "stage": 3,
-      "title": "koppla · effektiv · blåsa",
+      "title": "park · stil · guld",
       "words": [
+        "park",
+        "stil",
+        "guld",
+        "kort~card",
+        "faagel",
         "koppla",
         "effektiv",
         "blaasa",
@@ -2659,22 +2666,22 @@
         "vikt",
         "gubbe",
         "foerklaring",
-        "gaeng",
-        "hoeja",
-        "skepp",
-        "miljard",
-        "svaera",
-        "fraemst"
+        "gaeng"
       ],
-      "subtitle": "18 words · most common #1320–1337"
+      "subtitle": "18 words · most common #1315–1332"
     },
     {
       "id": "L130",
       "n": 130,
       "kind": "vocab",
       "stage": 3,
-      "title": "rörelse · sammanhang · organisation",
+      "title": "höja · skepp · miljard",
       "words": [
+        "hoeja",
+        "skepp",
+        "miljard",
+        "svaera",
+        "fraemst",
         "roerelse",
         "sammanhang",
         "organisation",
@@ -2686,14 +2693,9 @@
         "handling",
         "ta_slut",
         "helig",
-        "vaerde",
-        "vis",
-        "testa",
-        "hot",
-        "moerda",
-        "forskning"
+        "vaerde"
       ],
-      "subtitle": "17 words · most common #1338–1354"
+      "subtitle": "17 words · most common #1333–1349"
     },
     {
       "id": "L131",
@@ -2710,8 +2712,13 @@
       "n": 132,
       "kind": "vocab",
       "stage": 3,
-      "title": "syfte · team · rätta",
+      "title": "vis · testa · hot",
       "words": [
+        "vis",
+        "testa",
+        "hot",
+        "moerda",
+        "forskning",
         "syfte",
         "team",
         "raetta",
@@ -2724,22 +2731,22 @@
         "typisk",
         "aekta",
         "maskin",
-        "ful",
-        "kilometer",
-        "noga",
-        "numera",
-        "blanda",
-        "van"
+        "ful"
       ],
-      "subtitle": "18 words · most common #1355–1372"
+      "subtitle": "18 words · most common #1350–1367"
     },
     {
       "id": "L133",
       "n": 133,
       "kind": "vocab",
       "stage": 3,
-      "title": "vänlig · hustru · likadan",
+      "title": "kilometer · noga · numera",
       "words": [
+        "kilometer",
+        "noga",
+        "numera",
+        "blanda",
+        "van",
         "vaenlig",
         "hustru",
         "likadan",
@@ -2751,22 +2758,21 @@
         "smart",
         "oeverens",
         "kamera",
-        "detsamma",
-        "flickvaen",
-        "trivas",
-        "kilo",
-        "sjaelvklar",
-        "aegare"
+        "detsamma"
       ],
-      "subtitle": "17 words · most common #1373–1389"
+      "subtitle": "17 words · most common #1368–1384"
     },
     {
       "id": "L134",
       "n": 134,
       "kind": "vocab",
       "stage": 3,
-      "title": "religiös · aktiv · ge upp",
+      "title": "flickvän · kilo · självklar",
       "words": [
+        "flickvaen",
+        "kilo",
+        "sjaelvklar",
+        "aegare",
         "religioes",
         "aktiv",
         "ge_upp",
@@ -2780,21 +2786,21 @@
         "generation",
         "kamp",
         "misstaenka",
-        "nyligen",
-        "princip",
-        "varg",
-        "bidra",
-        "ordfoerande"
+        "nyligen"
       ],
-      "subtitle": "18 words · most common #1390–1407"
+      "subtitle": "18 words · most common #1385–1403"
     },
     {
       "id": "L135",
       "n": 135,
       "kind": "vocab",
       "stage": 3,
-      "title": "omedelbar · utsätta · glädje",
+      "title": "princip · varg · bidra",
       "words": [
+        "princip",
+        "varg",
+        "bidra",
+        "ordfoerande",
         "omedelbar",
         "utsaetta",
         "glaedje",
@@ -2807,13 +2813,9 @@
         "sjunka",
         "uttryck",
         "tuff",
-        "ytterligare",
-        "dubbel",
-        "kraftig",
-        "politiker",
-        "andas"
+        "ytterligare"
       ],
-      "subtitle": "17 words · most common #1408–1424"
+      "subtitle": "17 words · most common #1404–1420"
     },
     {
       "id": "L136",
@@ -2830,8 +2832,11 @@
       "n": 137,
       "kind": "vocab",
       "stage": 3,
-      "title": "skära · butik · uppstå",
+      "title": "dubbel · kraftig · politiker",
       "words": [
+        "dubbel",
+        "kraftig",
+        "politiker",
         "skaera",
         "butik",
         "uppstaa",
@@ -2846,20 +2851,20 @@
         "somna",
         "rysk",
         "snoe",
-        "studie",
-        "sakta",
-        "storlek",
-        "oeva"
+        "studie"
       ],
-      "subtitle": "18 words · most common #1425–1442"
+      "subtitle": "18 words · most common #1421–1439"
     },
     {
       "id": "L138",
       "n": 138,
       "kind": "vocab",
       "stage": 3,
-      "title": "tradition · ro · skål",
+      "title": "sakta · storlek · öva",
       "words": [
+        "sakta",
+        "storlek",
+        "oeva",
         "tradition",
         "ro",
         "skaal",
@@ -2873,20 +2878,20 @@
         "praktisk",
         "vars",
         "oerhoerd",
-        "hittills",
-        "uppmaerksamhet",
-        "konsekvens",
-        "karriaer"
+        "hittills"
       ],
-      "subtitle": "17 words · most common #1443–1459"
+      "subtitle": "17 words · most common #1440–1456"
     },
     {
       "id": "L139",
       "n": 139,
       "kind": "vocab",
       "stage": 3,
-      "title": "personal · hjälte · peka",
+      "title": "uppmärksamhet · konsekvens · karriär",
       "words": [
+        "uppmaerksamhet",
+        "konsekvens",
+        "karriaer",
         "personal",
         "hjaelte",
         "peka",
@@ -2901,20 +2906,20 @@
         "teknisk",
         "passera",
         "genomfoera",
-        "drag",
-        "laatsas",
-        "rike",
-        "rapportera"
+        "drag"
       ],
-      "subtitle": "18 words · most common #1460–1477"
+      "subtitle": "18 words · most common #1457–1474"
     },
     {
       "id": "L140",
       "n": 140,
       "kind": "vocab",
       "stage": 3,
-      "title": "nyss · art · översättning",
+      "title": "låtsas · rike · rapportera",
       "words": [
+        "laatsas",
+        "rike",
+        "rapportera",
         "nyss",
         "art",
         "oeversaettning",
@@ -2928,12 +2933,9 @@
         "paket",
         "stryka",
         "toalett",
-        "nuvarande",
-        "aegna",
-        "foerbaettra",
-        "aera"
+        "nuvarande"
       ],
-      "subtitle": "17 words · most common #1478–1494"
+      "subtitle": "17 words · most common #1475–1491"
     },
     {
       "id": "L141",
@@ -2950,8 +2952,11 @@
       "n": 142,
       "kind": "vocab",
       "stage": 3,
-      "title": "framgång · scen · ange",
+      "title": "ägna · förbättra · ära",
       "words": [
+        "aegna",
+        "foerbaettra",
+        "aera",
         "framgaang",
         "scen",
         "ange",
@@ -2966,20 +2971,20 @@
         "invaanare",
         "just_det",
         "biljett",
-        "fotboll",
-        "laengta",
-        "vaega",
-        "tips"
+        "fotboll"
       ],
-      "subtitle": "18 words · most common #1495–1512"
+      "subtitle": "18 words · most common #1492–1509"
     },
     {
       "id": "L143",
       "n": 143,
       "kind": "vocab",
       "stage": 3,
-      "title": "flaska · skiva · stackars",
+      "title": "längta · väga · tips",
       "words": [
+        "laengta",
+        "vaega",
+        "tips",
         "flaska",
         "skiva",
         "stackars",
@@ -2993,20 +2998,20 @@
         "jaemt",
         "central",
         "publicera",
-        "tillbringa",
-        "serie",
-        "graeva",
-        "troligen"
+        "tillbringa"
       ],
-      "subtitle": "17 words · most common #1513–1529"
+      "subtitle": "17 words · most common #1510–1526"
     },
     {
       "id": "L144",
       "n": 144,
       "kind": "vocab",
       "stage": 3,
-      "title": "anställa · införa · träning",
+      "title": "serie · gräva · troligen",
       "words": [
+        "serie",
+        "graeva",
+        "troligen",
         "anstaella",
         "infoera",
         "traening",
@@ -3021,20 +3026,20 @@
         "publik",
         "loes",
         "evig",
-        "foerdel",
-        "upprepa",
-        "socialdemokratisk",
-        "fullstaendig"
+        "foerdel"
       ],
-      "subtitle": "18 words · most common #1530–1547"
+      "subtitle": "18 words · most common #1527–1544"
     },
     {
       "id": "L145",
       "n": 145,
       "kind": "vocab",
       "stage": 3,
-      "title": "okänd · avbryta · konstatera",
+      "title": "upprepa · socialdemokratisk · fullständig",
       "words": [
+        "upprepa",
+        "socialdemokratisk",
+        "fullstaendig",
         "okaend",
         "avbryta",
         "konstatera",
@@ -3048,12 +3053,9 @@
         "slaenga",
         "skydd",
         "gaava",
-        "ande",
-        "sexuell",
-        "bekraefta",
-        "general"
+        "ande"
       ],
-      "subtitle": "17 words · most common #1548–1564"
+      "subtitle": "17 words · most common #1545–1561"
     },
     {
       "id": "L146",
@@ -3070,8 +3072,11 @@
       "n": 147,
       "kind": "vocab",
       "stage": 3,
-      "title": "nytta · villkor · detalj",
+      "title": "sexuell · bekräfta · general",
       "words": [
+        "sexuell",
+        "bekraefta",
+        "general",
         "nytta",
         "villkor",
         "detalj",
@@ -3086,20 +3091,19 @@
         "operation",
         "daerfoer_att",
         "soedra",
-        "servera",
-        "foedelsedag",
-        "dygn",
-        "bibliotek"
+        "servera"
       ],
-      "subtitle": "18 words · most common #1565–1582"
+      "subtitle": "18 words · most common #1562–1579"
     },
     {
       "id": "L148",
       "n": 148,
       "kind": "vocab",
       "stage": 3,
-      "title": "då och då · aktivitet · tävling",
+      "title": "dygn · bibliotek · då och då",
       "words": [
+        "dygn",
+        "bibliotek",
         "daa_och_daa",
         "aktivitet",
         "taevling",
@@ -3114,19 +3118,19 @@
         "ladda",
         "spelare",
         "skadad",
-        "droeja",
-        "cykel",
-        "jaettebra"
+        "droeja"
       ],
-      "subtitle": "17 words · most common #1583–1599"
+      "subtitle": "17 words · most common #1581–1597"
     },
     {
       "id": "L149",
       "n": 149,
       "kind": "vocab",
       "stage": 3,
-      "title": "bred · våning · pröva",
+      "title": "cykel · jättebra · bred",
       "words": [
+        "cykel",
+        "jaettebra",
         "bred",
         "vaaning",
         "proeva",
@@ -3142,19 +3146,19 @@
         "utgoera",
         "metod",
         "straff",
-        "samman",
-        "riva",
-        "avstaand"
+        "samman"
       ],
-      "subtitle": "18 words · most common #1600–1617"
+      "subtitle": "18 words · most common #1598–1615"
     },
     {
       "id": "L150",
       "n": 150,
       "kind": "vocab",
       "stage": 3,
-      "title": "misslyckas · definitiv · vittne",
+      "title": "riva · avstånd · misslyckas",
       "words": [
+        "riva",
+        "avstaand",
         "misslyckas",
         "definitiv",
         "vittne",
@@ -3169,11 +3173,9 @@
         "faktisk",
         "raekning",
         "kapitel",
-        "teater",
-        "vaeldig",
-        "rulla"
+        "teater"
       ],
-      "subtitle": "17 words · most common #1618–1634"
+      "subtitle": "17 words · most common #1616–1632"
     },
     {
       "id": "L151",
@@ -3190,8 +3192,10 @@
       "n": 152,
       "kind": "vocab",
       "stage": 3,
-      "title": "förening · lektion · koppla av",
+      "title": "väldig · rulla · förening",
       "words": [
+        "vaeldig",
+        "rulla",
         "foerening",
         "lektion",
         "koppla_av",
@@ -3207,19 +3211,19 @@
         "tjock",
         "rund",
         "symbol",
-        "frysa",
-        "stilla",
-        "lysa"
+        "frysa"
       ],
-      "subtitle": "18 words · most common #1635–1652"
+      "subtitle": "18 words · most common #1633–1650"
     },
     {
       "id": "L153",
       "n": 153,
       "kind": "vocab",
       "stage": 3,
-      "title": "vandra · trafik · ta med",
+      "title": "stilla · lysa · vandra",
       "words": [
+        "stilla",
+        "lysa",
         "vandra",
         "trafik",
         "ta_med",
@@ -3234,19 +3238,19 @@
         "museum",
         "reaktion",
         "identitet",
-        "saga",
-        "simma",
-        "foeremaal"
+        "saga"
       ],
-      "subtitle": "17 words · most common #1653–1669"
+      "subtitle": "17 words · most common #1651–1667"
     },
     {
       "id": "L154",
       "n": 154,
       "kind": "vocab",
       "stage": 3,
-      "title": "åtgärd · stödja · lov",
+      "title": "simma · föremål · åtgärd",
       "words": [
+        "simma",
+        "foeremaal",
         "aatgaerd",
         "stoedja",
         "lov",
@@ -3262,19 +3266,19 @@
         "gullig",
         "ombord",
         "samarbete",
-        "icke",
-        "reagera",
-        "strunta"
+        "icke"
       ],
-      "subtitle": "18 words · most common #1670–1687"
+      "subtitle": "18 words · most common #1668–1685"
     },
     {
       "id": "L155",
       "n": 155,
       "kind": "vocab",
       "stage": 3,
-      "title": "fokusera · flod · förvandla",
+      "title": "reagera · strunta · fokusera",
       "words": [
+        "reagera",
+        "strunta",
         "fokusera",
         "flod",
         "foervandla",
@@ -3289,11 +3293,9 @@
         "uttala",
         "dikt",
         "fantasi",
-        "sinne",
-        "mod",
-        "vetenskap"
+        "sinne"
       ],
-      "subtitle": "17 words · most common #1688–1704"
+      "subtitle": "17 words · most common #1686–1702"
     },
     {
       "id": "L156",
@@ -3310,8 +3312,10 @@
       "n": 157,
       "kind": "vocab",
       "stage": 3,
-      "title": "resa sig · extrem · insats",
+      "title": "mod · vetenskap · resa sig",
       "words": [
+        "mod",
+        "vetenskap",
         "resa_sig",
         "extrem",
         "insats",
@@ -3327,19 +3331,19 @@
         "aater",
         "soender",
         "tryck",
-        "grattis",
-        "press",
-        "hejsan"
+        "grattis"
       ],
-      "subtitle": "18 words · most common #1705–1722"
+      "subtitle": "18 words · most common #1703–1720"
     },
     {
       "id": "L158",
       "n": 158,
       "kind": "vocab",
       "stage": 3,
-      "title": "försvar · desto · amerikan",
+      "title": "press · hejsan · försvar",
       "words": [
+        "press",
+        "hejsan",
         "foersvar",
         "desto",
         "amerikan",
@@ -3354,19 +3358,19 @@
         "test",
         "foerlust",
         "loefte",
-        "bolag",
-        "leverera",
-        "raettvis"
+        "bolag"
       ],
-      "subtitle": "17 words · most common #1723–1739"
+      "subtitle": "17 words · most common #1721–1737"
     },
     {
       "id": "L159",
       "n": 159,
       "kind": "vocab",
       "stage": 3,
-      "title": "så där · soffa · kinesisk",
+      "title": "leverera · rättvis · så där",
       "words": [
+        "leverera",
+        "raettvis",
         "saa_daer",
         "soffa",
         "kinesisk",
@@ -3382,19 +3386,19 @@
         "yta",
         "laan",
         "video",
-        "labb",
-        "troeja",
-        "framgaangsrik"
+        "labb"
       ],
-      "subtitle": "18 words · most common #1740–1757"
+      "subtitle": "18 words · most common #1738–1755"
     },
     {
       "id": "L160",
       "n": 160,
       "kind": "vocab",
       "stage": 3,
-      "title": "onödig · relativ · sur",
+      "title": "tröja · framgångsrik · onödig",
       "words": [
+        "troeja",
+        "framgaangsrik",
         "onoedig",
         "relativ",
         "sur",
@@ -3409,11 +3413,9 @@
         "besviken",
         "debatt",
         "fraemmande",
-        "expert",
-        "besoekare",
-        "europeisk"
+        "expert"
       ],
-      "subtitle": "17 words · most common #1758–1774"
+      "subtitle": "17 words · most common #1756–1772"
     },
     {
       "id": "L161",
@@ -3430,8 +3432,10 @@
       "n": 162,
       "kind": "vocab",
       "stage": 3,
-      "title": "fastna · motiv · reklam",
+      "title": "besökare · europeisk · fastna",
       "words": [
+        "besoekare",
+        "europeisk",
         "fastna",
         "motiv",
         "reklam",
@@ -3447,19 +3451,19 @@
         "koen",
         "anstaelld",
         "konflikt",
-        "betrakta",
-        "foeredra",
-        "frivillig"
+        "betrakta"
       ],
-      "subtitle": "18 words · most common #1775–1792"
+      "subtitle": "18 words · most common #1773–1790"
     },
     {
       "id": "L163",
       "n": 163,
       "kind": "vocab",
       "stage": 3,
-      "title": "seriös · titel · medium",
+      "title": "föredra · frivillig · seriös",
       "words": [
+        "foeredra",
+        "frivillig",
         "serioes",
         "titel",
         "medium",
@@ -3474,19 +3478,19 @@
         "still",
         "tolka",
         "noeje",
-        "faella",
-        "uppfattning",
-        "station"
+        "faella"
       ],
-      "subtitle": "17 words · most common #1793–1809"
+      "subtitle": "17 words · most common #1791–1807"
     },
     {
       "id": "L164",
       "n": 164,
       "kind": "vocab",
       "stage": 3,
-      "title": "häftig · het · landa",
+      "title": "uppfattning · station · häftig",
       "words": [
+        "uppfattning",
+        "station",
         "haeftig",
         "het",
         "landa",
@@ -3502,19 +3506,19 @@
         "reda",
         "naad",
         "foerbannad",
-        "laeger",
-        "spaara",
-        "skaemt"
+        "laeger"
       ],
-      "subtitle": "18 words · most common #1810–1827"
+      "subtitle": "18 words · most common #1808–1825"
     },
     {
       "id": "L165",
       "n": 165,
       "kind": "vocab",
       "stage": 3,
-      "title": "skämmas · koka · traditionell",
+      "title": "spåra · skämt · skämmas",
       "words": [
+        "spaara",
+        "skaemt",
         "skaemmas",
         "koka",
         "traditionell",
@@ -3529,11 +3533,9 @@
         "spraenga",
         "djaevul",
         "raettvisa",
-        "resurs",
-        "dokument",
-        "process"
+        "resurs"
       ],
-      "subtitle": "17 words · most common #1828–1844"
+      "subtitle": "17 words · most common #1826–1842"
     },
     {
       "id": "L166",
@@ -3550,8 +3552,10 @@
       "n": 167,
       "kind": "vocab",
       "stage": 3,
-      "title": "rättegång · kram · fabrik",
+      "title": "dokument · process · rättegång",
       "words": [
+        "dokument",
+        "process",
         "raettegaang",
         "kram",
         "fabrik",
@@ -3567,19 +3571,19 @@
         "tavla",
         "binda",
         "haerifraan",
-        "behandling",
-        "varelse",
-        "katastrof"
+        "behandling"
       ],
-      "subtitle": "18 words · most common #1845–1862"
+      "subtitle": "18 words · most common #1843–1860"
     },
     {
       "id": "L168",
       "n": 168,
       "kind": "vocab",
       "stage": 3,
-      "title": "underlig · socialdemokrat · beta",
+      "title": "varelse · katastrof · underlig",
       "words": [
+        "varelse",
+        "katastrof",
         "underlig",
         "socialdemokrat",
         "beta",
@@ -3594,19 +3598,19 @@
         "trupp",
         "koppling",
         "olaglig",
-        "rycka",
-        "loegnare",
-        "laenka"
+        "rycka"
       ],
-      "subtitle": "17 words · most common #1863–1879"
+      "subtitle": "17 words · most common #1861–1877"
     },
     {
       "id": "L169",
       "n": 169,
       "kind": "vocab",
       "stage": 3,
-      "title": "yrke · föga · utomlands",
+      "title": "lögnare · länka · yrke",
       "words": [
+        "loegnare",
+        "laenka",
         "yrke",
         "foega",
         "utomlands",
@@ -3622,19 +3626,19 @@
         "smyga",
         "braaka",
         "skaemma",
-        "faelt",
-        "tant",
-        "regn"
+        "faelt"
       ],
-      "subtitle": "18 words · most common #1880–1897"
+      "subtitle": "18 words · most common #1878–1895"
     },
     {
       "id": "L170",
       "n": 170,
       "kind": "vocab",
       "stage": 3,
-      "title": "betydlig · ångra · klänning",
+      "title": "tant · regn · betydlig",
       "words": [
+        "tant",
+        "regn",
         "betydlig",
         "aangra",
         "klaenning",
@@ -3649,11 +3653,9 @@
         "anonym",
         "rita",
         "riktning",
-        "tacksam",
-        "loejlig",
-        "vika"
+        "tacksam"
       ],
-      "subtitle": "17 words · most common #1898–1914"
+      "subtitle": "17 words · most common #1896–1912"
     },
     {
       "id": "L171",
@@ -3670,8 +3672,10 @@
       "n": 172,
       "kind": "vocab",
       "stage": 3,
-      "title": "förhindra · omständighet · skaka",
+      "title": "löjlig · vika · förhindra",
       "words": [
+        "loejlig",
+        "vika",
         "foerhindra",
         "omstaendighet",
         "skaka",
@@ -3687,19 +3691,19 @@
         "fil",
         "upptagen",
         "terrorist",
-        "favorit",
-        "foervaanad",
-        "styrelse"
+        "favorit"
       ],
-      "subtitle": "18 words · most common #1915–1932"
+      "subtitle": "18 words · most common #1913–1930"
     },
     {
       "id": "L173",
       "n": 173,
       "kind": "vocab",
       "stage": 3,
-      "title": "smal · japansk · varifrån",
+      "title": "förvånad · styrelse · smal",
       "words": [
+        "foervaanad",
+        "styrelse",
         "smal",
         "japansk",
         "varifraan",
@@ -3714,19 +3718,19 @@
         "oeverraskning",
         "vaest",
         "humor",
-        "knapp~scarce",
-        "delvis",
-        "stuga"
+        "knapp~scarce"
       ],
-      "subtitle": "17 words · most common #1933–1949"
+      "subtitle": "17 words · most common #1931–1947"
     },
     {
       "id": "L174",
       "n": 174,
       "kind": "vocab",
       "stage": 3,
-      "title": "få tag på · utse · kamrat",
+      "title": "delvis · stuga · få tag på",
       "words": [
+        "delvis",
+        "stuga",
         "faa_tag_paa",
         "utse",
         "kamrat",
@@ -3734,7 +3738,6 @@
         "haalla_paa",
         "raa~cope",
         "nordisk",
-        "datum",
         "storm",
         "kvarter",
         "imponera",
@@ -3743,18 +3746,18 @@
         "samvete",
         "skilsmaessa",
         "ficka",
-        "inspirera",
-        "vem_som_helst"
+        "inspirera"
       ],
-      "subtitle": "18 words · most common #1950–1967"
+      "subtitle": "18 words · most common #1948–1966"
     },
     {
       "id": "L175",
       "n": 175,
       "kind": "vocab",
       "stage": 3,
-      "title": "utgå · hallå · borgerlig",
+      "title": "vem som helst · utgå · hallå",
       "words": [
+        "vem_som_helst",
         "utgaa",
         "hallaa",
         "borgerlig",
@@ -3770,10 +3773,9 @@
         "inbrott",
         "version",
         "visa~song",
-        "kopia",
-        "tjuv"
+        "kopia"
       ],
-      "subtitle": "17 words · most common #1968–1984"
+      "subtitle": "17 words · most common #1967–1983"
     },
     {
       "id": "L176",
@@ -3790,8 +3792,9 @@
       "n": 177,
       "kind": "vocab",
       "stage": 3,
-      "title": "måne · anfalla · utrustning",
+      "title": "tjuv · måne · anfalla",
       "words": [
+        "tjuv",
         "maane",
         "anfalla",
         "utrustning",
@@ -3808,18 +3811,18 @@
         "olja",
         "manlig",
         "uppfylla",
-        "vaaldsam",
-        "moenster"
+        "vaaldsam"
       ],
-      "subtitle": "18 words · most common #1985–2002"
+      "subtitle": "18 words · most common #1984–2001"
     },
     {
       "id": "L178",
       "n": 178,
       "kind": "vocab",
       "stage": 3,
-      "title": "kris · kontrakt · trappa",
+      "title": "mönster · kris · kontrakt",
       "words": [
+        "moenster",
         "kris",
         "kontrakt",
         "trappa",
@@ -3835,18 +3838,18 @@
         "straffa",
         "universum",
         "motor",
-        "allmaenhet",
-        "besegra"
+        "allmaenhet"
       ],
-      "subtitle": "17 words · most common #2003–2019"
+      "subtitle": "17 words · most common #2002–2018"
     },
     {
       "id": "L179",
       "n": 179,
       "kind": "vocab",
       "stage": 3,
-      "title": "såsom · fy · budskap",
+      "title": "besegra · såsom · fy",
       "words": [
+        "besegra",
         "saasom",
         "fy",
         "budskap",
@@ -3863,18 +3866,18 @@
         "utrymme",
         "rikta",
         "svaerd",
-        "personligen",
-        "avsikt"
+        "personligen"
       ],
-      "subtitle": "18 words · most common #2020–2037"
+      "subtitle": "18 words · most common #2019–2036"
     },
     {
       "id": "L180",
       "n": 180,
       "kind": "vocab",
       "stage": 3,
-      "title": "dua · plus · brud",
+      "title": "avsikt · dua · plus",
       "words": [
+        "avsikt",
         "dua",
         "plus",
         "brud",
@@ -3890,10 +3893,9 @@
         "frid",
         "kapten",
         "skugga",
-        "takt",
-        "misstaenkt"
+        "takt"
       ],
-      "subtitle": "17 words · most common #2038–2054"
+      "subtitle": "17 words · most common #2037–2053"
     },
     {
       "id": "L181",
@@ -3910,8 +3912,9 @@
       "n": 182,
       "kind": "vocab",
       "stage": 4,
-      "title": "forma · olycklig · argument",
+      "title": "misstänkt · forma · olycklig",
       "words": [
+        "misstaenkt",
         "forma",
         "olycklig",
         "argument",
@@ -3928,18 +3931,18 @@
         "ed",
         "komplicerad",
         "utbilda",
-        "litteratur",
-        "bada"
+        "litteratur"
       ],
-      "subtitle": "18 words · most common #2055–2072"
+      "subtitle": "18 words · most common #2054–2071"
     },
     {
       "id": "L183",
       "n": 183,
       "kind": "vocab",
       "stage": 4,
-      "title": "berömd · emellertid · industri",
+      "title": "bada · berömd · emellertid",
       "words": [
+        "bada",
         "beroemd",
         "emellertid",
         "industri",
@@ -3955,19 +3958,18 @@
         "oeverlaemna",
         "global",
         "motstaand",
-        "cell",
-        "tidpunkt"
+        "cell"
       ],
-      "subtitle": "17 words · most common #2073–2089"
+      "subtitle": "17 words · most common #2072–2088"
     },
     {
       "id": "L184",
       "n": 184,
       "kind": "vocab",
       "stage": 4,
-      "title": "född · övertygad · bio",
+      "title": "tidpunkt · övertygad · bio",
       "words": [
-        "foedd",
+        "tidpunkt",
         "oevertygad",
         "bio",
         "badrum",
@@ -3986,7 +3988,7 @@
         "tokig",
         "foerneka"
       ],
-      "subtitle": "18 words · most common #2090–2107"
+      "subtitle": "18 words · most common #2089–2107"
     },
     {
       "id": "L185",

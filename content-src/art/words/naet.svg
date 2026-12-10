@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="130" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="130" cy="222" rx="92" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M34 138H226M130 60V216M62 83L198 193M62 193L198 83" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M159 138L150 155L130 161L110 155L101 138L110 121L130 115L150 121ZM183 138L167 168L130 181L93 168L77 138L93 108L130 95L167 108ZM207 138L184 182L130 200L76 182L53 138L76 94L130 76L184 94Z" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M118 146Q96 130 88 150M118 154Q94 150 92 172M120 160Q104 170 106 186M142 146Q164 130 172 150M142 154Q166 150 168 172M140 160Q156 170 154 186" stroke="#5A47B8" stroke-width="9"/>
+<path d="M118 146Q96 130 88 150M118 154Q94 150 92 172M120 160Q104 170 106 186M142 146Q164 130 172 150M142 154Q166 150 168 172M140 160Q156 170 154 186" stroke="#8E7CF0" stroke-width="4"/>
+<path d="M120 132Q98 112 82 116M140 132Q166 104 176 82" stroke="#5A47B8" stroke-width="9"/>
+<path d="M120 132Q98 112 82 116M140 132Q166 104 176 82" stroke="#8E7CF0" stroke-width="4"/>
+<circle cx="130" cy="160" r="22" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M122 150q8-6 16 0M120 162q10-6 20 0" stroke="#5A47B8" stroke-width="2.5"/>
+<circle cx="130" cy="126" r="17" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M119 124q4-5 8 0M133 124q4-5 8 0" stroke="#1B1F3B" stroke-width="3"/>
+<path d="M123 132q7 7 14 0" stroke="#1B1F3B" stroke-width="3"/>
+<path d="M116 130h0M144 130h0" stroke="#F38BC2" stroke-width="7" opacity=".6"/>
+<path d="M190 66l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M28 14H170Q184 14 184 28V40Q184 54 170 54H130L124 104L110 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="99" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Mein Netz!</text>
+</svg>

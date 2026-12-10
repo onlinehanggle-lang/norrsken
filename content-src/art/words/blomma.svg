@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="219" rx="90" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M112 150Q102 186 120 214" stroke="#3A8A45" stroke-width="11"/>
+<path d="M112 150Q102 186 120 214" stroke="#6BCB77" stroke-width="5"/>
+<path d="M110 196Q84 176 64 188Q86 208 110 196ZM116 202Q136 180 160 188Q142 210 116 202Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M148 118A16 16 0 1 1 137.5 143.5A16 16 0 1 1 112 154A16 16 0 1 1 86.5 143.5A16 16 0 1 1 76 118A16 16 0 1 1 86.5 92.5A16 16 0 1 1 112 82A16 16 0 1 1 137.5 92.5A16 16 0 1 1 148 118Z" fill="#F38BC2" stroke="#B0538A"/>
+<circle cx="112" cy="118" r="30" fill="#FFD66B" stroke="#C79A2E"/>
+<ellipse cx="118" cy="130" rx="19" ry="13" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M101 124L105 131L109 123L113 130L117 122L121 129L125 122L129 129L133 123L136 128ZM104 137L108 132L112 139L116 133L120 140L124 133L128 139L132 133Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M106 107h0M126 105h0" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M98 98l12 5M134 95l-12 5" stroke="#C79A2E"/>
+<path d="M141 130l8 2M140 141l7 5M142 119l8-2" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M204 90h14M206 99h18M204 108h14" stroke="#B8C0E0" stroke-width="2.5"/>
+<path d="M172 87q-7-17 8-17q8 3 2 17ZM182 87q6-16 19-10q2 8-13 12Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<ellipse cx="185" cy="98" rx="13" ry="9.5" fill="#2A3366" stroke="#1B1F3B"/>
+<circle cx="168" cy="96" r="7.5" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M165 93h0" stroke="#FF6B81" stroke-width="6"/>
+<path d="M140 14H226Q240 14 240 28V38Q240 52 226 52H154L138 68L140 52Q126 52 126 38V28Q126 14 140 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="183" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="25" fill="#1B1F3B" text-anchor="middle">Happs!</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M214 200Q234 190 226 166" stroke="#8F3A1C" stroke-width="14"/>
+<path d="M214 200Q234 190 226 166" stroke="#D9653B" stroke-width="8"/>
+<circle cx="225" cy="162" r="6" fill="#FFF4E0" stroke="#C9B48F"/>
+<ellipse cx="200" cy="196" rx="28" ry="15" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M180 210h0M196 211h0" stroke="#3B2A20" stroke-width="10"/>
+<g transform="translate(194 150) rotate(12) scale(.8)" stroke-width="3.8">
+<path d="M-28-8L-30-46L-4-26ZM28-8L30-46L4-26Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M-26-17L-27-37L-13-27ZM26-17L27-37L13-27Z" fill="#3B2A20" stroke="none"/>
+<path d="M-32-6Q-30-30 0-31Q30-30 32-6Q34 14 16 26Q8 32 0 32Q-8 32-16 26Q-34 14-32-6Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M-30 4Q-16 14 0 14Q16 14 30 4Q26 24 12 31Q6 35 0 35Q-6 35-12 31Q-26 24-30 4Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M-6 26Q0 21 6 26Q5 31 0 31Q-5 31-6 26Z" fill="#1B1F3B" stroke="#1B1F3B"/>
+<g fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2.5"><circle cx="-12" cy="-4" r="8"/><circle cx="12" cy="-4" r="8"/></g>
+<path d="M-15-4h0M9-4h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M-20-18l10-4M20-18l-10-4" stroke="#8F3A1C"/>
+</g>
+<path d="M232 128q5 8 0 12q-5-4 0-12Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M56 156Q34 130 42 108Q52 126 58 128Q54 110 66 98Q70 118 76 124Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M82 194l-4 16M102 194l6 16M70 210h14M102 210h14" stroke="#C79A2E" stroke-width="4"/>
+<path d="M58 196Q40 180 48 154Q58 128 92 126Q122 126 128 152Q132 182 110 196Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M50 176Q88 192 126 172M88 184l-6 14M88 184l6 13" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M50 176Q88 192 126 172M88 184l-6 14M88 184l6 13" stroke="#2A3366" stroke-width="6"/>
+<path d="M102 90a6 6 0 0 1 8-8a6 6 0 0 1 10-2a6 6 0 0 1 9 6Z" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="116" cy="106" r="20" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M98 96L134 90M98 96l-14-2M98 96l-12 8" stroke="#B83A50" stroke-width="10"/>
+<path d="M98 96L134 90M98 96l-14-2M98 96l-12 8" stroke="#FF6B81" stroke-width="5"/>
+<path d="M122 107h0" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M115 101l12 3" stroke="#1B1F3B"/>
+<path d="M134 102L152 107L134 110ZM134 112L148 117L134 119Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2.5"/>
+<path d="M134 121q5 10-1 12q-6-3 1-12Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M102 146Q128 118 160 122Q146 138 110 160Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M15 204a9 9 0 1 0 18 0a9 9 0 1 0-18 0ZM33 206a9 9 0 1 0 18 0a9 9 0 1 0-18 0ZM22 189a8 8 0 1 0 16 0a8 8 0 1 0-16 0Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2.5"/>
+<path d="M27 202h0M45 204h0M33 187h0" stroke="#1B1F3B" stroke-width="4"/>
+<path d="M32 205l5 1l-5 2ZM50 207l5 1l-5 2ZM37 190l5 1l-5 2Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="1.5"/>
+<path d="M30 14H226Q240 14 240 28V38Q240 52 226 52H124L114 70L110 52H30Q16 52 16 38V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="#1B1F3B" text-anchor="middle">Nicht meine Küken!</text>
+</svg>

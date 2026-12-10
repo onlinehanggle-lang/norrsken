@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient>
+<path id="a" d="M188 172Q198 198 172 198"/></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<ellipse cx="56" cy="204" rx="40" ry="12" fill="#FFFFFF" stroke="#AEB6D9"/>
+<ellipse cx="56" cy="203" rx="26" ry="6.5" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M40 203q10-4 20 0" stroke="#C98B4A" stroke-width="4"/>
+<path d="M68 201h0M72 205h0M64 206h0" stroke="#FF6B81" stroke-width="5"/>
+<path d="M102 214Q98 160 148 152Q198 160 194 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M128 156Q148 174 168 156" stroke="#5A47B8"/>
+<circle cx="153" cy="186" r="12" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M148 183h0M157 189h0M152 191h0" stroke="#8A5A2A" stroke-width="3.5"/>
+<path d="M146 181q3-4 8-4" stroke="#FFF4E0" stroke-width="2.5"/>
+<path d="M116 214Q118 196 128 192H170Q180 196 182 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<use href="#a" stroke="#5A47B8" stroke-width="13"/>
+<use href="#a" stroke="#8E7CF0" stroke-width="8"/>
+<circle cx="169" cy="190" r="8" fill="#D9A273" stroke="#9A6A40"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="139" y="136" width="18" height="20" rx="7"/><circle cx="118" cy="114" r="7"/><circle cx="178" cy="114" r="7"/><circle cx="148" cy="110" r="30"/></g>
+<path d="M117 102C114 76 136 68 150 70C168 72 182 84 179 102C172 92 160 88 146 88C132 88 124 94 117 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M126 107h13M148 107h13" stroke="#22160F"/>
+<path d="M130 112h0M152 112h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M136 126q12 6 22-4" stroke="#5E3A22" stroke-width="2.5"/>
+<path d="M186 86q6 9 0 13q-6-4 0-13Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<path d="M28 16H112Q126 16 126 30V44Q126 58 112 58H112L118 82L96 58H28Q14 58 14 44V30Q14 16 28 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="70" y="46" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Yummy!</text>
+</svg>

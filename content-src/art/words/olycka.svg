@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient>
+<g id="d" stroke-width="2" stroke-linejoin="round"><path d="M-10-2Q-6 2-2 1H6Q11 1 10 6Q8 10 0 10Q-9 10-10-2Z" fill="#FFD66B" stroke="#C79A2E"/><circle cx="5" cy="-4" r="5.5" fill="#FFD66B" stroke="#C79A2E"/><path d="M10-4.5L15-3L10-1.5Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="1.5"/><circle cx="6" cy="-5.5" r="1.3" fill="#1B1F3B"/></g></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="14" y="186" width="228" height="28" rx="4" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M26 200H232" stroke="#FFFFFF" stroke-dasharray="12 12"/>
+<g transform="translate(128 205) rotate(-26) scale(.85)" stroke-width="3.5">
+<rect x="-30" y="-27" width="164" height="10" rx="3" fill="#2A3366" stroke="#1B1F3B"/>
+<rect x="-28" y="-91" width="110" height="68" rx="4" fill="#FFFFFF" stroke="#AEB6D9"/>
+<use href="#d" transform="translate(27 -57) scale(2.2)"/>
+<path d="M-28-89L-48-97V-29L-28-23Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M84-23V-67Q84-75 92-75H110Q118-75 122-67L132-47V-23Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M92-67H110L118-51H92Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<g fill="#2A3366" stroke="#1B1F3B"><circle cx="0" cy="-13" r="13"/><circle cx="106" cy="-13" r="13"/></g>
+<path d="M0-13h0M106-13h0" stroke="#B8C0E0" stroke-width="10"/>
+</g>
+<path d="M222 140q9 8 8 21M190 172q-8-6-9-17" fill="none" stroke="#B8C0E0"/>
+</g>
+<use href="#d" x="70" y="146"/><use href="#d" transform="translate(52 158) scale(-1 1)"/><use href="#d" x="72" y="170"/>
+<use href="#d" transform="translate(44 178) scale(-1 1)"/><use href="#d" x="62" y="190"/><use href="#d" transform="translate(30 194) scale(-1 1)"/>
+<use href="#d" x="28" y="206"/><use href="#d" transform="translate(52 206) scale(-1 1)"/><use href="#d" x="78" y="206"/>
+<use href="#d" x="104" y="204"/><use href="#d" transform="translate(126 208) scale(-1 1)"/><use href="#d" x="150" y="204"/>
+<use href="#d" x="176" y="208"/><use href="#d" transform="translate(200 204) scale(-1 1)"/><use href="#d" x="224" y="207"/>
+<path d="M30 14H222Q236 14 236 28V38Q236 52 222 52H200L196 80L180 52H30Q16 52 16 38V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="126" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">So ein Unglück!</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<ellipse cx="128" cy="196" rx="112" ry="24" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M30 200l4-7l4 7M96 214l4-7l4 7M224 204l4-7l4 7" stroke="#3A8A45" stroke-width="2"/>
+<path d="M50 100V190M42 100H58" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M50 100V190M42 100H58" stroke="#C98B4A" stroke-width="3"/>
+<path d="M40 178H60V192Q50 206 40 192Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M24 210Q28 190 50 190Q72 190 76 210Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<circle cx="210" cy="166" r="13" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M198 162Q198 146 210 146Q222 146 222 162Z" fill="#FFD66B" stroke="#C79A2E"/>
+<rect x="193" y="159" width="34" height="6" rx="3" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M205 170h0M215 170h0" stroke="#1B1F3B" stroke-width="5"/>
+<ellipse cx="210" cy="176" rx="5" ry="3.5" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M190 196Q194 180 210 180Q226 180 230 196Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M178 216Q182 204 198 204Q214 204 218 216Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="198" cy="208" rx="8" ry="2.5" fill="#3B2A20"/>
+<path d="M90 200C84 146 96 100 124 100C152 100 164 146 158 200Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M92 160Q72 162 58 150M156 162Q176 156 180 132" stroke="#7680A8" stroke-width="13"/>
+<path d="M92 160Q72 162 58 150M156 162Q176 156 180 132" stroke="#B8C0E0" stroke-width="7"/>
+<g fill="#F38BC2" stroke="#B0538A"><ellipse cx="55" cy="148" rx="9" ry="10"/><ellipse cx="181" cy="126" rx="9" ry="10"/></g>
+<path d="M51 142v6M56 141v7M61 143v5M176 120v6M181 119v7M186 121v5" stroke="#B0538A" stroke-width="2"/>
+<path d="M68 214Q72 186 124 186Q176 186 180 214Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M106 128q6-6 12 0M130 128q6-6 12 0" stroke="#1B1F3B"/>
+<path d="M104 140l-16-4M104 146l-16 2M144 140l16-4M144 146l16 2" stroke="#7680A8" stroke-width="2"/>
+<ellipse cx="124" cy="140" rx="10" ry="7" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M114 152q10 10 20 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M96 112Q96 80 124 80Q152 80 152 112Z" fill="#FFD66B" stroke="#C79A2E"/>
+<rect x="86" y="108" width="76" height="9" rx="4.5" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M124 84V106" stroke="#C79A2E" stroke-width="2"/>
+<path d="M34 14H214Q228 14 228 28V40Q228 54 214 54H124L110 72L106 54H34Q20 54 20 40V28Q20 14 34 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="124" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Maulwurf &amp; Co.</text>
+</svg>

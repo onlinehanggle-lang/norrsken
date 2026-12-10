@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M144 66h92v112h-92Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M150 70h80v34h-80ZM150 108h80v34h-80Z" fill="#2A3366" stroke="#8A5A2A"/>
+<path d="M156 102V78M166 102V76M176 102V80M208 102V78M218 102V76M156 140V116M166 140V114M216 140V114M226 140V118" stroke="#FF6B81" stroke-width="7"/>
+<path d="M161 102V80M171 102V76M213 102V80M223 102V78M161 140V112M221 140V116" stroke="#5BC8F5" stroke-width="5"/>
+<g transform="translate(100 44) scale(.7)" stroke-width="4.3">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M115 113v2M137 113v2" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M106 101l15 5M150 101l-15 5" stroke="#22160F" stroke-width="4.5"/>
+</g>
+<rect x="162" y="128" width="58" height="42" rx="3" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M191 128V170" stroke="#B83A50"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="162" cy="152" r="6.5"/><circle cx="220" cy="152" r="6.5"/></g>
+<path d="M142 178H240V188H142ZM150 188V212M232 188V212" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M66 192V208M84 192V208" stroke="#1B1F3B" stroke-width="12"/>
+<path d="M66 192V208M84 192V208" stroke="#2A3366" stroke-width="6"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="62" cy="212" rx="10" ry="5"/><ellipse cx="88" cy="212" rx="10" ry="5"/></g>
+<g transform="translate(-28 25) scale(.8)" stroke-width="3.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 125v4M141 125v4" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M107 114l12-5M149 114l-12-5" stroke="#8F3A1C"/>
+<path d="M118 146h20" stroke="#B5835A"/>
+<path d="M168 96q8 12 0 16q-8-4 0-16Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.5"/>
+</g>
+<path d="M50 168Q40 152 52 140M98 168Q110 172 114 178" stroke="#C79A2E" stroke-width="13"/>
+<path d="M50 168Q40 152 52 140M98 168Q110 172 114 178" stroke="#FFD66B" stroke-width="7"/>
+<path d="M103 178h24l3 20-5-4-4 5-4-5-4 5-4-5-5 4Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="55" cy="138" r="6.5"/><circle cx="114" cy="178" r="6.5"/></g>
+<g stroke-width="2">
+<circle cx="118" cy="207" r="5" fill="#3DDBB0" stroke="#1E8F70"/>
+<circle cx="140" cy="210" r="5" fill="#FFD66B" stroke="#C79A2E"/>
+<circle cx="164" cy="204" r="5" fill="#5BC8F5" stroke="#2A86B5"/>
+<circle cx="190" cy="210" r="5" fill="#F38BC2" stroke="#B0538A"/>
+<circle cx="214" cy="205" r="5" fill="#8E7CF0" stroke="#5A47B8"/>
+<circle cx="122" cy="196" r="4.5" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M117 205h0M139 208h0M163 202h0M189 208h0M213 203h0" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M150 196l-3-5M156 196l2-6M200 198l-2-6M206 198l3-5" stroke="#FFFFFF"/>
+</g>
+</g>
+<path d="M34 14H222Q236 14 236 28V40Q236 54 222 54H76L62 74L60 54H34Q20 54 20 40V28Q20 14 34 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Entschuldigung!</text>
+</svg>

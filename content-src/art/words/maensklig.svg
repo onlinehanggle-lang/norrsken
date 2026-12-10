@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M112 160L98 178L84 196M124 162L144 174L154 190" fill="none" stroke="#7680A8" stroke-width="15"/>
+<path d="M112 160L98 178L84 196M124 162L144 174L154 190" fill="none" stroke="#B8C0E0" stroke-width="9"/>
+<rect x="70" y="192" width="26" height="14" rx="6" fill="#2A3366" stroke="#1B1F3B" transform="rotate(-24 83 199)"/>
+<path d="M28 216V208H56Q64 208 70 196Q80 180 92 196Q98 208 106 208H204V216Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M44 212H200" stroke="#FFD66B" stroke-width="2"/>
+<path d="M28 210h-6M28 215h-6M204 210h6M204 215h6" stroke="#5A47B8" stroke-width="2"/>
+<rect x="144" y="186" width="26" height="14" rx="6" fill="#2A3366" stroke="#1B1F3B" transform="rotate(-14 157 193)"/>
+<path d="M60 182l-8-5M72 172l-3-9M98 176l7-6" stroke="#FFD66B"/>
+<g transform="translate(118 160) rotate(28) scale(.8)" stroke-width="3.8">
+<path d="M-24-54L-50-60L-70-44M24-54L52-58L72-76" fill="none" stroke="#7680A8" stroke-width="18.8"/>
+<path d="M-24-54L-50-60L-70-44M24-54L52-58L72-76" fill="none" stroke="#B8C0E0" stroke-width="11.3"/>
+<g fill="#B8C0E0" stroke="#7680A8"><circle cx="-72" cy="-42" r="9"/><circle cx="74" cy="-80" r="9"/><rect x="-8" y="-76" width="16" height="14"/><rect x="-28" y="-64" width="56" height="66" rx="12"/><circle cx="-35" cy="-97" r="6"/><circle cx="35" cy="-97" r="6"/><rect x="-32" y="-122" width="64" height="50" rx="14"/></g>
+<rect x="-16" y="-48" width="32" height="26" rx="5" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M-7-35h0" stroke="#FF6B81" stroke-width="8"/>
+<path d="M7-35h0" stroke="#FFD66B" stroke-width="8"/>
+<path d="M-19-54v14" stroke="#FFFFFF" stroke-width="5"/>
+<rect x="-24" y="-114" width="48" height="34" rx="9" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M-15-98q5-6 10 0M5-98q5-6 10 0M-6-89q6 5 12 0" fill="none" stroke="#3DDBB0"/>
+<path d="M-17-88h0M17-88h0" stroke="#F38BC2" stroke-width="7"/>
+<path d="M0-122v-10" stroke="#7680A8"/>
+<circle cx="0" cy="-137" r="6" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<path d="M210 96l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+</g>
+<path d="M28 14H208Q222 14 222 28V38Q222 52 208 52H140L118 70L120 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="118" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Nur ein Mensch!</text>
+</svg>

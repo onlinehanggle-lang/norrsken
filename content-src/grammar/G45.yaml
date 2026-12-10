@@ -1,0 +1,151 @@
+id: G45
+introduces: [fylla_aar, datum, foedd, foedelsedag]
+intro: "Say dates and birthdays: [[den tredje maj]] – like *der dritte Mai*."
+
+teach:
+  - table:
+      title: First to tenth
+      big: "[[första]], [[andra]], [[tredje]] = {de:erste, zweite, dritte}."
+      head: ["Swedish", "German", "English"]
+      rows:
+        - ["[[första]] · [[andra]]", "erste · zweite", "1st · 2nd"]
+        - ["[[tredje]] · [[fjärde]]", "dritte · vierte", "3rd · 4th"]
+        - ["[[femte]] · [[sjätte]]", "fünfte · sechste", "5th · 6th"]
+        - ["[[sjunde]] · [[åttonde]]", "siebte · achte", "7th · 8th"]
+        - ["[[nionde]] · [[tionde]]", "neunte · zehnte", "9th · 10th"]
+  - words: [datum]
+  - compare:
+      title: The date
+      big: "[[den]] + ordinal + month – like {de:der dritte Mai}."
+      rows:
+        - { sv: "den tredje maj", de: "der dritte Mai", en: "May 3rd" }
+        - { sv: "den första juni", de: "der erste Juni", en: "June 1st" }
+        - { sv: "Idag är det den tionde december.", de: "Heute ist der zehnte Dezember.", en: "Today is December 10th.", note: "**det** again – like **Idag är det fredag**." }
+        - { sv: "Vilket datum är det idag?", de: "Welches Datum ist heute?", en: "What's the date today?", note: "**datum** is an ett-word: **vilket**." }
+        - { sv: "Vad är det för datum idag?", de: "Der Wievielte ist heute?", en: "What's the date today?", note: "Just as common." }
+  - compare:
+      title: Month or date?
+      big: "[[i maj]] = {de:im Mai}. [[den tredje maj]] = {de:am dritten Mai}."
+      md: "Months are lowercase, like [[måndag]] – not {de:Mai, Montag}."
+      rows:
+        - { sv: "Vi åker i juli.", de: "Wir fahren **im** Juli.", en: "We're leaving **in** July." }
+        - { sv: "Vi åker den första juli.", de: "Wir fahren **am** ersten Juli.", en: "We're leaving **on** July 1st." }
+        - { sv: "När kommer du? – Den femte maj.", de: "Wann kommst du? – **Am** fünften Mai.", en: "When are you coming? – **On** May 5th.", note: "No word for *am* or *on*." }
+        - { sv: "Festen är den sjunde juni.", de: "Die Party ist **am** siebten Juni.", en: "The party is **on** June 7th." }
+        - { sv: "på fredag den sjunde juni", de: "**am** Freitag, **den** siebten Juni", en: "**on** Friday, June 7th", note: "German says *den* here, too!" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "May 3rd", sv: "den tredje maj", accept: ["tredje maj"], note: "**den** + ordinal – and lowercase **maj**." }
+        - type: { en: "What's the date today?", sv: "Vilket datum är det idag?", accept: ["Vilket datum är det i dag?", "Vad är det för datum idag?", "Vad är det för datum i dag?", "Vilket datum har vi idag?", "Vilket datum har vi i dag?", "Vad har vi för datum idag?", "Vad har vi för datum i dag?"], note: "**datum** is an ett-word: **vilket**." }
+        - speak: { en: "We're leaving in July.", sv: "Vi åker i juli.", accept: ["Vi reser i juli.", "Vi åker iväg i juli.", "I juli åker vi.", "I juli reser vi.", "Vi ska åka i juli.", "Vi ska resa i juli."], note: "A whole month: **i** – like *im Juli*." }
+        - read: { sv: "Vi åker den första juli.", en: "We're leaving on July 1st.", de: "Wir fahren am ersten Juli." }
+        - listen: { sv: "När kommer du? – Den femte maj.", en: "When are you coming? – On May 5th.", de: "Wann kommst du? – Am fünften Mai.", note: "No *am*, no *on* – just **den**." }
+
+  - compare:
+      title: Twenty-first and up
+      big: "Tens first: [[tjugo]] + ordinal – one word, no {de:und}."
+      rows:
+        - { sv: "den tjugo+första maj", de: "der einundzwanzigste Mai", en: "May 21st" }
+        - { sv: "den tjugo+andra juni", de: "der zweiundzwanzigste Juni", en: "June 22nd" }
+        - { sv: "den tjugo+fjärde december", de: "der vierundzwanzigste Dezember", en: "December 24th", note: "Christmas Eve – Sweden's big Christmas day." }
+        - { sv: "den trettio+första december", de: "der einunddreißigste Dezember", en: "December 31st" }
+  - table:
+      title: On paper
+      big: "Written with digits – said [[den tredje maj]]."
+      md: "Year first: **2026-12-10**. Short: **10/12** – like {de:10.12.}"
+      head: ["written", "said"]
+      rows:
+        - ["den 3 maj", "[[den tredje maj]]"]
+        - ["3/5", "[[den tredje maj]]"]
+        - ["2026-12-10", "[[den tionde december]]"]
+        - ["10/12", "[[den tionde december]]"]
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "December 24th", sv: "den tjugo+fjärde december", accept: ["tjugo+fjärde december"], note: "Tens first, one word: **tjugofjärde**." }
+        - read: { sv: "Skolan börjar den tjugo+första augusti.", en: "School starts on August 21st.", de: "Die Schule fängt am einundzwanzigsten August an." }
+        - type: { en: "December 31st", sv: "den trettio+första december", accept: ["trettio+första december"], note: "**trettio** + **första** – no *und*." }
+        - listen: { sv: "Vi firar jul den tjugo+fjärde december.", en: "We celebrate Christmas on December 24th.", de: "Wir feiern Weihnachten am vierundzwanzigsten Dezember." }
+        - read: { sv: "Festen är på fredag den sjunde juni.", en: "The party is on Friday, June 7th.", de: "Die Party ist am Freitag, den siebten Juni." }
+
+  - words: [foedelsedag, fylla_aar]
+  - compare:
+      title: Birthdays
+      big: "[[fylla år]] = {de:Geburtstag haben}. Literally *fill years*."
+      rows:
+        - { sv: "När [fyller du år]@fylla_aar? – Den sjunde juni.", de: "Wann hast du Geburtstag? – Am siebten Juni.", en: "When's your birthday? – June 7th." }
+        - { sv: "Jag [fyller år]@fylla_aar i maj.", de: "Ich habe im Mai Geburtstag.", en: "My birthday is in May." }
+        - { sv: "Idag [fyller hon år]@fylla_aar!", de: "Heute hat sie Geburtstag!", en: "It's her birthday today!" }
+        - { sv: "Hon fyller tio.", de: "Sie wird zehn.", en: "She's turning ten.", note: "With an age: **fyller tio** – or **fyller tio år**." }
+        - { sv: "Hoppas du får en fin födelsedag!", de: "Ich hoffe, du hast einen schönen Geburtstag!", en: "Hope you have a lovely birthday!" }
+  - words: [foedd]
+  - compare:
+      title: Born
+      big: "*I was born* = [[jag är född]] – like {de:ich bin geboren}."
+      md: "1990: **nittonhundranittio**, like {de:neunzehnhundertneunzig}. 2026: **tjugohundratjugosex** or **tvåtusentjugosex**."
+      rows:
+        - { sv: "Jag är född i juni.", de: "Ich **bin** im Juni geboren.", en: "I **was** born in June." }
+        - { sv: "Hon är född den tredje maj.", de: "Sie **ist** am dritten Mai geboren.", en: "She **was** born on May 3rd." }
+        - { sv: "När är du född?", de: "Wann **bist** du geboren?", en: "When **were** you born?" }
+        - { sv: "Var@var~where är du född?", de: "Wo **bist** du geboren?", en: "Where **were** you born?" }
+        - { sv: "Han är född i @name:Berlin.", de: "Er **ist** in Berlin geboren.", en: "He **was** born in Berlin." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "When's your birthday?", sv: "När [fyller du år]@fylla_aar?", accept: ["När [fyller ni år]@fylla_aar?", "När har du födelsedag?", "När är din födelsedag?"], note: "*Wann hast du Geburtstag?* – **fyller du år**." }
+        - speak: { en: "She's turning ten.", sv: "Hon fyller tio.", accept: ["Hon fyller tio år.", "Hon blir tio.", "Hon blir tio år."], note: "*Sie wird zehn*: **fyller tio**." }
+        - type: { en: "I was born in June.", sv: "Jag är född i juni.", note: "*Ich bin … geboren*: **är född** – not **var**." }
+        - read: { sv: "Idag [fyller hon år]@fylla_aar!", en: "It's her birthday today!", de: "Heute hat sie Geburtstag!" }
+        - listen: { sv: "Var@var~where är du född?", en: "Where were you born?", de: "Wo bist du geboren?" }
+
+practice:
+  - type: { en: "June 1st", sv: "den första juni", accept: ["första juni"], note: "Lowercase **juni** – unlike *Juni*." }
+  - type: { en: "Today is May 3rd.", sv: "Idag är det den tredje maj.", accept: ["I dag är det den tredje maj.", "Det är den tredje maj idag.", "Det är den tredje maj i dag.", "Idag är det tredje maj.", "I dag är det tredje maj."], note: "Swedish adds **det**: **Idag är det …**" }
+  - listen: { sv: "Vad är det för datum idag? – Den nionde.", en: "What's the date today? – The ninth.", de: "Der Wievielte ist heute? – Der neunte." }
+  - read: { sv: "Vilket datum har vi idag?", en: "What's the date today?", de: "Welches Datum haben wir heute?", note: "Also common: **har vi** – like *haben wir*." }
+  - type: { en: "in January", sv: "i januari", note: "A whole month: **i** – like *im Januar*. Lowercase!" }
+  - type: { en: "on January 2nd", sv: "den andra januari", accept: ["andra januari"], note: "A date: **den** – no word for *on*." }
+  - speak: { en: "School ends in June.", sv: "Skolan slutar i juni.", accept: ["I juni slutar skolan."] }
+  - listen: { sv: "Skolan slutar den tionde juni.", en: "School ends on June 10th.", de: "Die Schule endet am zehnten Juni." }
+  - type: { en: "We're leaving on July 21st.", sv: "Vi åker den tjugo+första juli.", accept: ["Vi reser den tjugo+första juli.", "Vi åker tjugo+första juli.", "Den tjugo+första juli åker vi.", "Den tjugo+första juli reser vi.", "Vi ska åka den tjugo+första juli.", "Vi ska resa den tjugo+första juli."], note: "One word: **tjugoförsta**." }
+  - read: { sv: "Hon är född den trettio+första december.", en: "She was born on December 31st.", de: "Sie ist am einunddreißigsten Dezember geboren." }
+  - type: { en: "December 22nd", sv: "den tjugo+andra december", accept: ["tjugo+andra december"], note: "**andra** = *second* – tens first." }
+  - speak: { en: "My birthday is in April.", sv: "Jag [fyller år]@fylla_aar i april.", accept: ["Min födelsedag är i april.", "Jag har födelsedag i april.", "I april [fyller jag år]@fylla_aar"], note: "*Ich habe im April Geburtstag* → **fyller år**." }
+  - type: { en: "My birthday is on March 9th.", sv: "Jag [fyller år]@fylla_aar den nionde mars.", accept: ["Jag [fyller år]@fylla_aar nionde mars.", "Min födelsedag är den nionde mars.", "Jag har födelsedag den nionde mars.", "Den nionde mars [fyller jag år]@fylla_aar"], note: "Lowercase **mars** – and **den** for the date." }
+  - read: { sv: "Min pappa fyller sjuttio på lördag.", en: "My dad turns seventy on Saturday.", de: "Mein Papa wird am Samstag siebzig." }
+  - listen: { sv: "Jag fyllde trettio i april.", en: "I turned thirty in April.", de: "Ich bin im April dreißig geworden.", note: "Past: **fyllde**." }
+  - speak: { en: "It's my birthday today!", sv: "Idag [fyller jag år]@fylla_aar!", accept: ["I dag [fyller jag år]@fylla_aar!", "Jag [fyller år]@fylla_aar idag!", "Jag [fyller år]@fylla_aar i dag!", "Idag har jag födelsedag!", "Jag har födelsedag idag!", "Idag är det min födelsedag!", "Det är min födelsedag idag!"], note: "*Heute habe ich Geburtstag* → **fyller jag år**." }
+  - type: { en: "How old are you turning?", sv: "Hur gammal blir du?", accept: ["Hur många år fyller du?", "Hur gamla blir ni?", "Hur många år fyller ni?"], note: "*Wie alt wirst du?* – **bli** = *werden*." }
+  - speak: { en: "I'm turning thirty.", sv: "Jag fyller trettio.", accept: ["Jag fyller trettio år.", "Jag blir trettio.", "Jag blir trettio år."] }
+  - read: { sv: "Vi firar hennes födelsedag på lördag.", en: "We're celebrating her birthday on Saturday.", de: "Wir feiern ihren Geburtstag am Samstag." }
+  - type: { en: "Hope you have a lovely birthday!", sv: "Hoppas du får en fin födelsedag!", accept: ["Jag hoppas att du får en fin födelsedag!", "Jag hoppas du får en fin födelsedag!", "Hoppas att du får en fin födelsedag!", "Hoppas du har en fin födelsedag!", "Hoppas du får en underbar födelsedag!", "Hoppas du får en härlig födelsedag!", "Hoppas du får en trevlig födelsedag!"], note: "Typical wish: **Hoppas du får …** – *Ich hoffe, du …*" }
+  - listen: { sv: "Vad gör du på din födelsedag?", en: "What are you doing on your birthday?", de: "Was machst du an deinem Geburtstag?", note: "On your birthday: **på**." }
+  - type: { en: "When were you born?", sv: "När är du född?", accept: ["När är ni födda?"], note: "Like *Wann bist du geboren?* – **är**, not **var**." }
+  - speak: { en: "She was born in May.", sv: "Hon är född i maj.", note: "*Sie ist im Mai geboren* → **är född**." }
+  - read: { sv: "Jag är född i @name:Berlin men bor i @name:Stockholm.", en: "I was born in Berlin but live in Stockholm.", de: "Ich bin in Berlin geboren, wohne aber in Stockholm." }
+  - listen: { sv: "Mormor fyller nittio den andra maj.", en: "Grandma turns ninety on May 2nd.", de: "Oma wird am zweiten Mai neunzig." }
+
+patterns:
+  - id: dates
+    title: "Dates and birthdays: den tredje maj · fyller år · är född"
+    md: "**den** + ordinal + month: den tredje maj, den tjugofjärde december · birthday: Jag **fyller år** i maj · born: Jag **är född** i juni."
+    sentences:
+      - { sv: "Idag är det den tionde december.", en: "Today is December 10th.", accept: ["I dag är det den tionde december.", "Det är den tionde december idag.", "Det är den tionde december i dag.", "Idag är det tionde december.", "I dag är det tionde december."] }
+      - { sv: "Vilket datum är det idag?", en: "What's the date today?", accept: ["Vilket datum är det i dag?", "Vad är det för datum idag?", "Vad är det för datum i dag?", "Vilket datum har vi idag?", "Vilket datum har vi i dag?", "Vad har vi för datum idag?", "Vad har vi för datum i dag?"] }
+      - { sv: "Vi åker den första juli.", en: "We're leaving on July 1st.", accept: ["Vi reser den första juli.", "Vi åker första juli.", "Den första juli åker vi.", "Den första juli reser vi.", "Vi ska åka den första juli.", "Vi ska resa den första juli."] }
+      - { sv: "Skolan slutar den tionde juni.", en: "School ends on June 10th.", accept: ["Den tionde juni slutar skolan.", "Skolan slutar tionde juni."] }
+      - { sv: "Festen är den sjunde juni.", en: "The party is on June 7th.", accept: ["Festen är sjunde juni.", "Den sjunde juni är festen."] }
+      - { sv: "Vi firar jul den tjugo+fjärde december.", en: "We celebrate Christmas on December 24th.", accept: ["Den tjugo+fjärde december firar vi jul.", "Vi firar jul tjugo+fjärde december."] }
+      - { sv: "Skolan börjar den tjugo+första augusti.", en: "School starts on August 21st.", accept: ["Den tjugo+första augusti börjar skolan.", "Skolan börjar tjugo+första augusti."] }
+      - { sv: "När [fyller du år]@fylla_aar?", en: "When's your birthday?", accept: ["När [fyller ni år]@fylla_aar?", "När har du födelsedag?", "När är din födelsedag?"] }
+      - { sv: "Jag [fyller år]@fylla_aar i maj.", en: "My birthday is in May.", accept: ["Min födelsedag är i maj.", "Jag har födelsedag i maj.", "I maj [fyller jag år]@fylla_aar"] }
+      - { sv: "Jag [fyller år]@fylla_aar den sjunde juni.", en: "My birthday is on June 7th.", accept: ["Jag [fyller år]@fylla_aar sjunde juni.", "Min födelsedag är den sjunde juni.", "Jag har födelsedag den sjunde juni.", "Den sjunde juni [fyller jag år]@fylla_aar"] }
+      - { sv: "Idag [fyller jag år]@fylla_aar!", en: "It's my birthday today!", accept: ["I dag [fyller jag år]@fylla_aar!", "Jag [fyller år]@fylla_aar idag!", "Jag [fyller år]@fylla_aar i dag!", "Idag har jag födelsedag!", "Jag har födelsedag idag!", "Idag är det min födelsedag!", "Det är min födelsedag idag!"] }
+      - { sv: "Hon fyller tio på lördag.", en: "She's turning ten on Saturday.", accept: ["Hon fyller tio år på lördag.", "Hon blir tio på lördag.", "Hon blir tio år på lördag.", "På lördag fyller hon tio.", "På lördag blir hon tio."] }
+      - { sv: "Hur gammal blir du?", en: "How old are you turning?", accept: ["Hur många år fyller du?", "Hur gamla blir ni?", "Hur många år fyller ni?"] }
+      - { sv: "Hoppas du får en fin födelsedag!", en: "Hope you have a lovely birthday!", accept: ["Jag hoppas att du får en fin födelsedag!", "Jag hoppas du får en fin födelsedag!", "Hoppas att du får en fin födelsedag!", "Hoppas du har en fin födelsedag!", "Hoppas du får en underbar födelsedag!", "Hoppas du får en härlig födelsedag!", "Hoppas du får en trevlig födelsedag!"] }
+      - { sv: "Jag är född i juni.", en: "I was born in June." }
+      - { sv: "Hon är född den tredje maj.", en: "She was born on May 3rd.", accept: ["Hon är född tredje maj."] }
+      - { sv: "När är du född?", en: "When were you born?", accept: ["När är ni födda?"] }
+      - { sv: "Var@var~where är du född?", en: "Where were you born?", accept: ["Var@var~where är ni födda?"] }

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+<path id="l" d="M86 178L80 210M102 182L106 212M150 182L150 212M134 180Q140 198 126 200M72 158Q52 144 58 120"/>
+<path id="s" d="M164 150Q160 170 176 186"/></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="221" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M44 124l-9-4M46 137h-10" stroke="#B8C0E0"/>
+<use href="#l" stroke="#8A5A2A" stroke-width="15"/>
+<use href="#l" stroke="#C98B4A" stroke-width="9"/>
+<ellipse cx="116" cy="168" rx="46" ry="25" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="146" cy="176" rx="14" ry="13" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<g fill="#8A5A2A" stroke="#5E3A22"><path d="M142 98C126 102 122 130 134 146C144 140 148 118 142 98ZM190 98C206 102 210 130 198 146C188 140 184 118 190 98Z"/></g>
+<circle cx="166" cy="122" r="32" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="166" cy="142" rx="20" ry="14" fill="#FFF4E0" stroke="#C9B48F"/>
+<use href="#s" stroke="#8F3A1C" stroke-width="15"/>
+<use href="#s" stroke="#D9653B" stroke-width="9"/>
+<path d="M161 146l-4-4M179 189l4 3" stroke="#8F3A1C" stroke-width="2.5"/>
+<path d="M156 151q10 5 20 0" stroke="#8A5A2A" stroke-width="2.5"/>
+<ellipse cx="166" cy="134" rx="7" ry="5.5" fill="#1B1F3B"/>
+<g fill="#1B1F3B"><circle cx="154" cy="118" r="5.5"/><circle cx="178" cy="118" r="5.5"/></g>
+<g fill="#FFFFFF"><circle cx="156" cy="116" r="1.8"/><circle cx="180" cy="116" r="1.8"/></g>
+<path d="M146 106q7-5 14-2M172 104q7-3 14 2" stroke="#5E3A22" stroke-width="2.5"/>
+</g>
+<path d="M28 16H170Q184 16 184 30V44Q184 58 170 58H146L146 84L126 58H28Q14 58 14 44V30Q14 16 28 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="99" y="46" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Ich war's!</text>
+</svg>

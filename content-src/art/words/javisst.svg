@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="100" y="64" width="140" height="150" fill="#B8C0E0" stroke="#7680A8"/>
+<g stroke-width="2">
+<path d="M140 92q8-6 12 2t-6 8t-6-10ZM126 186q8-6 12 2t-6 8t-6-10ZM226 122q6-6 10 2t-6 6t-4-8Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M208 88q8-6 12 2t-6 8t-6-10ZM116 130q6-6 10 2t-6 6t-4-8Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M144 194q8-6 12 2t-6 8t-6-10ZM222 160q6-6 10 2t-6 6t-4-8Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M210 186q8-6 12 2t-6 8t-6-10ZM112 98q6-6 10 2t-6 6t-4-8Z" fill="#F38BC2" stroke="#B0538A"/>
+</g>
+<circle cx="122" cy="76" r="6" fill="#FFFFFF" stroke="#7680A8"/>
+<path d="M168 166L158 186L150 196M194 166L208 182L216 190" stroke="#1B1F3B" stroke-width="14"/>
+<path d="M168 166L158 186L150 196M194 166L208 182L216 190" stroke="#2A3366" stroke-width="8"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="147" cy="199" rx="9" ry="5"/><ellipse cx="220" cy="193" rx="9" ry="5"/></g>
+<path d="M163 148L146 100M197 148L214 96" stroke="#5A47B8" stroke-width="14"/>
+<path d="M163 148L146 100M197 148L214 96" stroke="#8E7CF0" stroke-width="8"/>
+<g transform="translate(108.3 50.4) scale(.56)" stroke-width="5.4">
+<path d="M82 214q-4-54 46-62q50 8 46 62Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102c-3-26 19-34 33-32c18 2 32 14 29 32c-7-10-19-14-33-14c-14 0-22 6-29 14Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M112 117h0M134 117h0" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M104 103l14-5M152 103l-14-5" stroke="#22160F"/>
+<ellipse cx="124" cy="132" rx="5" ry="6" fill="#5E3A22" stroke="#5E3A22"/>
+</g>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="146" cy="97" r="6.5"/><circle cx="215" cy="93" r="6.5"/></g>
+<path d="M160 168H202" stroke="#C79A2E" stroke-width="7"/>
+<path d="M160 168H202" stroke="#FFD66B" stroke-width="3"/>
+<path d="M206 104q6 8 0 12q-6-4 0-12ZM155 100q6 8 0 12q-6-4 0-12Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M181 168L122 76L92 178Q100 204 114 210" stroke="#B83A50" stroke-width="6"/>
+<path d="M181 168L122 76L92 178Q100 204 114 210" stroke="#FF6B81" stroke-width="2.5"/>
+<g transform="translate(-21.4 73.1) scale(.62)" stroke-width="4.8">
+<path d="M94 214q-2-42 34-48q36 6 34 48Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118c-1-26 17-34 35-34s36 8 35 34c-7-14-19-18-35-18s-28 4-35 18Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M107 130q8-8 16 0M133 130q8-8 16 0" stroke="#1B1F3B"/>
+<path d="M112 142q16 18 32 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M102 142h0M154 142h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<path d="M74 186Q86 184 90 178M40 186Q28 176 28 162" stroke="#C79A2E" stroke-width="12"/>
+<path d="M74 186Q86 184 90 178M40 186Q28 176 28 162" stroke="#FFD66B" stroke-width="7"/>
+<circle cx="92" cy="177" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+<rect x="21" y="150" width="14" height="13" rx="5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M25 151V142" stroke="#B5835A" stroke-width="8"/>
+<path d="M25 151V142" stroke="#F6CFA8" stroke-width="4"/>
+<path d="M28 16H142Q156 16 156 30V44Q156 58 142 58H80L58 106L60 58H28Q14 58 14 44V30Q14 16 28 16Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="85" y="46" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Javisst!</text>
+</svg>

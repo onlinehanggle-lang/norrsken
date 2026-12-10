@@ -1,0 +1,158 @@
+id: G48
+introduces: []
+intro: "Colour your sentences like German *ja, doch, wohl, denn*: [[ju]], [[väl]], [[nog]], [[då]]."
+
+teach:
+  - compare:
+      title: "ju = ja"
+      big: "[[ju]] = {de:ja}: we both know it."
+      md: "Same seat as [[inte]]: right after the verb."
+      rows:
+        - { sv: "Du vet ju det.", de: "Du weißt das **ja**.", en: "You know that, **of course**." }
+        - { sv: "Vi har ju tid.", de: "Wir haben **ja** Zeit.", en: "We've got time, **you know**." }
+        - { sv: "Det är ju fredag idag!", de: "Heute ist **ja** Freitag!", en: "It's Friday today, **you know**!" }
+        - { sv: "Jag sa ju det!", de: "Ich hab's **ja** gesagt!", en: "I **told** you!" }
+        - { sv: "Men det är ju du!", de: "Das bist **ja** du!", en: "Oh, it's **you**!", note: "Surprise – just like German *ja*." }
+  - compare:
+      title: "väl = doch, oder?"
+      big: "Hoping they'll agree? Add [[väl]]: {de:doch, oder?}"
+      md: "Keep statement order – like German."
+      rows:
+        - { sv: "Du kommer väl?", de: "Du kommst **doch**, oder?", en: "You're coming, **aren't you**?" }
+        - { sv: "Du har väl pengarna?", de: "Du hast **doch** das Geld, oder?", en: "You've got the money, **haven't you**?" }
+        - { sv: "Det är väl inte farligt?", de: "Das ist **doch** nicht gefährlich, oder?", en: "It's not dangerous, **is it**?" }
+        - { sv: "Du är väl inte arg?", de: "Du bist **doch** nicht sauer, oder?", en: "You're not angry, **are you**?" }
+        - { sv: "Ni har väl ätit?", de: "Ihr habt **doch** gegessen, oder?", en: "You've eaten, **haven't you**?" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "We've got time, you know.", sv: "Vi har ju tid.", note: "**ju** = *ja*: *Wir haben ja Zeit*." }
+        - speak: { en: "You're coming, aren't you?", cue: "Use **väl**.", sv: "Du kommer väl?", accept: ["Ni kommer väl?"], note: "Statement order + **väl** = *doch, oder?*" }
+        - read: { sv: "Jag sa ju det!", en: "I told you!", de: "Ich hab's ja gesagt!" }
+        - type: { en: "You're not angry, are you?", cue: "Use **väl**.", sv: "Du är väl inte arg?", accept: ["Ni är väl inte arga?"], note: "**väl** before **inte**." }
+        - listen: { sv: "Men det är ju du!", en: "Oh, it's you!", de: "Das bist ja du!", note: "Surprise: German *ja* again." }
+
+  - compare:
+      title: "väl: I guess"
+      big: "In a statement, [[väl]] shrugs: *I guess*."
+      md: "German: a shrugging {de:wohl} or {de:halt}."
+      rows:
+        - { sv: "Det är väl okej.", de: "Ist **wohl** okay.", en: "It's okay, **I guess**." }
+        - { sv: "Han är väl hemma.", de: "Er ist **wohl** zu Hause.", en: "He's at home, **I guess**." }
+        - { sv: "Vi får väl se.", de: "Mal sehen.", en: "We'll see, **I guess**." }
+        - { sv: "Då tar vi väl bilen.", de: "Dann nehmen wir **halt** das Auto.", en: "Then we'll take the car, **I guess**." }
+  - compare:
+      title: "nog = wohl"
+      big: "[[nog]] = {de:wohl}: *probably*."
+      rows:
+        - { sv: "Han kommer nog snart.", de: "Er kommt **wohl** bald.", en: "He'll **probably** be here soon." }
+        - { sv: "Du har nog rätt.", de: "Du hast **wohl** recht.", en: "You're **probably** right." }
+        - { sv: "Hon är nog hemma nu.", de: "Sie ist jetzt **wohl** zu Hause.", en: "She's **probably** home now." }
+        - { sv: "Det går nog bra.", de: "Das wird **schon** gut gehen.", en: "It'll **probably** be fine." }
+        - { sv: "Det blir nog inte så lätt.", de: "Das wird **wohl** nicht so leicht.", en: "It **probably** won't be that easy." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "He'll probably be here soon.", sv: "Han kommer nog snart.", accept: ["Han kommer säkert snart.", "Han är nog här snart.", "Han är säkert här snart."], note: "**nog** = *wohl*." }
+        - speak: { en: "We'll see, I guess.", cue: "Use **väl**.", sv: "Vi får väl se.", note: "A very Swedish shrug." }
+        - type: { en: "You're probably right.", sv: "Du har nog rätt.", accept: ["Du har säkert rätt.", "Ni har nog rätt.", "Ni har säkert rätt."], note: "*Du hast wohl recht.*" }
+        - read: { sv: "Då tar vi väl bilen.", en: "Then we'll take the car, I guess.", de: "Dann nehmen wir halt das Auto." }
+        - listen: { sv: "Det går nog bra.", en: "It'll probably be fine.", de: "Das wird schon gut gehen." }
+
+  - compare:
+      title: "då = denn"
+      big: "In questions, [[då]] = {de:denn}."
+      md: "Usually last: [[Vad gör du idag då?]] – {de:Was machst du denn heute?}"
+      rows:
+        - { sv: "Vad gör du då?", de: "Was machst du **denn**?", en: "What are you doing, **then**?" }
+        - { sv: "Var@var~where är han då?", de: "Wo ist er **denn**?", en: "Where is he, **then**?" }
+        - { sv: "Varför då?", de: "Warum **denn**?", en: "Why's that?" }
+        - { sv: "Hur då?", de: "Wie **denn**?", en: "How so?" }
+        - { sv: "Vadå?", de: "Was **denn**?", en: "What do you mean?", note: "**vad** + **då** in one word." }
+  - compare:
+      title: "Come on!"
+      big: "Command + [[då]] = {de:schon}, {de:doch}: a little push."
+      rows:
+        - { sv: "Kom då!", de: "Komm **schon**!", en: "Come **on**!" }
+        - { sv: "Säg något då!", de: "Sag **doch** was!", en: "Say something, **then**!" }
+        - { sv: "Ring henne då!", de: "Ruf sie **doch** an!", en: "Call her, **then**!" }
+        - { sv: "Sätt dig då!", de: "Setz dich **doch**!", en: "Sit down, **then**!" }
+        - { sv: "Okej då.", de: "Na **gut**.", en: "Okay **then**.", note: "Giving in – German *na gut*." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "What are you doing, then?", sv: "Vad gör du då?", accept: ["Vad gör ni då?"], note: "*Was machst du denn?* – **då** goes last." }
+        - speak: { en: "Come on, then!", cue: "Use **då**.", sv: "Kom då!", accept: ["Kom igen då!"] }
+        - read: { sv: "Varför då?", en: "Why's that?", de: "Warum denn?" }
+        - type: { en: "Call her, then!", sv: "Ring henne då!", accept: ["Ring till henne då!"], note: "Urging **då** – *Ruf sie doch an!*" }
+        - listen: { sv: "Okej då.", en: "Okay then.", de: "Na gut." }
+
+  - compare:
+      title: Four moods
+      big: "One sentence, four little words, four moods."
+      rows:
+        - { sv: "Han kommer ju.", de: "Er kommt **ja**.", en: "He's coming, you know." }
+        - { sv: "Han kommer väl?", de: "Er kommt **doch**, oder?", en: "He's coming, isn't he?" }
+        - { sv: "Han kommer nog.", de: "Er kommt **wohl**.", en: "He's probably coming." }
+        - { sv: "Kommer han då?", de: "Kommt er **denn**?", en: "Is he coming, then?" }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "He's probably coming.", sv: "Han kommer nog.", accept: ["Han kommer säkert."], note: "**nog** = *wohl*." }
+        - speak: { en: "He's coming, isn't he?", cue: "Use **väl**.", sv: "Han kommer väl?" }
+        - type: { en: "He's coming, you know.", sv: "Han kommer ju.", note: "**ju** = *ja*: *Er kommt ja*." }
+        - listen: { sv: "Kommer han då?", en: "Is he coming, then?", de: "Kommt er denn?" }
+
+practice:
+  - type: { en: "You know that, of course.", cue: "Use **ju**.", sv: "Du vet ju det.", accept: ["Du vet det ju.", "Det vet du ju."], note: "*Du weißt das ja.*" }
+  - speak: { en: "It's Friday today, you know!", sv: "Det är ju fredag idag!", accept: ["Det är ju fredag i dag!", "Idag är det ju fredag!", "I dag är det ju fredag!"] }
+  - read: { sv: "Det är ju inte så farligt.", en: "It's not that bad, you know.", de: "Das ist ja nicht so schlimm.", note: "**ju** before **inte**." }
+  - listen: { sv: "Vi är ju vänner.", en: "We're friends, after all.", de: "Wir sind ja Freunde." }
+  - type: { en: "I told you!", cue: "Use **ju**.", sv: "Jag sa ju det!", accept: ["Jag sade ju det!", "Det sa jag ju!", "Det sade jag ju!", "Jag har ju sagt det!", "Det har jag ju sagt!"] }
+  - speak: { en: "We can take the train, you know.", sv: "Vi kan ju ta tåget.", accept: ["Vi kan ju åka tåg."], note: "A suggestion: *Wir können ja den Zug nehmen*." }
+  - type: { en: "You've got the money, haven't you?", cue: "Use **väl**.", sv: "Du har väl pengarna?", accept: ["Ni har väl pengarna?"], note: "Statement order + **väl**." }
+  - speak: { en: "It's not dangerous, is it?", cue: "Use **väl**.", sv: "Det är väl inte farligt?", note: "**väl** before **inte**." }
+  - read: { sv: "Ni har väl ätit?", en: "You've eaten, haven't you?", de: "Ihr habt doch gegessen, oder?" }
+  - listen: { sv: "Du kommer väl? – Ja, det gör jag.", en: "You're coming, aren't you? – Yes, I am.", de: "Du kommst doch, oder? – Ja." }
+  - type: { en: "It's okay, I guess.", cue: "Use **väl**.", sv: "Det är väl okej.", note: "No question: **väl** just shrugs." }
+  - listen: { sv: "Han är väl hemma.", en: "He's at home, I guess.", de: "Er ist wohl zu Hause." }
+  - speak: { en: "You know her, don't you?", cue: "Use **väl**.", sv: "Du känner väl henne?", accept: ["Du känner henne väl?", "Ni känner väl henne?", "Ni känner henne väl?"], note: "*Du kennst sie doch, oder?*" }
+  - read: { sv: "Du har väl inte glömt det?", en: "You haven't forgotten it, have you?", de: "Du hast es doch nicht vergessen, oder?" }
+  - speak: { en: "She's probably home now.", sv: "Hon är nog hemma nu.", accept: ["Hon är säkert hemma nu.", "Nu är hon nog hemma.", "Nu är hon säkert hemma."] }
+  - type: { en: "He's probably not coming.", sv: "Han kommer nog inte.", accept: ["Han kommer säkert inte."], note: "**nog** before **inte** – *wohl nicht*." }
+  - type: { en: "They're probably asleep.", sv: "De sover nog.", accept: ["De sover säkert."], note: "*Sie schlafen wohl.*" }
+  - read: { sv: "Det blir nog inte så lätt.", en: "It probably won't be that easy.", de: "Das wird wohl nicht so leicht." }
+  - listen: { sv: "Du har nog rätt.", en: "You're probably right.", de: "Du hast wohl recht." }
+  - type: { en: "Why's that?", cue: "Use **då**.", sv: "Varför då?" }
+  - speak: { en: "Where is he, then?", sv: "Var@var~where är han då?", note: "*Wo ist er denn?* – **då** goes last." }
+  - listen: { sv: "Vadå?", en: "What do you mean?", de: "Was denn?", note: "**vad** + **då** in one word." }
+  - read: { sv: "Hur då?", en: "How so?", de: "Wie denn?" }
+  - speak: { en: "Say something, then!", sv: "Säg något då!", accept: ["Säg någonting då!"], note: "*Sag doch was!*" }
+  - type: { en: "Sit down, then!", sv: "Sätt dig då!", accept: ["Sätt er då!"], note: "*Setz dich doch!*" }
+  - listen: { sv: "Kom då!", en: "Come on!", de: "Komm schon!" }
+
+patterns:
+  - id: modal-particles
+    title: "ju, väl, nog, då – the little words"
+    md: "**ju** = *ja* (we both know) · **väl** = *doch, oder?* – or a shrug · **nog** = *wohl* (probably) · **då** = *denn* in questions, a push in commands · **ju, väl, nog** sit where **inte** sits · **då** goes last."
+    sentences:
+      - { sv: "Du vet ju det.", en: "You know that, of course.", accept: ["Du vet det ju.", "Det vet du ju."] }
+      - { sv: "Vi har ju tid.", en: "We've got time, you know." }
+      - { sv: "Jag sa ju det!", en: "I told you!", accept: ["Jag sade ju det!", "Det sa jag ju!", "Det sade jag ju!", "Jag har ju sagt det!", "Det har jag ju sagt!"] }
+      - { sv: "Det är ju inte så farligt.", en: "It's not that bad, you know." }
+      - { sv: "Vi kan ju ta tåget.", en: "We can take the train, you know.", accept: ["Vi kan ju åka tåg."] }
+      - { sv: "Du kommer väl?", en: "You're coming, aren't you?", accept: ["Ni kommer väl?"] }
+      - { sv: "Du har väl pengarna?", en: "You've got the money, haven't you?", accept: ["Ni har väl pengarna?"] }
+      - { sv: "Du är väl inte arg?", en: "You're not angry, are you?", accept: ["Ni är väl inte arga?"] }
+      - { sv: "Det är väl okej.", en: "It's okay, I guess.", accept: ["Det är nog okej."] }
+      - { sv: "Vi får väl se.", en: "We'll see, I guess." }
+      - { sv: "Han kommer nog snart.", en: "He'll probably be here soon.", accept: ["Han är nog här snart."] }
+      - { sv: "Du har nog rätt.", en: "You're probably right.", accept: ["Ni har nog rätt."] }
+      - { sv: "Det går nog bra.", en: "It'll probably be fine." }
+      - { sv: "Hon är nog hemma nu.", en: "She's probably home now.", accept: ["Nu är hon nog hemma."] }
+      - { sv: "Det blir nog inte så lätt.", en: "It probably won't be that easy.", accept: ["Det blir nog inte så enkelt."] }
+      - { sv: "Vad gör du då?", en: "What are you doing, then?", accept: ["Vad gör ni då?"] }
+      - { sv: "Var@var~where är han då?", en: "Where is he, then?" }
+      - { sv: "Varför då?", en: "Why's that?" }
+      - { sv: "Kom då!", en: "Come on, then!", accept: ["Kom igen då!"] }
+      - { sv: "Ring henne då!", en: "Call her, then!", accept: ["Ring till henne då!"] }

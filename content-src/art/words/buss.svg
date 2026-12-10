@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+<g id="s"><path d="M17 0Q22 8 13 12Q12 21 0 19Q-12 21-13 12Q-22 8-17 0Q-22-8-13-12Q-12-21 0-19Q12-21 13-12Q22-8 17 0Z" fill="#FFFFFF" stroke="#AEB6D9"/><g fill="#2A3366" stroke="#1B1F3B"><ellipse cx="-13" cy="-2" rx="6" ry="3.5" transform="rotate(20 -13 -2)"/><ellipse cx="13" cy="-2" rx="6" ry="3.5" transform="rotate(-20 13 -2)"/><ellipse cy="3" rx="8.5" ry="11"/></g><path d="M-4 0h0M4 0h0" stroke="#FFFFFF" stroke-width="5"/><path d="M-4 0h0M4 0h0" stroke="#1B1F3B" stroke-width="2.5"/></g></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M64 196V206Q64 212 70 212H84Q90 212 90 206V196M166 196V206Q166 212 172 212H186Q192 212 192 206V196" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M52 92L36 84V110M204 92L220 84V110" stroke="#7680A8" stroke-width="4"/>
+<g fill="#2A3366" stroke="#1B1F3B"><rect x="29" y="100" width="14" height="22" rx="5"/><rect x="213" y="100" width="14" height="22" rx="5"/></g>
+<rect x="52" y="64" width="152" height="132" rx="20" fill="#FFD66B" stroke="#C79A2E"/>
+<rect x="72" y="72" width="112" height="16" rx="5" fill="#2A3366" stroke="#1B1F3B"/>
+<rect x="62" y="96" width="132" height="64" rx="10" fill="#5BC8F5" stroke="#2A86B5"/>
+<use href="#s" transform="translate(146 113) scale(.8)" stroke-width="3.5"/>
+<use href="#s" transform="translate(176 117) scale(.8)" stroke-width="3.5"/>
+<use href="#s" transform="translate(120 117) scale(.8)" stroke-width="3.5"/>
+<use href="#s" transform="translate(94 128) scale(1.1)" stroke-width="2.7"/>
+<path d="M82 109Q94 98 106 109Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M80 111H108" stroke="#1B1F3B" stroke-width="4"/>
+<path d="M94 104h0" stroke="#FFD66B" stroke-width="5"/>
+<ellipse cx="94" cy="137" rx="5" ry="4" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<ellipse cx="94" cy="152" rx="22" ry="6" stroke="#1B1F3B" stroke-width="5"/>
+<g fill="#2A3366" stroke="#1B1F3B" stroke-width="2"><ellipse cx="78" cy="150" rx="5" ry="4"/><ellipse cx="110" cy="150" rx="5" ry="4"/></g>
+<path d="M150 100L138 112M182 102L172 112" stroke="#FFFFFF" stroke-width="3"/>
+<g fill="#FFFFFF" stroke="#AEB6D9"><circle cx="74" cy="176" r="8"/><circle cx="182" cy="176" r="8"/></g>
+<path d="M110 170H146M110 178H146" stroke="#C79A2E" stroke-width="3"/>
+<rect x="48" y="186" width="160" height="12" rx="6" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M30 14H226Q240 14 240 28V40Q240 54 226 54H112L96 98L90 54H30Q16 54 16 40V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Alle einsteigen!</text>
+</svg>

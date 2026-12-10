@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="108" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M128 214L194 140L240 190V214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M176 160L194 140L212 160L204 156L196 164L188 156Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M16 214L76 126H92L196 214Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M56 156L76 126H92L116 154L104 150L96 160L86 150L74 160L66 152Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g transform="translate(84 64) scale(.5)" stroke-width="6">
+<path d="M-12 90V116M12 90V116" stroke="#1B1F3B" stroke-width="24"/>
+<path d="M-12 90V116M12 90V116" stroke="#2A3366" stroke-width="12"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="-16" cy="120" rx="13" ry="7"/><ellipse cx="16" cy="120" rx="13" ry="7"/></g>
+<path d="M-34 94Q-36 48 0 42Q36 48 34 94Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="-32" cy="-40" r="14"/><circle cx="32" cy="-40" r="14"/></g>
+<circle r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M-35-6C-36-32-18-40 0-40C18-40 36-32 35-6C28-20 16-24 0-24C-16-24-28-20-35-6Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M-21 4q8-9 16 0M5 4q8-9 16 0" fill="none" stroke="#1B1F3B"/>
+<ellipse cx="0" cy="21" rx="7" ry="9" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M-28 56L-52 30L-20 18M28 56L52 30L20 18" fill="none" stroke="#B5835A" stroke-width="26"/>
+<path d="M-28 56L-52 30L-20 18M28 56L52 30L20 18" fill="none" stroke="#F6CFA8" stroke-width="14"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="-17" cy="18" r="10"/><circle cx="17" cy="18" r="10"/></g>
+</g>
+<path d="M114 64q6 8 0 16M122 58q10 14 0 28" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+</g>
+<g stroke-linejoin="round" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<path d="M128 14H202Q216 14 216 28V40Q216 54 202 54H144L128 68L130 54H128Q114 54 114 40V28Q114 14 128 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="165" y="44" font-size="26">Bärj!</text>
+<path d="M156 84H226Q238 84 238 96V100Q238 112 226 112H206L198 128L192 112H156Q144 112 144 100V96Q144 84 156 84Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="191" y="104" font-size="19">…bärj!</text>
+</g>
+</svg>

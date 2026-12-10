@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="132" cy="222" rx="90" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M130 192L126 210M150 192L152 210M118 212H134M144 212H160" stroke="#B83A50" stroke-width="8"/>
+<path d="M130 192L126 210M150 192L152 210M118 212H134M144 212H160" stroke="#FF6B81" stroke-width="4"/>
+<path d="M98 168L54 176L58 194L66 188L70 200L102 186Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M64 182L96 176M74 192L98 182" stroke="#AEB6D9" stroke-width="2"/>
+<ellipse cx="140" cy="164" rx="50" ry="36" fill="#FFFFFF" stroke="#AEB6D9" transform="rotate(-18 140 164)"/>
+<circle cx="174" cy="114" r="26" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M150 128Q158 146 176 140" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10"/>
+<path d="M200 106L218 114L200 122Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M214 116Q222 132 236 140" stroke="#8A5A2A" stroke-width="3"/>
+<g fill="#6BCB77" stroke="#3A8A45" stroke-width="2"><ellipse cx="222" cy="126" rx="7" ry="3.5" transform="rotate(-30 222 126)"/><ellipse cx="226" cy="140" rx="7" ry="3.5" transform="rotate(40 226 140)"/><ellipse cx="236" cy="130" rx="6" ry="3" transform="rotate(-60 236 130)"/></g>
+<path d="M216 134h0M232 146h0" stroke="#3A8A45" stroke-width="7"/>
+<path d="M216 134h0M232 146h0" stroke="#6BCB77" stroke-width="3"/>
+<path d="M181 109h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M183 107h0" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M174 96q8-5 15 0" stroke="#7680A8" stroke-width="2.5"/>
+<path d="M174 124h0" stroke="#F38BC2" stroke-width="9" opacity=".6"/>
+<path d="M152 142C136 124 122 104 120 72Q118 62 110 68L102 98L92 68Q86 60 80 68Q78 116 128 162Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M90 104q12 8 26 2M100 128q12 8 26 0M110 148q8 4 16 0" stroke="#AEB6D9" stroke-width="2"/>
+<g transform="rotate(-10 156 170)">
+<rect x="132" y="158" width="48" height="22" rx="5" fill="#FFD66B" stroke="#C79A2E"/>
+<text x="156" y="175" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="15" fill="#1B1F3B" text-anchor="middle" stroke="none">FRED</text>
+</g>
+<path d="M28 14H212Q226 14 226 28V40Q226 54 212 54H184L174 86L164 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="120" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Frieden, Leute!</text>
+</svg>

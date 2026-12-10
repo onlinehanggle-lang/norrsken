@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="100" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M42 168Q34 152 46 138" stroke="#9A6A40" stroke-width="14"/>
+<path d="M42 168Q34 152 46 138" stroke="#D9A273" stroke-width="8"/>
+<path d="M45 178Q55 150 73 180Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M78 184Q52 186 42 168" stroke="#5A47B8" stroke-width="17"/>
+<path d="M78 184Q52 186 42 168" stroke="#8E7CF0" stroke-width="11"/>
+<g transform="translate(-.8 32.1) scale(.85)" stroke-width="3.5">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" stroke="#5A47B8"/>
+<path d="M120 170V188M136 170V188" stroke="#FFFFFF"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M110 113q7-8 14 0M132 113q7-8 14 0" stroke="#1B1F3B"/>
+<path d="M109 100l13-3M134 97l13 3" stroke="#22160F"/>
+<path d="M113 122q15 17 30 0Z" fill="#FFFFFF" stroke="#5E3A22"/>
+<g fill="#F38BC2" opacity=".5"><circle cx="106" cy="122" r="5"/><circle cx="150" cy="122" r="5"/></g>
+</g>
+<circle cx="47" cy="134" r="9" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M140 184Q172 174 184 140" stroke="#5A47B8" stroke-width="15"/>
+<path d="M140 184Q172 174 184 140" stroke="#8E7CF0" stroke-width="9"/>
+<path d="M187 84v-10M166 92l-8-7M208 92l8-7" stroke="#FFD66B"/>
+<path d="M164 122C152 114 152 96 166 88C170 98 172 110 170 120ZM210 122C222 114 222 96 208 88C204 98 202 110 204 120ZM174 82l6-8 4 8ZM196 80l5-8 4 7Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M159 101q4 4 3 10M215 101q-4 4-3 10" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M170 122C164 106 176 92 187 99C198 92 210 106 204 122C199 128 191 126 187 122C183 126 175 128 170 122Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M177 109q6 4 1 10M197 109q-6 4-1 10M187 103v17" stroke="#C9B48F" stroke-width="2.5"/>
+<circle cx="187" cy="134" r="10.5" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M180 130h8M180 136h8" stroke="#9A6A40" stroke-width="2"/>
+</g>
+<path d="M28 14H184Q198 14 198 28V42Q198 56 184 56H112L98 74L96 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="106" y="43.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Kerngesund!</text>
+</svg>

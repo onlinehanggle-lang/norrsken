@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M22 166H50M14 182H44M22 198H54" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M76 186V198A52 13 0 0 0 180 198V186Z" fill="#B8C0E0" stroke="#7680A8"/>
+<ellipse cx="128" cy="186" rx="52" ry="13" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M84 196A52 13 0 0 0 172 196" stroke="#7680A8" stroke-width="2"/>
+<path d="M156 199h8" stroke="#5BC8F5" stroke-width="4"/>
+<path d="M150 192a5 3 0 1 0 10 0a5 3 0 1 0-10 0" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M104 180Q82 178 76 160Q72 148 80 144" stroke="#7680A8" stroke-width="12"/>
+<path d="M104 180Q82 178 76 160Q72 148 80 144" stroke="#B8C0E0" stroke-width="6"/>
+<path d="M100 186C96 162 108 142 124 140C140 142 152 162 148 186Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M114 184C112 168 118 158 124 158C130 158 136 168 134 184Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M104 108L102 86L120 98ZM144 108L146 86L128 98Z" fill="#B8C0E0" stroke="#7680A8"/>
+<circle cx="124" cy="120" r="24" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M106 101l-1-9 7 5ZM142 101l1-9-7 5Z" fill="#F38BC2"/>
+<path d="M118 98l2 6M124 96v7M130 98l-2 6" stroke="#7680A8" stroke-width="2.5"/>
+<path d="M108 117q5 4 10 0M130 117q5 4 10 0" stroke="#1B1F3B"/>
+<path d="M120 126h8l-4 4Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M124 130q-3 5-7 2M124 130q3 5 7 2" stroke="#7680A8" stroke-width="2"/>
+<path d="M104 127H92M104 133l-11 3M144 127h12M144 133l11 3" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M110 186a6 4 0 1 0 12 0a6 4 0 1 0-12 0M126 186a6 4 0 1 0 12 0a6 4 0 1 0-12 0" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M42 14H218Q232 14 232 28V40Q232 54 218 54H144L132 74L128 54H42Q28 54 28 40V28Q28 14 42 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="130" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Gratis fahren!</text>
+</svg>

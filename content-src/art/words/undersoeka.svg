@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M80 116V204M156 116V204" stroke="#8A5A2A" stroke-width="13"/>
+<path d="M80 116V204M156 116V204" stroke="#C98B4A" stroke-width="7"/>
+<path d="M62 98Q58 72 96 70Q150 64 178 76Q196 88 188 108Q176 124 146 124H96Q64 124 62 98Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M100 120Q128 128 150 120" stroke="#FFF4E0" stroke-width="4"/>
+<path d="M148 134L124 123H160Z" fill="#FFD66B" fill-opacity=".55" stroke="#FFD66B" stroke-opacity=".6" stroke-width="2"/>
+<rect x="60" y="188" width="132" height="8" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M72 201h0M126 201h0M180 201h0" stroke="#7680A8" stroke-width="8"/>
+<path d="M118 176H66" stroke="#7680A8" stroke-width="16"/>
+<path d="M118 176H66" stroke="#B8C0E0" stroke-width="10"/>
+<ellipse cx="60" cy="169" rx="7" ry="11" fill="#2A3366" stroke="#1B1F3B"/>
+<rect x="114" y="160" width="74" height="27" rx="11" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M118 173H184" stroke="#2A86B5"/>
+<path d="M140 166h0M160 166h0" stroke="#FFFFFF" stroke-width="6"/>
+<g transform="translate(206 170) rotate(90) scale(.62) translate(-128 -112)" stroke-width="4.8">
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="9.7"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M116 124q12-6 24 0" stroke="#7680A8"/>
+<path d="M112 104h0M134 104h0" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="3.2"/>
+</g>
+<path d="M94 116V206M170 116V206" stroke="#8A5A2A" stroke-width="13"/>
+<path d="M94 116V206M170 116V206" stroke="#C98B4A" stroke-width="7"/>
+<path d="M80 206h0M94 208h0M156 206h0M170 208h0" stroke="#3B2A20" stroke-width="12"/>
+<path d="M176 168Q178 150 158 144" stroke="#2A86B5" stroke-width="12"/>
+<path d="M176 168Q178 150 158 144" stroke="#5BC8F5" stroke-width="7"/>
+<path d="M154 140l-6-7" stroke="#7680A8" stroke-width="9"/>
+<circle cx="157" cy="143" r="6" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M62 98Q58 110 72 112" stroke="#8A5A2A" stroke-width="18"/>
+<path d="M62 98Q58 110 72 112" stroke="#C98B4A" stroke-width="12"/>
+<g transform="translate(-3.8 35.4) scale(.42)" stroke-width="7.1">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M120 112v4M142 112v4M117 154v5M139 154v5" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M104 96q8-8 16-6M152 96q-8-8-16-6" stroke="#5E3A22"/>
+<ellipse cx="128" cy="178" rx="6" ry="5" fill="#5E3A22"/>
+</g>
+<path d="M81 14H226Q240 14 240 28V38Q240 52 226 52H226L218 140L204 52H81Q67 52 67 38V28Q67 14 81 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="154" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Untersuchung!</text>
+</svg>

@@ -233,6 +233,7 @@
   stage: 2
   title: "Dates and ordinals"
   subtitle: "första, andra, tredje – den tredje maj"
+  introduces: [fylla_aar, datum, foedd, foedelsedag]
 - id: G46
   stage: 2
   title: "Polite requests"
@@ -251,6 +252,7 @@
   stage: 3
   title: "Verbs ending in -s"
   subtitle: "hoppas, finnas, träffas, ses"
+  introduces: [trivas, andas]
 - id: G50
   stage: 3
   title: "The s-passive"

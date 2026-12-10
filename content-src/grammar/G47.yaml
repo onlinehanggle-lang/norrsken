@@ -1,0 +1,145 @@
+id: G47
+introduces: []
+intro: "Answer like *Yes, I do*: [[Ja, det gör jag]]. And [[jo]] = German *doch*."
+
+teach:
+  - compare:
+      title: "Yes, I do"
+      big: "*Yes, I do* = [[Ja, det gör jag]]."
+      md: "[[gör]] stands in for the verb – like English *do*."
+      rows:
+        - { sv: "Talar du svenska? – Ja, det gör jag.", de: "Sprichst du Schwedisch? – Ja.", en: "Do you speak Swedish? – Yes, I **do**." }
+        - { sv: "Bor du här? – Ja, det gör jag.", de: "Wohnst du hier? – Ja.", en: "Do you live here? – Yes, I **do**." }
+        - { sv: "Gillar hon kaffe? – Ja, det gör hon.", de: "Mag sie Kaffee? – Ja.", en: "Does she like coffee? – Yes, she **does**." }
+        - { sv: "Jobbar ni här? – Ja, det gör vi.", de: "Arbeitet ihr hier? – Ja.", en: "Do you work here? – Yes, we **do**." }
+        - { sv: "Kommer han? – Ja, det gör han.", de: "Kommt er? – Ja.", en: "Is he coming? – Yes, he **is**.", note: "English *is* – Swedish still **gör**." }
+  - compare:
+      title: "Same verb back"
+      big: "[[är]], [[har]], [[kan]], [[får]] …? Repeat that verb."
+      md: "Also [[vill]], [[ska]], [[måste]] – same order as {de:Das kann ich}."
+      rows:
+        - { sv: "Är du trött? – Ja, det är jag.", de: "Bist du müde? – Ja, **das bin ich**.", en: "Are you tired? – Yes, I **am**." }
+        - { sv: "Har du barn? – Ja, det har jag.", de: "Hast du Kinder? – Ja, **hab ich**.", en: "Do you have kids? – Yes, I **do**.", note: "English *do* – Swedish repeats **har**." }
+        - { sv: "Kan du köra bil? – Ja, det kan jag.", de: "Kannst du Auto fahren? – Ja, **das kann ich**.", en: "Can you drive? – Yes, I **can**." }
+        - { sv: "Får jag? – Ja, det får du.", de: "Darf ich? – Ja, **das darfst du**.", en: "May I? – Yes, you **may**." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "Do you live here? – Yes, I do.", sv: "Bor du här? – Ja, det gör jag.", note: "**gör** stands in for **bor** – like *do*." }
+        - speak: { en: "Are you tired? – Yes, I am.", sv: "Är du trött? – Ja, det är jag.", note: "**är** comes back – *Ja, das bin ich*." }
+        - type: { en: "Do you have time? – Yes, I do.", sv: "Har du tid? – Ja, det har jag.", note: "English *do* – but Swedish repeats **har**." }
+        - read: { sv: "Kan du köra bil? – Ja, det kan jag.", en: "Can you drive? – Yes, I can.", de: "Kannst du Auto fahren? – Ja, das kann ich." }
+        - listen: { sv: "Läser du mycket? – Ja, det gör jag.", en: "Do you read a lot? – Yes, I do.", de: "Liest du viel? – Ja." }
+
+  - compare:
+      title: Saying no
+      big: "No? [[inte]] goes last: [[Nej, det gör jag inte]]."
+      md: "Like {de:Nein, das kann ich nicht}."
+      rows:
+        - { sv: "Röker du? – Nej, det gör jag inte.", de: "Rauchst du? – Nein.", en: "Do you smoke? – No, I **don't**." }
+        - { sv: "Har du tid? – Nej, det har jag inte.", de: "Hast du Zeit? – Nein, hab ich **nicht**.", en: "Do you have time? – No, I **don't**." }
+        - { sv: "Är hon hemma? – Nej, det är hon inte.", de: "Ist sie zu Hause? – Nein, ist sie **nicht**.", en: "Is she home? – No, she **isn't**." }
+        - { sv: "Kan du komma? – Nej, det kan jag inte.", de: "Kannst du kommen? – Nein, das kann ich **nicht**.", en: "Can you come? – No, I **can't**." }
+        - { sv: "Är det långt? – Nej, det är det inte.", de: "Ist es weit? – Nein, ist es **nicht**.", en: "Is it far? – No, it **isn't**.", note: "Two **det**: the stand-in, then *it*." }
+  - compare:
+      title: "Did she?"
+      big: "Past question, past answer: [[gjorde]], [[var]], [[hade]]."
+      md: "Perfect: [[har]] comes back – *Yes, I have*."
+      rows:
+        - { sv: "Kom hon? – Ja, det gjorde hon.", de: "Ist sie gekommen? – Ja.", en: "Did she come? – Yes, she **did**." }
+        - { sv: "Såg du filmen? – Nej, det gjorde jag inte.", de: "Hast du den Film gesehen? – Nein.", en: "Did you see the film? – No, I **didn't**." }
+        - { sv: "Var ni hemma? – Ja, det var vi.", de: "Wart ihr zu Hause? – Ja, **waren** wir.", en: "Were you home? – Yes, we **were**." }
+        - { sv: "Hade du tid? – Nej, det hade jag inte.", de: "Hattest du Zeit? – Nein, **hatte** ich nicht.", en: "Did you have time? – No, I **didn't**." }
+        - { sv: "Har du ätit? – Ja, det har jag.", de: "Hast du gegessen? – Ja, **hab** ich.", en: "Have you eaten? – Yes, I **have**." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "Do you smoke? – No, I don't.", sv: "Röker du? – Nej, det gör jag inte.", note: "**inte** goes last – after **jag**." }
+        - speak: { en: "Is she home? – No, she isn't.", sv: "Är hon hemma? – Nej, det är hon inte." }
+        - type: { en: "Did she come? – Yes, she did.", sv: "Kom hon? – Ja, det gjorde hon.", note: "Past question, past answer: **gjorde**." }
+        - read: { sv: "Har du ätit? – Ja, det har jag.", en: "Have you eaten? – Yes, I have.", de: "Hast du gegessen? – Ja, hab ich." }
+        - listen: { sv: "Ringde de? – Nej, det gjorde de inte.", en: "Did they call? – No, they didn't.", de: "Haben sie angerufen? – Nein." }
+
+  - compare:
+      title: "jo = doch"
+      big: "Yes to a *not* question? [[Jo!]] – {de:Doch!}"
+      md: "[[Nej]] agrees with the *not*."
+      rows:
+        - { sv: "Kommer du inte? – Jo!", de: "Kommst du nicht? – **Doch**!", en: "Aren't you coming? – Yes, I am!" }
+        - { sv: "Är du inte trött? – Jo, det är jag.", de: "Bist du nicht müde? – **Doch**, bin ich.", en: "Aren't you tired? – Yes, I am." }
+        - { sv: "Har du inte ätit? – Jo, det har jag.", de: "Hast du nicht gegessen? – **Doch**, hab ich.", en: "Haven't you eaten? – Yes, I have." }
+        - { sv: "Du gillar inte fisk. – Jo, det gör jag!", de: "Du magst keinen Fisch. – **Doch**!", en: "You don't like fish. – Yes, I do!", note: "**jo** also contradicts a *not* statement." }
+        - { sv: "Kommer du inte? – Nej, det gör jag inte.", de: "Kommst du nicht? – **Nein**.", en: "Aren't you coming? – No, I'm not." }
+  - compare:
+      title: "So do I"
+      big: "*So do I* = [[Det gör jag också]]."
+      md: "*Me too!* = [[Jag också!]] – {de:Ich auch!}"
+      rows:
+        - { sv: "Jag älskar kaffe. – Det gör jag också!", de: "Ich liebe Kaffee. – Ich auch!", en: "I love coffee. – So do I!" }
+        - { sv: "Jag är trött. – Det är jag också.", de: "Ich bin müde. – Ich auch.", en: "I'm tired. – So am I." }
+        - { sv: "Vi har en hund. – Det har vi också!", de: "Wir haben einen Hund. – Wir auch!", en: "We have a dog. – So do we!", note: "English *do* – Swedish repeats **har**." }
+        - { sv: "Jag kan inte sova. – Inte jag heller.", de: "Ich kann nicht schlafen. – Ich auch nicht.", en: "I can't sleep. – Me neither." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "Aren't you coming? – Yes, I am!", sv: "Kommer du inte? – Jo, det gör jag!", accept: ["Kommer du inte? – Jo!"], note: "Yes to a *not* question: **jo** – *doch*." }
+        - speak: { en: "Aren't you tired? – Yes, I am.", sv: "Är du inte trött? – Jo, det är jag.", accept: ["Är du inte trött? – Jo."], note: "After **inte**: **jo**, never *ja*." }
+        - read: { sv: "Du gillar inte fisk. – Jo, det gör jag!", en: "You don't like fish. – Yes, I do!", de: "Du magst keinen Fisch. – Doch!" }
+        - type: { en: "I'm tired. – So am I.", sv: "Jag är trött. – Det är jag också.", note: "**är** comes back – like *so am I*." }
+        - listen: { sv: "Jag älskar kaffe. – Det gör jag också!", en: "I love coffee. – So do I!", de: "Ich liebe Kaffee. – Ich auch!" }
+
+practice:
+  - type: { en: "Do you speak Swedish? – Yes, I do.", sv: "Talar du svenska? – Ja, det gör jag.", accept: ["Pratar du svenska? – Ja, det gör jag.", "Kan du svenska? – Ja, det kan jag."], note: "**gör** stands in for **talar** – like *do*." }
+  - type: { en: "Do you live here? – No, I don't.", sv: "Bor du här? – Nej, det gör jag inte.", note: "**inte** goes last." }
+  - speak: { en: "Does he work here? – Yes, he does.", sv: "Jobbar han här? – Ja, det gör han.", accept: ["Arbetar han här? – Ja, det gör han."] }
+  - type: { en: "Are you married? – Yes, I am.", sv: "Är du gift? – Ja, det är jag.", note: "**är** comes back – *Ja, das bin ich*." }
+  - speak: { en: "Is it far? – No, it isn't.", sv: "Är det långt? – Nej, det är det inte.", accept: ["Är det långt dit? – Nej, det är det inte."], note: "Two **det**: the stand-in, then *it*." }
+  - type: { en: "Do you have kids? – Yes, I do.", sv: "Har du barn? – Ja, det har jag.", accept: ["Har du några barn? – Ja, det har jag."], note: "English *do* – Swedish repeats **har**." }
+  - speak: { en: "Do you have a car? – No, I don't.", sv: "Har du bil? – Nej, det har jag inte.", accept: ["Har du en bil? – Nej, det har jag inte."], note: "Not *gör*: **har … inte**." }
+  - type: { en: "Can you cook? – Yes, I can.", sv: "Kan du laga mat? – Ja, det kan jag." }
+  - speak: { en: "Do you want to come along? – Yes, I do!", sv: "Vill du följa med? – Ja, det vill jag!", accept: ["Vill du komma med? – Ja, det vill jag!", "Vill du med? – Ja, det vill jag!"], note: "*want* → **vill** comes back." }
+  - type: { en: "Do you have to go? – Yes, I do.", sv: "Måste du gå? – Ja, det måste jag.", note: "English *do* – Swedish repeats **måste**." }
+  - read: { sv: "Får jag? – Ja, det får du.", en: "May I? – Yes, you may.", de: "Darf ich? – Ja, das darfst du." }
+  - listen: { sv: "Ska ni jobba imorgon? – Nej, det ska vi inte.", en: "Are you working tomorrow? – No, we're not.", de: "Arbeitet ihr morgen? – Nein." }
+  - type: { en: "Did you see the film? – Yes, I did.", sv: "Såg du filmen? – Ja, det gjorde jag.", note: "Past question, past answer: **gjorde**." }
+  - speak: { en: "Did they call? – No, they didn't.", sv: "Ringde de? – Nej, det gjorde de inte." }
+  - type: { en: "Were you home? – Yes, we were.", sv: "Var ni hemma? – Ja, det var vi.", note: "**var** comes back – not **gjorde**." }
+  - read: { sv: "Hade du tid? – Nej, det hade jag inte.", en: "Did you have time? – No, I didn't.", de: "Hattest du Zeit? – Nein, hatte ich nicht.", note: "English *didn't* – Swedish **hade … inte**." }
+  - type: { en: "Have you eaten? – Yes, I have.", sv: "Har du ätit? – Ja, det har jag." }
+  - listen: { sv: "Har hon ringt? – Nej, det har hon inte.", en: "Has she called? – No, she hasn't.", de: "Hat sie angerufen? – Nein, hat sie nicht." }
+  - type: { en: "Aren't you coming? – Yes, I am!", sv: "Kommer du inte? – Jo, det gör jag!", accept: ["Kommer du inte? – Jo!"], note: "**jo** = *doch*. And **kommer** takes **gör**." }
+  - speak: { en: "Don't you like coffee? – Yes, I do!", sv: "Gillar du inte kaffe? – Jo, det gör jag!", accept: ["[Tycker du inte om]@tycka_om kaffe? – Jo, det gör jag!", "Gillar du inte kaffe? – Jo!", "[Tycker du inte om]@tycka_om kaffe? – Jo!"], note: "After **inte**: **jo**, never *ja*." }
+  - read: { sv: "Har du inte ätit? – Jo, det har jag.", en: "Haven't you eaten? – Yes, I have.", de: "Hast du nicht gegessen? – Doch, hab ich." }
+  - listen: { sv: "Är du inte trött? – Nej, inte alls.", en: "Aren't you tired? – No, not at all.", de: "Bist du nicht müde? – Nein, gar nicht.", note: "**nej** agrees with the *not*." }
+  - type: { en: "I love this song. – So do I!", sv: "Jag älskar den här låten. – Det gör jag också!", note: "*So do I* = **Det gör jag också**. *Me too* = **Jag också**." }
+  - speak: { en: "We have a dog. – So do we!", sv: "Vi har en hund. – Det har vi också!", note: "*do* in English – **har** in Swedish." }
+  - read: { sv: "Är du lärare? – Ja, det är jag.", en: "Are you a teacher? – Yes, I am.", de: "Bist du Lehrer? – Ja, das bin ich.", note: "Same words as *Yes, it's me* – context decides." }
+  - listen: { sv: "Vet du var@var~where hon bor? – Nej, det vet jag inte.", en: "Do you know where she lives? – No, I don't.", de: "Weißt du, wo sie wohnt? – Nein, das weiß ich nicht.", note: "With **veta**, Swedes often repeat **vet** – *Das weiß ich nicht*." }
+  - type: { en: "Do you understand? – Yes, I do.", sv: "Förstår du? – Ja, det gör jag.", accept: ["Förstår du? – Ja, det förstår jag.", "Förstår du det? – Ja, det gör jag.", "Förstår du det? – Ja, det förstår jag."] }
+  - speak: { en: "Is she coming tomorrow? – Yes, she is.", sv: "Kommer hon imorgon? – Ja, det gör hon.", accept: ["Kommer hon i morgon? – Ja, det gör hon."], note: "English *is* – but **kommer** takes **gör**." }
+
+patterns:
+  - id: short-answers
+    title: "Short answers: Ja, det gör jag · det är/har/kan jag · jo after inte"
+    md: "**det** + verb + subject: **gör** stands in for most verbs · **är, har, kan, vill, ska, måste, får** repeat themselves · past **gjorde, var, hade** · **inte** last · yes to a *not* question: **jo**."
+    sentences:
+      - { sv: "Talar du svenska? – Ja, det gör jag.", en: "Do you speak Swedish? – Yes, I do.", accept: ["Pratar du svenska? – Ja, det gör jag.", "Kan du svenska? – Ja, det kan jag."] }
+      - { sv: "Bor du här? – Nej, det gör jag inte.", en: "Do you live here? – No, I don't." }
+      - { sv: "Jobbar han här? – Ja, det gör han.", en: "Does he work here? – Yes, he does.", accept: ["Arbetar han här? – Ja, det gör han."] }
+      - { sv: "Kommer hon imorgon? – Ja, det gör hon.", en: "Is she coming tomorrow? – Yes, she is.", accept: ["Kommer hon i morgon? – Ja, det gör hon."] }
+      - { sv: "Förstår du? – Ja, det gör jag.", en: "Do you understand? – Yes, I do.", accept: ["Förstår du? – Ja, det förstår jag.", "Förstår du det? – Ja, det gör jag.", "Förstår du det? – Ja, det förstår jag."] }
+      - { sv: "Är du trött? – Ja, det är jag.", en: "Are you tired? – Yes, I am." }
+      - { sv: "Är hon hemma? – Nej, det är hon inte.", en: "Is she home? – No, she isn't." }
+      - { sv: "Har du barn? – Ja, det har jag.", en: "Do you have kids? – Yes, I do.", accept: ["Har du några barn? – Ja, det har jag."] }
+      - { sv: "Har du tid? – Nej, det har jag inte.", en: "Do you have time? – No, I don't." }
+      - { sv: "Kan du köra bil? – Ja, det kan jag.", en: "Can you drive? – Yes, I can.", accept: ["Kan du köra? – Ja, det kan jag."] }
+      - { sv: "Måste du gå? – Ja, det måste jag.", en: "Do you have to go? – Yes, I do." }
+      - { sv: "Vill du följa med? – Ja, det vill jag!", en: "Do you want to come along? – Yes, I do!", accept: ["Vill du komma med? – Ja, det vill jag!", "Vill du med? – Ja, det vill jag!"] }
+      - { sv: "Får jag? – Ja, det får du.", en: "May I? – Yes, you may." }
+      - { sv: "Kom hon? – Ja, det gjorde hon.", en: "Did she come? – Yes, she did." }
+      - { sv: "Såg du filmen? – Nej, det gjorde jag inte.", en: "Did you see the film? – No, I didn't." }
+      - { sv: "Var ni hemma? – Ja, det var vi.", en: "Were you home? – Yes, we were." }
+      - { sv: "Har du ätit? – Ja, det har jag.", en: "Have you eaten? – Yes, I have." }
+      - { sv: "Kommer du inte? – Jo, det gör jag!", en: "Aren't you coming? – Yes, I am!", accept: ["Kommer du inte? – Jo!"] }
+      - { sv: "Är du inte trött? – Jo, det är jag.", en: "Aren't you tired? – Yes, I am.", accept: ["Är du inte trött? – Jo."] }
+      - { sv: "Gillar du inte kaffe? – Jo, det gör jag!", en: "Don't you like coffee? – Yes, I do!", accept: ["[Tycker du inte om]@tycka_om kaffe? – Jo, det gör jag!", "Gillar du inte kaffe? – Jo!", "[Tycker du inte om]@tycka_om kaffe? – Jo!"] }

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M38 194V214M218 194V214" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M38 194V214M218 194V214" stroke="#C98B4A" stroke-width="3"/>
+<g transform="translate(-36 -12)">
+<path d="M94 200Q92 172 128 166Q164 172 162 200Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<g fill="#FFFFFF" stroke="#B5835A" stroke-width="2"><circle cx="114" cy="128" r="8"/><circle cx="142" cy="128" r="8"/></g>
+<path d="M118 129h0M146 129h0" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M103 113l14 5M153 113l-14 5" fill="none" stroke="#8F3A1C"/>
+<path d="M114 147q4-5 8 0t8 0t8 0" fill="none" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M102 141h0M154 141h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+</g>
+<path d="M66 168L64 182M120 168L122 182" stroke="#B5835A" stroke-width="13"/>
+<path d="M66 168L64 182M120 168L122 182" stroke="#F6CFA8" stroke-width="7"/>
+<rect x="16" y="180" width="224" height="14" rx="5" fill="#C98B4A" stroke="#8A5A2A"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="64" cy="184" r="8"/><circle cx="122" cy="184" r="8"/></g>
+<ellipse cx="186" cy="177" rx="38" ry="8" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M164 152Q164 140 186 140Q208 140 208 152V164Q208 176 186 176Q164 176 164 164Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M168 150Q186 160 204 150" fill="none" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M220 116l3 7 7 3-7 3-3 7-3-7-7-3 7-3ZM154 126l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M46 86q6 9 0 13q-6-4 0-13ZM142 78q6 9 0 13q-6-4 0-13Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M36 14H218Q232 14 232 28V38Q232 52 218 52H36Q22 52 22 38V28Q22 14 36 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g fill="#FFFFFF" stroke="#AEB6D9"><circle cx="112" cy="62" r="5"/><circle cx="106" cy="72" r="3"/></g>
+</g>
+<text x="127" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Selbstkontrolle!</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="120" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M112 212V66" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M112 212V66" stroke="#C98B4A" stroke-width="4"/>
+<circle cx="112" cy="62" r="5" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M114 68Q140 60 164 68T214 68V134Q190 142 164 134T114 134Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M201 73V133M207 72V133" stroke="#FFFFFF"/>
+<path d="M216 76h5M216 86h5M216 96h5M216 106h5M216 116h5M216 126h5" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M154 73Q128 101 154 129Q147 101 154 73Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M118 104Q162 78 206 104Q162 98 118 104Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M154 73l3-5M154 129h0M118 104h0M206 104l5 1" stroke="#8A5A2A" stroke-width="4"/>
+<g transform="translate(-32 43) scale(.8)" stroke-width="3.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 156V214" stroke="#2A86B5"/>
+<path d="M120 178h0M120 196h0" stroke="#FFFFFF" stroke-width="7.5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="7.5"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M117 128q11 13 22 0Z" fill="#FF6B81" stroke="#7680A8"/>
+<path d="M116 124q12-6 24 0M110 95q7-4 13 0M133 95q7-4 13 0" stroke="#7680A8"/>
+<path d="M111 108q6-6 12 0M133 108q6-6 12 0" stroke="#1B1F3B"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.5"/>
+</g>
+<path d="M94 188Q104 184 108 172" stroke="#2A86B5" stroke-width="15"/>
+<path d="M94 188Q104 184 108 172" stroke="#5BC8F5" stroke-width="9"/>
+<circle cx="111" cy="169" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M30 14H214Q228 14 228 28V38Q228 52 214 52H76L60 74L58 52H30Q16 52 16 38V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="122" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Blau und gelb!</text>
+</svg>

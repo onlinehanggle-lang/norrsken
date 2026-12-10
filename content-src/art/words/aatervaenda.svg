@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M20 206V96Q20 80 36 80H180Q196 80 196 96V206Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M34 120l14 10M40 168l16-6M172 112l12 12" fill="none" stroke="#7680A8"/>
+<path d="M70 206V92Q70 74 90 74H134Q152 74 152 92V206Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M84 98V130M98 92V176M112 104V150M126 94V122M140 110V190M84 150V190" stroke="#FFFFFF"/>
+<path d="M18 204Q30 196 42 204T66 204T90 204T114 204T138 204T162 204T186 204T210 204T234 204Q238 214 228 216H28Q16 214 18 204Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M200 198q-4-30 -6-44" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="2 7"/>
+<path d="M188 196l-6-8M212 192l6-8M200 190v-9" stroke="#FFFFFF" stroke-width="2.5"/>
+<g transform="translate(154 128) rotate(60) scale(-1 1)">
+<path d="M-48 0L-70-18Q-62 0-70 18Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M-8-19Q4-36 20-18" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M-50 0C-36-21 12-27 44-11Q57-4 57 2Q55 9 44 12C12 26-36 20-50 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M-40 7C-14 19 18 19 42 10" fill="none" stroke="#FFF4E0" stroke-width="5"/>
+<path d="M2 12q4 12 14 12q-2-8-6-12" fill="#F38BC2" stroke="#B0538A" stroke-width="2.5"/>
+<path d="M26-10q-7 11 0 21" fill="none" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M-24-8h0M-12-12h0M0-13h0M-18 0h0M-6-3h0" stroke="#B83A50" stroke-width="4"/>
+<circle cx="38" cy="-3" r="6.5" fill="#FFFFFF" stroke="#B83A50" stroke-width="2"/>
+<path d="M39-3h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M45 7q6 2 10-3" fill="none" stroke="#B83A50" stroke-width="2.5"/>
+</g>
+</g>
+<g stroke-linejoin="round">
+<path d="M28 14H160Q174 14 174 28V40Q174 54 160 54H112L118 72L96 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="94" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Wieder da!</text>
+</g>
+</svg>

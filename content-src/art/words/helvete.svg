@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="116" cy="221" rx="96" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M58 198Q28 204 34 172" stroke="#B83A50" stroke-width="9"/>
+<path d="M58 198Q28 204 34 172" stroke="#FF6B81" stroke-width="4"/>
+<path d="M26 176L35 158L44 177Z" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="66" cy="212" rx="10" ry="5"/><ellipse cx="92" cy="212" rx="10" ry="5"/><circle cx="79" cy="188" r="25"/></g>
+<ellipse cx="79" cy="193" rx="14" ry="15" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M62 178Q44 172 40 154M98 180Q118 178 136 168" stroke="#B83A50" stroke-width="13"/>
+<path d="M62 178Q44 172 40 154M98 180Q118 178 136 168" stroke="#FF6B81" stroke-width="7"/>
+<path d="M26 146q-4 8 0 14M22 136q-8 14 0 28" stroke="#B8C0E0" stroke-width="2.5"/>
+<path d="M50 134L30 118L48 148ZM106 134L126 118L108 148Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M60 110Q46 98 50 78Q58 94 74 103ZM96 110Q110 98 106 78Q98 94 82 103Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<circle cx="78" cy="134" r="32" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#B8C0E0" stroke="#7680A8" stroke-width="2.5"><circle cx="48" cy="66" r="6"/><circle cx="42" cy="51" r="8"/><circle cx="108" cy="66" r="6"/><circle cx="104" cy="51" r="8"/></g>
+<g fill="#F38BC2" opacity=".7"><circle cx="56" cy="144" r="6"/><circle cx="100" cy="144" r="6"/></g>
+<path d="M62 122l13 6M94 122l-13 6" stroke="#1B1F3B" stroke-width="3.5"/>
+<path d="M69 133h0M87 133h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M66 148Q78 143 90 148Q88 162 78 162Q68 162 66 148Z" fill="#B83A50" stroke="#B83A50" stroke-width="2.5"/>
+<path d="M72 157Q78 170 84 157Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M164 140Q182 150 168 168Q150 186 120 176L116 172L121 169L116 165L121 162Q144 166 150 152Q154 140 164 140Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M121 162L116 165L121 169L116 172L120 176Q126 169 121 162Z" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<path d="M156 160Q148 170 134 172" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M158 142q6-8 16-4q-2 9-10 10Z" fill="#6BCB77" stroke="#3A8A45" stroke-width="2.5"/>
+<path d="M170 138q2-9 10-10" stroke="#3A8A45" stroke-width="3"/>
+<circle cx="139" cy="170" r="7" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M50 78q-5-4-1-8M106 78q5-4 1-8" stroke="#B8C0E0" stroke-width="2.5"/>
+<path d="M112 110q4 6 0 9q-4-3 0-9Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<path d="M132 14H228Q242 14 242 28V60Q242 74 228 74H142L116 90L128 74H132Q118 74 118 60V28Q118 14 132 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">
+<text x="180" y="40">Höllisch</text>
+<text x="180" y="64">scharf!</text>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M156 212Q164 186 198 186Q232 186 240 212Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M184 192l-4-12M184 192l2-13M184 192l7-10M212 190l-4-12M212 190l2-13M212 190l7-10" stroke="#3A8A45" stroke-width="7"/>
+<path d="M184 192l-4-12M184 192l2-13M184 192l7-10M212 190l-4-12M212 190l2-13M212 190l7-10" stroke="#6BCB77" stroke-width="3"/>
+<ellipse cx="170" cy="202" rx="7" ry="3.5" fill="#8A5A2A" stroke="#5E3A22" stroke-width="2"/>
+<g transform="translate(-6.4 40.8) scale(.8)" stroke-width="3.8">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 156V214" stroke="#2A86B5"/>
+<path d="M120 178h0M120 196h0" stroke="#FFFFFF" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" stroke="#B8C0E0" stroke-width="7"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M116 128q12 16 24 0Z" fill="#B83A50" stroke="#7680A8"/>
+<path d="M114 124q14-7 28 0" stroke="#7680A8"/>
+<path d="M110 108q7-7 14 0M132 108q7-7 14 0" stroke="#1B1F3B"/>
+<path d="M110 92q7-6 14-2M132 90q7-4 14 2" stroke="#7680A8"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" stroke="#2A3366" stroke-width="2.6"/>
+<path d="M102 120h0M154 120h0" stroke="#F38BC2" stroke-width="9" opacity=".55"/>
+</g>
+<path d="M124 178Q166 164 170 102" stroke="#2A86B5" stroke-width="17"/>
+<path d="M124 178Q166 164 170 102" stroke="#5BC8F5" stroke-width="11"/>
+<circle cx="171" cy="96" r="9" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M177 90l6-5" stroke="#B5835A" stroke-width="8"/>
+<path d="M177 90l6-5" stroke="#F6CFA8" stroke-width="3.5"/>
+<path d="M186 80l-6-11M186 80l1-13M186 80l8-9" stroke="#3A8A45" stroke-width="6"/>
+<path d="M186 80l-6-11M186 80l1-13M186 80l8-9" stroke="#6BCB77" stroke-width="2.5"/>
+<path d="M184 81L200 89L188 89Z" fill="#D9653B" stroke="#8F3A1C" stroke-width="2.5"/>
+<g fill="#FFD66B" stroke="#C79A2E" stroke-width="2"><path d="M212 68l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path d="M208 104l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/><path d="M164 64l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/></g>
+<path d="M30 14H226Q240 14 240 28V40Q240 54 226 54H108L96 94L86 54H30Q16 54 16 40V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Stolz wie Oskar!</text>
+</svg>

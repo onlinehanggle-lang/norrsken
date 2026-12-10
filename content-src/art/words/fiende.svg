@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient>
+<path id="l" d="M128 136L112 168M140 140L136 174M174 140L180 174M188 134L204 164"/>
+<path id="t" d="M190 118Q214 104 210 66"/></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M144 186v16M158 190v18M172 186v16" stroke="#B8C0E0" stroke-width="4"/>
+<g transform="rotate(-8 76 204)">
+<rect x="34" y="194" width="84" height="22" rx="11" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M48 201h0M62 208h0M76 200h0M90 207h0M104 201h0" stroke="#3A8A45" stroke-width="4"/>
+<path d="M118 205h6" stroke="#3A8A45" stroke-width="5"/>
+</g>
+<use href="#l" stroke="#C79A2E" stroke-width="14"/>
+<use href="#l" stroke="#FFD66B" stroke-width="8"/>
+<use href="#t" stroke="#C79A2E" stroke-width="16"/>
+<use href="#t" stroke="#FFD66B" stroke-width="10"/>
+<path d="M119.3 124.2L114.4 110L129.1 107.1L132 92.4L146.2 97.3L156 86L165.8 97.3L180 92.4L182.9 107.1L197.6 110L192.7 124.2Q156 152 119.3 124.2Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M148 100l3 10M162 98v12M175 100l-3 10" stroke="#C79A2E"/>
+<path d="M84.4 99.5L77.7 78.3L97.4 88.5ZM114.6 88.5L134.3 78.3L127.7 99.5Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M85.2 95.2L81.2 82.5L93 88.6ZM119 88.6L130.8 82.5L126.8 95.2Z" fill="#F38BC2"/>
+<circle cx="106" cy="112" r="25" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M89 108a8 8 0 1 0 16 0a8 8 0 1 0-16 0M109 108a8 8 0 1 0 16 0a8 8 0 1 0-16 0" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M95 111h0M115 111h0" stroke="#1B1F3B" stroke-width="6"/>
+<ellipse cx="106" cy="126" rx="4.5" ry="5.5" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M84 118l-14-2M84 124l-13 5M128 118l14-2M128 124l13 5" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M30 16H174Q188 16 188 30V44Q188 58 174 58H116L106 78L98 58H30Q16 58 16 44V30Q16 16 30 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="102" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Mein Feind!</text>
+</svg>

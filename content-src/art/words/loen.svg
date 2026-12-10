@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="219" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M44 166Q44 134 78 130Q112 134 112 166Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M70 132L78 146L86 132" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M78 140l-4 13l4 6l4-6Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<g fill="#9C6440" stroke="#5E3A22"><circle cx="56" cy="110" r="5"/><circle cx="100" cy="110" r="5"/><circle cx="78" cy="108" r="22"/></g>
+<path d="M57 102C56 86 68 82 78 82C88 82 100 86 99 102C92 94 64 94 57 102Z" fill="#3B2A20" stroke="#22160F" stroke-width="2.5"/>
+<path d="M74 104v3M90 104v3" stroke="#1B1F3B" stroke-width="6.5"/>
+<path d="M67 95l8-3M85 93l8 1M74 115q8-3 16 0" stroke="#22160F" stroke-width="2.5"/>
+<ellipse cx="83" cy="122" rx="3.5" ry="4" fill="#5E3A22"/>
+<rect x="18" y="162" width="122" height="10" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="26" y="172" width="106" height="42" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M40 184h30" stroke="#8A5A2A" stroke-width="4"/>
+<rect x="112" y="146" width="20" height="16" rx="3" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M112 151h20M112 156h20" stroke="#C79A2E" stroke-width="2"/>
+<g fill="#9C6440" stroke="#5E3A22"><circle cx="54" cy="162" r="7"/><circle cx="100" cy="162" r="7"/></g>
+<path d="M172 212V112M216 212V112" stroke="#8A5A2A" stroke-width="10"/>
+<path d="M172 212V112M216 212V112" stroke="#C98B4A" stroke-width="4"/>
+<path d="M172 172h12M216 172h-12" stroke="#8A5A2A" stroke-width="7"/>
+<path d="M186 156l-2 12M202 156l2 12M210 128L216 114M178 128Q164 112 160 90" stroke="#8A5A2A" stroke-width="12"/>
+<ellipse cx="194" cy="140" rx="22" ry="24" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="194" cy="146" rx="12" ry="15" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M186 156l-2 12M202 156l2 12M210 128L216 114M178 128Q164 112 160 90" stroke="#C98B4A" stroke-width="6"/>
+<path d="M184 169h0M204 169h0M216 112h0M160 88h0" stroke="#22160F" stroke-width="12"/>
+<path d="M184 169h0M204 169h0M216 112h0M160 88h0" stroke="#3B2A20" stroke-width="6"/>
+<path d="M160 76v-8M152 80l-6-5M168 80l6-5" stroke="#FFD66B" stroke-width="2.5"/>
+<g transform="translate(140.2 33.5) scale(.42)" stroke-width="7.1">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 154v5M139 154v5" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M114 106v6M138 106v6" stroke="#1B1F3B" stroke-width="12"/>
+<path d="M116 104h0M140 104h0" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M104 96l18-6M152 96l-18-6" stroke="#5E3A22"/>
+<path d="M112 168q16 22 32 0Z" fill="#FF6B81" stroke="#5E3A22"/>
+</g>
+<path d="M28 14H190Q204 14 204 28V38Q204 52 190 52H172L174 68L156 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="109" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Höherer Lohn!</text>
+</svg>

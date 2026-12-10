@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="122" y="62" width="110" height="146" rx="4" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M126 62H228Q232 62 232 66V92H122V66Q122 62 126 62Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M134 112h22v12h-22ZM145 112v-6" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M145 101h0" stroke="#FFD66B" stroke-width="6"/>
+<path d="M134 142h22v16h-22ZM140 142v-4h10v4" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M134 172h10v10h-10ZM134 190h10v10h-10Z" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M152 177h66M152 195h52" stroke="#B8C0E0"/>
+<g transform="translate(-43.2 23.4) scale(.9)" stroke-width="3.3">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M110 156Q128 170 146 156" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<g fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2.2"><circle cx="116" cy="108" r="7"/><circle cx="140" cy="108" r="7"/></g>
+<path d="M119 108h0M143 108h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M108 94q6-5 12-2M136 92q6-3 12 2" stroke="#B08F2E" stroke-width="2.8"/>
+<ellipse cx="128" cy="130" rx="6.5" ry="9" fill="#FF6B81" stroke="#B83A50" stroke-width="2.8"/>
+</g>
+<path d="M40 178Q26 160 46 140M104 178Q118 160 98 140" stroke="#1E8F70" stroke-width="13"/>
+<path d="M40 178Q26 160 46 140M104 178Q118 160 98 140" stroke="#3DDBB0" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="48" cy="136" r="7"/><circle cx="96" cy="136" r="7"/></g>
+<path d="M28 14H212Q226 14 226 28V40Q226 54 212 54H78L64 70L62 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" text-anchor="middle">
+<text x="177" y="85" font-size="22" fill="#FFFFFF" letter-spacing="2">JOB</text>
+<text x="190" y="126" font-size="26" fill="#1B1F3B">20</text>
+<text x="190" y="159" font-size="26" fill="#1B1F3B">30</text>
+<text x="120" y="41" font-size="20" fill="#1B1F3B">Anforderungen?!</text>
+</g>
+</svg>

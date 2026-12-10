@@ -1,0 +1,166 @@
+id: G49
+introduces: [trivas, andas]
+intro: "Say *I hope*, *I like it here* and *See you!* – all with **-s**."
+
+teach:
+  - compare:
+      title: Always -s
+      big: "Some verbs always end in **-s**. Just learn them."
+      md: "German often needs {de:sich} – Swedish has the **-s**."
+      rows:
+        - { sv: "Jag hoppas det.", de: "Ich hoffe es.", en: "I hope so." }
+        - { sv: "Minns du mig?", de: "Erinnerst du **dich** an mich?", en: "Do you remember me?" }
+        - { sv: "Hon lyckas alltid.", de: "Sie schafft es immer.", en: "She always manages." }
+        - { sv: "Barnen slåss igen.", de: "Die Kinder prügeln **sich** schon wieder.", en: "The kids are fighting again." }
+        - { sv: "Det finns kaffe.", de: "Es gibt Kaffee.", en: "There's coffee." }
+
+  - words: [trivas, andas]
+  - compare:
+      title: "trivas, andas"
+      big: "[[trivas]] = {de:sich wohlfühlen}. [[andas]] = {de:atmen}."
+      md: "Present: [[jag trivs]] – but [[jag andas]]."
+      rows:
+        - { sv: "Jag trivs här.", de: "Ich fühle **mich** hier wohl.", en: "I like it here." }
+        - { sv: "Trivs du i @name:Stockholm?", de: "Fühlst du **dich** in Stockholm wohl?", en: "Do you like it in Stockholm?" }
+        - { sv: "Barnen trivs i skolan.", de: "Die Kinder fühlen **sich** in der Schule wohl.", en: "The kids like school." }
+        - { sv: "Jag kan inte andas!", de: "Ich kann nicht atmen!", en: "I can't breathe!" }
+        - { sv: "Andas lugnt.", de: "Atme ruhig.", en: "Breathe calmly.", note: "Same form for *breathe!*" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I hope so.", sv: "Jag hoppas det.", accept: ["Det hoppas jag."], note: "**hoppas** – always with **-s**." }
+        - speak: { en: "I like it here.", sv: "Jag trivs här.", accept: ["Jag trivs bra här.", "Här trivs jag."], note: "*Ich fühle mich hier wohl* = **jag trivs**." }
+        - type: { en: "Do you remember me?", sv: "Minns du mig?", accept: ["Minns ni mig?", "[Kommer du ihåg]@komma_ihaag mig?", "[Kommer ni ihåg]@komma_ihaag mig?"], note: "*Erinnerst du dich?* – just **minns**, no **sig**." }
+        - read: { sv: "Barnen slåss igen.", en: "The kids are fighting again.", de: "Die Kinder prügeln sich schon wieder." }
+        - listen: { sv: "Jag kan inte andas!", en: "I can't breathe!", de: "Ich kann nicht atmen!" }
+
+  - table:
+      title: "-s comes last"
+      big: "Past or perfect: the **-s** still comes last."
+      md: "[[andas]] goes like [[hoppas]]: [[andades]], [[andats]]."
+      head: ["now", "past", "har …"]
+      rows:
+        - ["[[hoppas]]", "[[hoppade==s==|hoppades]]", "[[hoppat==s==|hoppats]]"]
+        - ["[[lyckas]]", "[[lyckade==s==|lyckades]]", "[[lyckat==s==|lyckats]]"]
+        - ["[[minns]]", "[[minde==s==|mindes]]", "[[mint==s==|mints]]"]
+        - ["[[trivs]]", "[[trivde==s==|trivdes]]", "[[trivt==s==|trivts]]"]
+        - ["[[finns]]", "[[fann==s==|fanns]]", "[[funnit==s==|funnits]]"]
+  - compare:
+      title: Each other
+      big: "Normal verb + **-s** = *each other*."
+      md: "Like {de:wir sehen uns} – the **-s** is the {de:uns}."
+      rows:
+        - { sv: "Vi ses@se!", de: "Wir sehen **uns**!", en: "See you!" }
+        - { sv: "Vi ses@se imorgon!", de: "Wir sehen **uns** morgen!", en: "See you tomorrow!" }
+        - { sv: "Vi hörs@hoera!", de: "Wir hören **uns**!", en: "Talk soon!" }
+        - { sv: "De träffas@traeffa varje dag.", de: "Sie treffen **sich** jeden Tag.", en: "They meet every day." }
+        - { sv: "Vi möts@moeta utanför affären.", de: "Wir treffen **uns** vor dem Laden.", en: "We'll meet outside the shop." }
+  - compare:
+      title: "träffa or träffas?"
+      big: "An object? No **-s**. *Each other*? **-s**."
+      rows:
+        - { sv: "Jag träffar @name:Anna idag.", de: "Ich treffe Anna heute.", en: "I'm meeting Anna today." }
+        - { sv: "@name:Anna och jag träffas@traeffa idag.", de: "Anna und ich treffen **uns** heute.", en: "Anna and I are meeting today." }
+        - { sv: "Jag hör dig inte.", de: "Ich höre dich nicht.", en: "I can't hear you." }
+        - { sv: "Vi hörs@hoera ikväll!", de: "Wir hören **uns** heute Abend!", en: "Talk to you tonight!" }
+  - compare:
+      title: Only a few
+      big: "Most verbs: [[varandra]] – {de:einander}."
+      md: "**-s** only with a few. And not [[sig]] – that's *-self*."
+      rows:
+        - { sv: "De älskar varandra.", de: "Sie lieben **sich**.", en: "They love each other." }
+        - { sv: "Vi hjälper varandra.", de: "Wir helfen **uns**.", en: "We help each other." }
+        - { sv: "Vi ringer varandra varje dag.", de: "Wir rufen **uns** jeden Tag an.", en: "We call each other every day." }
+        - { sv: "Känner ni varandra?", de: "Kennt ihr **euch**?", en: "Do you know each other?" }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "She's always liked it here.", sv: "Hon har alltid trivts här.", accept: ["Hon har alltid trivts bra här."], note: "**har trivts** – the **-s** comes last." }
+        - read: { sv: "Hon mindes ingenting.", en: "She didn't remember anything.", de: "Sie erinnerte sich an nichts.", note: "**minnas** → **mindes**." }
+        - type: { en: "See you tomorrow!", sv: "Vi ses@se imorgon!", accept: ["Vi ses@se i morgon!"], note: "*Wir sehen uns* – **ses**." }
+        - speak: { en: "They meet every day.", sv: "De träffas@traeffa varje dag.", accept: ["De ses@se varje dag.", "Varje dag träffas@traeffa de.", "Varje dag ses@se de."], note: "*sich treffen* = **träffas**." }
+        - listen: { sv: "Vi hjälper varandra.", en: "We help each other.", de: "Wir helfen uns." }
+
+  - compare:
+      title: Past and perfect
+      big: "Past and perfect: just add **-s**."
+      md: "[[såg]] → **sågs**, [[träffade]] → **träffades**, [[sett]] → **setts**."
+      rows:
+        - { sv: "Vi sågs@se igår.", de: "Wir haben **uns** gestern gesehen.", en: "We saw each other yesterday." }
+        - { sv: "Vi träffades@traeffa på en fest.", de: "Wir haben **uns** auf einer Party kennengelernt.", en: "We met at a party.", note: "The first time: *sich kennenlernen*." }
+        - { sv: "När träffades@traeffa ni?", de: "Wann habt ihr **euch** kennengelernt?", en: "When did you two meet?" }
+        - { sv: "Vi har inte setts@se på länge!", de: "Wir haben **uns** lange nicht gesehen!", en: "We haven't seen each other in ages!" }
+        - { sv: "Har vi träffats@traeffa förut?", de: "Kennen wir **uns** schon?", en: "Have we met before?" }
+  - compare:
+      title: "Ska vi ses?"
+      big: "After [[ska]], [[kan]], [[måste]]: the **-s** stays."
+      md: "Also after [[att]]."
+      rows:
+        - { sv: "Ska vi ses@se ikväll?", de: "Wollen wir **uns** heute Abend sehen?", en: "Shall we meet tonight?" }
+        - { sv: "Vi måste träffas@traeffa snart!", de: "Wir müssen **uns** bald treffen!", en: "We must meet up soon!" }
+        - { sv: "Kan vi höras@hoera imorgon?", de: "Können wir morgen telefonieren?", en: "Can we talk tomorrow?" }
+        - { sv: "Du kommer att trivas här.", de: "Du wirst dich hier wohlfühlen.", en: "You'll like it here." }
+        - { sv: "Försök att andas lugnt.", de: "Versuch, ruhig zu atmen.", en: "Try to breathe calmly." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "Shall we meet tonight?", sv: "Ska vi ses@se ikväll?", accept: ["Ska vi ses@se i kväll?", "Ska vi träffas@traeffa ikväll?", "Ska vi träffas@traeffa i kväll?"], note: "After **ska**, the **-s** stays: **ses**." }
+        - speak: { en: "Have we met before?", sv: "Har vi träffats@traeffa förut?", accept: ["Har vi setts@se förut?"], note: "**har träffats** – *kennen wir uns schon?*" }
+        - read: { sv: "Vi sågs@se igår.", en: "We saw each other yesterday.", de: "Wir haben uns gestern gesehen." }
+        - listen: { sv: "Vi måste träffas@traeffa snart!", en: "We must meet up soon!", de: "Wir müssen uns bald treffen!" }
+        - type: { en: "You'll like it here.", sv: "Du kommer att trivas här.", accept: ["Du kommer trivas här.", "Ni kommer att trivas här.", "Ni kommer trivas här."], note: "After **att**: **trivas** – the **-s** stays." }
+
+practice:
+  - type: { en: "I hope you like it here.", sv: "Jag hoppas att du trivs här.", accept: ["Jag hoppas du trivs här.", "Jag hoppas att ni trivs här.", "Jag hoppas ni trivs här."], note: "Two **-s** verbs: **hoppas** and **trivs**." }
+  - speak: { en: "How do you like it in Sweden?", sv: "Hur trivs du i @name:Sverige?", accept: ["Hur trivs ni i @name:Sverige?"], note: "*Wie gefällt es dir?* – **Hur trivs du?**" }
+  - read: { sv: "Hon trivs inte på sitt nya jobb.", en: "She doesn't like her new job.", de: "Sie fühlt sich in ihrem neuen Job nicht wohl." }
+  - listen: { sv: "Andas in genom näsan!", en: "Breathe in through your nose!", de: "Atme durch die Nase ein!" }
+  - type: { en: "Breathe calmly.", sv: "Andas lugnt.", note: "*Atme!* = **andas** – the **-s** stays." }
+  - type: { en: "Do you remember her?", sv: "Minns du henne?", accept: ["Minns ni henne?", "[Kommer du ihåg]@komma_ihaag henne?", "[Kommer ni ihåg]@komma_ihaag henne?"], note: "*sich erinnern an* – just **minns**." }
+  - speak: { en: "I don't remember.", sv: "Jag minns inte.", accept: ["Jag minns inte det.", "Det minns jag inte.", "Jag [kommer inte ihåg]@komma_ihaag", "Jag [kommer inte ihåg]@komma_ihaag det."], note: "*Ich erinnere mich nicht* – **minns inte**." }
+  - read: { sv: "Lyckades du?", en: "Did you manage?", de: "Hast du es geschafft?" }
+  - type: { en: "We did it!", cue: "Use **lyckas**.", sv: "Vi lyckades!", note: "Past: **lyckades** – the **-s** comes last." }
+  - listen: { sv: "Han andades djupt.", en: "He took a deep breath.", de: "Er atmete tief durch." }
+  - speak: { en: "I've always liked it here.", sv: "Jag har alltid trivts här.", accept: ["Jag har alltid trivts bra här."], note: "**har trivts** – the **-s** comes last." }
+  - type: { en: "There was no milk.", sv: "Det fanns ingen mjölk.", accept: ["Det fanns inte någon mjölk."], note: "**finnas** → **fanns**: *es gab*." }
+  - read: { sv: "Sluta slåss!", en: "Stop fighting!", de: "Hört auf, euch zu prügeln!" }
+  - speak: { en: "Talk soon!", sv: "Vi hörs@hoera!", accept: ["Vi hörs@hoera snart!"], note: "Literally *we hear each other*." }
+  - type: { en: "They meet every Friday.", sv: "De träffas@traeffa varje fredag.", accept: ["De ses@se varje fredag.", "Varje fredag träffas@traeffa de.", "Varje fredag ses@se de."], note: "*Sie treffen sich* – **träffas**." }
+  - listen: { sv: "Ses@se vi imorgon?", en: "Are we seeing each other tomorrow?", de: "Sehen wir uns morgen?" }
+  - read: { sv: "Vi möts@moeta utanför affären.", en: "We'll meet outside the shop.", de: "Wir treffen uns vor dem Laden." }
+  - type: { en: "I'm meeting Anna tonight.", sv: "Jag träffar @name:Anna ikväll.", accept: ["Jag träffar @name:Anna i kväll.", "Ikväll träffar jag @name:Anna.", "I kväll träffar jag @name:Anna.", "Jag ska träffa @name:Anna ikväll.", "Jag ska träffa @name:Anna i kväll."], note: "**Anna** is the object – so no **-s**." }
+  - speak: { en: "Anna and I are meeting tonight.", sv: "@name:Anna och jag träffas@traeffa ikväll.", accept: ["@name:Anna och jag träffas@traeffa i kväll.", "Jag och @name:Anna träffas@traeffa ikväll.", "Jag och @name:Anna träffas@traeffa i kväll.", "@name:Anna och jag ses@se ikväll.", "@name:Anna och jag ses@se i kväll.", "Ikväll träffas@traeffa @name:Anna och jag.", "I kväll träffas@traeffa @name:Anna och jag."], note: "No object – *each other*: **träffas**." }
+  - read: { sv: "Vi har inte setts@se på länge!", en: "We haven't seen each other in ages!", de: "Wir haben uns lange nicht gesehen!" }
+  - type: { en: "When did you two meet?", sv: "När träffades@traeffa ni?", accept: ["När träffades@traeffa ni två?"], note: "*Wann habt ihr euch kennengelernt?*" }
+  - speak: { en: "We met at a party.", sv: "Vi träffades@traeffa på en fest.", note: "**träffades** – *wir haben uns kennengelernt*." }
+  - type: { en: "They love each other.", sv: "De älskar varandra.", note: "*Each other*: **varandra** – not **-s**, not **sig**." }
+  - listen: { sv: "Vi ringer varandra varje dag.", en: "We call each other every day.", de: "Wir rufen uns jeden Tag an." }
+  - speak: { en: "We must meet up soon!", sv: "Vi måste ses@se snart!", accept: ["Vi måste träffas@traeffa snart!"], note: "After **måste**: **ses** or **träffas**." }
+  - type: { en: "Can we talk tomorrow?", cue: "Use **höra**.", sv: "Kan vi höras@hoera imorgon?", accept: ["Kan vi höras@hoera i morgon?"], note: "**höras** – like *uns hören* on the phone." }
+  - listen: { sv: "Ska vi ses@se på fredag?", en: "Shall we meet on Friday?", de: "Sehen wir uns am Freitag?" }
+
+patterns:
+  - id: s-verbs
+    title: "Always -s: hoppas, trivs · each other: Vi ses! – or varandra"
+    md: "Always **-s**: jag **hoppas**, jag **trivs**, jag **minns** – past **hoppades**, **mindes**: the **-s** comes last · **-s** = *each other*: **Vi ses! Vi hörs! De träffas.** · most verbs: **varandra**."
+    sentences:
+      - { sv: "Jag hoppas det.", en: "I hope so.", accept: ["Det hoppas jag."] }
+      - { sv: "Jag trivs här.", en: "I like it here.", accept: ["Jag trivs bra här.", "Här trivs jag."] }
+      - { sv: "Hur trivs du i @name:Sverige?", en: "How do you like it in Sweden?", accept: ["Hur trivs ni i @name:Sverige?"] }
+      - { sv: "Barnen trivs i skolan.", en: "The kids like school.", accept: ["Barnen trivs bra i skolan."] }
+      - { sv: "Minns du mig?", en: "Do you remember me?", accept: ["Minns ni mig?", "[Kommer du ihåg]@komma_ihaag mig?", "[Kommer ni ihåg]@komma_ihaag mig?"] }
+      - { sv: "Jag minns inte.", en: "I don't remember.", accept: ["Jag minns inte det.", "Det minns jag inte.", "Jag [kommer inte ihåg]@komma_ihaag", "Jag [kommer inte ihåg]@komma_ihaag det."] }
+      - { sv: "Hon mindes ingenting.", en: "She didn't remember anything.", accept: ["Hon mindes inget.", "Hon [kom inte ihåg]@komma_ihaag något.", "Hon [kom inte ihåg]@komma_ihaag någonting."] }
+      - { sv: "Lyckades du?", en: "Did you manage?", accept: ["Lyckades ni?", "Klarade du det?", "Klarade ni det?"] }
+      - { sv: "Jag kan inte andas!", en: "I can't breathe!" }
+      - { sv: "Han andades djupt.", en: "He took a deep breath.", accept: ["Han andades in djupt."] }
+      - { sv: "Barnen slåss igen.", en: "The kids are fighting again." }
+      - { sv: "Jag har alltid trivts här.", en: "I've always liked it here.", accept: ["Jag har alltid trivts bra här."] }
+      - { sv: "Vi ses@se imorgon!", en: "See you tomorrow!", accept: ["Vi ses@se i morgon!"] }
+      - { sv: "Vi hörs@hoera!", en: "Talk soon!", accept: ["Vi hörs@hoera snart!"] }
+      - { sv: "De träffas@traeffa varje dag.", en: "They meet every day.", accept: ["De ses@se varje dag.", "Varje dag träffas@traeffa de.", "Varje dag ses@se de."] }
+      - { sv: "Vi möts@moeta utanför affären.", en: "We'll meet outside the shop.", accept: ["Vi träffas@traeffa utanför affären.", "Vi ses@se utanför affären."] }
+      - { sv: "När träffades@traeffa ni?", en: "When did you two meet?", accept: ["När träffades@traeffa ni två?"] }
+      - { sv: "Vi har inte setts@se på länge!", en: "We haven't seen each other in ages!", accept: ["Vi har inte träffats@traeffa på länge!"] }
+      - { sv: "Ska vi ses@se ikväll?", en: "Shall we meet tonight?", accept: ["Ska vi ses@se i kväll?", "Ska vi träffas@traeffa ikväll?", "Ska vi träffas@traeffa i kväll?"] }
+      - { sv: "De älskar varandra.", en: "They love each other." }

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M100 188V212M226 188V212" stroke="#8A5A2A" stroke-width="7"/>
+<path d="M88 178H238V188H88Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M116 178L148 116Q160 110 172 116L204 178Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M146 120Q138 142 136 152Q138 158 144 152Q148 140 154 122ZM170 120Q176 136 180 146Q186 150 186 142Q180 130 174 118Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M146 118Q124 106 132 88Q126 68 148 68Q156 50 176 62Q198 60 194 82Q206 100 178 118Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M150 98q6-8 14-4M170 84q6 0 8 6" stroke="#FFFFFF" stroke-width="2.5"/>
+<g fill="#F38BC2" stroke="#B0538A" stroke-width="2"><circle cx="118" cy="80" r="5"/><circle cx="210" cy="72" r="5"/><circle cx="126" cy="60" r="4"/><circle cx="208" cy="98" r="4"/><circle cx="200" cy="52" r="3.5"/></g>
+<path d="M112 100l-8 2M110 116l-8 6M214 116l8 4M216 84l8-2" stroke="#FFD66B" stroke-width="2.5"/>
+<path d="M44 188Q24 168 22 130M80 188Q100 168 102 130" stroke="#C79A2E" stroke-width="13"/>
+<path d="M44 188Q24 168 22 130M80 188Q100 168 102 130" stroke="#FFD66B" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="22" cy="126" r="7"/><circle cx="102" cy="126" r="7"/></g>
+<g transform="translate(-34 53) scale(.75)" stroke-width="4">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M92 122H164" stroke="#2A3366" stroke-width="5"/>
+<rect x="100" y="112" width="56" height="24" rx="11" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M128 112V136" stroke="#2A86B5"/>
+<path d="M115 122v3M141 122v3" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M114 144q14 18 28 0Z" fill="#FF6B81" stroke="#B83A50"/>
+</g>
+</g>
+<path d="M30 14H216Q230 14 230 28V36Q230 50 216 50H76L58 72L58 50H30Q16 50 16 36V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="123" y="38" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Vulkan-Projekt!</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M24 204Q50 214 78 208Q108 216 139 208C156 204 154 194 138 195L86 194C68 194 68 184 84 184Q108 196 134 184C160 176 176 166 182 142" stroke="#3A8A45" stroke-width="24"/>
+<path d="M24 204Q50 214 78 208Q108 216 139 208C156 204 154 194 138 195L86 194C68 194 68 184 84 184Q108 196 134 184C160 176 176 166 182 142" stroke="#6BCB77" stroke-width="17"/>
+<g transform="translate(-7 21) scale(.9)" stroke-width="3.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M82 84a14 14 0 1 0 28 0a14 14 0 1 0-28 0M146 84a14 14 0 1 0 28 0a14 14 0 1 0-28 0" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 126h0M141 126h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M117 124h0M143 124h0" stroke="#FFFFFF" stroke-width="3.2"/>
+<path d="M105 111q8-5 15-2M136 109q8-3 15 2" stroke="#8F3A1C"/>
+<path d="M114 139q14 16 28 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M104 138h0M152 138h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+</g>
+<g stroke-linecap="butt">
+<path d="M78 208Q108 216 139 208M84 184Q108 196 134 184" stroke="#3A8A45" stroke-width="24"/>
+<path d="M78 208Q108 216 139 208M84 184Q108 196 134 184" stroke="#6BCB77" stroke-width="17"/>
+</g>
+<path d="M50 210h0M96 211h0M119 211h0M99 189h0M119 189h0M160 173h0M176 158h0" stroke="#FFD66B" stroke-width="6"/>
+<path d="M88 178Q66 176 56 160" stroke="#C79A2E" stroke-width="15"/>
+<path d="M88 178Q66 176 56 160" stroke="#FFD66B" stroke-width="9"/>
+<circle cx="54" cy="156" r="7" fill="#F6CFA8" stroke="#B5835A"/>
+<ellipse cx="190" cy="126" rx="25" ry="19" fill="#6BCB77" stroke="#3A8A45" transform="rotate(-12 190 126)"/>
+<path d="M180 120h0M199 116h0" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M181.5 118.5h0M200.5 114.5h0" stroke="#FFFFFF" stroke-width="2.6"/>
+<path d="M177 133q11 8 22-3" stroke="#3A8A45"/>
+<path d="M175 135l-12 3-5-4M163 138l-4 5" stroke="#FF6B81" stroke-width="2.5"/>
+<path d="M32 14H216Q230 14 230 28V40Q230 54 216 54H112L96 74L94 54H32Q18 54 18 40V28Q18 14 32 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="124" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">My little worm!</text>
+</svg>

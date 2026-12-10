@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="220" y="128" width="10" height="38" rx="3" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M225 108Q232 118 225 124Q218 118 225 108Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<g transform="translate(87.2 44) scale(.6)" stroke-width="5">
+<path d="M84 214Q80 160 128 152Q176 160 172 214Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M104 156H152L128 190Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M92 118C88 72 114 60 128 60C146 60 170 72 164 118L166 140Q150 142 146 128L110 128Q106 142 90 140Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104C100 80 118 74 132 76C146 78 158 86 158 102C148 92 136 90 124 92C112 94 104 98 98 104Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M117 116h0M139 116h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M108 100q6-5 12-2M136 98q6-3 12 2" stroke="#B08F2E"/>
+<path d="M118 128q5-4 10 0t10 0" stroke="#B5835A"/>
+</g>
+<path d="M146 152L128 160M182 152L200 160" stroke="#1E8F70" stroke-width="13"/>
+<path d="M146 152L128 160M182 152L200 160" stroke="#3DDBB0" stroke-width="7"/>
+<path d="M126 166V126M202 166V124" stroke="#7680A8" stroke-width="6"/>
+<path d="M126 166V126M202 166V124" stroke="#B8C0E0" stroke-width="2.5"/>
+<path d="M120 126v10q6 6 12 0V126M126 126v10" stroke="#7680A8" stroke-width="2.5"/>
+<path d="M202 124q8 6 2 22" fill="#B8C0E0" stroke="#7680A8" stroke-width="2.5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="126" cy="160" r="6.5"/><circle cx="202" cy="160" r="6.5"/></g>
+<path d="M190 96q6 8 0 12q-6-4 0-12Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M16 170H240V204Q240 212 232 212H24Q16 212 16 204Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<ellipse cx="112" cy="188" rx="86" ry="18" fill="#FFFFFF" stroke="#AEB6D9"/>
+<ellipse cx="112" cy="188" rx="62" ry="11" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M128 188h0" stroke="#6BCB77" stroke-width="6"/>
+<path d="M104 182Q118 176 118 186Q118 194 108 193" stroke="#B83A50" stroke-width="9"/>
+<path d="M104 182Q118 176 118 186Q118 194 108 193" stroke="#FF6B81" stroke-width="5"/>
+<path d="M108 193l-7-4l1 9ZM103 182q-8-6-13-3M103 183q-7 0-10 5" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M28 14H158Q172 14 172 28V60Q172 74 158 74H148L146 96L128 74H28Q14 74 14 60V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">
+<text x="93" y="40">Das heißt:</text>
+<text x="93" y="66">Hunger!</text>
+</g>
+</svg>

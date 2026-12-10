@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-12 32) scale(.85)" stroke-width="3.5">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M108 156Q128 174 148 156" stroke="#5A47B8"/>
+<path d="M120 170V188M136 170V188" stroke="#FFFFFF"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M121 112h0M143 112h0" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M115 112a6 6 0 0 1 12 0ZM137 112a6 6 0 0 1 12 0Z" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M111 99q6-3 12 0M135 95q6-4 12-1" stroke="#22160F"/>
+<path d="M118 128q5-3 10 0t10 0" stroke="#5E3A22"/>
+<path d="M88 84q6 9 0 14q-6-5 0-14Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.4"/>
+</g>
+<path d="M124 184Q168 178 178 132" stroke="#5A47B8" stroke-width="15"/>
+<path d="M124 184Q168 178 178 132" stroke="#8E7CF0" stroke-width="9"/>
+<circle cx="182" cy="96" r="10" fill="#D9A273" stroke="#9A6A40"/>
+<rect x="158" y="104" width="44" height="46" rx="12" fill="#B8C0E0" stroke="#7680A8"/>
+<rect x="164" y="110" width="32" height="34" rx="7" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M172 121a3 4.5 0 1 0 6 0a3 4.5 0 1 0-6 0M182 117a3 4.5 0 1 0 6 0a3 4.5 0 1 0-6 0" fill="#3DDBB0"/>
+<path d="M150 112l-7-4M150 126h-8M210 112l7-4M210 126h8" stroke="#FFD66B"/>
+<path d="M30 14H226Q240 14 240 28V40Q240 54 226 54H170L160 82L150 54H30Q16 54 16 40V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" text-anchor="middle">
+<text x="128" y="41" font-size="19" fill="#1B1F3B">Beweg dich, Omar!</text>
+<text x="180" y="140" font-size="15" fill="#FFD66B">12</text>
+</g>
+</svg>

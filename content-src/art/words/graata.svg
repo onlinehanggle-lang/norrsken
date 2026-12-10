@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="219" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<ellipse cx="128" cy="204" rx="108" ry="14" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M30 204h16M206 200h18M92 212h20" stroke="#FFFFFF" stroke-width="2.5"/>
+<ellipse cx="56" cy="186" rx="22" ry="14" fill="#6BCB77" stroke="#3A8A45"/>
+<ellipse cx="200" cy="186" rx="22" ry="14" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M56 196Q44 150 74 130Q128 104 182 130Q212 150 200 196Z" fill="#6BCB77" stroke="#3A8A45"/>
+<ellipse cx="128" cy="182" rx="40" ry="16" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#6BCB77" stroke="#3A8A45"><circle cx="94" cy="120" r="21"/><circle cx="162" cy="120" r="21"/>
+<path d="M82 194q-10 6-4 12h16q4-8-4-12ZM174 194q-10 6-4 12h16q4-8-4-12Z"/></g>
+<path d="M84 118q10 8 20 0M152 118q10 8 20 0" stroke="#1B1F3B"/>
+<path d="M82 108l20-6M174 108l-20-6" stroke="#3A8A45"/>
+<path d="M66 154h0M80 142h0M74 170h0M182 144h0M190 160h0M120 130h0M140 126h0M176 170h0" stroke="#3A8A45" stroke-width="7"/>
+<path d="M98 172Q100 144 128 144Q156 144 158 172Q128 164 98 172Z" fill="#B83A50" stroke="#3A8A45"/>
+<path d="M112 168q16-8 32 0q-16-2-32 0Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M80 128Q58 108 40 132Q34 146 38 162M176 128Q198 108 216 132Q222 146 218 162" stroke="#2A86B5" stroke-width="11"/>
+<path d="M80 128Q58 108 40 132Q34 146 38 162M176 128Q198 108 216 132Q222 146 218 162" stroke="#5BC8F5" stroke-width="5"/>
+<path d="M34 176q-4 7 0 9q4-2 0-9ZM222 176q-4 7 0 9q4-2 0-9Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M50 14H206Q220 14 220 28V40Q220 54 206 54H138L128 74L122 54H50Q36 54 36 40V28Q36 14 50 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="128" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Arme Kröte!</text>
+</svg>

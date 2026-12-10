@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="96" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<ellipse cx="128" cy="190" rx="100" ry="24" fill="#FFFFFF" stroke="#AEB6D9"/>
+<ellipse cx="128" cy="188" rx="62" ry="13" fill="none" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M198 132Q230 126 226 152Q222 172 190 168" fill="none" stroke="#AEB6D9" stroke-width="12"/>
+<path d="M198 132Q230 126 226 152Q222 172 190 168" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<path d="M56 118Q58 178 100 190H156Q198 178 200 118Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M128 151h0M137 158h0M134 168h0M122 168h0M119 158h0" stroke="#F38BC2" stroke-width="9"/>
+<path d="M128 161h0" stroke="#FFD66B" stroke-width="8"/>
+<ellipse cx="128" cy="118" rx="72" ry="22" fill="#FFF4E0" stroke="#AEB6D9"/>
+<g transform="translate(128 122) scale(1 .5)">
+<path d="M16 2h0M8 16h0M-8 16h0M-16 2h0M-8-12h0M8-12h0M-44 2h0M-48-6h0M-40-9h0M-40 9h0M-48 9h0M44 0h0M48 8h0M40 11h0M40-6h0M48-8h0" stroke="#F38BC2" stroke-width="14"/>
+<path d="M0 2h0M-44 0h0M44 2h0" stroke="#FFD66B" stroke-width="13"/>
+</g>
+<ellipse cx="128" cy="121" rx="64" ry="17" fill="#C98B4A" fill-opacity=".35" stroke="#C98B4A" stroke-width="2"/>
+<path d="M78 116q20-8 40-8" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M136 104C132 88 140 78 152 78C162 78 168 86 168 98M120 104C118 94 122 88 128 88" fill="none" stroke="#B8C0E0"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M38 14H218Q233 14 233 28V38Q233 52 218 52H100L88 72L84 52H38Q23 52 23 38V28Q23 14 38 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="128" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Blümchenkaffee!</text>
+</g>
+</svg>

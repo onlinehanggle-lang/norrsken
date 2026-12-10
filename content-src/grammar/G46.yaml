@@ -1,0 +1,171 @@
+id: G46
+introduces: []
+intro: "Ask, order and thank like a Swede: [[Kan jag få]] …? – no *bitte* needed."
+
+teach:
+  - compare:
+      title: No bitte
+      big: "No everyday {de:bitte}: just add [[tack]]."
+      rows:
+        - { sv: "En kaffe, tack.", de: "Einen Kaffee, **bitte**.", en: "A coffee, **please**." }
+        - { sv: "Ett glas vatten, tack.", de: "Ein Glas Wasser, **bitte**.", en: "A glass of water, **please**." }
+        - { sv: "Två öl, tack.", de: "Zwei Bier, **bitte**.", en: "Two beers, **please**." }
+        - { sv: "Vill du ha kaffe? – Ja tack!", de: "Möchtest du Kaffee? – Ja, **bitte**!", en: "Would you like coffee? – Yes, **please**!", note: "**Ja tack** = *ja, bitte*." }
+        - { sv: "Vill du ha mer? – Nej tack!", de: "Möchtest du noch mehr? – Nein, **danke**!", en: "Would you like more? – No, **thanks**!" }
+  - compare:
+      title: "Kan jag få …?"
+      big: "Asking for something? [[Kan jag få]] …?"
+      md: "Word for word {de:Kann ich … bekommen?}"
+      rows:
+        - { sv: "Kan jag få en kaffe?", de: "Kann ich einen Kaffee **bekommen**?", en: "Can I **have** a coffee?" }
+        - { sv: "Kan jag få lite vatten?", de: "Kann ich etwas Wasser **bekommen**?", en: "Can I **have** some water?" }
+        - { sv: "Kan vi få två kaffe, tack?", de: "Können wir zwei Kaffee **bekommen**, bitte?", en: "Can we **have** two coffees, please?", note: "**tack** on the end: extra polite." }
+        - { sv: "Kan jag få en till?", de: "Kann ich noch einen **bekommen**?", en: "Can I **have** another one?" }
+  - compare:
+      title: "Får jag …?"
+      big: "May I? [[Får jag]] + verb = {de:Darf ich …?}"
+      rows:
+        - { sv: "Får jag sitta här?", de: "**Darf** ich hier sitzen?", en: "**May** I sit here?" }
+        - { sv: "Får jag komma in?", de: "**Darf** ich reinkommen?", en: "**May** I come in?" }
+        - { sv: "Får jag fråga en sak?", de: "**Darf** ich etwas fragen?", en: "**May** I ask something?" }
+        - { sv: "Får man röka här?", de: "**Darf** man hier rauchen?", en: "**Is** smoking **allowed** here?" }
+        - { sv: "Kan jag få betala?", de: "**Könnte** ich bitte zahlen?", en: "**Could** I pay, please?", note: "Softer: **kan jag få** + verb." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "A coffee, please.", sv: "En kaffe, tack.", accept: ["Ett kaffe, tack."], note: "No *bitte* – **tack** does the job." }
+        - speak: { en: "Can I have some water?", sv: "Kan jag få lite vatten?", accept: ["Kan jag få vatten?", "Kan jag få lite vatten, tack?", "Kan jag få vatten, tack?", "Kan jag få ett glas vatten?", "Kan jag få ett glas vatten, tack?", "Skulle jag kunna få lite vatten?"], note: "*Kann ich … bekommen?* = **Kan jag få …?**" }
+        - type: { en: "May I sit here?", sv: "Får jag sitta här?", accept: ["Kan jag få sitta här?", "Kan jag sitta här?"], note: "*Darf ich …?* = **Får jag …?**" }
+        - read: { sv: "Vill du ha kaffe? – Ja tack!", en: "Would you like coffee? – Yes, please!", de: "Möchtest du Kaffee? – Ja, bitte!", note: "**Ja tack** = *ja, bitte*." }
+        - listen: { sv: "Kan jag få betala?", en: "Could I pay, please?", de: "Könnte ich bitte zahlen?" }
+
+  - compare:
+      title: Softer and softer
+      big: "Bossy → [[Kan du]] …? → [[Skulle du kunna]] …?"
+      md: "Friends: [[kan du]] or [[vill du]]. Extra polite: [[skulle du kunna]]."
+      rows:
+        - { sv: "Stäng dörren!", de: "Mach die Tür zu!", en: "Close the door!" }
+        - { sv: "Kan du stänga dörren?", de: "**Kannst** du die Tür zumachen?", en: "**Can** you close the door?" }
+        - { sv: "Vill du stänga dörren?", de: "Machst du mal die Tür zu?", en: "**Will** you close the door?", note: "Friendly – like English *will you …?*" }
+        - { sv: "Skulle du kunna stänga dörren?", de: "**Könntest** du die Tür zumachen?", en: "**Could** you close the door?" }
+        - { sv: "Skulle du kunna hjälpa mig?", de: "**Könnten Sie** mir helfen?", en: "**Could** you help me?", note: "Strangers get **du** too – no *Sie*." }
+  - compare:
+      title: Ordering
+      big: "[[Jag skulle vilja ha]] … or [[Jag tar]] …"
+      md: "Like {de:Ich hätte gern …} and {de:Ich nehme …}"
+      rows:
+        - { sv: "Jag skulle vilja ha en kaffe.", de: "Ich **hätte gern** einen Kaffee.", en: "I'**d like** a coffee." }
+        - { sv: "Jag tar en kaffe, tack.", de: "Ich **nehme** einen Kaffee, bitte.", en: "I'**ll have** a coffee, please." }
+        - { sv: "Vi tar två öl, tack.", de: "Wir **nehmen** zwei Bier, bitte.", en: "We'**ll have** two beers, please." }
+        - { sv: "Jag skulle vilja betala.", de: "Ich **möchte** bitte zahlen.", en: "I'**d like** to pay." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "Could you say that again?", sv: "Skulle du kunna säga det en gång till?", accept: ["Skulle du kunna säga det igen?", "Skulle ni kunna säga det en gång till?", "Skulle ni kunna säga det igen?", "Kan du säga det en gång till?", "Kan du säga det igen?", "Kan ni säga det en gång till?", "Kan ni säga det igen?", "Kunde du säga det en gång till?", "Kunde du säga det igen?"], note: "*Könntest du …?* = **Skulle du kunna …?**" }
+        - speak: { en: "Can you pass the salt?", sv: "Kan du skicka saltet?", accept: ["Kan ni skicka saltet?", "Vill du skicka saltet?", "Kan du räcka mig saltet?", "Vill du räcka mig saltet?", "Kan du ge mig saltet?"], note: "At the table, **skicka** = *pass*." }
+        - type: { en: "I'll have a coffee, please.", sv: "Jag tar en kaffe, tack.", accept: ["Jag tar ett kaffe, tack.", "Jag tar en kaffe."], note: "Ordering: **jag tar** = *ich nehme*." }
+        - read: { sv: "Skulle du kunna öppna dörren?", en: "Could you open the door?", de: "Könntest du die Tür aufmachen?" }
+        - listen: { sv: "Jag skulle vilja betala.", en: "I'd like to pay.", de: "Ich möchte bitte zahlen." }
+
+  - compare:
+      title: Saying thanks
+      big: "[[tack]] → [[tack så mycket]] → [[tusen tack]]"
+      rows:
+        - { sv: "Tack!", de: "Danke!", en: "Thanks!" }
+        - { sv: "[Tack så mycket]@tack_saa_mycket!", de: "Vielen Dank!", en: "Thank you so much!" }
+        - { sv: "Tusen tack!", de: "Tausend Dank!", en: "Thanks a million!" }
+        - { sv: "Tack för hjälpen!", de: "Danke für die Hilfe!", en: "Thanks for the help!" }
+        - { sv: "Tack för maten!", de: "Danke fürs Essen!", en: "Thanks for the meal!", note: "Said to the cook after every meal." }
+  - compare:
+      title: Here you are
+      big: "[[Varsågod]] = {de:bitte schön}. [[Ingen orsak]] = {de:keine Ursache}."
+      rows:
+        - { sv: "Varsågod! – Tack!", de: "**Bitte schön!** – Danke!", en: "**Here you are!** – Thanks!", note: "Handing something over." }
+        - { sv: "Varsågod och sitt!", de: "**Bitte**, setz dich!", en: "**Please**, have a seat!", note: "Inviting, too: *go ahead*." }
+        - { sv: "Tack för hjälpen! – Ingen orsak!", de: "Danke für die Hilfe! – **Keine Ursache!**", en: "Thanks for the help! – **No problem!**" }
+        - { sv: "Tusen tack! – Det var så lite!", de: "Tausend Dank! – **Nichts zu danken!**", en: "Thanks a million! – **Don't mention it!**", note: "Literally *it was so little*." }
+  - practice:
+      title: Thanks!
+      items:
+        - type: { en: "Thanks for the help!", sv: "Tack för hjälpen!", note: "*für die Hilfe* → **för hjälpen**." }
+        - speak: { en: "Here you are!", sv: "Varsågod!", accept: ["Var så god!"], note: "Handing something over: *Bitte schön!*" }
+        - read: { sv: "Tusen tack! – Ingen orsak!", en: "Thanks a million! – Don't mention it!", de: "Tausend Dank! – Keine Ursache!" }
+        - listen: { sv: "Tack för maten!", en: "Thanks for the meal!", de: "Danke fürs Essen!" }
+
+  - compare:
+      title: Ursäkta or förlåt?
+      big: "Attention: [[ursäkta]]. Apology: [[förlåt]]."
+      md: "German {de:Entschuldigung} does both."
+      rows:
+        - { sv: "Ursäkta, var@var~where ligger hotellet?", de: "**Entschuldigung**, wo ist das Hotel?", en: "**Excuse me**, where's the hotel?" }
+        - { sv: "Ursäkta, får jag komma förbi?", de: "**Entschuldigung**, darf ich mal vorbei?", en: "**Excuse me**, can I get past?" }
+        - { sv: "Ursäkta, vad sa du?", de: "**Entschuldigung**, was hast du gesagt?", en: "**Sorry**, what did you say?" }
+        - { sv: "Förlåt, det var mitt fel!", de: "**Entschuldigung**, das war meine Schuld!", en: "**Sorry**, my fault!" }
+        - { sv: "Förlåt, jag glömde!", de: "**Tut mir leid**, ich hab's vergessen!", en: "**Sorry**, I forgot!" }
+  - compare:
+      title: "Begging: snälla"
+      big: "Pleading? [[snälla]] = {de:bitte, bitte!}"
+      md: "Not for ordering – that's [[tack]]."
+      rows:
+        - { sv: "Snälla, hjälp mig!", de: "**Bitte** hilf mir!", en: "**Please** help me!" }
+        - { sv: "Snälla, säg inget!", de: "**Bitte** sag nichts!", en: "**Please** don't say anything!" }
+        - { sv: "Snälla mamma, kan jag få en glass?", de: "Mama, **bitte**, kann ich ein Eis haben?", en: "**Please**, Mom, can I have an ice cream?" }
+        - { sv: "Var@vara snäll och stäng dörren.", de: "**Sei so nett** und mach die Tür zu.", en: "**Please** close the door.", note: "Word for word *sei so nett und …*" }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "Excuse me, can I get past?", sv: "Ursäkta, får jag komma förbi?", accept: ["Ursäkta, kan jag komma förbi?", "Ursäkta, kan jag få komma förbi?"], note: "To get past: **ursäkta** – not **förlåt**." }
+        - listen: { sv: "Förlåt, det var mitt fel!", en: "Sorry, my fault!", de: "Entschuldigung, das war meine Schuld!" }
+        - speak: { en: "Please help me!", sv: "Snälla, hjälp mig!", accept: ["Hjälp mig, snälla!", "Snälla, kan du hjälpa mig?", "Snälla, kan ni hjälpa mig?"], note: "Pleading: **snälla** – *bitte, bitte*." }
+        - read: { sv: "Var@vara snäll och stäng dörren.", en: "Please close the door.", de: "Sei so nett und mach die Tür zu." }
+
+practice:
+  - type: { en: "Two beers, please.", sv: "Två öl, tack.", accept: ["Vi tar två öl, tack.", "Kan vi få två öl?", "Kan vi få två öl, tack?"], note: "No *bitte*: **tack** at the end." }
+  - type: { en: "A glass of water, please.", sv: "Ett glas vatten, tack.", accept: ["Kan jag få ett glas vatten?", "Kan jag få ett glas vatten, tack?"] }
+  - speak: { en: "Yes, please!", sv: "Ja tack!", note: "*Ja, bitte!* – in Swedish **ja tack**." }
+  - type: { en: "No, thanks.", sv: "Nej tack.", note: "Like *Nein, danke*." }
+  - speak: { en: "Can I have a coffee?", sv: "Kan jag få en kaffe?", accept: ["Kan jag få ett kaffe?", "Kan jag få kaffe?", "Kan jag få en kaffe, tack?", "Skulle jag kunna få en kaffe?"], note: "**Kan jag få …?** – the everyday way to order." }
+  - listen: { sv: "Kan vi få två kaffe, tack?", en: "Can we have two coffees, please?", de: "Können wir zwei Kaffee bekommen, bitte?" }
+  - type: { en: "Can I borrow your phone?", sv: "Kan jag få låna din telefon?", accept: ["Kan jag få låna er telefon?", "Kan jag låna din telefon?", "Kan jag låna er telefon?", "Får jag låna din telefon?", "Får jag låna er telefon?", "Skulle jag kunna få låna din telefon?"], note: "**få** + verb = *may*: polite and soft." }
+  - read: { sv: "Får man röka här?", en: "Is smoking allowed here?", de: "Darf man hier rauchen?", note: "**man** = German *man*." }
+  - type: { en: "May I ask something?", sv: "Får jag fråga en sak?", accept: ["Får jag fråga något?", "Får jag fråga någonting?", "Får jag fråga dig en sak?", "Får jag fråga dig något?", "Kan jag få fråga en sak?", "Kan jag få fråga något?", "Kan jag fråga en sak?", "Kan jag fråga något?"], note: "*Darf ich …?* = **Får jag …?**" }
+  - listen: { sv: "Får jag komma in?", en: "May I come in?", de: "Darf ich reinkommen?" }
+  - speak: { en: "Could you help me?", sv: "Skulle du kunna hjälpa mig?", accept: ["Skulle ni kunna hjälpa mig?", "Kan du hjälpa mig?", "Kan ni hjälpa mig?", "Kunde du hjälpa mig?", "Kunde ni hjälpa mig?"], note: "*Könnten Sie …?* – but a stranger is **du**." }
+  - type: { en: "Could you show me the way?", sv: "Skulle du kunna visa mig vägen?", accept: ["Skulle ni kunna visa mig vägen?", "Kan du visa mig vägen?", "Kan ni visa mig vägen?", "Kunde du visa mig vägen?", "Kunde ni visa mig vägen?"], note: "*Könntest du mir den Weg zeigen?*" }
+  - read: { sv: "Vill du räcka mig saltet?", en: "Will you pass me the salt?", de: "Reichst du mir mal das Salz?", note: "**Vill du …?** – friendly, like *will you …?*" }
+  - listen: { sv: "Stäng dörren!", en: "Close the door!", de: "Mach die Tür zu!", note: "Blunt – a question sounds friendlier." }
+  - speak: { en: "I'd like a glass of water.", sv: "Jag skulle vilja ha ett glas vatten.", accept: ["Jag skulle gärna vilja ha ett glas vatten.", "Jag tar ett glas vatten.", "Kan jag få ett glas vatten?"], note: "*Ich hätte gern …* = **Jag skulle vilja ha …**" }
+  - type: { en: "We'll have two coffees, please.", sv: "Vi tar två kaffe, tack.", accept: ["Vi tar två kaffe.", "Kan vi få två kaffe?", "Kan vi få två kaffe, tack?"], note: "Ordering: **vi tar** = *wir nehmen*." }
+  - type: { en: "Thank you so much!", sv: "[Tack så mycket]@tack_saa_mycket!", accept: ["Tusen tack!"], note: "Even bigger: **tusen tack** – *tausend Dank*." }
+  - read: { sv: "Varsågod och sitt!", en: "Please, have a seat!", de: "Bitte, setz dich!", note: "**varsågod** invites, too: *go ahead*." }
+  - type: { en: "Don't mention it!", sv: "Ingen orsak!", accept: ["Det var så lite!", "Det var inget!", "Det var ingenting!"], note: "Like *Keine Ursache!*" }
+  - listen: { sv: "Tack för hjälpen! – Det var så lite!", en: "Thanks for the help! – Don't mention it!", de: "Danke für die Hilfe! – Nichts zu danken!" }
+  - listen: { sv: "Ursäkta, var@var~where ligger hotellet?", en: "Excuse me, where's the hotel?", de: "Entschuldigung, wo ist das Hotel?" }
+  - type: { en: "Sorry, I forgot!", sv: "Förlåt, jag glömde!", accept: ["Förlåt, jag glömde det!", "Förlåt, jag glömde bort det!", "Förlåt, jag har glömt!", "Förlåt, jag har glömt det!", "Förlåt, jag har glömt bort det!"], note: "A real apology: **förlåt**." }
+  - read: { sv: "Ursäkta, vad sa du?", en: "Sorry, what did you say?", de: "Entschuldigung, was hast du gesagt?", note: "Didn't catch it? **Ursäkta?**" }
+  - speak: { en: "Please, Mom, can I have an ice cream?", sv: "Snälla mamma, kan jag få en glass?", accept: ["Mamma, snälla, kan jag få en glass?", "Snälla mamma, får jag en glass?"], note: "Begging: **snälla** – *bitte, bitte*." }
+  - type: { en: "Please close the door.", sv: "Var@vara snäll och stäng dörren.", accept: ["Kan du stänga dörren?", "Skulle du kunna stänga dörren?", "Kan du vara snäll och stänga dörren?", "Snälla, stäng dörren."], note: "*Sei so nett und …* = **Var snäll och …**" }
+  - listen: { sv: "Kan du hjälpa mig? – Ja, gärna!", en: "Can you help me? – Sure, gladly!", de: "Kannst du mir helfen? – Ja, gern!", note: "**gärna** = *gern*." }
+  - read: { sv: "Får jag sitta här? – Javisst!", en: "May I sit here? – Of course!", de: "Darf ich hier sitzen? – Na klar!" }
+
+patterns:
+  - id: polite-requests
+    title: "Polite: tack · Kan jag få …? · Får jag …? · Kan du / Skulle du kunna …?"
+    md: "No *bitte*: **En kaffe, tack** · ask for things: **Kan jag få …?** · may I: **Får jag …?** · ask someone: **Kan du …?**, extra polite **Skulle du kunna …?**"
+    sentences:
+      - { sv: "En kaffe, tack.", en: "A coffee, please.", accept: ["Ett kaffe, tack.", "Kan jag få en kaffe?", "Kan jag få en kaffe, tack?", "Jag tar en kaffe, tack."] }
+      - { sv: "Ja tack!", en: "Yes, please!" }
+      - { sv: "Nej tack.", en: "No, thanks." }
+      - { sv: "Kan jag få lite vatten?", en: "Can I have some water?", accept: ["Kan jag få vatten?", "Kan jag få lite vatten, tack?", "Kan jag få vatten, tack?", "Kan jag få ett glas vatten?", "Kan jag få ett glas vatten, tack?", "Skulle jag kunna få lite vatten?"] }
+      - { sv: "Kan jag få betala?", en: "Could I pay, please?", accept: ["Kan jag få betala, tack?", "Får jag betala?", "Skulle jag kunna få betala?"] }
+      - { sv: "Kan jag få låna din telefon?", en: "Can I borrow your phone?", accept: ["Kan jag få låna er telefon?", "Kan jag låna din telefon?", "Kan jag låna er telefon?", "Får jag låna din telefon?", "Får jag låna er telefon?", "Skulle jag kunna få låna din telefon?"] }
+      - { sv: "Får jag sitta här?", en: "May I sit here?", accept: ["Kan jag få sitta här?", "Kan jag sitta här?"] }
+      - { sv: "Får jag komma in?", en: "May I come in?", accept: ["Kan jag få komma in?", "Kan jag komma in?"] }
+      - { sv: "Får jag fråga en sak?", en: "May I ask something?", accept: ["Får jag fråga något?", "Får jag fråga någonting?", "Får jag fråga dig en sak?", "Får jag fråga dig något?", "Kan jag få fråga en sak?", "Kan jag få fråga något?", "Kan jag fråga en sak?", "Kan jag fråga något?"] }
+      - { sv: "Får man röka här?", en: "Is smoking allowed here?", accept: ["Får jag röka här?", "Kan man röka här?"] }
+      - { sv: "Skulle du kunna säga det en gång till?", en: "Could you say that again?", accept: ["Skulle du kunna säga det igen?", "Skulle ni kunna säga det en gång till?", "Skulle ni kunna säga det igen?"] }
+      - { sv: "Skulle du kunna visa mig vägen?", en: "Could you show me the way?", accept: ["Skulle ni kunna visa mig vägen?"] }
+      - { sv: "Kan du skicka saltet?", en: "Can you pass the salt?", accept: ["Kan ni skicka saltet?", "Vill du skicka saltet?", "Kan du räcka mig saltet?", "Vill du räcka mig saltet?", "Kan du ge mig saltet?"] }
+      - { sv: "Jag tar en kaffe, tack.", en: "I'll have a coffee, please.", accept: ["Jag tar ett kaffe, tack.", "Jag tar en kaffe."] }
+      - { sv: "Tack för hjälpen!", en: "Thanks for the help!", accept: ["[Tack så mycket]@tack_saa_mycket för hjälpen!", "Tusen tack för hjälpen!"] }
+      - { sv: "Ursäkta, får jag komma förbi?", en: "Excuse me, can I get past?", accept: ["Ursäkta, kan jag komma förbi?", "Ursäkta, kan jag få komma förbi?"] }

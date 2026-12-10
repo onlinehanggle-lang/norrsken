@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M46 160V212M20 186H72M28 168L64 204M64 168L28 204M134 160V212M108 186H160M116 168L152 204M152 168L116 204" stroke="#B8C0E0" stroke-width="2"/>
+<path d="M20 186a26 26 0 1 0 52 0a26 26 0 1 0-52 0ZM108 186a26 26 0 1 0 52 0a26 26 0 1 0-52 0Z" stroke="#7680A8" stroke-width="9"/>
+<path d="M20 186a26 26 0 1 0 52 0a26 26 0 1 0-52 0ZM108 186a26 26 0 1 0 52 0a26 26 0 1 0-52 0Z" stroke="#B8C0E0" stroke-width="3"/>
+<path d="M80 140L79 130M124 138L122 124H106" stroke="#7680A8" stroke-width="5"/>
+<path d="M46 186L86 190L80 140ZM80 140L124 138M86 190L128 152M124 136L134 186" stroke="#8A5A2A" stroke-width="10"/>
+<path d="M46 186L86 190L80 140ZM80 140L124 138M86 190L128 152M124 136L134 186" stroke="#C98B4A" stroke-width="5"/>
+<path d="M104 139h0M64 162h0M108 170h0M82 162h0M130 160h0" stroke="#9C6440" stroke-width="5"/>
+<path d="M46 186h0M134 186h0" stroke="#7680A8" stroke-width="9"/>
+<circle cx="86" cy="190" r="7" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M64 124H94Q96 132 86 132H72Q62 131 64 124Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M53 165v-6a6 6 0 0 1 12 0v6M139 165v-6a6 6 0 0 1 12 0v6M97 145v-6a6 6 0 0 1 12 0v6M99 178v-6a6 6 0 0 1 12 0v6M59 134v-6a6 6 0 0 1 12 0v6" stroke="#7680A8"/>
+<path d="M50 165h18v14h-18ZM136 165h18v14h-18ZM94 145h18v14h-18ZM96 178h18v14h-18ZM56 134h18v14h-18Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M59 170v3M145 170v3M103 150v3M105 183v3M65 139v3" stroke="#1B1F3B"/>
+<path d="M168 214Q164 172 202 166Q240 172 236 214Z" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="194" y="150" width="16" height="18" rx="6"/><circle cx="202" cy="136" r="22"/></g>
+<path d="M178 136Q176 104 202 104Q228 104 226 136Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M194 108v9M210 108v9M202 106v10" stroke="#1E8F70" stroke-width="2"/>
+<path d="M190 142q5-5 10 0M206 142q5-5 10 0" stroke="#1B1F3B"/>
+<path d="M195 151q7 6 14 0" stroke="#5E3A22" stroke-width="2.5"/>
+<path d="M178 186Q202 198 226 186" stroke="#B83A50" stroke-width="14"/>
+<path d="M178 186Q202 198 226 186" stroke="#FF6B81" stroke-width="8"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="179" cy="185" r="6"/><circle cx="225" cy="185" r="6"/></g>
+<path d="M30 14H224Q238 14 238 28V38Q238 52 224 52H206L202 86L188 52H30Q16 52 16 38V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="127" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="19" fill="#1B1F3B" text-anchor="middle">Gut verschlossen!</text>
+</svg>

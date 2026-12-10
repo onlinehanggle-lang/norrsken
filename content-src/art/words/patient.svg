@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".3"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M96 214V104M96 186H228M228 214V80H200" stroke="#7680A8" stroke-width="9"/>
+<path d="M96 214V104M96 186H228M228 214V80H200" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M206 82V106" stroke="#7680A8"/>
+<ellipse cx="120" cy="150" rx="20" ry="11" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M100 172Q98 134 124 128Q150 134 148 172Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="117" y="118" width="14" height="14" rx="5"/><circle cx="124" cy="104" r="21"/></g>
+<path d="M103 102Q102 80 124 80Q146 80 145 102Q136 90 124 90Q112 90 103 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M103 98Q124 86 145 98" stroke="#AEB6D9" stroke-width="10"/>
+<path d="M103 98Q124 86 145 98" stroke="#FFFFFF" stroke-width="6"/>
+<path d="M114 108h0M130 108h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M110 101l8 3M138 101l-8 3" stroke="#22160F" stroke-width="2.5"/>
+<path d="M117 119q6-4 12 0" stroke="#B5835A" stroke-width="2.5"/>
+<path d="M100 170Q112 152 140 156Q190 152 228 156V184H100Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M168 158L198 120" stroke="#AEB6D9" stroke-width="20"/>
+<path d="M168 158L198 120" stroke="#FFFFFF" stroke-width="14"/>
+<path d="M192 122Q194 102 208 104Q218 110 210 124Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M206 102h0M212 104h0M216 109h0" stroke="#F6CFA8" stroke-width="5"/>
+<path d="M18 214V136M18 186H66M62 186V214" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M18 214V136M18 186H66M62 186V214" stroke="#C98B4A" stroke-width="4"/>
+<path d="M48 186H82L84 210" stroke="#1B1F3B" stroke-width="14"/>
+<path d="M48 186H82L84 210" stroke="#2A3366" stroke-width="9"/>
+<ellipse cx="89" cy="212" rx="9" ry="4.5" fill="#3B2A20" stroke="#22160F"/>
+<path d="M24 188Q20 140 50 134Q80 140 76 188Z" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="43" y="124" width="14" height="14" rx="5"/><circle cx="27" cy="114" r="5"/><circle cx="73" cy="114" r="5"/><circle cx="50" cy="112" r="22"/><circle cx="37" cy="122" r="8"/><circle cx="63" cy="122" r="8"/></g>
+<path d="M27 110Q24 90 36 86L38 78L46 84L52 74L58 84L66 78L68 90Q76 96 73 110Q64 98 50 98Q36 98 27 110Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M38 112q4-5 8 0M54 112q4-5 8 0" stroke="#1B1F3B"/>
+<path d="M46 127q4 3 8 0" stroke="#5E3A22" stroke-width="2.5"/>
+<path d="M37 124h0M63 124h0" stroke="#F38BC2" stroke-width="8" opacity=".5"/>
+<path d="M72 152Q88 136 84 110" stroke="#B83A50" stroke-width="12"/>
+<path d="M72 152Q88 136 84 110" stroke="#FF6B81" stroke-width="6"/>
+<path d="M85 102V86M85 92l-7-6M85 90l6-6" stroke="#3A8A45"/>
+<circle cx="78" cy="84" r="5" fill="#8E7CF0" stroke="#5A47B8" stroke-width="2.5"/>
+<circle cx="84" cy="106" r="6" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M28 14H204Q218 14 218 28V40Q218 54 204 54H62L46 68L48 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="116" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Armer Patient!</text>
+</svg>

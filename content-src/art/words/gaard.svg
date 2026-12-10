@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".35"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+<g id="h"><path d="M8-2Q14-20 24-14Q20-4 12 6Z"/><ellipse rx="15" ry="11"/><circle cx="-12" cy="-12" r="8"/><path d="M-18-18q0-7 5-5q3-5 6 1Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/><path d="M-19-13l-7 2l6 3Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/><circle cx="-13" cy="-13" r="1.8" fill="#1B1F3B" stroke="none"/><path d="M-4 0q8 8 14-2" fill="none" stroke-width="2"/><path d="M-4 11v7M4 11v7" stroke="#C79A2E" stroke-width="2.5"/></g></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="90" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M42 206Q16 206 18 188Q20 170 42 172Q42 152 66 156H166Q172 144 186 146Q200 126 222 140Q242 148 236 168Q244 188 230 196Q226 208 206 206Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M70 178V108L80 84L112 66L144 84L154 108V178Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M65 110L77 82L112 62L147 82L159 110" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M65 110L77 82L112 62L147 82L159 110" stroke="#2A3366" stroke-width="6"/>
+<path d="M75 112V176M149 112V176" stroke="#FFFFFF" stroke-width="5"/>
+<rect x="104" y="88" width="16" height="16" fill="#FFD66B" stroke="#FFFFFF"/>
+<rect x="92" y="126" width="40" height="52" fill="#FF6B81" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M94 128L130 176M130 128L94 176" stroke="#FFFFFF"/>
+<path d="M58 186Q62 170 78 174Q90 164 104 172Q118 162 132 172Q148 164 158 176Q170 176 172 188Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><use href="#h" transform="translate(44 158) scale(-1 1)"/><use href="#h" transform="translate(204 128) scale(1.2)"/></g>
+<path d="M36 64l4 10l10 4l-10 4l-4 10l-4-10l-10-4l10-4ZM58 30l3 7l7 3l-7 3l-3 7l-3-7l-7-3l7-3Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M122 14H228Q242 14 242 28V42Q242 56 228 56H208L196 76L192 56H122Q108 56 108 42V28Q108 14 122 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="175" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Asgård!</text>
+</svg>

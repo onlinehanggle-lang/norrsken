@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="192" y="150" width="34" height="44" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M188 152L209 134L230 152Z" fill="#2A3366" stroke="#1B1F3B"/>
+<rect x="226" y="120" width="14" height="74" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M224 122L233 96L242 122Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M233 94V82M228 87H238" stroke="#FFD66B"/>
+<path d="M209 176V170a4 4 0 0 1 8 0V176Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M14 200Q60 186 128 190Q196 194 242 184V206Q242 214 234 214H22Q14 214 14 206Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M18 120H44M24 134H52M18 148H40" stroke="#FFFFFF" stroke-width="4" opacity=".7"/>
+<path d="M52 198H172Q182 198 180 188" stroke="#7680A8" stroke-width="6"/>
+<path d="M52 198H172Q182 198 180 188" stroke="#B8C0E0" stroke-width="2.5"/>
+<path d="M146 168L148 196M172 168L174 196M142 168L134 124M126 124H140M140 168H178" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M146 168L148 196M172 168L174 196M142 168L134 124M126 124H140M140 168H178" stroke="#C98B4A" stroke-width="4"/>
+<path d="M98 160L102 192M86 160L58 180" stroke="#1B1F3B" stroke-width="13"/>
+<path d="M98 160L102 192M86 160L58 180" stroke="#2A3366" stroke-width="8"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="106" cy="194" rx="9" ry="5"/><ellipse cx="54" cy="182" rx="8" ry="5" transform="rotate(-35 54 182)"/></g>
+<g fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"><circle cx="38" cy="186" r="5"/><circle cx="28" cy="176" r="4"/><circle cx="40" cy="170" r="3"/></g>
+<path d="M90 108Q114 106 118 122L110 166L78 166Q76 132 90 108Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M108 116Q118 122 128 124" stroke="#1B1F3B" stroke-width="13"/>
+<path d="M108 116Q118 122 128 124" stroke="#2A3366" stroke-width="8"/>
+<circle cx="130" cy="124" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M90 108Q102 114 114 106" stroke="#AEB6D9" stroke-width="8"/>
+<path d="M90 108Q102 114 114 106" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M84 76Q70 70 56 80Q66 82 70 88Q60 92 54 102Q72 100 84 90Z" fill="#3B2A20" stroke="#22160F"/>
+<circle cx="100" cy="86" r="20" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M80 86Q78 64 100 64Q118 64 120 80Q108 72 96 78Q90 88 80 86Z" fill="#3B2A20" stroke="#22160F"/>
+<ellipse cx="109" cy="87" rx="3" ry="3.8" fill="#1B1F3B"/>
+<path d="M104 79q5-3 9 0" stroke="#22160F" stroke-width="2.5"/>
+<path d="M104 96q6 5 12-1" stroke="#B5835A" stroke-width="2.5"/>
+<circle cx="102" cy="94" r="4" fill="#F38BC2" opacity=".55"/>
+<g fill="#FFFFFF"><circle cx="150" cy="80" r="2.5"/><circle cx="184" cy="104" r="2.5"/><circle cx="160" cy="128" r="2.5"/><circle cx="34" cy="70" r="2.5"/><circle cx="62" cy="128" r="2.5"/><circle cx="206" cy="74" r="2.5"/></g>
+<path d="M28 14H217Q231 14 231 28V37Q231 51 217 51H112L100 66L96 51H28Q14 51 14 37V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="122" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Frau Pfarrerin!</text>
+</svg>

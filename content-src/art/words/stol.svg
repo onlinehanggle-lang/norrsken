@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="rotate(-6 56 210)">
+<path d="M32 96V208M78 160V210" stroke="#8A5A2A" stroke-width="10"/>
+<path d="M32 96V208M78 160V210" stroke="#C98B4A" stroke-width="4"/>
+<path d="M26 150H86V162H26Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M26 98H40V138H26Z" fill="#FF6B81" stroke="#B83A50"/>
+</g>
+<g transform="rotate(6 200 210)">
+<path d="M224 96V208M178 160V210" stroke="#8A5A2A" stroke-width="10"/>
+<path d="M224 96V208M178 160V210" stroke="#C98B4A" stroke-width="4"/>
+<path d="M170 150H230V162H170Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M216 98H230V138H216Z" fill="#FF6B81" stroke="#B83A50"/>
+</g>
+<path d="M92 186h10M88 174h8M154 186h10M160 174h8" stroke="#B8C0E0"/>
+<path d="M110 206Q104 168 128 162Q152 168 146 206Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M114 172L92 136M142 172L164 136" stroke="#1E8F70" stroke-width="12"/>
+<path d="M114 172L92 136M142 172L164 136" stroke="#3DDBB0" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="90" cy="132" r="7"/><circle cx="166" cy="132" r="7"/></g>
+<g transform="translate(128 144) scale(.6)" stroke-width="5">
+<path d="M-36 8C-40-38-14-50 0-50C18-50 42-38 36 8L38 30Q22 32 18 18L-18 18Q-22 32-38 30Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<rect x="-9" y="26" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<circle r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M-30-6C-28-30-10-36 4-34C18-32 30-24 30-8C20-18 8-20-4-18C-16-16-24-12-30-6Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<g fill="#FFFFFF" stroke="#B5835A" stroke-width="3.3"><circle cx="-11" cy="2" r="8"/><circle cx="11" cy="2" r="8"/></g>
+<path d="M-11 3h0M11 3h0" stroke="#1B1F3B" stroke-width="8"/>
+<ellipse cy="18" rx="6" ry="7.5" fill="#B83A50" stroke="#B5835A" stroke-width="3.3"/>
+</g>
+<path d="M118 200L100 206M138 200L156 206" stroke="#1B1F3B" stroke-width="14"/>
+<path d="M118 200L100 206M138 200L156 206" stroke="#2A3366" stroke-width="8"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="94" cy="203" rx="7" ry="11"/><ellipse cx="162" cy="203" rx="7" ry="11"/></g>
+<path d="M84 212l-8 2M172 212l8 2M80 202l-8-2M176 202l8-2" stroke="#FFD66B"/>
+<path d="M100 104v-10M116 98v-12M140 98v-12M156 104v-10" stroke="#B8C0E0"/>
+<path d="M32 14H224Q239 14 239 28V38Q239 52 224 52H138L128 70L118 52H32Q17 52 17 38V28Q17 14 32 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="128" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="#1B1F3B" text-anchor="middle">Mellan två stolar!</text>
+</g>
+</svg>

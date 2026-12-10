@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient>
+<path id="k" d="M114 212L92 236L68 234M142 212L170 222L174 248M100 182L76 160L72 132M156 182L182 162L186 136"/></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M14 96C70 100 110 186 170 190H242V214H14Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M22 88Q36 54 54 92Q64 68 76 88" stroke="#B8C0E0" stroke-dasharray="5 7"/>
+<path d="M64 104q-6 14 2 28M58 116q-2 8 2 14" stroke="#B8C0E0"/>
+<circle cx="100" cy="114" r="26" fill="#2A3366" stroke="#1B1F3B"/>
+<circle cx="100" cy="114" r="22" stroke="#1B1F3B" stroke-width="5" stroke-dasharray="4 6"/>
+<circle cx="100" cy="114" r="11" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M100 114h0" stroke="#7680A8" stroke-width="6"/>
+<ellipse cx="202" cy="198" rx="22" ry="4" fill="#0B1026" opacity=".45"/>
+<path d="M150 122h-12M146 138h-16M152 154h-10" stroke="#B8C0E0"/>
+<g transform="translate(196 140) rotate(10) scale(.55) translate(-128 -190)" stroke-width="5.5">
+<use href="#k" stroke="#B5835A" stroke-width="20"/>
+<use href="#k" stroke="#F6CFA8" stroke-width="12"/>
+<g fill="#FF6B81" stroke="#B83A50"><ellipse cx="62" cy="236" rx="13" ry="8"/><ellipse cx="176" cy="252" rx="13" ry="8"/></g>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="72" cy="128" r="10"/><circle cx="186" cy="132" r="10"/></g>
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M106 128a9 9 0 1 0 18 0a9 9 0 1 0-18 0M132 128a9 9 0 1 0 18 0a9 9 0 1 0-18 0" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3.6"/>
+<path d="M112 130h0M138 130h0" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M104 112q8-6 16-3M136 109q8-3 16 3" stroke="#8F3A1C" stroke-width="4.5"/>
+<ellipse cx="128" cy="150" rx="7" ry="9" fill="#FF6B81" stroke="#B83A50" stroke-width="4.5"/>
+</g>
+</g>
+<path d="M120 14H228Q242 14 242 28V42Q242 56 228 56H194L184 80L178 56H120Q106 56 106 42V28Q106 14 120 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="174" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Weg da!</text>
+</svg>

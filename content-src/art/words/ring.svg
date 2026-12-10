@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+<path id="r" d="M-18.5 0a18.5 6.4 0 1 0 37 0a18.5 6.4 0 1 0-37 0ZM-10 0a10 3.2 0 1 0 20 0a10 3.2 0 1 0-20 0Z" fill-rule="evenodd" stroke-width="2.5"/></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M140 178H236V214H140Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M156 182V210M172 182V210M188 182V210M204 182V210M220 182V210" stroke="#FFFFFF" stroke-width="7"/>
+<rect x="134" y="168" width="108" height="12" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M178 168V136Q178 124 189 118V62H203V118Q214 124 214 136V168Z" fill="#6BCB77" stroke="#3A8A45"/>
+<rect x="186" y="54" width="20" height="9" rx="3" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M185 140V160" stroke="#FFFFFF" stroke-width="4" opacity=".6"/>
+<use href="#r" x="196" y="122" fill="#FF6B81" stroke="#B83A50"/>
+<use href="#r" x="196" y="116.2" fill="#FFD66B" stroke="#C79A2E"/>
+<use href="#r" x="196" y="110.4" fill="#5BC8F5" stroke="#2A86B5"/>
+<use href="#r" x="196" y="104.6" fill="#F38BC2" stroke="#B0538A"/>
+<use href="#r" x="196" y="98.8" fill="#3DDBB0" stroke="#1E8F70"/>
+<use href="#r" x="196" y="93" fill="#8E7CF0" stroke="#5A47B8"/>
+<use href="#r" x="196" y="87.2" fill="#FF6B81" stroke="#B83A50"/>
+<use href="#r" x="196" y="81.4" fill="#FFD66B" stroke="#C79A2E"/>
+<use href="#r" x="196" y="75.6" fill="#5BC8F5" stroke="#2A86B5"/>
+<use href="#r" x="196" y="69.8" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M128 130Q146 70 174 64" stroke="#FFFFFF" stroke-dasharray="0 9" opacity=".7"/>
+<path d="M230 80l3 7 7 3-7 3-3 7-3-7-7-3 7-3ZM232 116l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M50 190Q34 172 32 148M96 190Q112 172 120 152" stroke="#B5835A" stroke-width="13"/>
+<path d="M50 190Q34 172 32 148M96 190Q112 172 120 152" stroke="#F6CFA8" stroke-width="7"/>
+<g transform="translate(-30.4 42.8) scale(.8)" stroke-width="3.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M107 128q8-9 16 0M133 128q8-9 16 0" stroke="#1B1F3B"/>
+<path d="M113 140q15 20 30 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="3.2"/>
+<g fill="#F38BC2" opacity=".5"><circle cx="103" cy="139" r="5"/><circle cx="153" cy="139" r="5"/></g>
+</g>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="32" cy="144" r="7.5"/><circle cx="121" cy="148" r="7.5"/></g>
+</g>
+<path d="M28 14H164Q178 14 178 28V42Q178 56 164 56H82L68 74L66 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="96" y="42.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Zehn Ringe!</text>
+</svg>

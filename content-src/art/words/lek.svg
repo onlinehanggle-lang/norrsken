@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M28 170H228L240 214H16Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M28 178H196M24 206H196M28 178L24 206M62 178L60 206M96 178V206M130 178V206M164 178L166 206M196 178V206M96 192H130M164 192H196M196 178Q232 192 196 206" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M36 198l12-5" stroke="#F38BC2" stroke-width="6"/>
+<path d="M110 186L106 196" stroke="#8A5A2A" stroke-width="13"/>
+<path d="M110 186L106 196" stroke="#C98B4A" stroke-width="7"/>
+<path d="M98 151Q82 143 74 129M134 151Q150 143 158 129" stroke="#8A5A2A" stroke-width="13"/>
+<path d="M98 151Q82 143 74 129M134 151Q150 143 158 129" stroke="#C98B4A" stroke-width="7"/>
+<g fill="#5E3A22" stroke="#5E3A22"><ellipse cx="105" cy="199" rx="9" ry="5"/><circle cx="72" cy="126" r="6"/><circle cx="160" cy="126" r="6"/></g>
+<ellipse cx="116" cy="163" rx="23" ry="26" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="116" cy="169" rx="13" ry="15" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<path d="M128 180Q152 186 156 166" stroke="#8A5A2A" stroke-width="13"/>
+<path d="M128 180Q152 186 156 166" stroke="#C98B4A" stroke-width="7"/>
+<ellipse cx="157" cy="161" rx="5" ry="7" fill="#5E3A22" stroke="#5E3A22"/>
+<g transform="translate(62 53) scale(.42)" stroke-width="7.1">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 160v6M139 160v6" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M116 104v6M140 104v6" stroke="#1B1F3B" stroke-width="12"/>
+<path d="M118 101h0M142 101h0" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M114 176q14 14 28 0Z" fill="#FF6B81" stroke="#5E3A22" stroke-width="5"/>
+</g>
+<path d="M164 172l7 2M164 162l7-3M92 202h-8M94 194l-7-3" stroke="#B8C0E0" stroke-width="2.5"/>
+</g>
+<path d="M36 14H220Q234 14 234 28V36Q234 50 220 50H150L130 70L128 50H36Q22 50 22 36V28Q22 14 36 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="38" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="#1B1F3B" text-anchor="middle">Himmel und Hölle!</text>
+</svg>
