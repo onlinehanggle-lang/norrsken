@@ -14,13 +14,13 @@ teach:
   - table:
       title: The seats
       big: "Seat 1 can hold a whole clause."
-      head: ["1", "2 · verb", "3 · subject", "rest"]
+      md: "Seat 2: the verb. Then the subject – like German."
+      head: ["1", "2", "3 …"]
       rows:
-        - ["[[Idag]]", "[[åt]]", "[[jag]]", "[[hemma]]"]
-        - ["[[När jag kom hem]]", "[[åt]]", "[[jag]]", "–"]
-        - ["[[Om du vill]]", "[[kan]]", "[[vi]]", "[[gå]]"]
-        - ["[[Eftersom det var sent]]", "[[åkte]]", "[[vi]]", "[[hem]]"]
-        - ["[[Innan vi går]]", "[[måste]]", "[[vi]]", "[[äta]]"]
+        - ["[[Idag]]", "[[åt]]", "[[jag hemma]]"]
+        - ["[[När jag kom hem]]", "[[åt]]", "[[jag]]"]
+        - ["[[Om du vill]]", "[[kan]]", "[[vi gå]]"]
+        - ["[[Innan vi går]]", "[[måste]]", "[[vi äta]]"]
   - practice:
       title: Quick check
       items:
