@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M152 96V60" stroke="#7680A8" stroke-width="4"/>
+<path d="M152 60H182V80H152Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M162 61V79M153 70H181" stroke="#FFD66B" stroke-width="6" stroke-linecap="butt"/>
+<path d="M68 154A84 59 0 0 1 236 154H186A34 24 0 0 0 118 154Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M84 154A68 48 0 0 1 220 154M100 154A52 36 0 0 1 204 154" stroke="#8A5A2A" stroke-width="2"/>
+<path d="M108 145h0M112 136h0M119 129h0M128 123h0M92 145h0M95 136h0M100 128h0M107 121h0M117 115h0M76 145h0M78 136h0M82 128h0M88 120h0M96 113h0M105 107h0" stroke="#B83A50" stroke-width="11"/>
+<path d="M108 145h0M112 136h0M119 129h0M128 123h0M92 145h0M95 136h0M100 128h0M107 121h0M117 115h0M76 145h0M78 136h0M82 128h0M88 120h0M96 113h0M105 107h0" stroke="#FF6B81" stroke-width="6"/>
+<path d="M140 119h0M128 111h0M140 108h0M116 102h0M127 99h0M139 97h0" stroke="#3A8A45" stroke-width="11"/>
+<path d="M140 119h0M128 111h0M140 108h0M116 102h0M127 99h0M139 97h0" stroke="#6BCB77" stroke-width="6"/>
+<path d="M152 118h0M164 119h0M152 107h0M164 108h0M152 96h0M165 97h0M177 99h0" stroke="#B0538A" stroke-width="11"/>
+<path d="M152 118h0M164 119h0M152 107h0M164 108h0M152 96h0M165 97h0M177 99h0" stroke="#F38BC2" stroke-width="6"/>
+<path d="M176 123h0M185 129h0M176 111h0M187 115h0M197 121h0M188 102h0M199 107h0M208 113h0M216 120h0" stroke="#2A86B5" stroke-width="11"/>
+<path d="M176 123h0M185 129h0M176 111h0M187 115h0M197 121h0M188 102h0M199 107h0M208 113h0M216 120h0" stroke="#5BC8F5" stroke-width="6"/>
+<path d="M192 136h0M196 145h0M204 128h0M209 136h0M212 145h0M222 128h0M226 136h0M228 145h0" stroke="#C79A2E" stroke-width="11"/>
+<path d="M192 136h0M196 145h0M204 128h0M209 136h0M212 145h0M222 128h0M226 136h0M228 145h0" stroke="#FFD66B" stroke-width="6"/>
+<path d="M30 218Q28 180 60 174Q92 180 90 218Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g transform="translate(-46.2 33.1) scale(.83)" stroke-width="3.6">
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M121 124v1M147 124v1" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M108 110q8-6 16-2M136 108q8-4 16 2" stroke="#8F3A1C"/>
+<ellipse cx="132" cy="148" rx="5" ry="6" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M104 140h0M154 140h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<rect x="16" y="158" width="224" height="10" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M22 168V212M46 168V212M74 168V212M98 168V212M124 168V212M150 168V212M176 168V212M202 168V212M228 168V212" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M22 168V212M46 168V212M74 168V212M98 168V212M124 168V212M150 168V212M176 168V212M202 168V212M228 168V212" stroke="#C98B4A" stroke-width="3"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="34" cy="158" r="7"/><circle cx="88" cy="158" r="7"/></g>
+<path d="M28 14H144Q158 14 158 28V38Q158 52 144 52H70L58 88L50 52H28Q14 52 14 38V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="86" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Reichstag!</text>
+</svg>

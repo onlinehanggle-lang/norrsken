@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="84" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<ellipse cx="128" cy="210" rx="32" ry="6" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M88 94A64 64 0 1 0 168 94Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M77 182Q128 196 179 182A64 64 0 0 1 77 182Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M102 190V156H100V146H106V150H111V146H117V150H122V146H128V156H126V190Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M109 190v-9a5 5 0 0 1 10 0v9Z" fill="#2A3366" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M114 146v-12l10 4-10 4" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<ellipse cx="128" cy="140" rx="46" ry="30" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="0 10"/>
+<path d="M76 134l6 8 6-8M168 146l6-8 6 8" fill="none" stroke="#FFFFFF"/>
+<path d="M172 120l15-12v24Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M150 109l7-10 7 11" fill="#D9653B" stroke="#8F3A1C"/>
+<ellipse cx="157" cy="120" rx="20" ry="14" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M160 116q5 5 0 10" fill="none" stroke="#8F3A1C" stroke-width="2"/>
+<circle cx="147" cy="115" r="6" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<circle cx="145" cy="116" r="3" fill="#1B1F3B"/>
+<circle cx="140" cy="125" r="3" fill="#8F3A1C"/>
+<ellipse cx="128" cy="94" rx="40" ry="7" fill="none" stroke="#FFFFFF"/>
+<path d="M76 132q4-18 18-30" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M36 14H220Q234 14 234 28V40Q234 54 220 54H150L140 106L126 54H36Q22 54 22 40V28Q22 14 36 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3"/>
+<text x="128" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Oh, a castle!</text>
+</g>
+</svg>

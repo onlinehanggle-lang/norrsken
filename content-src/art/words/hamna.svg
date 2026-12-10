@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M40 178V74M22 76H112M40 96L68 76" stroke="#C79A2E" stroke-width="10"/>
+<path d="M40 178V74M22 76H112M40 96L68 76" stroke="#FFD66B" stroke-width="4"/>
+<path d="M102 80V108" stroke="#7680A8" stroke-width="2"/>
+<rect x="88" y="108" width="28" height="16" rx="2" fill="#FF6B81" stroke="#B83A50"/>
+<rect x="30" y="160" width="48" height="20" rx="2" fill="#5BC8F5" stroke="#2A86B5"/>
+<rect x="18" y="180" width="40" height="20" rx="2" fill="#3DDBB0" stroke="#1E8F70"/>
+<rect x="58" y="180" width="40" height="20" rx="2" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M40 166v8M52 166v8M64 166v8M28 186v8M40 186v8M70 186v8M84 186v8" stroke="#1B1F3B" stroke-width="2" opacity=".3"/>
+<rect x="210" y="138" width="18" height="36" rx="2" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M211 148h16" stroke="#FFFFFF" stroke-width="5"/>
+<g fill="#B8C0E0" stroke="#7680A8" stroke-width="2"><circle cx="222" cy="124" r="7"/><circle cx="232" cy="108" r="5"/></g>
+<path d="M140 178Q138 156 168 152Q198 156 196 178Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<g transform="translate(97.6 47.8) scale(.55)" stroke-width="5.5">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<g fill="#FFFFFF" stroke="#1B1F3B" stroke-width="3.6"><circle cx="115" cy="110" r="9"/><circle cx="141" cy="110" r="9"/></g>
+<path d="M115 111h0M141 111h0M117 156v4M139 156v4" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M104 90q8-7 16-3M136 87q8-4 16 3" stroke="#5E3A22"/>
+<ellipse cx="128" cy="176" rx="7" ry="8" fill="#5E3A22" stroke="#5E3A22"/>
+<path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
+</g>
+<path d="M100 172H238L226 204H112Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M106 182H234" stroke="#FF6B81" stroke-width="5"/>
+<path d="M128 194h0M148 194h0M188 194h0M208 194h0" stroke="#5BC8F5" stroke-width="7"/>
+<path d="M14 204q9.5-7 19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0t19 0V214H14Z" fill="#5BC8F5" stroke="#2A86B5"/>
+</g>
+<path d="M100 14h128q14 0 14 14v14q0 14-14 14h-52l-8 20-8-20h-60q-14 0-14-14V28q0-14 14-14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="164" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Hamburg?!</text>
+</svg>

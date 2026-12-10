@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="132" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M18 216Q26 200 34 216M224 216Q232 198 240 216" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M100 140V194Q98 206 86 212H230Q218 206 216 194V140Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M116 166v32M138 170v36M178 170v36M200 166v32" stroke="#8A5A2A" stroke-width="2.5"/>
+<ellipse cx="158" cy="140" rx="58" ry="22" fill="#FFF4E0" stroke="#8A5A2A"/>
+<path d="M110 141a48 18 0 1 0 96 0a48 18 0 1 0-96 0M120 141a38 14.5 0 1 0 76 0a38 14.5 0 1 0-76 0M130 141a28 10.5 0 1 0 56 0a28 10.5 0 1 0-56 0M140 141a18 7 0 1 0 36 0a18 7 0 1 0-36 0M150 141a8 3 0 1 0 16 0a8 3 0 1 0-16 0" stroke="#C98B4A" stroke-width="2"/>
+<path d="M164 144l34 12" stroke="#8A5A2A" stroke-width="2"/>
+<g transform="translate(-42.4 42.8) scale(.8)" stroke-width="3.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M119 127h0M145 127h0" stroke="#1B1F3B" stroke-width="12"/>
+<path d="M121.5 124.5h0M147.5 124.5h0" stroke="#FFFFFF" stroke-width="4.5"/>
+<path d="M107 108q7-6 14-2M135 106q7-4 14 2" stroke="#8F3A1C"/>
+<ellipse cx="129" cy="148" rx="6" ry="8" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="104" cy="139" r="5" fill="#F38BC2" stroke="none" opacity=".5"/>
+<circle cx="154" cy="139" r="5" fill="#F38BC2" stroke="none" opacity=".5"/>
+</g>
+<path d="M80 184Q104 182 116 154" stroke="#C79A2E" stroke-width="13"/>
+<path d="M80 184Q104 182 116 154" stroke="#FFD66B" stroke-width="7"/>
+<path d="M121 147l11-5" stroke="#B5835A" stroke-width="8"/>
+<path d="M121 147l11-5" stroke="#F6CFA8" stroke-width="3"/>
+<circle cx="117" cy="150" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M28 14H198Q212 14 212 28V42Q212 56 198 56H78L62 80L58 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="113" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">So ein Alter!</text>
+</svg>

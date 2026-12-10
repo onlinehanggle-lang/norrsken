@@ -1,0 +1,158 @@
+id: G35
+introduces: []
+intro: "Say *there is* and *there are*: [[det finns]] – German *es gibt*."
+
+teach:
+  - compare:
+      title: es gibt
+      big: "{de:es gibt} = [[det finns]] – for *is* and *are*."
+      md: "Literally {de:es findet sich}. No case: {de:einen Laden} → [[en affär]]."
+      rows:
+        - { sv: "Det finns en affär här.", de: "Hier gibt es **einen** Laden.", en: "There's a shop here." }
+        - { sv: "Det finns kaffe.", de: "Es gibt Kaffee.", en: "There's coffee." }
+        - { sv: "Det finns ett problem.", de: "Es gibt ein Problem.", en: "There's a problem." }
+        - { sv: "Det finns många affärer här.", de: "Hier gibt es viele Läden.", en: "There **are** lots of shops here.", note: "Plural? Still **finns**." }
+  - compare:
+      title: "Finns det …?"
+      big: "Question? [[Finns det]] … – like {de:Gibt es …?}"
+      rows:
+        - { sv: "Finns det kaffe?", de: "Gibt es Kaffee?", en: "Is there any coffee?" }
+        - { sv: "Finns det en affär här?", de: "Gibt es hier einen Laden?", en: "Is there a shop here?" }
+        - { sv: "Finns det något att dricka?", de: "Gibt es was zu trinken?", en: "Is there anything to drink?" }
+        - { sv: "Vad finns det att äta?", de: "Was gibt es zu essen?", en: "What is there to eat?" }
+        - { sv: "Hur många rum finns det?", de: "Wie viele Zimmer gibt es?", en: "How many rooms are there?" }
+  - compare:
+      title: "kein → ingen"
+      big: "None? [[ingen]], [[inget]], [[inga]] – {de:kein}."
+      rows:
+        - { sv: "Det finns ingen mat.", de: "Es gibt **kein** Essen.", en: "There's no food." }
+        - { sv: "Det finns inget kaffe.", de: "Es gibt **keinen** Kaffee.", en: "There's no coffee.", note: "ett-word: **inget**. No case either." }
+        - { sv: "Det finns inga affärer här.", de: "Hier gibt es **keine** Läden.", en: "There are no shops here." }
+        - { sv: "Finns det inget kaffe?", de: "Gibt es **keinen** Kaffee?", en: "Isn't there any coffee?" }
+        - { sv: "Det finns inte mycket kvar.", de: "Es ist nicht mehr viel übrig.", en: "There isn't much left." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "There's a shop here.", sv: "Det finns en affär här.", accept: ["Här finns det en affär.", "Här finns en affär."], note: "No case: *einen Laden* → just **en affär**." }
+        - speak: { en: "Is there any coffee?", sv: "Finns det kaffe?", accept: ["Finns det något kaffe?"], note: "Verb first: *Gibt es Kaffee?*" }
+        - type: { en: "There are no shops here.", sv: "Det finns inga affärer här.", accept: ["Här finns det inga affärer.", "Här finns inga affärer.", "Det finns inte några affärer här."], note: "Plural: **inga** = *keine*. The verb stays **finns**." }
+        - read: { sv: "Vad finns det att äta?", en: "What is there to eat?", de: "Was gibt es zu essen?" }
+        - listen: { sv: "Det finns inte mycket kvar.", en: "There isn't much left.", de: "Es ist nicht mehr viel übrig." }
+
+  - compare:
+      title: Other tenses
+      big: "[[fanns]] = {de:gab}. [[har funnits]] = {de:hat gegeben}."
+      rows:
+        - { sv: "Det fanns ingen mat.", de: "Es **gab** kein Essen.", en: "There was no food." }
+        - { sv: "Då fanns det inga bilar.", de: "Damals **gab** es keine Autos.", en: "Back then there were no cars." }
+        - { sv: "Det har alltid funnits problem.", de: "Es **hat** immer Probleme **gegeben**.", en: "There have always been problems." }
+        - { sv: "Det har funnits en kyrka här i tusen år.", de: "Hier gibt es seit tausend Jahren eine Kirche.", en: "There's been a church here for a thousand years.", note: "German: *seit* + present. Swedish: perfect, like English." }
+        - { sv: "Kommer det att finnas mat på festen?", de: "Wird es auf der Party Essen **geben**?", en: "Will there be food at the party?" }
+  - compare:
+      title: Place first
+      big: "[[Här finns det]] … = {de:Hier gibt es …}"
+      md: "Verb second, then [[det]]. In writing, [[det]] often drops."
+      rows:
+        - { sv: "Här finns det många affärer.", de: "Hier gibt es viele Läden.", en: "There are lots of shops here." }
+        - { sv: "I @name:Sverige finns det många skogar.", de: "In Schweden gibt es viele Wälder.", en: "There are lots of forests in Sweden." }
+        - { sv: "På landet finns det ingen affär.", de: "Auf dem Land gibt es keinen Laden.", en: "There's no shop in the countryside." }
+        - { sv: "Igår fanns det inget kaffe på jobbet.", de: "Gestern gab es auf der Arbeit keinen Kaffee.", en: "Yesterday there was no coffee at work." }
+        - { sv: "Här finns allt.", de: "Hier gibt es alles.", en: "There's everything here.", note: "Written style: no **det**." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "There was no food.", sv: "Det fanns ingen mat.", accept: ["Det fanns inte någon mat."], note: "**fanns** = *gab*." }
+        - speak: { en: "There have always been problems.", sv: "Det har alltid funnits problem.", accept: ["Problem har det alltid funnits."], note: "**har funnits** = *hat gegeben*." }
+        - type: { en: "There are lots of forests in Sweden.", cue: "Start with **i Sverige**.", sv: "I @name:Sverige finns det många skogar.", accept: ["I @name:Sverige finns många skogar."], note: "Place first – then **finns det**, like *gibt es*." }
+        - read: { sv: "Då fanns det inga bilar.", en: "Back then there were no cars.", de: "Damals gab es keine Autos." }
+        - listen: { sv: "Kommer det att finnas mat på festen?", en: "Will there be food at the party?", de: "Wird es auf der Party Essen geben?" }
+
+  - compare:
+      title: "Da liegt …"
+      big: "{de:Da liegt ein Buch} = [[Det ligger en bok]]."
+      md: "Things in a place? Swedes love [[ligger]], [[står]], [[sitter]]."
+      rows:
+        - { sv: "Det ligger en bok på bordet.", de: "Da **liegt** ein Buch auf dem Tisch.", en: "There's a book on the table." }
+        - { sv: "Det står en bil utanför.", de: "Draußen **steht** ein Auto.", en: "There's a car outside." }
+        - { sv: "Det sitter en man i bilen.", de: "Im Auto **sitzt** ein Mann.", en: "There's a man in the car." }
+        - { sv: "Det bor en familj i huset.", de: "Im Haus **wohnt** eine Familie.", en: "A family lives in the house." }
+        - { sv: "Det kommer en bil!", de: "Da **kommt** ein Auto!", en: "There's a car coming!" }
+        - { sv: "Det står i tidningen.", de: "Es **steht** in der Zeitung.", en: "It says so in the paper.", note: "**står** = it's written – like *steht*." }
+  - compare:
+      title: "Spoken: det är"
+      big: "Who's here right now? Speech says [[det är]]."
+      md: "Like {de:Es ist niemand da}. Things that exist: [[det finns]]."
+      rows:
+        - { sv: "Det är många här idag.", de: "Es **sind** heute viele hier.", en: "There are lots of people here today." }
+        - { sv: "Det är ingen hemma.", de: "Es **ist** niemand zu Hause.", en: "There's nobody home." }
+        - { sv: "Är det någon där?", de: "Ist da jemand?", en: "Is anybody there?" }
+        - { sv: "Det var mycket folk på festen.", de: "Es **waren** viele Leute auf der Party.", en: "There were lots of people at the party." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "There's a book on the table.", sv: "Det ligger en bok på bordet.", accept: ["På bordet ligger det en bok.", "På bordet ligger en bok.", "Det finns en bok på bordet."], note: "Books lie: *Da liegt ein Buch*." }
+        - speak: { en: "There's a car outside.", sv: "Det står en bil utanför.", accept: ["Utanför står det en bil.", "Det finns en bil utanför."], note: "Cars stand: *Draußen steht ein Auto*." }
+        - read: { sv: "Det står i tidningen.", en: "It says so in the paper.", de: "Es steht in der Zeitung." }
+        - listen: { sv: "Det är ingen hemma.", en: "There's nobody home.", de: "Es ist niemand zu Hause.", note: "Right now, spoken: **det är**." }
+        - read: { sv: "Är det någon där?", en: "Is anybody there?", de: "Ist da jemand?" }
+
+practice:
+  - type: { en: "There's a problem.", sv: "Det finns ett problem.", note: "*Es gibt ein Problem* – word for word." }
+  - type: { en: "There's food here.", sv: "Det finns mat här.", accept: ["Här finns det mat.", "Här finns mat."] }
+  - speak: { en: "Is there a shop here?", sv: "Finns det en affär här?", accept: ["Finns det någon affär här?"], note: "*Gibt es hier einen Laden?* – verb first." }
+  - listen: { sv: "Finns det något att dricka?", en: "Is there anything to drink?", de: "Gibt es was zu trinken?" }
+  - type: { en: "How many rooms are there?", sv: "Hur många rum finns det?", note: "*Wie viele Zimmer gibt es?* – **det** after the verb." }
+  - speak: { en: "Is there room for everyone?", sv: "Finns det plats för alla?", note: "**plats** = room, space." }
+  - read: { sv: "Det finns ingen anledning att vänta.", en: "There's no reason to wait.", de: "Es gibt keinen Grund zu warten." }
+  - type: { en: "There's no food.", sv: "Det finns ingen mat.", accept: ["Det finns inte någon mat."], note: "**mat** is an en-word: **ingen**." }
+  - type: { en: "There's no coffee.", sv: "Det finns inget kaffe.", accept: ["Det finns inte något kaffe."], note: "ett-word: **inget** – and no *keinen*." }
+  - speak: { en: "Isn't there any coffee?", sv: "Finns det inget kaffe?", accept: ["Finns det inte något kaffe?", "Finns det inte kaffe?"], note: "*Gibt es keinen Kaffee?*" }
+  - listen: { sv: "Det finns inget att göra här.", en: "There's nothing to do here.", de: "Hier gibt es nichts zu tun." }
+  - read: { sv: "Det finns många sätt att [lära sig]@laera_sig svenska.", en: "There are many ways to learn Swedish.", de: "Es gibt viele Wege, Schwedisch zu lernen." }
+  - type: { en: "There was no coffee.", sv: "Det fanns inget kaffe.", accept: ["Det fanns inte något kaffe."], note: "**fanns** = *gab*." }
+  - speak: { en: "Back then there were no cars.", cue: "Start with **då**.", sv: "Då fanns det inga bilar.", accept: ["Då fanns det inte några bilar."], note: "**då** first – verb second, then **det**." }
+  - type: { en: "There's always been a church here.", sv: "Det har alltid funnits en kyrka här.", accept: ["Här har det alltid funnits en kyrka."], note: "**har funnits** = *hat gegeben*." }
+  - read: { sv: "Det har funnits en kyrka här i tusen år.", en: "There's been a church here for a thousand years.", de: "Hier gibt es seit tausend Jahren eine Kirche.", note: "German *seit* + present – Swedish perfect, like English." }
+  - speak: { en: "Will there be food at the party?", sv: "Kommer det att finnas mat på festen?", accept: ["Kommer det finnas mat på festen?", "Blir det mat på festen?"], note: "*Wird es … geben?* = **kommer det att finnas**." }
+  - type: { en: "Yesterday there was no coffee at work.", cue: "Start with **igår**.", sv: "Igår fanns det inget kaffe på jobbet.", accept: ["I går fanns det inget kaffe på jobbet.", "Igår fanns det inte något kaffe på jobbet.", "I går fanns det inte något kaffe på jobbet.", "Igår fanns det inget kaffe på arbetet.", "I går fanns det inget kaffe på arbetet."], note: "**igår** in seat 1 – then **fanns det**." }
+  - speak: { en: "There are lots of shops here.", sv: "Det finns många affärer här.", accept: ["Här finns det många affärer.", "Här finns många affärer.", "Det är många affärer här."], note: "Plural – still **finns**." }
+  - listen: { sv: "Här finns allt.", en: "There's everything here.", de: "Hier gibt es alles." }
+  - type: { en: "There's a man in the car.", sv: "Det sitter en man i bilen.", accept: ["I bilen sitter det en man.", "I bilen sitter en man."], note: "People sit: *Im Auto sitzt ein Mann*." }
+  - read: { sv: "Det bor en familj i huset.", en: "A family lives in the house.", de: "Im Haus wohnt eine Familie." }
+  - listen: { sv: "Det kommer en bil!", en: "There's a car coming!", de: "Da kommt ein Auto!" }
+  - speak: { en: "It says so in the paper.", sv: "Det står i tidningen.", accept: ["Det står så i tidningen."], note: "*Es steht in der Zeitung* – word for word." }
+  - listen: { sv: "Det är många här idag.", en: "There are lots of people here today.", de: "Es sind heute viele hier." }
+  - read: { sv: "Det var mycket folk på festen.", en: "There were lots of people at the party.", de: "Es waren viele Leute auf der Party.", note: "Spoken: **det var** – who was there." }
+  - type: { en: "I know there's no coffee.", sv: "Jag vet att det inte finns något kaffe.", accept: ["Jag vet att det inte finns kaffe."], note: "Side clause: **inte finns** … **något** – BIFF." }
+  - speak: { en: "I don't think there's any food.", sv: "Jag tror inte att det finns någon mat.", accept: ["Jag tror inte det finns någon mat.", "Jag tror inte att det finns mat.", "Jag tror inte det finns mat.", "Jag tror att det inte finns någon mat."] }
+
+patterns:
+  - id: det-finns
+    title: "det finns = es gibt"
+    md: "**det finns** + any noun, for *is* and *are*: Det finns kaffe. **Finns det** …? Det **fanns** … Det **har funnits** …"
+    sentences:
+      - { sv: "Det finns en affär här.", en: "There's a shop here.", accept: ["Här finns det en affär.", "Här finns en affär."] }
+      - { sv: "Det finns ett problem.", en: "There's a problem." }
+      - { sv: "Det finns många affärer här.", en: "There are lots of shops here.", accept: ["Här finns det många affärer.", "Här finns många affärer.", "Det är många affärer här."] }
+      - { sv: "Finns det kaffe?", en: "Is there any coffee?", accept: ["Finns det något kaffe?"] }
+      - { sv: "Finns det något att dricka?", en: "Is there anything to drink?", accept: ["Finns det någonting att dricka?"] }
+      - { sv: "Vad finns det att äta?", en: "What is there to eat?", accept: ["Vad finns det för mat?"] }
+      - { sv: "Hur många rum finns det?", en: "How many rooms are there?" }
+      - { sv: "Det finns ingen mat.", en: "There's no food.", accept: ["Det finns inte någon mat."] }
+      - { sv: "Det finns inget kaffe.", en: "There's no coffee.", accept: ["Det finns inte något kaffe."] }
+      - { sv: "Det finns inga affärer här.", en: "There are no shops here.", accept: ["Här finns det inga affärer.", "Här finns inga affärer.", "Det finns inte några affärer här."] }
+      - { sv: "Finns det plats för alla?", en: "Is there room for everyone?" }
+      - { sv: "Det finns ingen anledning att vänta.", en: "There's no reason to wait.", accept: ["Det finns inte någon anledning att vänta."] }
+      - { sv: "Det fanns ingen mat.", en: "There was no food.", accept: ["Det fanns inte någon mat."] }
+      - { sv: "Då fanns det inga bilar.", en: "Back then there were no cars.", accept: ["Det fanns inga bilar då.", "Då fanns det inte några bilar."] }
+      - { sv: "Det har alltid funnits problem.", en: "There have always been problems.", accept: ["Problem har det alltid funnits."] }
+      - { sv: "Kommer det att finnas mat på festen?", en: "Will there be food at the party?", accept: ["Kommer det finnas mat på festen?", "Blir det mat på festen?"] }
+      - { sv: "Det finns många skogar i @name:Sverige.", en: "There are lots of forests in Sweden.", accept: ["I @name:Sverige finns det många skogar.", "I @name:Sverige finns många skogar."] }
+      - { sv: "Det ligger en bok på bordet.", en: "There's a book on the table.", accept: ["På bordet ligger det en bok.", "På bordet ligger en bok.", "Det finns en bok på bordet."] }
+      - { sv: "Det står en bil utanför.", en: "There's a car outside.", accept: ["Utanför står det en bil.", "Det finns en bil utanför."] }
+      - { sv: "Jag vet att det inte finns något kaffe.", en: "I know there's no coffee.", accept: ["Jag vet att det inte finns kaffe."] }
+
+addSentences:
+  v2-inversion:
+    - { sv: "I @name:Sverige finns det många skogar.", en: "In Sweden there are lots of forests.", accept: ["I @name:Sverige finns många skogar."] }
+    - { sv: "Igår fanns det inget kaffe på jobbet.", en: "Yesterday there was no coffee at work.", accept: ["I går fanns det inget kaffe på jobbet.", "Igår fanns det inte något kaffe på jobbet.", "I går fanns det inte något kaffe på jobbet.", "Igår fanns det inget kaffe på arbetet.", "I går fanns det inget kaffe på arbetet."] }

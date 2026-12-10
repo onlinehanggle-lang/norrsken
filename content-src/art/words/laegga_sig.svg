@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="20" y="62" width="62" height="58" rx="4" fill="#2A3366" stroke="#AEB6D9"/>
+<path d="M54 74a16 16 0 1 0 10 30a13 13 0 1 1-10-30Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M36 76l2 4 4 2-4 2-2 4-2-4-4-2 4-2ZM102 78l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<g transform="translate(47.6 16.8) scale(.8)" stroke-width="3.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M106 126q8 7 16 0M134 126q8 7 16 0" stroke="#1B1F3B"/>
+<path d="M120 143q8 6 16 0" stroke="#B83A50"/>
+<g fill="#F38BC2" opacity=".5"><circle cx="104" cy="138" r="5"/><circle cx="152" cy="138" r="5"/></g>
+</g>
+<path d="M128 170Q130 158 143 156M172 170Q170 158 157 156" stroke="#C79A2E" stroke-width="13"/>
+<path d="M128 170Q130 158 143 156M172 170Q170 158 157 156" stroke="#FFD66B" stroke-width="7"/>
+<path d="M150 132q-9 11-8 26h16q1-15-8-26Z" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M150 136v20" stroke="#B5835A" stroke-width="2"/>
+<rect x="18" y="128" width="24" height="86" rx="9" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M44 194V214M232 194V214" stroke="#8A5A2A" stroke-width="7"/>
+<path d="M40 168H224Q238 168 238 182V202H40Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M110 184h0M140 190h0M170 184h0M200 190h0M228 184h0" stroke="#FFFFFF" stroke-width="5"/>
+<ellipse cx="72" cy="164" rx="27" ry="12" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<path d="M76 14H228Q240 14 240 26V42Q240 54 228 54H166L156 72L144 54H76Q64 54 64 42V26Q64 14 76 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="152" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Lay me down…</text>
+</svg>

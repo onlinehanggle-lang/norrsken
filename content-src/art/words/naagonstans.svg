@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M152 176V140M184 176V140" stroke="#8A5A2A" stroke-width="9"/>
+<path d="M152 176V140M184 176V140" stroke="#C98B4A" stroke-width="3"/>
+<rect x="144" y="174" width="48" height="10" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="148" y="184" width="40" height="28" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M156 198h24" stroke="#8A5A2A"/>
+<path d="M210 186Q200 170 206 156Q216 170 216 186ZM230 186Q240 170 234 158Q224 170 224 186Z" fill="#6BCB77" stroke="#3A8A45"/>
+<rect x="213" y="158" width="15" height="26" rx="3" fill="#2A3366" stroke="#1B1F3B"/>
+<rect x="216" y="162" width="9" height="14" rx="1" fill="#5BC8F5"/>
+<path d="M206 150l-4-5M236 150l4-5M204 162h-6M238 162h5" stroke="#FFD66B"/>
+<path d="M202 186H238L234 214H206Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M64 190Q40 178 34 152M104 190Q128 178 134 152" stroke="#B5835A" stroke-width="12"/>
+<path d="M64 190Q40 178 34 152M104 190Q128 178 134 152" stroke="#F6CFA8" stroke-width="7"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="33" cy="147" r="6.5"/><circle cx="135" cy="147" r="6.5"/></g>
+<g transform="translate(-5.6 64.2) scale(.7)" stroke-width="4.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 128h0M141 128h0" stroke="#1B1F3B" stroke-width="11"/>
+<g fill="#FFFFFF"><circle cx="117" cy="126" r="1.8"/><circle cx="143" cy="126" r="1.8"/></g>
+<path d="M104 116l12-6M152 116l-12-6" stroke="#8F3A1C"/>
+<ellipse cx="128" cy="146" rx="6" ry="7" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M174 100q7 10 0 15q-7-5 0-15Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.8"/>
+</g>
+<rect x="22" y="84" width="30" height="24" rx="8" fill="#8E7CF0" stroke="#5A47B8" transform="rotate(-20 37 96)"/>
+<path d="M130 96h10v14q8 2 8 8t-8 5h-8q-4 0-4-4Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5" transform="rotate(30 138 110)"/>
+<path d="M146 112l22-10 6 14-22 10Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M60 92q4-12 16-14M114 84q8 2 12 10M118 128q10-8 22-10" stroke="#B8C0E0" stroke-width="2.5"/>
+</g>
+<path d="M28 14h144q14 0 14 14v14q0 14-14 14H96L86 78L76 56H28q-14 0-14-14V28q0-14 14-14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="100" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Irgendwo?!</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient>
+<g id="h"><path d="M0 14h6l-1 15h-3Z"/><path d="M0 0C7 2 12 12 19 17L36 21Q43 22 43 29H17Q10 18 2 15Z"/></g></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M54 200l-9 4M202 200l9 4M70 112q-7 12 0 24M190 112q7 12 0 24" stroke="#FFD66B"/>
+<g transform="rotate(-6 128 214)">
+<path d="M122 170Q127 180 117 188M134 170Q129 180 140 188M108 154Q90 152 78 140M148 154Q166 146 178 130" stroke="#B5835A" stroke-width="10"/>
+<path d="M122 170Q127 180 117 188M134 170Q129 180 140 188M108 154Q90 152 78 140M148 154Q166 146 178 130" stroke="#F6CFA8" stroke-width="5"/>
+<g fill="#FF6B81" stroke="#B83A50"><use href="#h" x="140" y="185"/><use href="#h" transform="translate(117 185) scale(-1 1)"/></g>
+<path d="M164 206h8M92 206h-8" stroke="#FFFFFF" stroke-width="2"/>
+<g transform="translate(38.4 25.2) scale(.7)" stroke-width="4.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="115" cy="128" r="5.5" fill="#1B1F3B"/>
+<circle cx="141" cy="128" r="5.5" fill="#1B1F3B"/>
+<path d="M117 126h0M143 126h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M112 141q16 16 32 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<g fill="#F38BC2" opacity=".5"><circle cx="102" cy="140" r="5"/><circle cx="154" cy="140" r="5"/></g>
+</g>
+<path d="M68 150q8-18 16 0" stroke="#B0538A"/>
+<path d="M64 150h24l-3 18h-18Z" fill="#F38BC2" stroke="#B0538A"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="77" cy="140" r="5.5"/><circle cx="179" cy="128" r="5.5"/></g>
+<g transform="rotate(-10 128 86)">
+<path d="M104 86Q104 54 128 54Q152 54 152 86Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M105 78h46" stroke="#F38BC2" stroke-width="7"/>
+<ellipse cx="128" cy="88" rx="48" ry="9" fill="#8E7CF0" stroke="#5A47B8"/>
+<circle cx="146" cy="77" r="6" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+</g>
+<path d="M172 96q5 8 0 11q-5-3 0-11Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<path d="M28 14H228Q240 14 240 26V38Q240 50 228 50H186L176 68L168 50H28Q16 50 16 38V26Q16 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="38.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="#1B1F3B" text-anchor="middle">Ich bin erwachsen!</text>
+</svg>

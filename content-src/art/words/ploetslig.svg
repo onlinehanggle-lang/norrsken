@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="rotate(-25 92 92)">
+<rect x="70" y="86" width="44" height="12" rx="3" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M87 86h10v12H87Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M92 86q-14-12-14 0t14 0q14-12 14 0t-14 0Z" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<path d="M108 136l-12-2M226 136l12-2M110 82l-9-7M224 82l9-7" stroke="#FFD66B"/>
+<path d="M114 154h0M232 160h0M122 62h0M212 58h0" stroke="#3DDBB0" stroke-width="6"/>
+<path d="M152 142Q130 136 124 114M182 142Q204 136 210 114" fill="none" stroke="#8A5A2A" stroke-width="13"/>
+<path d="M152 142Q130 136 124 114M182 142Q204 136 210 114" fill="none" stroke="#C98B4A" stroke-width="7"/>
+<g fill="#8A5A2A" stroke="#5E3A22"><circle cx="123" cy="110" r="7"/><circle cx="211" cy="110" r="7"/></g>
+<g transform="translate(167 108) scale(.55) translate(-128 -130)" stroke-width="5.5">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 146v4M139 146v4" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M108 162q20 30 40 0Z" fill="#FF6B81" stroke="#5E3A22"/>
+<path d="M104 110q8-11 16 0M136 110q8-11 16 0" fill="none" stroke="#1B1F3B" stroke-width="6"/>
+</g>
+<path d="M120 156h92v58h-92Z" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M134 176h0M198 176h0M140 202h0M192 200h0" stroke="#FFFFFF" stroke-width="7"/>
+<rect x="114" y="146" width="104" height="14" rx="3" fill="#F38BC2" stroke="#B0538A"/>
+<path d="M160 146h12v68h-12Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g transform="translate(-31.6 64.2) scale(.7)" stroke-width="4.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<g fill="#FFFFFF" stroke="#B5835A"><circle cx="114" cy="127" r="9"/><circle cx="142" cy="127" r="9"/></g>
+<path d="M114 128h0M142 128h0" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M102 108q8-7 16-3M138 105q8-4 16 3" fill="none" stroke="#8F3A1C"/>
+<ellipse cx="128" cy="151" rx="7" ry="9" fill="#B83A50" stroke="#B83A50"/>
+</g>
+<path d="M38 192Q22 178 26 157M78 192Q94 178 90 157" fill="none" stroke="#C79A2E" stroke-width="12"/>
+<path d="M38 192Q22 178 26 157M78 192Q94 178 90 157" fill="none" stroke="#FFD66B" stroke-width="6.5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="26" cy="152" r="6.5"/><circle cx="90" cy="152" r="6.5"/></g>
+</g>
+<text x="56" y="108" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="34" fill="#FF6B81" text-anchor="middle">!</text>
+<path d="M58 14H228Q242 14 242 28V40Q242 54 228 54H178L168 72L160 54H58Q44 54 44 40V28Q44 14 58 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="143" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Überraschung!</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="224" rx="44" ry="6" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M24 206a12 12 0 0 1 6-22a16 16 0 0 1 28-6a12 12 0 0 1 18 10a10 10 0 0 1-2 18ZM194 170a10 10 0 0 1 4-18a14 14 0 0 1 24-4a10 10 0 0 1 12 12a8 8 0 0 1-4 10Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M44 82q14-14 34-12M180 70q20-2 34 12M48 128q14 10 32 6M178 134q18 4 32-6" fill="none" stroke="#B8C0E0"/>
+<path d="M110 178l-2 18M122 182v16M134 182v16M146 178l2 18" fill="none" stroke="#8A5A2A" stroke-width="12"/>
+<path d="M110 178l-2 18M122 182v16M134 182v16M146 178l2 18" fill="none" stroke="#C98B4A" stroke-width="6"/>
+<g fill="#3B2A20" stroke="#22160F" stroke-width="2"><ellipse cx="108" cy="199" rx="6.5" ry="4"/><ellipse cx="122" cy="201" rx="6.5" ry="4"/><ellipse cx="134" cy="201" rx="6.5" ry="4"/><ellipse cx="148" cy="199" rx="6.5" ry="4"/></g>
+<ellipse cx="128" cy="172" rx="24" ry="17" fill="#C98B4A" stroke="#8A5A2A"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="78" cy="106" rx="34" ry="12" transform="rotate(-16 78 106)"/><ellipse cx="178" cy="106" rx="34" ry="12" transform="rotate(16 178 106)"/></g>
+<path d="M58 110l32-9M198 110l-32-9" stroke="#FFF4E0" stroke-width="5"/>
+<g transform="translate(57.6 44) scale(.55)" stroke-width="5.5">
+<path d="M84 96c-24-4-32-26-22-40c4 14 14 18 22 14c-4-12 0-22 8-26c0 14 6 22 14 22l-2 18zM172 96c24-4 32-26 22-40c-4 14-14 18-22 14c4-12 0-22-8-26c0 14-6 22-14 22l2 18z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M100 96c0-16 12-22 28-22s28 6 28 22v54c0 26-12 46-28 46s-28-20-28-46z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M104 150c0-14 12-18 24-18s24 4 24 18c0 24-10 40-24 40s-24-16-24-40z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 156v6M139 156v6M116 104v6M140 104v6" stroke="#1B1F3B" stroke-width="12"/>
+<path d="M118 101h0M142 101h0" stroke="#FFFFFF" stroke-width="5"/>
+<path d="M106 89q9-9 18 0M132 89q9-9 18 0" fill="none" stroke="#5E3A22"/>
+<path d="M110 168q18 24 36 0Z" fill="#FF6B81" stroke="#5E3A22"/>
+<path d="M120 196c-2 18 18 18 16 0" fill="#8A5A2A" stroke="#5E3A22"/>
+</g>
+<path d="M28 14H174Q188 14 188 28V40Q188 54 174 54H112L104 66L98 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<text x="101" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Ich fliege!</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M226 124L240 110V200L226 214Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M116 124L130 110H240L226 124Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M116 124H226V214H116Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<circle cx="148" cy="158" r="17" fill="#2A3366" stroke="#1B1F3B"/>
+<g transform="translate(-38.8 32.1) scale(.85)" stroke-width="3.5">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M105 128q8-8 17-2M134 126q9-6 17 2" fill="none" stroke="#1B1F3B" stroke-width="4"/>
+<path d="M114 142q7-4 14 0t14 0q-2 12-14 12t-14-12Z" fill="#B83A50" stroke="#B83A50"/>
+<path d="M128 151q2 12 9 10q5-2 1-10Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2.5"/>
+<path d="M103 139h0M153 139h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<path d="M94 184Q122 176 146 159" fill="none" stroke="#C79A2E" stroke-width="13"/>
+<path d="M94 184Q122 176 146 159" fill="none" stroke="#FFD66B" stroke-width="7"/>
+<circle cx="151" cy="158" r="10" fill="#2A3366"/>
+<path d="M135 169Q148 181 161 169Q164 177 159 179Q160 186 156 187Q152 187 153 180Q150 182 150 191Q150 198 145 198Q141 197 142 189Q142 181 139 179Q135 176 135 169Z" fill="#6BCB77" stroke="#3A8A45" stroke-width="2.5"/>
+<path d="M26 100l-7-6M22 114l-9-1M114 92l4-7" stroke="#B8C0E0"/>
+</g>
+<text x="197" y="204" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="56" fill="#FFF4E0" text-anchor="middle">?</text>
+<path d="M28 14H188Q202 14 202 28V40Q202 54 188 54H78L64 76L62 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="108" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Ein Gefühl…</text>
+</svg>

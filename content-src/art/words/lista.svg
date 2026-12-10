@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="204" y="96" width="34" height="118" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M211 106h20v40h-20zM211 156h20v48h-20z" stroke="#8A5A2A" stroke-width="2"/>
+<circle cx="210" cy="160" r="3" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<g transform="translate(-28.4 42.8) scale(.8)" stroke-width="3.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 128h0M141 128h0" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M117 125h0M143 125h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M108 114q7-5 13-1M135 113q7-4 13 1" stroke="#8F3A1C"/>
+<path d="M114 141q14 16 28 0Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M104 140h0M152 140h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<path d="M98 204Q114 196 130 204T162 204T194 204V218H98Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M110 212H188" stroke="#8E7CF0" stroke-width="7" stroke-dasharray="3 8" stroke-linecap="butt"/>
+<rect x="188" y="196" width="14" height="26" rx="7" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M52 180H106V216H52Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M66 190h32M66 199h26M66 208h32" stroke="#8E7CF0"/>
+<path d="M58 190h0M58 199h0M58 208h0" stroke="#FF6B81" stroke-width="6"/>
+<rect x="46" y="170" width="64" height="13" rx="6.5" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="46" cy="176" r="7"/><circle cx="110" cy="176" r="7"/></g>
+<path d="M128 92l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M28 14H188Q202 14 202 28V40Q202 54 188 54H86L72 80L70 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="108" y="41.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Wunschliste!</text>
+</svg>

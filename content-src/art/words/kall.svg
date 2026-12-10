@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="104" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M40 74v26M28.7 80.5l22.6 13M28.7 93.5l22.6-13" stroke="#FFFFFF"/>
+<g transform="translate(-9.6 2.2) scale(.95)" stroke-width="3.2">
+<path d="M84 214Q80 168 128 160Q176 168 172 214Z" fill="#F6CFA8" stroke="#B5835A"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M106 112l12-5M150 112l-12-5" stroke="#8F3A1C"/>
+<path d="M108 120l10 6-10 6M148 120l-10 6 10 6" stroke="#1B1F3B"/>
+<rect x="114" y="140" width="28" height="13" rx="4" fill="#FFFFFF" stroke="#2A86B5"/>
+<path d="M114 146.5h28M121 140v13M128 140v13M135 140v13" stroke="#AEB6D9" stroke-width="2"/>
+</g>
+<path d="M64 112l-8 2M63 128h-9M64 144l-8-2M160 112l8 2M161 128h9M160 144l8-2" stroke="#B8C0E0"/>
+<path d="M14 176q12.5-7 25 0t25 0t25 0t25 0t25 0t25 0t25 0t25 0t25 0V208q0 8-8 8H22q-8 0-8-8Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M58 196q10-5 20 0M140 202q10-5 20 0M196 194q10-5 20 0" stroke="#2A86B5" stroke-width="2"/>
+<path d="M20 180L28 166H54L62 178ZM178 182L188 168H214L222 180Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M66 150q4 7 0 10q-4-3 0-10ZM160 154q4 7 0 10q-4-3 0-10Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M110 14H226Q240 14 240 28V42Q240 56 226 56H178L162 72L154 56H110Q96 56 96 42V28Q96 14 110 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="168" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="25" fill="#1B1F3B" text-anchor="middle">Eiskalt!</text>
+</svg>

@@ -31,6 +31,8 @@ const RARE_BUT_RIGHT = new Set([
   'svenskan', 'svenskor', 'svenskorna', 'kronorna', 'brukat', 'arbetena', 'turerna', 'rätterna',
   'måndagarna', 'tisdagarna', 'onsdagarna', 'torsdagarna', 'fredagarna', 'kvartar', 'kvartarna',
   'mints', 'hjärtana', 'ledset', 'samhällena', 'situationerna', 'tv:n', 'tv:ar', 'tv:arna', 'tv-apparaterna',
+  'middagarna', 'exemplen', 'meningarna', 'munnarna', 'sanningarna', 'språken', 'solarna', 'sorterna',
+  'åldrarna', 'intressena', 'lägena', 'käftarna', 'ursäktat', 'metern', 'metrarna', 'meterna', 'riksdagar', 'riksdagarna',
 ]);
 // Adjectives that never take -t or -a.
 const INDECLINABLE = new Set(['bra', 'udda', 'extra', 'olika', 'nära', 'enda', 'nästa', 'sista', 'fel', 'förra', 'kul', 'vidare']);

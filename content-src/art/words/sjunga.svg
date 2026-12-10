@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".35"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="124" cy="221" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M214 14V32" stroke="#7680A8" stroke-width="2"/>
+<circle cx="214" cy="46" r="14" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M200 46h28M214 32v28M203 38h22M203 54h22" stroke="#7680A8" stroke-width="2"/>
+<path d="M70 217Q68 186 120 180Q172 186 170 217Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M96 202h0M118 196h0M142 204h0M108 211h0M132 211h0M86 211h0M154 211h0" stroke="#FFD66B" stroke-width="4"/>
+<path d="M156 198Q186 190 194 154" stroke="#8A5A2A" stroke-width="13"/>
+<path d="M156 198Q186 190 194 154" stroke="#C98B4A" stroke-width="7"/>
+<ellipse cx="195" cy="150" rx="7.5" ry="5.5" fill="#8A5A2A" stroke="#5E3A22"/>
+<g transform="rotate(-6 120 140) translate(30.4 41.2) scale(.7)" stroke-width="4.3">
+<path d="M84 96c-24-4-32-26-22-40c4 14 14 18 22 14c-4-12 0-22 8-26c0 14 6 22 14 22l-2 18zm88 0c24-4 32-26 22-40c-4 14-14 18-22 14c4-12 0-22-8-26c0 14-6 22-14 22l2 18z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M77.5 110.8a16 9-25 1 1 29-13.6a16 9-25 1 1-29 13.6ZM149.5 97.2a16 9 25 1 1 29 13.6a16 9 25 1 1-29-13.6ZM100 96c0-16 12-22 28-22s28 6 28 22v54c0 26-12 46-28 46s-28-20-28-46z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M104 150c0-14 12-18 24-18s24 4 24 18c0 24-10 40-24 40s-24-16-24-40z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 152v6M139 152v6" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M106 112q9-10 18 0M132 112q9-10 18 0" stroke="#1B1F3B"/>
+<path d="M112 168q16 26 32 0Z" fill="#FF6B81" stroke="#5E3A22"/>
+<path d="M120 196c-2 18 18 18 16 0" fill="#8A5A2A" stroke="#5E3A22"/>
+</g>
+<path d="M93 174L80 198" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M93 174L80 198" stroke="#2A3366" stroke-width="4"/>
+<circle cx="97" cy="166" r="9" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M90 164h14M97 158v15" stroke="#7680A8" stroke-width="2"/>
+<ellipse cx="85" cy="190" rx="7.5" ry="5.5" fill="#8A5A2A" stroke="#5E3A22" transform="rotate(-30 85 190)"/>
+<path d="M42 118V92l20-6v26" stroke="#C79A2E" stroke-width="7"/>
+<path d="M42 118V92l20-6v26" stroke="#FFD66B" stroke-width="3"/>
+<g fill="#FFD66B" stroke="#C79A2E"><ellipse cx="37" cy="119" rx="6.5" ry="5" transform="rotate(-20 37 119)"/><ellipse cx="57" cy="113" rx="6.5" ry="5" transform="rotate(-20 57 113)"/></g>
+<path d="M222 122V98q6 2 10 10" stroke="#B0538A" stroke-width="7"/>
+<path d="M222 122V98q6 2 10 10" stroke="#F38BC2" stroke-width="3"/>
+<ellipse cx="217" cy="123" rx="6.5" ry="5" fill="#F38BC2" stroke="#B0538A" transform="rotate(-20 217 123)"/>
+<path d="M28 14H169Q183 14 183 28V42Q183 56 169 56H122L110 78L100 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="98.5" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Mamma mia!</text>
+</svg>

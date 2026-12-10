@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="96" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M82 186V76h10v110ZM164 186V76h10v110ZM80 190v24h10V190ZM166 190v24h10V190Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="76" y="66" width="104" height="16" rx="6" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="70" y="178" width="116" height="13" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M174 118L210 102" stroke="#8A5A2A" stroke-width="4"/>
+<path d="M208 103l1-12 10 6ZM208 103l12-1-5 10Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M180 112l4-7M182 126l7 2" stroke="#FFD66B"/>
+<g transform="translate(35.8 23.9) scale(.72)" stroke-width="4.2">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M117 119l-8-9a4.5 4.5 0 0 1 8-5a4.5 4.5 0 0 1 8 5ZM139 119l-8-9a4.5 4.5 0 0 1 8-5a4.5 4.5 0 0 1 8 5Z" fill="#FF6B81" stroke="#B83A50" stroke-width="3"/>
+<path d="M118 126q10 9 20 0" fill="none" stroke="#5E3A22"/>
+<path d="M104 124h0M152 124h0" stroke="#F38BC2" stroke-width="10" opacity=".6"/>
+</g>
+<path d="M106 186h16v20h-16ZM134 186h16v20h-16Z" fill="#2A3366" stroke="#1B1F3B"/>
+<g fill="#FFFFFF" stroke="#AEB6D9"><ellipse cx="113" cy="208" rx="10" ry="5"/><ellipse cx="143" cy="208" rx="10" ry="5"/></g>
+<path d="M98 172Q92 158 104 150M158 172Q164 158 152 150" fill="none" stroke="#5A47B8" stroke-width="13"/>
+<path d="M98 172Q92 158 104 150M158 172Q164 158 152 150" fill="none" stroke="#8E7CF0" stroke-width="7"/>
+<path d="M128 174C108 160 98 150 102 140C106 130 120 130 128 140C136 130 150 130 154 140C158 150 148 160 128 174Z" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="128" cy="150" r="13" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M117 160C113 140 143 140 139 160Z" fill="#F2CF6B" stroke="#B08F2E" stroke-width="2"/>
+<circle cx="128" cy="151" r="8" fill="#F6CFA8" stroke="#B5835A" stroke-width="2"/>
+<path d="M120 149C121 141 135 141 136 149C131 145 125 145 120 149Z" fill="#F2CF6B" stroke="#B08F2E" stroke-width="2"/>
+<path d="M125 152h0M131 152h0" stroke="#1B1F3B" stroke-width="3"/>
+<g fill="#D9A273" stroke="#9A6A40"><circle cx="104" cy="149" r="6.5"/><circle cx="152" cy="149" r="6.5"/></g>
+<path d="M226 80C218 74 216 70 218 67C220 64 224 64 226 68C228 64 232 64 234 67C236 70 234 74 226 80ZM52 126C44 120 42 116 44 113C46 110 50 110 52 114C54 110 58 110 60 113C62 116 60 120 52 126Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+</g>
+<path d="M30 14H226Q240 14 240 28V38Q240 52 226 52H128L116 65L112 52H30Q16 52 16 38V28Q16 14 30 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="18" fill="#1B1F3B" text-anchor="middle">Jag är kär i Alva!</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3DDBB0" stop-opacity=".35"/><stop offset="1" stop-color="#3DDBB0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="108" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M16 213H240" stroke="#7680A8" stroke-width="4"/>
+<circle cx="218" cy="92" r="9" fill="#FFFFFF" stroke="#AEB6D9"/>
+<circle cx="232" cy="72" r="7" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M204 146V126H198V116H224V126H218V146Z" fill="#2A3366" stroke="#1B1F3B"/>
+<rect x="150" y="142" width="88" height="56" rx="18" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M150 160H236" stroke="#FFD66B" stroke-width="4"/>
+<path d="M200 170l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<rect x="118" y="114" width="42" height="84" rx="4" fill="#FF6B81" stroke="#B83A50"/>
+<rect x="126" y="124" width="26" height="24" rx="3" fill="#5BC8F5" stroke="#2A86B5"/>
+<rect x="112" y="104" width="54" height="12" rx="4" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M112 186h8" stroke="#7680A8" stroke-width="5"/>
+<g transform="translate(-9.8 38.4) scale(.6)" stroke-width="5">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 151v5M139 151v5" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M107 110q9-10 18 0M131 110q9-10 18 0" stroke="#1B1F3B"/>
+<path d="M112 166q16 18 32 0Z" fill="#FF6B81" stroke="#5E3A22"/>
+<path d="M110 76L106 52L118 62L128 46L138 62L150 52L146 76Z" fill="#FFD66B" stroke="#C79A2E"/>
+</g>
+<rect x="20" y="148" width="94" height="50" rx="6" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M22 162H112" stroke="#FF6B81" stroke-width="5"/>
+<path d="M50 140Q42 144 40 160M84 140Q92 144 94 160" stroke="#8A5A2A" stroke-width="12"/>
+<path d="M50 140Q42 144 40 160M84 140Q92 144 94 160" stroke="#C98B4A" stroke-width="6"/>
+<path d="M40.2 157L40 160M93.8 157L94 160" stroke="#5E3A22" stroke-width="12"/>
+<g fill="#2A3366" stroke="#1B1F3B"><circle cx="42" cy="202" r="9"/><circle cx="92" cy="202" r="9"/><circle cx="138" cy="200" r="11"/><circle cx="180" cy="200" r="11"/><circle cx="218" cy="200" r="11"/></g>
+<path d="M42 202h0M92 202h0M138 200h0M180 200h0M218 200h0" stroke="#B8C0E0" stroke-width="7"/>
+<path d="M28 14H164Q178 14 178 28V40Q178 54 164 54H76L64 66L60 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="96" y="42.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">Sonderzug!</text>
+</svg>

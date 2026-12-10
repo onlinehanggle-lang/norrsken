@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="110" y="148" width="126" height="66" rx="3" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="104" y="138" width="138" height="12" rx="4" fill="#8A5A2A" stroke="#5E3A22"/>
+<rect x="126" y="164" width="104" height="32" rx="5" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M141 138a15 14 0 0 1 30 0Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M137 139H175M156 124v-4" stroke="#C79A2E" stroke-width="4"/>
+<path d="M178 122l9-7M182 134h11M168 110l4-9" stroke="#FFD66B"/>
+<path d="M62 194L60 210M84 194L88 210M50 152Q38 160 34 172M94 150Q124 120 150 116" stroke="#8A5A2A" stroke-width="15"/>
+<path d="M62 194L60 210M84 194L88 210M50 152Q38 160 34 172M94 150Q124 120 150 116" stroke="#C98B4A" stroke-width="9"/>
+<rect x="14" y="178" width="42" height="36" rx="5" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M14 192H56M26 178v-7h16v7" stroke="#B83A50"/>
+<ellipse cx="72" cy="172" rx="28" ry="30" fill="#C98B4A" stroke="#8A5A2A"/>
+<ellipse cx="76" cy="178" rx="15" ry="19" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#3B2A20" stroke="#22160F"><ellipse cx="59" cy="212" rx="9" ry="5"/><ellipse cx="89" cy="212" rx="9" ry="5"/><circle cx="34" cy="172" r="6.5"/><ellipse cx="155" cy="116" rx="8" ry="6"/></g>
+<g transform="translate(76 110) rotate(8) scale(.52) translate(-128 -130)" stroke-width="5.8">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/><path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M118 108v4M142 108v4" stroke="#1B1F3B" stroke-width="12"/>
+<path d="M120 106h0M144 106h0" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M106 94q8-6 16-2M134 92q8-4 16 2" stroke="#5E3A22"/>
+<path d="M118 158v4M138 158v4" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M112 170q16 18 32 0Z" fill="#FF6B81" stroke="#5E3A22"/>
+<path d="M120 196C118 214 138 214 136 196" fill="#8A5A2A" stroke="#5E3A22"/>
+</g>
+</g>
+<path d="M88 14H228Q240 14 240 26V42Q240 54 228 54H178L172 74L158 54H88Q76 54 76 42V26Q76 14 88 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" fill="#1B1F3B" text-anchor="middle">
+<text x="158" y="42" font-size="21">Ding! Ding!</text>
+<text x="178" y="188" font-size="22">HOTELL</text>
+</g>
+</svg>

@@ -1,0 +1,207 @@
+id: G31
+introduces: []
+intro: "Compare things: *faster, the best, more than*. Mostly German – [[bättre]] = *besser*."
+
+teach:
+  - compare:
+      title: "-are, -ast"
+      big: "Add **-are**, **-ast** – like {de:-er, -st}."
+      rows:
+        - { sv: "snabb · snabbare · snabbast", de: "schnell · schnell**er** · am schnell**sten**", en: "fast · fast**er** · fast**est**" }
+        - { sv: "svår · svårare · svårast", de: "schwer · schwer**er** · am schwer**sten**", en: "hard · hard**er** · hard**est**" }
+        - { sv: "ny · nyare · nyast", de: "neu · neu**er** · am neu**esten**", en: "new · new**er** · new**est**" }
+        - { sv: "rolig · roligare · roligast", de: "lustig · lustig**er** · am lustig**sten**", en: "fun · **more** fun · **most** fun", note: "No *more* needed: just **-are**." }
+  - compare:
+      title: "than = än"
+      big: "*than* = [[än]] – {de:als}."
+      rows:
+        - { sv: "Du är snabbare än jag.", de: "Du bist schneller **als** ich.", en: "You're faster **than** me.", note: "Like *als ich*: **jag**. (Speech: **mig** too.)" }
+        - { sv: "Svenska@svenska är lättare än man tror.", de: "Schwedisch ist leichter, **als** man denkt.", en: "Swedish is easier **than** you think." }
+        - { sv: "Det var svårare än jag trodde.", de: "Es war schwerer, **als** ich dachte.", en: "It was harder **than** I thought." }
+        - { sv: "Hon är snällare än han.", de: "Sie ist netter **als** er.", en: "She's nicer **than** him." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "faster", sv: "snabbare", note: "**snabb** + **are**." }
+        - type: { en: "You're faster than me.", sv: "Du är snabbare än jag.", accept: ["Du är snabbare än mig.", "Ni är snabbare än jag.", "Ni är snabbare än mig."], note: "*than* = **än** – like *als*." }
+        - speak: { en: "It was harder than I thought.", sv: "Det var svårare än jag trodde.", accept: ["Det var svårare än jag hade trott."], note: "Hard as in difficult: **svår**." }
+        - read: { sv: "Svenska@svenska är lättare än man tror.", en: "Swedish is easier than you think.", de: "Schwedisch ist leichter, als man denkt." }
+        - listen: { sv: "Den nya filmen är roligare.", en: "The new film is more fun.", de: "Der neue Film ist lustiger." }
+
+  - compare:
+      title: "Umlaut: -re, -st"
+      big: "A few take an umlaut – like German."
+      md: "Then just **-re**, **-st**."
+      rows:
+        - { sv: "stor · större · störst", de: "groß · gr**ö**ßer · am gr**ö**ßten", en: "big · bigger · biggest" }
+        - { sv: "lång · längre · längst", de: "lang · l**ä**nger · am l**ä**ngsten", en: "long · longer · longest", note: "People: **lång** = *tall* – German *groß*." }
+        - { sv: "ung · yngre · yngst", de: "jung · j**ü**nger · am j**ü**ngsten", en: "young · younger · youngest", note: "Swedish **y** = German *ü*." }
+        - { sv: "hög · högre · högst", de: "hoch · h**ö**her · am h**ö**chsten", en: "high · higher · highest", note: "Already **ö**: just **-re**, **-st**." }
+  - compare:
+      title: German twins
+      big: "[[bra]] – [[bättre]] – [[bäst]] = {de:gut – besser – am besten}."
+      rows:
+        - { sv: "bra · bättre · bäst", de: "gut · **besser** · am **besten**", en: "good · better · best" }
+        - { sv: "gammal · äldre · äldst", de: "alt · **älter** · am **ältesten**", en: "old · older · oldest", note: "English *elder, eldest* too." }
+        - { sv: "liten · mindre · minst", de: "klein · kleiner · am kleinsten", en: "small · smaller · smallest", note: "Think German *minder*, *mindestens*." }
+        - { sv: "dålig · sämre · sämst", de: "schlecht · schlechter · am schlechtesten", en: "bad · worse · worst", note: "No twin here – just learn it." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "bigger", sv: "större", note: "**stor** → **större** – like *größer*." }
+        - type: { en: "She's older than me.", sv: "Hon är äldre än jag.", accept: ["Hon är äldre än mig."], note: "**äldre** = *älter*." }
+        - speak: { en: "The film was better than the book.", sv: "Filmen var bättre än boken.", note: "*besser als* = **bättre än**." }
+        - read: { sv: "Han är längre än jag.", en: "He's taller than me.", de: "Er ist größer als ich.", note: "People: **längre** = *taller* – German *größer*." }
+        - listen: { sv: "Det är mycket bättre nu.", en: "It's much better now.", de: "Es ist jetzt viel besser.", note: "**mycket** + comparative = *viel*." }
+
+  - compare:
+      title: No endings
+      big: "Comparatives never change: no **-t**, no **-a**."
+      rows:
+        - { sv: "Huset är stort.", de: "Das Haus ist groß.", en: "The house is big." }
+        - { sv: "Huset är större.", de: "Das Haus ist größer.", en: "The house is bigger.", note: "No **-t** this time." }
+        - { sv: "ett större hus", de: "ein größer**es** Haus", en: "a bigger house" }
+        - { sv: "Barnen är äldre nu.", de: "Die Kinder sind jetzt älter.", en: "The children are older now.", note: "No **-a** either." }
+        - { sv: "en bättre idé", de: "eine besser**e** Idee", en: "a better idea" }
+  - compare:
+      title: Who's the oldest?
+      big: "After [[är]]: just [[äldst]]. No *the*, no {de:am}."
+      rows:
+        - { sv: "Vem är äldst?", de: "Wer ist **am** ältesten?", en: "Who's **the** oldest?" }
+        - { sv: "Du är bäst!", de: "Du bist **der** Beste!", en: "You're **the** best!" }
+        - { sv: "Vilken väg är snabbast?", de: "Welcher Weg ist **am** schnellsten?", en: "Which way is **the** fastest?" }
+        - { sv: "Min dotter är yngst.", de: "Meine Tochter ist **die** Jüngste.", en: "My daughter is **the** youngest." }
+        - { sv: "Det är nog bäst så.", de: "So ist es wohl **am** besten.", en: "It's probably best that way." }
+  - compare:
+      title: The biggest city
+      big: "With a noun: *the* twice – like [[den stora bilen]]."
+      md: "Endings: **-st** → **-sta**, **-ast** → **-aste**."
+      rows:
+        - { sv: "det bästa huset", de: "das beste Haus", en: "the best house" }
+        - { sv: "den största@stor staden", de: "die größte Stadt", en: "the biggest city" }
+        - { sv: "de yngsta@ung barnen", de: "die jüngsten Kinder", en: "the youngest children" }
+        - { sv: "den snabbaste@snabb vägen", de: "der schnellste Weg", en: "the fastest way", note: "**snabbast** + **e**." }
+        - { sv: "min bästa vän", de: "mein bester Freund", en: "my best friend", note: "Like **min nya bil**: no **den**, no end article." }
+        - { sv: "Det viktigaste@viktig är att du är här.", de: "**Das** Wichtigste ist, dass du hier bist.", en: "The most important thing is that you're here.", note: "No noun? Still **det** + **-aste**." }
+  - practice:
+      title: The best
+      items:
+        - type: { en: "Who's the oldest?", sv: "Vem är äldst?", accept: ["Vem är den äldsta@gammal?"], note: "No *the*, no *am*: just **äldst**." }
+        - speak: { en: "You're the best!", sv: "Du är bäst!", accept: ["Ni är bäst!", "Du är den bästa!", "Ni är de bästa!"], note: "After **är**: just **bäst**." }
+        - type: { en: "the biggest city", sv: "den största@stor staden", note: "*the* twice: **den** … **staden**." }
+        - read: { sv: "Hon är min bästa vän.", en: "She's my best friend.", de: "Sie ist meine beste Freundin." }
+        - listen: { sv: "Det är den snabbaste@snabb vägen hem.", en: "It's the fastest way home.", de: "Das ist der schnellste Weg nach Hause." }
+
+  - compare:
+      title: "mer, mest"
+      big: "Long foreign words: [[mer]], [[mest]] – like {en:more, most}."
+      md: "Unlike {de:interessanter}. Always for **-isk** words: [[mer fantastisk]]."
+      rows:
+        - { sv: "mer intressant", de: "interessant**er**", en: "**more** interesting", note: "**intressantare** is fine too." }
+        - { sv: "mest intressant", de: "am interessant**esten**", en: "**most** interesting" }
+        - { sv: "Boken är mer intressant än filmen.", de: "Das Buch ist interessanter als der Film.", en: "The book is more interesting than the film." }
+        - { sv: "Det var ännu mer fantastiskt än jag trodde.", de: "Es war noch fantastischer, als ich dachte.", en: "It was even more fantastic than I thought.", note: "**ännu** = *noch*. After **mer**, endings as usual: **-t**." }
+  - compare:
+      title: mer or fler?
+      big: "Things you count: [[fler]]. The rest: [[mer]]."
+      md: "German says {de:mehr} for both."
+      rows:
+        - { sv: "mycket · mer · mest", de: "viel · mehr · am meisten", en: "much · more · most" }
+        - { sv: "många · fler · flest", de: "viele · mehr · die meisten", en: "many · more · most" }
+        - { sv: "Hon har fler vänner än jag.", de: "Sie hat **mehr** Freunde als ich.", en: "She has more friends than me." }
+        - { sv: "Vi behöver mer pengar.", de: "Wir brauchen **mehr** Geld.", en: "We need more money.", note: "Plural, but you don't count it: **mer**." }
+        - { sv: "Vem har flest böcker?", de: "Wer hat **die meisten** Bücher?", en: "Who has the most books?" }
+  - compare:
+      title: "hellre = lieber"
+      big: "[[gärna]] – [[hellre]] – [[helst]] = {de:gern – lieber – am liebsten}."
+      rows:
+        - { sv: "Jag läser gärna.", de: "Ich lese **gern**.", en: "I like reading." }
+        - { sv: "Jag stannar hellre hemma.", de: "Ich bleibe **lieber** zu Hause.", en: "I'd rather stay home." }
+        - { sv: "Helst vill jag bara sova.", de: "**Am liebsten** will ich nur schlafen.", en: "Most of all, I just want to sleep." }
+        - { sv: "Vad vill du helst göra?", de: "Was willst du **am liebsten** machen?", en: "What would you most like to do?" }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "more time", sv: "mer tid", accept: ["mera tid"], note: "You don't count time: **mer**." }
+        - speak: { en: "She has more friends than me.", sv: "Hon har fler vänner än jag.", accept: ["Hon har fler vänner än mig.", "Hon har fler kompisar än jag.", "Hon har fler kompisar än mig."], note: "Friends you can count: **fler**." }
+        - type: { en: "I'd rather stay home.", sv: "Jag stannar hellre hemma.", accept: ["Jag vill hellre stanna hemma.", "Jag skulle hellre stanna hemma."], note: "*lieber* = **hellre**." }
+        - read: { sv: "Boken är mer intressant än filmen.", en: "The book is more interesting than the film.", de: "Das Buch ist interessanter als der Film." }
+        - listen: { sv: "Vem har flest böcker?", en: "Who has the most books?", de: "Wer hat die meisten Bücher?" }
+
+practice:
+  - type: { en: "newer", sv: "nyare", note: "**ny** + **are**." }
+  - type: { en: "My car is faster than yours.", sv: "Min bil är snabbare än din.", accept: ["Min bil är snabbare än er."] }
+  - speak: { en: "This question is harder.", sv: "[Den här]@den_haer frågan är svårare.", accept: ["Denna fråga är svårare."], note: "Difficult: **svår** → **svårare**." }
+  - type: { en: "He's younger than her.", sv: "Han är yngre än hon.", accept: ["Han är yngre än henne."], note: "**ung** → **yngre** – like *jung* → *jünger*." }
+  - speak: { en: "The days are getting longer.", sv: "Dagarna blir längre.", note: "**blir** + comparative – like *werden länger*." }
+  - read: { sv: "Det blir bättre och bättre.", en: "It's getting better and better.", de: "Es wird immer besser." }
+  - listen: { sv: "Hon är mycket äldre än han.", en: "She's much older than him.", de: "Sie ist viel älter als er.", note: "**mycket** + comparative = *viel*." }
+  - type: { en: "a better idea", sv: "en bättre idé", note: "**bättre** never changes." }
+  - speak: { en: "We need a bigger house.", sv: "Vi behöver ett större hus.", note: "ett-word – still just **större**." }
+  - read: { sv: "[Det här]@den_haer är sämre.", en: "This is worse.", de: "Das hier ist schlechter.", note: "**dålig** → **sämre**: no German twin." }
+  - listen: { sv: "Jag har mindre@lite tid nu.", en: "I have less time now.", de: "Ich habe jetzt weniger Zeit.", note: "**mindre** = *less*, too." }
+  - type: { en: "She's taller than me.", sv: "Hon är längre än jag.", accept: ["Hon är längre än mig."], note: "People: *tall* = **lång**." }
+  - type: { en: "Who's the youngest?", sv: "Vem är yngst?", accept: ["Vem är den yngsta@ung?"], note: "No *the*: just **yngst**." }
+  - speak: { en: "Which film is the best?", sv: "Vilken film är bäst?", accept: ["Vilken film är den bästa?"], note: "After **är**: just **bäst**." }
+  - type: { en: "my best friend", sv: "min bästa vän", accept: ["min bästa kompis"], note: "Like **min nya bil**: no end article." }
+  - read: { sv: "Det var den bästa dagen i mitt liv.", en: "It was the best day of my life.", de: "Es war der beste Tag meines Lebens." }
+  - listen: { sv: "Det är den största@stor staden i landet.", en: "It's the biggest city in the country.", de: "Das ist die größte Stadt im Land." }
+  - type: { en: "the most important question", sv: "den viktigaste@viktig frågan", note: "**viktigast** + **e**." }
+  - speak: { en: "The most important thing is that you're here.", sv: "Det viktigaste@viktig är att du är här.", accept: ["Det viktigaste@viktig är att ni är här."], note: "**det viktigaste** = *das Wichtigste*." }
+  - type: { en: "more interesting", sv: "mer intressant", accept: ["mera intressant", "intressantare"] }
+  - listen: { sv: "Filmen var mer intressant än jag trodde.", en: "The film was more interesting than I thought.", de: "Der Film war interessanter, als ich dachte." }
+  - type: { en: "more books", sv: "fler böcker", note: "Books you can count: **fler**." }
+  - speak: { en: "We need more money.", sv: "Vi behöver mer pengar.", accept: ["Vi behöver mera pengar."], note: "You don't count money: **mer**." }
+  - listen: { sv: "Vem har mest tid?", en: "Who has the most time?", de: "Wer hat die meiste Zeit?" }
+  - type: { en: "I'd rather read.", sv: "Jag läser hellre.", accept: ["Jag vill hellre läsa.", "Jag skulle hellre läsa."], note: "*Ich lese lieber*: **hellre** right after the verb." }
+  - speak: { en: "What would you most like to do?", sv: "Vad vill du helst göra?", accept: ["Vad vill ni helst göra?", "Vad skulle du helst vilja göra?", "Vad skulle ni helst vilja göra?"], note: "*am liebsten* = **helst**." }
+  - listen: { sv: "Helst vill jag stanna hemma.", en: "Most of all, I'd like to stay home.", de: "Am liebsten möchte ich zu Hause bleiben." }
+  - read: { sv: "Det är nog bäst att vi går nu.", en: "We'd better go now.", de: "Wir gehen jetzt wohl besser." }
+
+patterns:
+  - id: comparative
+    title: "Comparing: -are and än"
+    md: "snabb**are** än · stör**re**, läng**re**, yng**re** · bättre, äldre, mindre, sämre · **mer** intressant · **fler** vänner."
+    sentences:
+      - { sv: "Du är snabbare än jag.", en: "You're faster than me.", accept: ["Du är snabbare än mig.", "Ni är snabbare än jag.", "Ni är snabbare än mig."] }
+      - { sv: "Det var svårare än jag trodde.", en: "It was harder than I thought.", accept: ["Det var svårare än jag hade trott."] }
+      - { sv: "Svenska@svenska är lättare än man tror.", en: "Swedish is easier than you think.", accept: ["Svenska@svenska är lättare än du tror.", "Svenska@svenska är lättare än ni tror."] }
+      - { sv: "Den nya filmen är roligare.", en: "The new film is more fun." }
+      - { sv: "Hon är äldre än jag.", en: "She's older than me.", accept: ["Hon är äldre än mig."] }
+      - { sv: "Han är längre än jag.", en: "He's taller than me.", accept: ["Han är längre än mig."] }
+      - { sv: "Han är yngre än hon.", en: "He's younger than her.", accept: ["Han är yngre än henne."] }
+      - { sv: "Filmen var bättre än boken.", en: "The film was better than the book." }
+      - { sv: "Det är mycket bättre nu.", en: "It's much better now.", accept: ["Nu är det mycket bättre."] }
+      - { sv: "Det blir bättre och bättre.", en: "It's getting better and better.", accept: ["Det blir allt bättre."] }
+      - { sv: "Dagarna blir längre.", en: "The days are getting longer." }
+      - { sv: "Vi behöver ett större hus.", en: "We need a bigger house." }
+      - { sv: "[Det här]@den_haer är sämre.", en: "This is worse.", accept: ["Detta är sämre."] }
+      - { sv: "Min bil är snabbare än din.", en: "My car is faster than yours.", accept: ["Min bil är snabbare än er."] }
+      - { sv: "Boken är mer intressant än filmen.", en: "The book is more interesting than the film.", accept: ["Boken är intressantare än filmen.", "Boken är mera intressant än filmen."] }
+      - { sv: "Hon har fler vänner än jag.", en: "She has more friends than me.", accept: ["Hon har fler vänner än mig.", "Hon har fler kompisar än jag.", "Hon har fler kompisar än mig."] }
+      - { sv: "Vi behöver mer tid.", en: "We need more time.", accept: ["Vi behöver mera tid."] }
+      - { sv: "Vi behöver mer pengar.", en: "We need more money.", accept: ["Vi behöver mera pengar."] }
+      - { sv: "Jag har mindre@lite tid nu.", en: "I have less time now.", accept: ["Nu har jag mindre@lite tid."] }
+      - { sv: "Jag stannar hellre hemma.", en: "I'd rather stay home.", accept: ["Jag vill hellre stanna hemma.", "Jag skulle hellre stanna hemma."] }
+  - id: superlative
+    title: "The most: -ast, -st"
+    md: "Vem är äld**st**? · Du är bä**st**! · den stör**sta** staden · den snabb**aste** vägen · min bästa vän."
+    sentences:
+      - { sv: "Vem är äldst?", en: "Who's the oldest?", accept: ["Vem är den äldsta@gammal?"] }
+      - { sv: "Du är bäst!", en: "You're the best!", accept: ["Ni är bäst!", "Du är den bästa!", "Ni är de bästa!"] }
+      - { sv: "Vilken väg är snabbast?", en: "Which way is the fastest?", accept: ["Vilken väg är den snabbaste@snabb?"] }
+      - { sv: "Min dotter är yngst.", en: "My daughter is the youngest." }
+      - { sv: "Vilken film är bäst?", en: "Which film is the best?", accept: ["Vilken film är den bästa?"] }
+      - { sv: "Det är nog bäst så.", en: "It's probably best that way.", accept: ["Det är bäst så."] }
+      - { sv: "Hon är min bästa vän.", en: "She's my best friend." }
+      - { sv: "Det var den bästa dagen i mitt liv.", en: "It was the best day of my life." }
+      - { sv: "Det är den största@stor staden i landet.", en: "It's the biggest city in the country." }
+      - { sv: "Det är den snabbaste@snabb vägen hem.", en: "It's the fastest way home." }
+      - { sv: "Det är den viktigaste@viktig frågan.", en: "It's the most important question." }
+      - { sv: "Det viktigaste@viktig är att du är här.", en: "The most important thing is that you're here.", accept: ["Det viktigaste@viktig är att ni är här."] }
+      - { sv: "De yngsta@ung barnen sover.", en: "The youngest children are asleep.", accept: ["De yngsta@ung barnen sover nu."] }
+      - { sv: "Vem har flest böcker?", en: "Who has the most books?" }
+      - { sv: "Vem har mest tid?", en: "Who has the most time?" }
+      - { sv: "Vad vill du helst göra?", en: "What would you most like to do?", accept: ["Vad vill ni helst göra?", "Vad skulle du helst vilja göra?", "Vad skulle ni helst vilja göra?"] }
+      - { sv: "Helst vill jag stanna hemma.", en: "Most of all, I'd like to stay home.", accept: ["Jag vill helst stanna hemma.", "Jag stannar helst hemma.", "Helst stannar jag hemma."] }
+      - { sv: "Det är nog bäst att vi går nu.", en: "We'd better go now.", accept: ["Det är bäst att vi går nu."] }

@@ -1,0 +1,173 @@
+id: G36
+introduces: [tycka_om]
+intro: "Say *go out*, *give up*, *like*. The particle stays by its verb – unlike German."
+
+teach:
+  - table:
+      title: German prefixes
+      big: "Particle = German prefix – just not glued on."
+      md: "Stress the particle – like {de:AUFgeben}."
+      head: ["Swedish", "German"]
+      rows:
+        - ["[[ge ==upp==|ge upp]]", "**auf**geben"]
+        - ["[[gå ==ut==|gå ut]]", "**aus**gehen"]
+        - ["[[ta ==bort==|ta bort]]", "**weg**nehmen"]
+        - ["[[ta ==med==|ta med]]", "**mit**nehmen"]
+        - ["[[komma ==tillbaka==|komma tillbaka]]", "**zurück**kommen"]
+        - ["[[känna ==igen==|känna igen]]", "**wieder**erkennen"]
+  - compare:
+      title: New meaning
+      big: "Some get a whole new meaning."
+      md: "Learn them as one word."
+      rows:
+        - { sv: "Jag håller med dig.", de: "Ich stimme dir zu.", en: "I agree with you.", note: "Not *mithalten*! Literally *I hold with you*." }
+        - { sv: "Jag [kommer inte ihåg]@komma_ihaag hans namn.", de: "Ich erinnere mich nicht an seinen Namen.", en: "I can't remember his name." }
+        - { sv: "Ska vi hitta på något?", de: "Wollen wir was unternehmen?", en: "Shall we do something?", note: "[[hitta på]]: think up, do for fun." }
+        - { sv: "Jag lånar aldrig ut min bil.", de: "Ich verleihe mein Auto nie.", en: "I never lend my car.", note: "[[låna]] = borrow. [[låna ut]] = lend." }
+
+  - words: [tycka_om]
+  - compare:
+      title: "tycka om = mögen"
+      big: "[[tycka ==om==|tycka om]] = {de:mögen}. Stress the [[om]]."
+      rows:
+        - { sv: "Jag [tycker om]@tycka_om dig.", de: "Ich mag dich.", en: "I like you." }
+        - { sv: "[Tycker du om]@tycka_om kaffe?", de: "Magst du Kaffee?", en: "Do you like coffee?", note: "**du** squeezes in between." }
+        - { sv: "Jag [tycker inte om]@tycka_om filmen.", de: "Ich mag den Film nicht.", en: "I don't like the film.", note: "**inte** too: **tycker inte om**." }
+        - { sv: "Hon [tycker mycket om]@tycka_om musik.", de: "Sie mag Musik sehr.", en: "She really likes music." }
+        - { sv: "Vi [tyckte om]@tycka_om filmen.", de: "Uns hat der Film gefallen.", en: "We liked the film." }
+  - compare:
+      title: Stress decides
+      big: "Stressed [[om]]: *like*. Unstressed [[om]]: *about*."
+      rows:
+        - { sv: "Jag [tycker om]@tycka_om filmen.", de: "Ich **mag** den Film.", en: "I **like** the film.", note: "Stress on **om**." }
+        - { sv: "Vad tycker du om filmen?", de: "Was **hältst** du **von** dem Film?", en: "What do you **think of** the film?", note: "Stress on **tycker** – **om** = *about*." }
+        - { sv: "Jag [tycker om]@tycka_om honom.", de: "Ich mag ihn.", en: "I like him." }
+        - { sv: "Vad tycker du om honom?", de: "Was hältst du von ihm?", en: "What do you think of him?" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I like you.", sv: "Jag [tycker om]@tycka_om dig.", accept: ["Jag gillar dig.", "Jag [tycker om]@tycka_om er.", "Jag gillar er."], note: "Stress the **om** – *Ich mag dich*." }
+        - speak: { en: "Do you like coffee?", sv: "[Tycker du om]@tycka_om kaffe?", accept: ["Gillar du kaffe?", "[Tycker ni om]@tycka_om kaffe?", "Gillar ni kaffe?"], note: "**du** between **tycker** and **om**." }
+        - read: { sv: "Vad tycker du om filmen?", en: "What do you think of the film?", de: "Was hältst du von dem Film?", note: "Unstressed **om** = *about* – not *like*!" }
+        - type: { en: "I agree with you.", sv: "Jag håller med dig.", accept: ["Jag håller med er.", "Jag håller med."], note: "Not *mithalten*: **hålla med** = agree." }
+        - listen: { sv: "Jag [kommer inte ihåg]@komma_ihaag hans namn.", en: "I can't remember his name.", de: "Ich erinnere mich nicht an seinen Namen." }
+
+  - compare:
+      title: Not to the end
+      big: "German sends it to the end. Swedish doesn't."
+      md: "Only the subject or little words like [[inte]] squeeze in."
+      rows:
+        - { sv: "Jag går ut ikväll.", de: "Ich gehe heute Abend **aus**.", en: "I'm going out tonight." }
+        - { sv: "Går du ut ikväll?", de: "Gehst du heute Abend **aus**?", en: "Are you going out tonight?" }
+        - { sv: "Jag går inte ut ikväll.", de: "Ich gehe heute Abend nicht **aus**.", en: "I'm not going out tonight." }
+        - { sv: "Hon kommer tillbaka på måndag.", de: "Sie kommt am Montag **zurück**.", en: "She's coming back on Monday." }
+        - { sv: "Vi tar med barnen.", de: "Wir nehmen die Kinder **mit**.", en: "We're bringing the kids." }
+  - compare:
+      title: Never glued
+      big: "{de:dass ich ausgehe}? Swedish: [[att jag går ut]]."
+      md: "With [[vill]], [[har]] or in side clauses: two words, normal order."
+      rows:
+        - { sv: "Jag vill gå ut.", de: "Ich will **ausgehen**.", en: "I want to go out." }
+        - { sv: "Hon säger att hon går ut ikväll.", de: "Sie sagt, dass sie heute Abend **ausgeht**.", en: "She says she's going out tonight." }
+        - { sv: "Jag lovar att jag aldrig ger upp.", de: "Ich verspreche, dass ich nie **aufgebe**.", en: "I promise I'll never give up.", note: "BIFF: **aldrig ger** – then **upp**." }
+        - { sv: "Han har aldrig gett upp.", de: "Er hat nie **aufgegeben**.", en: "He's never given up." }
+        - { sv: "Hon har redan gått ut.", de: "Sie ist schon **ausgegangen**.", en: "She's already gone out." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "I'm going out tonight.", sv: "Jag går ut ikväll.", accept: ["Ikväll går jag ut.", "Jag går ut i kväll.", "I kväll går jag ut."], note: "**ut** right after **går** – not at the end." }
+        - speak: { en: "She's coming back on Monday.", sv: "Hon kommer tillbaka på måndag.", accept: ["På måndag kommer hon tillbaka."], note: "*kommt am Montag zurück* – Swedish keeps **tillbaka** close." }
+        - type: { en: "I want to go out.", sv: "Jag vill gå ut.", note: "*ausgehen* – two words in Swedish." }
+        - read: { sv: "Jag lovar att jag aldrig ger upp.", en: "I promise I'll never give up.", de: "Ich verspreche, dass ich nie aufgebe." }
+        - listen: { sv: "Går du ut ikväll?", en: "Are you going out tonight?", de: "Gehst du heute Abend aus?" }
+
+  - compare:
+      title: Before the object
+      big: "Object? It comes **after** the particle."
+      md: "Even [[den]] and [[det]] – unlike {en:take it away}."
+      rows:
+        - { sv: "Ta bort den!", de: "Nimm es weg!", en: "Take it away!", note: "*it* first in English and German – not in Swedish." }
+        - { sv: "Stäng av telefonen!", de: "Mach das Handy **aus**!", en: "Turn off your phone!" }
+        - { sv: "Stäng av den!", de: "Mach es **aus**!", en: "Turn it off!" }
+        - { sv: "Hon äter upp allt.", de: "Sie isst alles **auf**.", en: "She eats everything up." }
+        - { sv: "Jag känner inte igen honom.", de: "Ich erkenne ihn nicht **wieder**.", en: "I don't recognize him." }
+        - { sv: "Ta med barnen!", de: "Nimm die Kinder **mit**!", en: "Bring the kids!" }
+  - compare:
+      title: "The rebel: se ut"
+      big: "Adjective **between**: [[ser trött ut]] = {de:sieht müde aus}."
+      rows:
+        - { sv: "Du ser@se_ut trött ut@se_ut idag.", de: "Du siehst heute müde **aus**.", en: "You look tired today." }
+        - { sv: "Det ser@se_ut bra ut@se_ut!", de: "Das sieht gut **aus**!", en: "That looks good!" }
+        - { sv: "Hur [ser han ut]@se_ut?", de: "Wie sieht er **aus**?", en: "What does he look like?" }
+        - { sv: "Hon [ser ut]@se_ut som sin mamma.", de: "Sie sieht **aus** wie ihre Mutter.", en: "She looks like her mom.", note: "**som** comes after **ut** – German does it too." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "Take it away!", sv: "Ta bort den!", accept: ["Ta bort det!"], note: "Particle first, then **den** – unlike *take it away*." }
+        - speak: { en: "Turn it off!", sv: "Stäng av den!", accept: ["Stäng av det!"], note: "**av** = *aus*: *Mach es aus!*" }
+        - type: { en: "You look tired today.", sv: "Du ser@se_ut trött ut@se_ut idag.", accept: ["Du ser trött ut i dag.", "Ni ser trötta ut idag.", "Ni ser trötta ut i dag.", "Idag ser du trött ut.", "I dag ser du trött ut."], note: "Like *Du siehst müde aus* – **ut** trails." }
+        - read: { sv: "Hon äter upp allt.", en: "She eats everything up.", de: "Sie isst alles auf." }
+        - listen: { sv: "Det ser@se_ut bra ut@se_ut!", en: "That looks good!", de: "Das sieht gut aus!" }
+
+practice:
+  - type: { en: "I like him.", sv: "Jag [tycker om]@tycka_om honom.", accept: ["Jag gillar honom."], note: "Stress **om**: *Ich mag ihn*." }
+  - speak: { en: "Do you like Swedish food?", sv: "[Tycker du om]@tycka_om svensk mat?", accept: ["Gillar du svensk mat?", "[Tycker ni om]@tycka_om svensk mat?", "Gillar ni svensk mat?"], note: "Verb, **du**, then **om**." }
+  - type: { en: "I don't like coffee.", sv: "Jag [tycker inte om]@tycka_om kaffe.", accept: ["Jag gillar inte kaffe."], note: "**inte** squeezes in: **tycker inte om**." }
+  - listen: { sv: "Vi [tyckte om]@tycka_om filmen.", en: "We liked the film.", de: "Uns hat der Film gefallen." }
+  - speak: { en: "What do you think of him?", sv: "Vad tycker du om honom?", accept: ["Vad tycker ni om honom?"], note: "Opinion: unstressed **om** = *about*." }
+  - read: { sv: "Hon [tycker mycket om]@tycka_om musik.", en: "She really likes music.", de: "Sie mag Musik sehr.", note: "**mycket** goes in between, like **inte**." }
+  - type: { en: "I'm not going out tonight.", sv: "Jag går inte ut ikväll.", accept: ["Ikväll går jag inte ut.", "Jag går inte ut i kväll.", "I kväll går jag inte ut."], note: "**inte** right after the verb – then **ut**." }
+  - speak: { en: "Are you going out tonight?", sv: "Går du ut ikväll?", accept: ["Går ni ut ikväll?", "Går du ut i kväll?", "Går ni ut i kväll?"], note: "*Gehst du heute Abend aus?* – **ut** stays close." }
+  - listen: { sv: "Hon kommer tillbaka på måndag.", en: "She's coming back on Monday.", de: "Sie kommt am Montag zurück." }
+  - speak: { en: "I'll call back later.", sv: "Jag ringer tillbaka senare.", accept: ["Jag ska ringa tillbaka senare."], note: "*Ich rufe später zurück* – **tillbaka** first." }
+  - type: { en: "He gave up.", sv: "Han gav upp.", note: "**ge** → **gav** – the particle just tags along." }
+  - read: { sv: "Han har aldrig gett upp.", en: "He's never given up.", de: "Er hat nie aufgegeben." }
+  - type: { en: "We're bringing the kids.", sv: "Vi tar med barnen.", accept: ["Vi tar med oss barnen."], note: "*Wir nehmen die Kinder mit* – **med** before **barnen**." }
+  - speak: { en: "She says she's coming back tomorrow.", sv: "Hon säger att hon kommer tillbaka imorgon.", accept: ["Hon säger hon kommer tillbaka imorgon.", "Hon säger att hon kommer tillbaka i morgon.", "Hon säger hon kommer tillbaka i morgon."], note: "*dass sie morgen zurückkommt* – nothing moves to the end." }
+  - listen: { sv: "Jag lovar att jag inte ger upp.", en: "I promise I won't give up.", de: "Ich verspreche, dass ich nicht aufgebe." }
+  - type: { en: "Can you turn off the computer?", sv: "Kan du stänga av datorn?", accept: ["Kan ni stänga av datorn?"], note: "**av** before **datorn** – *ausmachen*." }
+  - read: { sv: "Kan du ta bort det?", en: "Can you take it away?", de: "Kannst du das wegnehmen?", note: "**bort** before **det** – unlike *take it away*." }
+  - speak: { en: "I don't recognize him.", sv: "Jag känner inte igen honom.", note: "**känna igen** = *wieder-erkennen*." }
+  - type: { en: "Don't throw the food away!", sv: "Kasta inte bort maten!", note: "*Wirf das Essen nicht weg!* – **bort** before **maten**." }
+  - listen: { sv: "Släpp in mig!", en: "Let me in!", de: "Lass mich rein!" }
+  - speak: { en: "Do you agree?", sv: "Håller du med?", accept: ["Håller ni med?"], note: "Not *mithalten*: **hålla med** = agree." }
+  - type: { en: "Do you remember me?", sv: "[Kommer du ihåg]@komma_ihaag mig?", accept: ["[Kommer ni ihåg]@komma_ihaag mig?", "Minns du mig?", "Minns ni mig?"], note: "**du** goes in between: **kommer du ihåg**." }
+  - read: { sv: "Jag lånar aldrig ut min bil.", en: "I never lend my car.", de: "Ich verleihe mein Auto nie.", note: "**låna** = borrow. **låna ut** = lend." }
+  - listen: { sv: "Ska vi hitta på något ikväll?", en: "Shall we do something tonight?", de: "Wollen wir heute Abend was unternehmen?" }
+  - type: { en: "What does he look like?", sv: "Hur [ser han ut]@se_ut?", note: "*Wie sieht er aus?*" }
+  - speak: { en: "She looks like her mom.", sv: "Hon [ser ut]@se_ut som sin mamma.", accept: ["Hon [ser ut]@se_ut som sin mor."], note: "Her own mom: **sin**." }
+  - listen: { sv: "Barnen åt upp allt.", en: "The kids ate everything up.", de: "Die Kinder haben alles aufgegessen." }
+  - speak: { en: "You look happy!", sv: "Du ser@se_ut glad ut@se_ut!", accept: ["Ni ser@se_ut glada ut@se_ut!"], note: "*Du siehst glücklich aus!* – **ut** trails." }
+
+patterns:
+  - id: particle-verbs
+    title: "Particle verbs: går ut, tycker om"
+    md: "Stressed particle right after the verb – only the subject or little words like **inte** in between: Jag går **ut** ikväll. Ta **bort** den! …att jag går **ut**."
+    sentences:
+      - { sv: "Jag går ut ikväll.", en: "I'm going out tonight.", accept: ["Ikväll går jag ut.", "Jag går ut i kväll.", "I kväll går jag ut."] }
+      - { sv: "Går du ut ikväll?", en: "Are you going out tonight?", accept: ["Går ni ut ikväll?", "Går du ut i kväll?", "Går ni ut i kväll?"] }
+      - { sv: "Jag går inte ut ikväll.", en: "I'm not going out tonight.", accept: ["Ikväll går jag inte ut.", "Jag går inte ut i kväll.", "I kväll går jag inte ut."] }
+      - { sv: "Jag vill gå ut.", en: "I want to go out." }
+      - { sv: "Hon kommer tillbaka på måndag.", en: "She's coming back on Monday.", accept: ["På måndag kommer hon tillbaka."] }
+      - { sv: "Jag ringer tillbaka senare.", en: "I'll call back later.", accept: ["Jag ska ringa tillbaka senare."] }
+      - { sv: "Han gav upp.", en: "He gave up." }
+      - { sv: "Jag lovar att jag aldrig ger upp.", en: "I promise I'll never give up.", accept: ["Jag lovar att jag aldrig ska ge upp.", "Jag lovar att aldrig ge upp.", "Jag lovar jag aldrig ger upp."] }
+      - { sv: "Ta bort den!", en: "Take it away!", accept: ["Ta bort det!"] }
+      - { sv: "Kan du stänga av datorn?", en: "Can you turn off the computer?", accept: ["Kan ni stänga av datorn?"] }
+      - { sv: "Kasta inte bort maten!", en: "Don't throw the food away!" }
+      - { sv: "Vi tar med barnen.", en: "We're bringing the kids.", accept: ["Vi tar med oss barnen."] }
+      - { sv: "Jag känner inte igen honom.", en: "I don't recognize him." }
+      - { sv: "Jag håller med dig.", en: "I agree with you.", accept: ["Jag håller med er.", "Jag håller med."] }
+      - { sv: "Jag [tycker om]@tycka_om dig.", en: "I like you.", accept: ["Jag gillar dig.", "Jag [tycker om]@tycka_om er.", "Jag gillar er."] }
+      - { sv: "[Tycker du om]@tycka_om kaffe?", en: "Do you like coffee?", accept: ["Gillar du kaffe?", "[Tycker ni om]@tycka_om kaffe?", "Gillar ni kaffe?"] }
+      - { sv: "Jag [tycker inte om]@tycka_om filmen.", en: "I don't like the film.", accept: ["Jag gillar inte filmen."] }
+      - { sv: "Vad tycker du om filmen?", en: "What do you think of the film?", accept: ["Vad tycker ni om filmen?"] }
+      - { sv: "[Kommer du ihåg]@komma_ihaag mig?", en: "Do you remember me?", accept: ["[Kommer ni ihåg]@komma_ihaag mig?", "Minns du mig?", "Minns ni mig?"] }
+      - { sv: "Du ser@se_ut trött ut@se_ut idag.", en: "You look tired today.", accept: ["Du ser trött ut i dag.", "Ni ser trötta ut idag.", "Ni ser trötta ut i dag.", "Idag ser du trött ut.", "I dag ser du trött ut."] }
+
+addSentences:
+  imperative:
+    - { sv: "Stäng av telefonen!", en: "Turn off your phone!", accept: ["Stäng av din telefon!"] }
+    - { sv: "Släpp in mig!", en: "Let me in!" }
+  biff:
+    - { sv: "Hon säger att hon inte går ut ikväll.", en: "She says she isn't going out tonight.", accept: ["Hon säger hon inte går ut ikväll.", "Hon säger att hon inte går ut i kväll.", "Hon säger hon inte går ut i kväll."] }

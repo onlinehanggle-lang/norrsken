@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="136" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M26 112Q24 98 38 100Q44 88 58 94Q72 92 70 106Q78 116 64 118H32Q20 118 26 112Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M88 206V100" stroke="#FFD66B" stroke-width="6" stroke-dasharray="10 12"/>
+<path d="M70 106L88 84L106 106" stroke="#FFD66B" stroke-width="7"/>
+<path d="M30 214Q38 198 46 214M100 214Q108 196 116 214" fill="#6BCB77" stroke="#3A8A45"/>
+<rect x="178" y="200" width="16" height="16" rx="2" fill="#C98B4A" stroke="#8A5A2A"/>
+<g fill="#6BCB77" stroke="#3A8A45">
+<path d="M186 136L240 202H132Z"/>
+<path d="M186 104L228 162H144Z"/>
+<path d="M186 78L218 126H154Z"/>
+</g>
+<path d="M150 186l8-4M214 180l8 4M170 150l6-4" stroke="#3A8A45"/>
+<g transform="translate(111.2 23.6) scale(.6)" stroke-width="5">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M115 126v4M141 126v4" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M117 124h0M143 124h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<path d="M108 112q7-5 14-2M134 110q7-3 14 2" stroke="#8F3A1C"/>
+<path d="M114 140h28q-2 18-14 18t-14-18Z" fill="#FF6B81" stroke="#B83A50" stroke-width="4"/>
+<path d="M102 140h0M154 140h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<path d="M170 140Q156 146 156 160" stroke="#B5835A" stroke-width="12"/>
+<path d="M170 140Q156 146 156 160" stroke="#F6CFA8" stroke-width="6"/>
+<circle cx="156" cy="162" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M206 136Q224 126 226 100" stroke="#B5835A" stroke-width="12"/>
+<path d="M206 136Q224 126 226 100" stroke="#F6CFA8" stroke-width="6"/>
+<circle cx="226" cy="96" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M232 80l6-6M234 92h5M218 78l-2-6" stroke="#FFD66B"/>
+<path d="M28 14H184Q198 14 198 28V36Q198 50 184 50H178L180 68L160 50H28Q14 50 14 36V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="106" y="39" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Ich bin oben!</text>
+</svg>

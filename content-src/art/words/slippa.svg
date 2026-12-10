@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M30 214q-6-20 4-36q6 18-4 36ZM226 214q8-22-2-40q-8 20 2 40Z" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M28 136L14 116V164Z" fill="#FF6B81" stroke="#B83A50"/>
+<ellipse cx="66" cy="140" rx="42" ry="30" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M58 112q10-14 26-6M60 152q8 10 18 4" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M66 116q-8 24 0 48" stroke="#B83A50"/>
+<circle cx="88" cy="130" r="7" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M90 131h0" stroke="#1B1F3B" stroke-width="6"/>
+<path d="M80 122l12-4" stroke="#B83A50"/>
+<path d="M94 154q-6-6-12 0" stroke="#B83A50"/>
+<path d="M104 78l16 16-16 16 16 16-16 16 16 16-16 16 16 16-16 16M136 78l-16 16 16 16-16 16 16 16-16 16 16 16-16 16 16 16M136 78l16 16-16 16 16 16-16 16 16 16-16 16 16 16-16 16" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M98 78H158" stroke="#C9B48F" stroke-width="5"/>
+<g fill="#FFD66B" stroke="#C79A2E" stroke-width="2.5"><ellipse cx="108" cy="78" rx="7" ry="5"/><ellipse cx="148" cy="78" rx="7" ry="5"/></g>
+<g fill="#B8C0E0" stroke="#7680A8" stroke-width="2.5"><circle cx="104" cy="208" r="4"/><circle cx="136" cy="208" r="4"/></g>
+<path d="M156 112h16M160 124h20M156 136h12" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M186 122L176 112V134Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<ellipse cx="200" cy="123" rx="16" ry="11" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M207 119h0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M200 127q6 6 12 0" stroke="#1E8F70" stroke-width="2.5"/>
+<g stroke="#5BC8F5" stroke-width="2"><circle cx="222" cy="106" r="3"/><circle cx="230" cy="94" r="4"/><circle cx="56" cy="98" r="3"/></g>
+<path d="M84 14H226Q240 14 240 28V40Q240 54 226 54H214L210 76L192 54H84Q70 54 70 40V28Q70 14 84 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="155" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Jag slipper!</text>
+</svg>

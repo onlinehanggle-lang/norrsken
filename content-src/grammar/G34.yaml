@@ -1,0 +1,147 @@
+id: G34
+introduces: []
+intro: "Say *Anna's book*, *the car's door*: add **-s** – like German *Annas Buch*."
+
+teach:
+  - compare:
+      title: "Just add -s"
+      big: "Name + **s**. No apostrophe – just like German."
+      md: "[[mamma]] and [[pappa]] count as names."
+      rows:
+        - { sv: "@name:Annas bok", de: "Annas Buch", en: "Anna's book" }
+        - { sv: "@name:Eriks bil", de: "Eriks Auto", en: "Erik's car" }
+        - { sv: "mammas@mamma jobb", de: "Mamas Job", en: "Mom's job" }
+        - { sv: "pappas@pappa telefon", de: "Papas Handy", en: "Dad's phone" }
+        - { sv: "@name:Sveriges kung", de: "Schwedens König", en: "the King of Sweden" }
+  - compare:
+      title: "the car's door"
+      big: "Nouns: [[bilen]] + **s** = *the car's*."
+      md: "English order. German: {de:die Tür des Autos}."
+      rows:
+        - { sv: "bilens@bil dörr", de: "die Tür **des Autos**", en: "**the car's** door" }
+        - { sv: "barnets@barn namn", de: "der Name **des Kindes**", en: "**the child's** name" }
+        - { sv: "barnens@barn rum", de: "das Zimmer **der Kinder**", en: "**the children's** room", note: "**barnen** + **s**." }
+        - { sv: "företagets@foeretag chef", de: "der Chef **der Firma**", en: "**the company's** boss" }
+        - { sv: "filmens@film slut", de: "das Ende **des Films**", en: "the end **of the film**", note: "English *of* – Swedish **-s**." }
+        - { sv: "min brors@bror bil", de: "das Auto **meines Bruders**", en: "**my brother's** car", note: "**min bror** + **s**." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "Anna's book", sv: "@name:Annas bok", note: "Just **-s**, no apostrophe – *Annas Buch*." }
+        - speak: { en: "Dad's car", sv: "pappas@pappa bil" }
+        - type: { en: "the car's door", sv: "bilens@bil dörr", accept: ["dörren på bilen", "bil+dörren"], note: "**bilen** + **s** – then just **dörr**." }
+        - read: { sv: "barnens@barn rum", en: "the children's room", de: "das Zimmer der Kinder" }
+        - listen: { sv: "filmens@film slut", en: "the end of the film", de: "das Ende des Films" }
+
+  - compare:
+      title: "No end article"
+      big: "After the **-s**: no end article – like [[min bok]]."
+      rows:
+        - { sv: "Boken är ny.", de: "**Das** Buch ist neu.", en: "**The** book is new." }
+        - { sv: "@name:Annas bok är ny.", de: "**Annas** Buch ist neu.", en: "**Anna's** book is new.", note: "Never *Annas boken*." }
+        - { sv: "Dörren är öppen.", de: "**Die** Tür ist offen.", en: "**The** door is open." }
+        - { sv: "Bilens@bil dörr är öppen.", de: "Die Tür **des Autos** ist offen.", en: "**The car's** door is open.", note: "Not *bilens dörren*." }
+  - compare:
+      title: "Mom's new car"
+      big: "Adjective after the **-s**: **-a**. Like [[min nya bil]]."
+      rows:
+        - { sv: "mammas@mamma nya bil", de: "Mamas neu**es** Auto", en: "Mom's new car" }
+        - { sv: "pappas@pappa gamla jobb", de: "Papas alt**er** Job", en: "Dad's old job", note: "ett-word, still **gamla**." }
+        - { sv: "@name:Annas lilla lägenhet", de: "Annas klein**e** Wohnung", en: "Anna's little apartment", note: "**liten** → **lilla**, as after **min**." }
+        - { sv: "barnens@barn nya skola", de: "die neue Schule **der Kinder**", en: "the children's new school" }
+        - { sv: "världens@vaerld bästa pappa", de: "der beste Papa **der Welt**", en: "the world's best dad", note: "Superlative too: **bästa**." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "Anna's book is new.", sv: "@name:Annas bok är ny.", note: "Just **bok** – never *Annas boken*." }
+        - speak: { en: "Mom's new car", sv: "mammas@mamma nya bil", note: "**nya**, and no end article." }
+        - type: { en: "Dad's old job", sv: "pappas@pappa gamla jobb", note: "After the **-s**: **gamla** – even for an ett-word." }
+        - read: { sv: "Världens@vaerld bästa pappa!", en: "The world's best dad!", de: "Der beste Papa der Welt!" }
+        - listen: { sv: "@name:Annas lilla lägenhet är fin.", en: "Anna's little apartment is nice.", de: "Annas kleine Wohnung ist schön." }
+
+  - compare:
+      title: "Names in -s"
+      big: "Name ends in **-s**? No extra **s**."
+      md: "Like {de:Klaus' Buch} – minus the apostrophe."
+      rows:
+        - { sv: "@name:Lars bok", de: "Lars' Buch", en: "Lars's book" }
+        - { sv: "@name:Jonas mamma", de: "Jonas' Mama", en: "Jonas's mom" }
+        - { sv: "@name:Agnes nya jobb", de: "Agnes' neuer Job", en: "Agnes's new job" }
+  - compare:
+      title: "Whose?"
+      big: "[[Vems]] = {de:wessen}. Answer with the **-s**."
+      rows:
+        - { sv: "Vems@vem bok är det?", de: "**Wessen** Buch ist das?", en: "**Whose** book is it?" }
+        - { sv: "Det är @name:Annas.", de: "Das ist **Annas**.", en: "It's **Anna's**." }
+        - { sv: "Vems@vem är bilen?", de: "**Wem** gehört das Auto?", en: "**Whose** is the car?" }
+        - { sv: "Den är @name:Eriks.", de: "Das ist **Eriks**.", en: "It's **Erik's**." }
+  - compare:
+      title: "At Anna's"
+      big: "*at Anna's* = [[hos]] **Anna** – no **-s**, like {de:bei Anna}."
+      rows:
+        - { sv: "Vi är hos @name:Anna.", de: "Wir sind **bei** Anna.", en: "We're **at Anna's**.", note: "Also **hemma hos Anna** – *at Anna's place*." }
+        - { sv: "Jag sover hos mamma i natt.", de: "Ich schlafe heute Nacht **bei** Mama.", en: "I'm sleeping **at Mom's** tonight." }
+        - { sv: "Hon bor hos sina föräldrar.", de: "Sie wohnt **bei** ihren Eltern.", en: "She lives **with** her parents." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "Lars's car", sv: "@name:Lars bil", note: "Already ends in **-s**: no extra **s**." }
+        - speak: { en: "Whose book is it?", sv: "Vems@vem bok är det?", accept: ["Vems@vem är boken?"] }
+        - type: { en: "It's Anna's.", sv: "Det är @name:Annas.", accept: ["Den är @name:Annas."] }
+        - read: { sv: "Vems@vem är bilen?", en: "Whose is the car?", de: "Wem gehört das Auto?" }
+        - listen: { sv: "Vi är hos @name:Anna.", en: "We're at Anna's.", de: "Wir sind bei Anna.", note: "*at Anna's* = **hos Anna** – like *bei Anna*." }
+
+practice:
+  - type: { en: "Mom's car", sv: "mammas@mamma bil", note: "**mamma** + **s** – like *Mamas Auto*." }
+  - speak: { en: "Erik's sister", sv: "@name:Eriks syster" }
+  - read: { sv: "@name:Sveriges kung", en: "the King of Sweden", de: "der König von Schweden" }
+  - listen: { sv: "@name:Eriks syster bor här.", en: "Erik's sister lives here.", de: "Eriks Schwester wohnt hier." }
+  - type: { en: "the child's name", sv: "barnets@barn namn", note: "**barnet** + **s**." }
+  - speak: { en: "the children's room", sv: "barnens@barn rum", note: "**barnen** + **s** – no apostrophe anywhere." }
+  - type: { en: "the end of the film", sv: "filmens@film slut", accept: ["slutet på filmen", "slutet av filmen"], note: "English *of* – Swedish just **-s**." }
+  - read: { sv: "Har du läst dagens@dag tidning?", en: "Have you read today's paper?", de: "Hast du die Zeitung von heute gelesen?", note: "**dagen** + **s** = *today's*." }
+  - listen: { sv: "Företagets@foeretag chef heter @name:Eva.", en: "The company's boss is called Eva.", de: "Die Chefin der Firma heißt Eva." }
+  - type: { en: "The car's door is open.", sv: "Bilens@bil dörr är öppen.", accept: ["Dörren på bilen är öppen.", "Bil+dörren är öppen."], note: "**dörr**, not *dörren*: the **-s** already says *the*." }
+  - speak: { en: "Anna's book is new.", sv: "@name:Annas bok är ny." }
+  - type: { en: "Mom's new car is red.", sv: "Mammas@mamma nya bil är röd.", note: "**nya** in front, **röd** after **är**." }
+  - read: { sv: "Vi säljer pappas@pappa gamla bil.", en: "We're selling Dad's old car.", de: "Wir verkaufen Papas altes Auto." }
+  - listen: { sv: "Barnens@barn nya skola är stor.", en: "The children's new school is big.", de: "Die neue Schule der Kinder ist groß." }
+  - speak: { en: "the world's best dad", sv: "världens@vaerld bästa pappa" }
+  - type: { en: "Sweden's biggest city", sv: "@name:Sveriges största@stor stad", note: "After the **-s**: **största** – and just **stad**." }
+  - type: { en: "my brother's car", sv: "min brors@bror bil", note: "**min bror** + **s** – then just **bil**." }
+  - speak: { en: "Is that your mom's car?", sv: "Är det din mammas@mamma bil?", accept: ["Är det er mammas@mamma bil?", "Är det där din mammas@mamma bil?", "Är det där er mammas@mamma bil?"] }
+  - read: { sv: "Mina föräldrars@foeraelder hus är gammalt.", en: "My parents' house is old.", de: "Das Haus meiner Eltern ist alt.", note: "**föräldrar** + **s** – no apostrophe, even here." }
+  - type: { en: "Lars's book", sv: "@name:Lars bok", note: "Ends in **-s** already: no extra **s**." }
+  - listen: { sv: "@name:Jonas mamma är läkare.", en: "Jonas's mom is a doctor.", de: "Jonas' Mama ist Ärztin." }
+  - type: { en: "Whose phone is it?", sv: "Vems@vem telefon är det?", accept: ["Vems@vem är telefonen?"] }
+  - speak: { en: "It's Erik's.", sv: "Det är @name:Eriks.", accept: ["Den är @name:Eriks."] }
+  - read: { sv: "Vems@vem är boken? – Den är @name:Annas.", en: "Whose is the book? – It's Anna's.", de: "Wem gehört das Buch? – Anna." }
+  - type: { en: "We're at Anna's.", sv: "Vi är hos @name:Anna.", accept: ["Vi är hemma hos @name:Anna."], note: "*at Anna's* = **hos Anna**, like *bei Anna*." }
+  - listen: { sv: "Jag sover hos mamma i natt.", en: "I'm sleeping at Mom's tonight.", de: "Ich schlafe heute Nacht bei Mama." }
+  - speak: { en: "I've forgotten the teacher's name.", sv: "Jag har glömt lärarens@laerare namn.", note: "**läraren** + **s**." }
+
+patterns:
+  - id: genitive
+    title: "Anna's book: -s, no end article"
+    md: "**Annas** bok · **mammas** nya bil · **bilens** dörr · **Lars** bok – no apostrophe, no end article: never *Annas boken*."
+    sentences:
+      - { sv: "Det är @name:Annas bok.", en: "That's Anna's book.", accept: ["[Det där]@den_daer är @name:Annas bok."] }
+      - { sv: "Mammas@mamma bil är ny.", en: "Mom's car is new." }
+      - { sv: "@name:Eriks syster bor här.", en: "Erik's sister lives here." }
+      - { sv: "Pappas@pappa telefon ligger här.", en: "Dad's phone is here.", accept: ["Pappas@pappa telefon är här.", "Här ligger pappas@pappa telefon.", "Här är pappas@pappa telefon."] }
+      - { sv: "Barnens@barn rum är stort.", en: "The children's room is big." }
+      - { sv: "Bilens@bil dörr är öppen.", en: "The car's door is open.", accept: ["Dörren på bilen är öppen.", "Bil+dörren är öppen."] }
+      - { sv: "Jag har glömt barnets@barn namn.", en: "I've forgotten the child's name." }
+      - { sv: "Filmens@film slut var fantastiskt.", en: "The end of the film was fantastic.", accept: ["Slutet på filmen var fantastiskt.", "Slutet av filmen var fantastiskt."] }
+      - { sv: "Mammas@mamma nya bil är röd.", en: "Mom's new car is red." }
+      - { sv: "@name:Annas lilla lägenhet är fin.", en: "Anna's little apartment is nice." }
+      - { sv: "Vi säljer pappas@pappa gamla bil.", en: "We're selling Dad's old car." }
+      - { sv: "Hon är världens@vaerld bästa mamma.", en: "She's the world's best mom." }
+      - { sv: "@name:Lars bil står där.", en: "Lars's car is over there.", accept: ["@name:Lars bil är där.", "Där står @name:Lars bil.", "Där är @name:Lars bil."] }
+      - { sv: "Vems@vem bok är det?", en: "Whose book is it?", accept: ["Vems@vem är boken?"] }
+      - { sv: "Det är @name:Annas.", en: "It's Anna's.", accept: ["Den är @name:Annas."] }
+      - { sv: "Är det din mammas@mamma bil?", en: "Is that your mom's car?", accept: ["Är det er mammas@mamma bil?", "Är det där din mammas@mamma bil?", "Är det där er mammas@mamma bil?"] }
+      - { sv: "Jag tog min brors@bror bil.", en: "I took my brother's car." }
+      - { sv: "Företagets@foeretag chef heter @name:Eva.", en: "The company's boss is called Eva." }
+      - { sv: "@name:Stockholm är @name:Sveriges största@stor stad.", en: "Stockholm is Sweden's biggest city." }
+      - { sv: "Mina föräldrars@foeraelder hus är gammalt.", en: "My parents' house is old." }

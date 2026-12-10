@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-width="7.5">
+<path d="M84 174A76 76 0 0 1 236 174" stroke="#FF6B81"/>
+<path d="M91.5 174A68.5 68.5 0 0 1 228.5 174" stroke="#FFD66B"/>
+<path d="M99 174A61 61 0 0 1 221 174" stroke="#6BCB77"/>
+<path d="M106.5 174A53.5 53.5 0 0 1 213.5 174" stroke="#5BC8F5"/>
+<path d="M114 174A46 46 0 0 1 206 174" stroke="#8E7CF0"/>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M40 186Q62 150 98 166Q126 146 160 164Q198 146 238 186Z" fill="#6BCB77" stroke="#3A8A45"/>
+<ellipse cx="140" cy="194" rx="100" ry="21" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M136 188q8-5 16 0t16 0M190 198q8-5 16 0t16 0M128 204q8-5 16 0" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+<path d="M34 214Q30 176 60 166Q88 170 92 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M66 184Q82 188 90 174" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M66 184Q82 188 90 174" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+<g transform="rotate(-12 62 162)">
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="68" cy="100" r="11"/><circle cx="46" cy="108" r="13"/></g>
+<rect x="54" y="152" width="16" height="16" rx="6" fill="#F6CFA8" stroke="#B5835A"/>
+<circle cx="62" cy="134" r="30" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M90 132Q98 136 90 141" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M33 140C28 112 42 102 62 103C80 104 90 112 92 122C82 118 72 118 64 122C54 126 48 136 46 150C40 150 34 146 33 140Z" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="52" cy="140" r="6" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M79 127h0" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M80 125h0" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M73 116q6-4 12-1" fill="none" stroke="#8F3A1C"/>
+<ellipse cx="84" cy="149" rx="4" ry="5" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<circle cx="70" cy="142" r="5" fill="#F38BC2" opacity=".5"/>
+</g>
+<circle cx="91" cy="172" r="7.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M156 78l3 7l7 3l-7 3l-3 7l-3-7l-7-3l7-3ZM120 116l2 5l5 2l-5 2l-2 5l-2-5l-5-2l5-2ZM230 104l2 5l5 2l-5 2l-2 5l-2-5l-5-2l5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M28 14H174Q188 14 188 28V42Q188 56 174 56H72L60 80L56 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="101" y="44" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Wunderbar!</text>
+</svg>

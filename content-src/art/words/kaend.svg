@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M98 216L122 192H220L242 216Z" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M108 213L126 195M232 213L216 195" stroke="#FFD66B"/>
+<g fill="#FFD66B" stroke="#C79A2E" stroke-width="2">
+<path d="M226 66L229 77L240 80L229 83L226 94L223 83L212 80L223 77Z"/>
+<path d="M112 80L114 88L122 90L114 92L112 100L110 92L102 90L110 88Z"/>
+<path d="M232 146L234 152L240 154L234 156L232 162L230 156L224 154L230 152Z"/>
+</g>
+<path d="M208 64l-4-6M226 56v-6M114 72v-5M100 80l-5-2" stroke="#FFD66B" stroke-width="2.5"/>
+<path d="M142 216Q138 166 172 162Q206 166 202 216Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M156 216Q156 188 172 186Q188 188 188 216" fill="#FFF4E0" stroke="#C9B48F" stroke-width="2"/>
+<path d="M148 180Q130 190 146 204M198 178Q222 166 218 134" fill="none" stroke="#8A5A2A" stroke-width="13"/>
+<path d="M148 180Q130 190 146 204M198 178Q222 166 218 134" fill="none" stroke="#C98B4A" stroke-width="7"/>
+<g fill="#8A5A2A" stroke="#5E3A22"><circle cx="148" cy="205" r="6"/><circle cx="218" cy="129" r="6.5"/></g>
+<g transform="translate(172 112) scale(.55) translate(-128 -130)" stroke-width="5.5">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-25 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(25 164 104)"/>
+<path d="M120 196C118 214 138 214 136 196"/>
+<path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 154v5M139 154v5" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M99 100H127V108Q127 122 113 122Q99 122 99 108ZM129 100H157V108Q157 122 143 122Q129 122 129 108Z" fill="#2A3366" stroke="#1B1F3B"/>
+<path d="M106 106l6-4M136 106l6-4" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M112 168q16 18 32 0Z" fill="#FFFFFF" stroke="#5E3A22" stroke-width="5"/>
+</g>
+<g transform="translate(-33.6 66.2) scale(.7)" stroke-width="4.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M118 122h0M144 122h0" stroke="#1B1F3B" stroke-width="14"/>
+<path d="M121 118h0M147 118h0" stroke="#FFFFFF" stroke-width="5"/>
+<path d="M120 138q12 18 24 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="3.5"/>
+<path d="M104 136h0M156 136h0" stroke="#F38BC2" stroke-width="10" opacity=".5"/>
+</g>
+<path d="M76 190Q98 184 102 158" fill="none" stroke="#B5835A" stroke-width="13"/>
+<path d="M76 190Q98 184 102 158" fill="none" stroke="#F6CFA8" stroke-width="7"/>
+<circle cx="102" cy="154" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M104 149l6-9" stroke="#B5835A" stroke-width="7"/>
+<path d="M104 149l6-9" stroke="#F6CFA8" stroke-width="3"/>
+</g>
+<path d="M28 14H208Q222 14 222 28V40Q222 54 208 54H64L52 80L46 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="118" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Ich kenne sie!</text>
+</svg>

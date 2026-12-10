@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="70" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M122 126C98 76 52 60 36 82C24 102 56 132 122 138ZM134 126C158 76 204 60 220 82C232 102 200 132 134 138Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M122 142C94 146 62 164 72 188C84 206 112 178 124 152ZM134 142C162 146 194 164 184 188C172 206 144 178 132 152Z" fill="#F38BC2" stroke="#B0538A"/>
+<g fill="#FFD66B" stroke="#C79A2E" stroke-width="2"><circle cx="66" cy="92" r="9"/><circle cx="190" cy="92" r="9"/><circle cx="88" cy="174" r="6"/><circle cx="168" cy="174" r="6"/></g>
+<path d="M94 110h0M162 110h0M50 104h0M206 104h0" stroke="#FFFFFF" stroke-width="7"/>
+<path d="M144 166C168 160 186 170 182 186C178 200 198 208 210 198C222 188 216 174 204 178" fill="none" stroke="#C9B48F" stroke-width="12"/>
+<path d="M144 166C168 160 186 170 182 186C178 200 198 208 210 198C222 188 216 174 204 178" fill="none" stroke="#FFF4E0" stroke-width="6"/>
+<path d="M112 140Q112 128 128 128Q144 128 144 140V194Q144 214 128 214Q112 214 112 194Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M113 154L143 142M113 170L143 158M113 186L143 174M115 202L141 190" stroke="#C9B48F" stroke-width="2.5"/>
+<path d="M118 88Q108 70 94 70M138 88Q148 70 162 70" fill="none" stroke="#5A47B8"/>
+<g fill="#FFD66B" stroke="#C79A2E" stroke-width="2"><circle cx="93" cy="70" r="5"/><circle cx="163" cy="70" r="5"/></g>
+<circle cx="128" cy="106" r="22" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M120 104h0M136 104h0" stroke="#1B1F3B" stroke-width="9"/>
+<path d="M121 102h0M137 102h0" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M120 114q8 8 16 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+<g fill="#F38BC2" opacity=".6"><circle cx="113" cy="112" r="4"/><circle cx="143" cy="112" r="4"/></g>
+<path d="M38 150l3 7l7 3l-7 3l-3 7l-3-7l-7-3l7-3ZM222 132l3 7l7 3l-7 3l-3 7l-3-7l-7-3l7-3Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<path d="M28 14H188Q202 14 202 28V42Q202 56 188 56H134L126 80L116 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="108" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Ent-wickeln!</text>
+</svg>

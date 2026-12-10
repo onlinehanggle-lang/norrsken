@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#F38BC2" stop-opacity=".32"/><stop offset="1" stop-color="#F38BC2" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="112" y="84" width="130" height="130" fill="#FFF4E0" stroke="#C9B48F"/>
+<rect x="106" y="64" width="136" height="24" rx="3" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M128 66v20M150 66v20M172 66v20M194 66v20M216 66v20" stroke="#FFFFFF" stroke-width="7"/>
+<rect x="132" y="100" width="56" height="114" rx="2" fill="#C98B4A" stroke="#8A5A2A"/>
+<rect x="142" y="110" width="36" height="28" rx="2" fill="#5BC8F5" stroke="#8A5A2A"/>
+<circle cx="180" cy="182" r="3" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+<circle cx="216" cy="118" r="17" fill="#FFFFFF" stroke="#C79A2E" stroke-width="4"/>
+<path d="M216 118V105M216 118v8" stroke="#1B1F3B"/>
+<path d="M216 102h0M216 134h0M200 118h0M232 118h0" stroke="#C79A2E" stroke-width="4"/>
+<path d="M124 148v14h10v-14M186 148v14h10v-14" stroke="#7680A8" stroke-width="4"/>
+<path d="M104 156H214" stroke="#8A5A2A" stroke-width="11"/>
+<path d="M104 156H214" stroke="#C98B4A" stroke-width="5"/>
+<path d="M222 150l8-4M224 162l8 4" stroke="#FFD66B"/>
+<g transform="translate(-28.2 60) scale(.72)" stroke-width="4.2">
+<path d="M82 214Q78 160 128 152Q178 160 174 214Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M104 168H152V214H104Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M108 156Q128 174 148 156" stroke="#5A47B8"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="98" cy="114" r="7"/><circle cx="158" cy="114" r="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102C94 76 116 68 130 70C148 72 162 84 159 102C152 92 140 88 126 88C112 88 104 94 97 102Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M119 110v4M141 110v4" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M111 102l12 2M133 99q6-5 13-1" stroke="#22160F"/>
+<path d="M116 124q14 10 26-2" stroke="#5E3A22"/>
+</g>
+<path d="M80 194Q96 180 104 160" stroke="#5A47B8" stroke-width="13"/>
+<path d="M80 194Q96 180 104 160" stroke="#8E7CF0" stroke-width="7"/>
+<circle cx="106" cy="157" r="7.5" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M28 14H184Q198 14 198 28V36Q198 50 184 50H66L50 68L50 50H28Q14 50 14 36V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="106" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Geschlossen!</text>
+</svg>

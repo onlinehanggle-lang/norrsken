@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient>
+<g id="n"><path d="M0-8q7 3 7 9a7 7 0 0 1-14 0q0-6 7-9Z" fill="#C98B4A" stroke="#8A5A2A"/><path d="M-3 4q3 3 6 0" stroke="#FFF4E0" stroke-width="2"/></g></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M166 214Q176 200 176 176V58H228V176Q228 200 238 214Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M184 80h14M210 94h10M182 188h12M210 198h12" stroke="#2A3366" stroke-width="4"/>
+<path d="M160 70Q144 56 158 40Q164 22 186 26Q202 12 222 26Q242 30 238 52Q242 70 224 74Q192 84 160 70Z" fill="#6BCB77" stroke="#3A8A45"/>
+<ellipse cx="202" cy="140" rx="19" ry="25" fill="#8A5A2A" stroke="#5E3A22"/>
+<ellipse cx="202" cy="141" rx="13" ry="19" fill="#2A3366" stroke="#1B1F3B"/>
+<use href="#n" x="202" y="144"/>
+<use href="#n" x="195" y="152"/>
+<use href="#n" x="209" y="152"/>
+<path d="M114 204C56 210 40 150 62 116C76 94 104 96 104 118C92 112 80 122 82 140C84 162 106 170 118 186Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M112 208Q100 160 136 142Q166 152 164 208Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M128 204Q122 174 140 162Q156 174 152 204Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#D9653B" stroke="#8F3A1C"><ellipse cx="126" cy="210" rx="11" ry="5"/><ellipse cx="158" cy="210" rx="11" ry="5"/></g>
+<path d="M146 152Q164 146 178 139M150 162Q168 158 180 151" stroke="#8F3A1C" stroke-width="10"/>
+<path d="M146 152Q164 146 178 139M150 162Q168 158 180 151" stroke="#D9653B" stroke-width="5"/>
+<path d="M134 94l-6-26 18 16ZM158 90l8-24 8 22Z" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="150" cy="112" r="24" fill="#D9653B" stroke="#8F3A1C"/>
+<g fill="#FFF4E0" stroke="#C9B48F"><circle cx="136" cy="124" r="12"/><circle cx="164" cy="124" r="12"/></g>
+<g fill="#F38BC2" opacity=".5"><circle cx="134" cy="128" r="4"/><circle cx="166" cy="128" r="4"/></g>
+<circle cx="141" cy="105" r="4.5" fill="#1B1F3B"/>
+<circle cx="159" cy="105" r="4.5" fill="#1B1F3B"/>
+<path d="M142.5 103.5h0M160.5 103.5h0" stroke="#FFFFFF" stroke-width="2.5"/>
+<ellipse cx="150" cy="115" rx="4" ry="3" fill="#3B2A20" stroke="#22160F" stroke-width="2"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="181" cy="138" r="5"/><circle cx="183" cy="150" r="5"/></g>
+<use href="#n" x="191" y="138"/>
+<path d="M226 112l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M26 14H124Q136 14 136 26V42Q136 54 124 54H116L118 76L98 54H26Q14 54 14 42V26Q14 14 26 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="75" y="42.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="23" fill="#1B1F3B" text-anchor="middle">Sparen!</text>
+</svg>

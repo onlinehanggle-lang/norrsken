@@ -1,0 +1,166 @@
+id: G37
+introduces: []
+intro: "Say where things **lie, sit, stand** – and where you **put** them. Exactly German."
+
+teach:
+  - table:
+      title: Three pairs
+      big: "Being there – or putting it there. Exactly German."
+      md: "The putting verbs all have **ä**."
+      head: ["being", "putting", "German"]
+      rows:
+        - ["[[ligga]]", "[[l==ä==gga|lägga]]", "liegen – legen"]
+        - ["[[sitta]]", "[[s==ä==tta|sätta]]", "sitzen – setzen"]
+        - ["[[stå]]", "[[st==ä==lla|ställa]]", "stehen – stellen"]
+  - compare:
+      title: Is or puts
+      big: "English just says *is* and *put*. Follow German."
+      rows:
+        - { sv: "Boken ligger på bordet.", de: "Das Buch **liegt** auf dem Tisch.", en: "The book is on the table." }
+        - { sv: "Hon lägger boken på bordet.", de: "Sie **legt** das Buch auf den Tisch.", en: "She puts the book on the table." }
+        - { sv: "Barnet sitter i bilen.", de: "Das Kind **sitzt** im Auto.", en: "The child is in the car." }
+        - { sv: "Han sätter barnet i bilen.", de: "Er **setzt** das Kind ins Auto.", en: "He puts the child in the car." }
+        - { sv: "Kaffet står på bordet.", de: "Der Kaffee **steht** auf dem Tisch.", en: "The coffee is on the table." }
+        - { sv: "Hon ställer kaffet på bordet.", de: "Sie **stellt** den Kaffee auf den Tisch.", en: "She puts the coffee on the table." }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "I'm putting the money on the table.", sv: "Jag lägger pengarna på bordet.", note: "*Ich lege das Geld* – **lägger**." }
+        - speak: { en: "He puts the coffee on the table.", sv: "Han ställer kaffet på bordet.", note: "*Er stellt den Kaffee* – **ställer**." }
+        - type: { en: "The kids are sitting in the car.", sv: "Barnen sitter i bilen.", accept: ["Ungarna sitter i bilen."], note: "*Die Kinder sitzen* – **sitter**." }
+        - read: { sv: "Telefonen ligger på bordet.", en: "The phone is on the table.", de: "Das Handy liegt auf dem Tisch." }
+        - listen: { sv: "Hon sätter barnet i bilen.", en: "She puts the child in the car.", de: "Sie setzt das Kind ins Auto." }
+
+  - table:
+      title: In the past
+      big: "Being: strong, like {de:lag}. Putting: weak, like {de:legte}."
+      md: "Careful: [[satt]] = {de:saß} – but [[har satt]] = {de:hat gesetzt}."
+      head: ["verb", "past", "perfect"]
+      rows:
+        - ["[[ligga]]", "[[l==å==g|låg]]", "[[har legat]]"]
+        - ["[[lägga]]", "[[la]]", "[[har lagt]]"]
+        - ["[[sitta]]", "[[s==a==tt|satt]]", "[[har suttit]]"]
+        - ["[[sätta]]", "[[sat==te==|satte]]", "[[har satt]]"]
+        - ["[[stå]]", "[[st==o==d|stod]]", "[[har stått]]"]
+        - ["[[ställa]]", "[[ställ==de==|ställde]]", "[[har ställt]]"]
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "The money was lying on the table.", sv: "Pengarna låg på bordet.", note: "**låg** = *lag*." }
+        - speak: { en: "She put the money on the table.", sv: "Hon la pengarna på bordet.", accept: ["Hon lade pengarna på bordet."], note: "**la** = *legte*. Also written **lade**." }
+        - type: { en: "We sat in the car.", sv: "Vi satt i bilen.", note: "**satt** = *saß*." }
+        - read: { sv: "Han satte barnet i bilen.", en: "He put the child in the car.", de: "Er setzte das Kind ins Auto.", note: "**satte** = *setzte*." }
+        - listen: { sv: "Var@var~where har du ställt bilen?", en: "Where did you park the car?", de: "Wo hast du das Auto hingestellt?", note: "**var**, not *vart*: where it ends up. **ställt** = *gestellt*." }
+
+  - compare:
+      title: "Things, too"
+      big: "Flat things [[ligger]]. Upright things [[står]]."
+      md: "Stuck on something? It [[sitter]]."
+      rows:
+        - { sv: "Telefonen ligger i bilen.", de: "Das Handy **liegt** im Auto.", en: "The phone is in the car." }
+        - { sv: "Kläderna ligger på sängen.", de: "Die Kleider **liegen** auf dem Bett.", en: "The clothes are on the bed." }
+        - { sv: "Skorna står vid dörren.", de: "Die Schuhe **stehen** an der Tür.", en: "The shoes are by the door." }
+        - { sv: "Maten står på bordet!", de: "Das Essen **steht** auf dem Tisch!", en: "Dinner's on the table!" }
+        - { sv: "Listan sitter på dörren.", de: "Die Liste **hängt** an der Tür.", en: "The list is on the door.", note: "Here German says {de:hängt}." }
+        - { sv: "Det står i tidningen.", de: "Es **steht** in der Zeitung.", en: "It's in the paper.", note: "Text [[står]], too." }
+  - compare:
+      title: Hanging
+      big: "Like {de:hängen} – but one past: [[hängde]]."
+      rows:
+        - { sv: "Bilden hänger över sängen.", de: "Das Bild **hängt** über dem Bett.", en: "The picture hangs over the bed." }
+        - { sv: "Bilden hängde över sängen.", de: "Das Bild **hing** über dem Bett.", en: "The picture hung over the bed." }
+        - { sv: "Jag hängde bilden över sängen.", de: "Ich **hängte** das Bild über das Bett.", en: "I hung the picture over the bed." }
+  - practice:
+      title: Where is it?
+      items:
+        - type: { en: "The phone is lying on the bed.", sv: "Telefonen ligger på sängen.", note: "Flat: **ligger** – *liegt*." }
+        - speak: { en: "It's in the paper.", sv: "Det står i tidningen.", note: "*Es steht in der Zeitung* – word for word." }
+        - type: { en: "I hung the picture over the bed.", sv: "Jag hängde bilden över sängen.", accept: ["Jag hängde upp bilden över sängen."], note: "One past for *hing* and *hängte*: **hängde**." }
+        - read: { sv: "Listan sitter på dörren.", en: "The list is on the door.", de: "Die Liste hängt an der Tür.", note: "Stuck on: **sitter**." }
+        - listen: { sv: "Maten står på bordet!", en: "Dinner's on the table!", de: "Das Essen steht auf dem Tisch!" }
+
+  - compare:
+      title: Put yourself there
+      big: "*Lie down, sit down*: putting verb + [[sig]]."
+      md: "Like {de:sich legen, sich setzen, sich stellen}."
+      rows:
+        - { sv: "Han ligger i sängen.", de: "Er **liegt** im Bett.", en: "He's lying in bed." }
+        - { sv: "Han [lägger sig]@laegga_sig i sängen.", de: "Er **legt sich** ins Bett.", en: "He gets into bed.", note: "{de:im Bett} or {de:ins Bett}? Both [[i sängen]]." }
+        - { sv: "Hon sitter vid bordet.", de: "Sie **sitzt** am Tisch.", en: "She's sitting at the table." }
+        - { sv: "Hon [sätter sig]@saetta_sig vid bordet.", de: "Sie **setzt sich** an den Tisch.", en: "She sits down at the table." }
+        - { sv: "Jag står vid dörren.", de: "Ich **stehe** an der Tür.", en: "I'm standing by the door." }
+        - { sv: "Jag ställer mig vid dörren.", de: "Ich **stelle mich** an die Tür.", en: "I go and stand by the door." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "I'm going to bed now.", sv: "Jag [lägger mig]@laegga_sig nu.", accept: ["Nu lägger jag mig.", "Jag ska lägga mig nu.", "Nu ska jag lägga mig.", "Jag går och lägger mig nu.", "Nu går jag och lägger mig.", "Jag ska gå och lägga mig nu.", "Nu ska jag gå och lägga mig."], note: "**lägga sig** = lie down – and go to bed." }
+        - speak: { en: "Stand here!", cue: "{de:Stell dich hierhin!}", sv: "Ställ dig här!", accept: ["Ställ er här!"], note: "*stell dich hierhin* = **ställ dig här**: where you end up." }
+        - type: { en: "He's lying in bed.", sv: "Han ligger i sängen.", note: "Being there: **ligger**. Getting there: **lägger sig**." }
+        - read: { sv: "Hon [satte sig]@saetta_sig i bilen.", en: "She got into the car.", de: "Sie setzte sich ins Auto." }
+        - listen: { sv: "Barnen har redan lagt sig.", en: "The kids have already gone to bed.", de: "Die Kinder sind schon ins Bett gegangen.", note: "German *sind gegangen* – Swedish **har lagt sig**." }
+
+practice:
+  - type: { en: "The book is lying on the table.", sv: "Boken ligger på bordet.", note: "Flat: **ligger** – *liegt*." }
+  - type: { en: "She puts the book on the table.", sv: "Hon lägger boken på bordet.", note: "*Sie legt das Buch* – **lägger**." }
+  - speak: { en: "She puts the coffee on the table.", sv: "Hon ställer kaffet på bordet.", note: "Cups stand: *stellt* → **ställer**." }
+  - type: { en: "He puts the child in the car.", sv: "Han sätter barnet i bilen.", note: "*setzt* → **sätter**: the child will sit." }
+  - read: { sv: "Var@var~where står bilen?", en: "Where's the car parked?", de: "Wo steht das Auto?", note: "Cars **står** – also when parked." }
+  - listen: { sv: "Katten ligger i sängen igen.", en: "The cat is lying in the bed again.", de: "Die Katze liegt schon wieder im Bett." }
+  - speak: { en: "Where did you put the phone?", sv: "Var@var~where la du telefonen?", accept: ["Var@var~where lade du telefonen?", "Var@var~where har du lagt telefonen?", "Var@var~where la ni telefonen?", "Var@var~where lade ni telefonen?", "Var@var~where har ni lagt telefonen?"], note: "Phones lie flat: **la** = *legte*. And **var**, not *vart*." }
+  - type: { en: "Put your shoes by the door!", sv: "Ställ skorna vid dörren!", accept: ["Ställ dina skor vid dörren!", "Ställ era skor vid dörren!"], note: "Shoes stand: **ställ** = *stell*." }
+  - read: { sv: "Han låg i sängen hela dagen.", en: "He lay in bed all day.", de: "Er lag den ganzen Tag im Bett.", note: "**låg** = *lag*. **la** = *legte*." }
+  - listen: { sv: "Hon la telefonen på bordet.", en: "She put the phone on the table.", de: "Sie legte das Handy auf den Tisch." }
+  - type: { en: "We sat at the table all evening.", sv: "Vi satt vid bordet hela kvällen.", accept: ["Hela kvällen satt vi vid bordet."], note: "**satt** = *saß*." }
+  - speak: { en: "She sat down next to me.", sv: "Hon [satte sig]@saetta_sig bredvid mig.", accept: ["Hon satte sig ner bredvid mig."], note: "*Sie setzte sich* → **satte sig**." }
+  - type: { en: "The picture is hanging over the bed.", sv: "Bilden hänger över sängen.", note: "**hänger** = *hängt*." }
+  - read: { sv: "Vad står det i brevet?", en: "What does the letter say?", de: "Was steht im Brief?", note: "Text **står** – like German." }
+  - listen: { sv: "Hon sitter i möte just nu.", en: "She's in a meeting right now.", de: "Sie sitzt gerade in einer Besprechung." }
+  - speak: { en: "When do you go to bed?", sv: "När [lägger du dig]@laegga_sig?", accept: ["När [lägger ni er]@laegga_sig?", "När går du och lägger dig?", "När går ni och lägger er?"], note: "**lägga sig** = go to bed." }
+  - read: { sv: "Ställ dig upp!", en: "Stand up!", de: "Steh auf!", note: "Like *Steh auf!* – but built like *stell dich*." }
+  - read: { sv: "Vi ställde oss vid dörren.", en: "We went and stood by the door.", de: "Wir stellten uns an die Tür." }
+  - listen: { sv: "Vem lägger barnen ikväll?", en: "Who's putting the kids to bed tonight?", de: "Wer bringt heute Abend die Kinder ins Bett?", note: "**lägga barnen** = put the kids to bed." }
+  - type: { en: "The children were sitting in the car.", sv: "Barnen satt i bilen.", accept: ["Ungarna satt i bilen."], note: "**satt** = *saßen* – one form for all." }
+  - read: { sv: "Han ställde bilen utanför huset.", en: "He parked the car outside the house.", de: "Er stellte das Auto vors Haus.", note: "Cars **står** – so you **ställer** them." }
+  - read: { sv: "Kläderna sitter bra.", en: "The clothes fit well.", de: "Die Kleider sitzen gut.", note: "Like *sitzen*: clothes that fit **sitter**." }
+  - listen: { sv: "Får jag ställa en fråga?", en: "May I ask a question?", de: "Darf ich eine Frage stellen?", note: "**ställa en fråga** = *eine Frage stellen*." }
+  - type: { en: "Put the money on the table!", sv: "Lägg pengarna på bordet!", note: "Flat: **lägg** = *leg*." }
+  - speak: { en: "I've put the coffee on the table.", sv: "Jag har ställt kaffet på bordet.", note: "*gestellt* → **ställt**." }
+  - read: { sv: "Boken har legat där länge.", en: "The book has been lying there for a long time.", de: "Das Buch hat lange dort gelegen.", note: "**legat** = *gelegen*. **lagt** = *gelegt*." }
+  - listen: { sv: "Hunden sitter vid dörren och väntar.", en: "The dog is sitting by the door, waiting.", de: "Der Hund sitzt an der Tür und wartet." }
+  - type: { en: "She lay down on the bed.", sv: "Hon [la sig]@laegga_sig på sängen.", accept: ["Hon lade sig på sängen.", "Hon la sig ner på sängen.", "Hon lade sig ner på sängen."], note: "*legte sich* → **la sig**. (**låg** = *lag*.)" }
+  - listen: { sv: "Han la bara på!", en: "He just hung up!", de: "Er hat einfach aufgelegt!", note: "**lägga på** = *auflegen* – exactly German." }
+  - listen: { sv: "Båten ligger vid ön.", en: "The boat is by the island.", de: "Das Boot liegt an der Insel.", note: "Boats **ligger** – like German *liegen*." }
+
+patterns:
+  - id: position-verbs
+    title: "Being or putting: ligger or lägger?"
+    md: "Being there: **ligger, sitter, står** · putting it there: **lägger, sätter, ställer** – *liegt/legt, sitzt/setzt, steht/stellt*."
+    sentences:
+      - { sv: "Boken ligger på bordet.", en: "The book is lying on the table." }
+      - { sv: "Hon lägger boken på bordet.", en: "She puts the book on the table." }
+      - { sv: "Barnen sitter i bilen.", en: "The kids are sitting in the car.", accept: ["Ungarna sitter i bilen."] }
+      - { sv: "Han sätter barnet i bilen.", en: "He puts the child in the car." }
+      - { sv: "Hon ställer kaffet på bordet.", en: "She puts the coffee on the table." }
+      - { sv: "Var@var~where la du telefonen?", en: "Where did you put the phone?", accept: ["Var@var~where lade du telefonen?", "Var@var~where har du lagt telefonen?", "Var@var~where la ni telefonen?", "Var@var~where lade ni telefonen?", "Var@var~where har ni lagt telefonen?"] }
+      - { sv: "Ställ skorna vid dörren!", en: "Put your shoes by the door!", accept: ["Ställ dina skor vid dörren!", "Ställ era skor vid dörren!"] }
+      - { sv: "Lägg pengarna på bordet!", en: "Put the money on the table!" }
+      - { sv: "Pengarna låg på bordet.", en: "The money was lying on the table." }
+      - { sv: "Vi satt vid bordet hela kvällen.", en: "We sat at the table all evening.", accept: ["Hela kvällen satt vi vid bordet."] }
+      - { sv: "Barnen satt i bilen.", en: "The children were sitting in the car.", accept: ["Ungarna satt i bilen."] }
+      - { sv: "Bilden hänger över sängen.", en: "The picture is hanging over the bed." }
+      - { sv: "Jag hängde bilden över sängen.", en: "I hung the picture over the bed.", accept: ["Jag hängde upp bilden över sängen."] }
+      - { sv: "Det står i tidningen.", en: "It's in the paper." }
+      - { sv: "Han ligger i sängen.", en: "He's lying in bed." }
+      - { sv: "Jag [lägger mig]@laegga_sig nu.", en: "I'm going to bed now.", accept: ["Nu lägger jag mig.", "Jag ska lägga mig nu.", "Nu ska jag lägga mig.", "Jag går och lägger mig nu.", "Nu går jag och lägger mig.", "Jag ska gå och lägga mig nu.", "Nu ska jag gå och lägga mig."] }
+      - { sv: "Hon [la sig]@laegga_sig på sängen.", en: "She lay down on the bed.", accept: ["Hon lade sig på sängen.", "Hon la sig ner på sängen.", "Hon lade sig ner på sängen."] }
+      - { sv: "Hon [satte sig]@saetta_sig bredvid mig.", en: "She sat down next to me.", accept: ["Hon satte sig ner bredvid mig."] }
+      - { sv: "Jag har ställt kaffet på bordet.", en: "I've put the coffee on the table." }
+      - { sv: "Telefonen ligger på sängen.", en: "The phone is lying on the bed." }
+
+addSentences:
+  reflexive:
+    - { sv: "När [lägger du dig]@laegga_sig?", en: "When do you go to bed?", accept: ["När [lägger ni er]@laegga_sig?", "När går du och lägger dig?", "När går ni och lägger er?"] }
+    - { sv: "Barnen har redan lagt sig.", en: "The kids have already gone to bed.", accept: ["Ungarna har redan lagt sig."] }
+  strong-past:
+    - { sv: "Han låg i sängen hela dagen.", en: "He lay in bed all day." }
+    - { sv: "Vi stod utanför i en timme.", en: "We stood outside for an hour.", accept: ["Vi stod ute i en timme.", "Vi stod utanför en timme.", "Vi stod ute en timme."] }

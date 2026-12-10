@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-17 42.5) scale(.82)" stroke-width="3.7">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<g fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2.5"><circle cx="114" cy="128" r="8"/><circle cx="142" cy="128" r="8"/></g>
+<path d="M117 128h0M145 128h0" stroke="#1B1F3B" stroke-width="7"/>
+<path d="M104 112q8-4 16 0M136 110q8-6 16-2" stroke="#8F3A1C"/>
+<path d="M116 148q6-4 12 0t12 0" stroke="#B5835A"/>
+<path d="M164 102q7 10 0 16q-7-6 0-16Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2.5"/>
+</g>
+<path d="M124 192Q150 192 162 176" stroke="#C79A2E" stroke-width="15"/>
+<path d="M124 192Q150 192 162 176" stroke="#FFD66B" stroke-width="9"/>
+<path d="M144 150H190L167 204Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M152 160l26 20M162 154l20 16M182 160l-26 20M172 154l-20 16" stroke="#C79A2E" stroke-width="2"/>
+<circle cx="164" cy="174" r="8" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M136 104L152 88H210L194 104Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M194 104L210 88V138L194 154Z" fill="#B8C0E0" stroke="#7680A8"/>
+<rect x="136" y="104" width="58" height="50" rx="3" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M146 114v16M156 114v6M184 140v6" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M216 70l2 6 6 2-6 2-2 6-2-6-6-2 6-2ZM126 84l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="2"/>
+<path d="M28 14H200Q214 14 214 28V40Q214 54 200 54H82L70 74L66 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700">
+<text x="114" y="41" font-size="19" fill="#1B1F3B" text-anchor="middle">Ein Eis, bitte!</text>
+<text x="210" y="150" font-size="34" fill="#FFD66B">?</text>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".3"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="106" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M20 214Q14 124 70 96Q128 64 186 96Q242 124 236 214Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M32 172l11-4M36 194l9 2M222 170l-9-4M220 194l-10 2M98 98l10-5M156 95l9 5M50 132l8 4M204 130l-8 5" stroke="#7680A8" stroke-width="2"/>
+<path d="M56 214Q54 138 128 126Q202 138 200 214Z" fill="#1B1F3B" stroke="#1B1F3B"/>
+<g fill="#2A3366"><circle cx="104" cy="152" r="10"/><circle cx="152" cy="152" r="10"/><circle cx="128" cy="180" r="30"/></g>
+<g fill="#FFFFFF" stroke="#AEB6D9"><ellipse cx="115" cy="176" rx="10" ry="12"/><ellipse cx="141" cy="176" rx="10" ry="12"/></g>
+<path d="M118 179h0M144 179h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M103 160l13-5M153 160l-13-5" stroke="#7680A8"/>
+<g transform="rotate(-30 166 200)"><rect x="148" y="194" width="24" height="12" rx="3" fill="#B8C0E0" stroke="#7680A8"/><path d="M172 190h9v20h-9Z" fill="#B8C0E0" stroke="#7680A8"/><path d="M183 193v14" stroke="#2A3366" stroke-width="4"/></g>
+<path d="M187 184q5-4 0-8t0-8" stroke="#7680A8" stroke-width="2.5"/>
+<path d="M28 14H156Q170 14 170 28V42Q170 56 156 56H112L104 76L94 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="92" y="43.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">So murky!</text>
+</svg>

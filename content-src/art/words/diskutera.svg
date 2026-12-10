@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".3"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="222" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M104 146Q90 128 92 98" stroke="#5A47B8" stroke-width="12"/>
+<path d="M104 146Q90 128 92 98" stroke="#8E7CF0" stroke-width="6"/>
+<g transform="translate(51.2 38) scale(.6)" stroke-width="5">
+<path d="M82 214q-4-54 46-62q50 8 46 62Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<g fill="#D9A273" stroke="#9A6A40"><rect x="119" y="136" width="18" height="20" rx="7"/><circle cx="128" cy="110" r="30"/></g>
+<path d="M97 102c-3-26 19-34 33-32c18 2 32 14 29 32c-7-10-19-14-33-14s-22 6-29 14Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M115 110v4M137 110v4" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M108 100l12 3M148 100l-12 3" stroke="#22160F"/>
+<path d="M116 124h24q-2 16-12 16t-12-16Z" fill="#FF6B81" stroke="#B83A50" stroke-width="4"/>
+</g>
+<path d="M72 172Q90 160 94 140" stroke="#1E8F70" stroke-width="12"/>
+<path d="M72 172Q90 160 94 140" stroke="#3DDBB0" stroke-width="6"/>
+<g transform="translate(-22.8 62) scale(.6)" stroke-width="5">
+<path d="M84 214q-4-54 44-62q48 8 44 62Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<rect x="119" y="136" width="18" height="20" rx="7" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M92 118c-4-46 22-58 36-58c18 0 42 12 36 58l2 22q-16 2-20-12h-36q-4 14-20 12Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="128" cy="110" r="29" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M98 104c2-24 20-30 34-28s26 10 26 26c-10-10-22-12-34-10s-20 6-26 12Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M122 110v3M144 110v3" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M112 99l12-2M136 97l12 2" stroke="#B08F2E" stroke-width="4"/>
+<path d="M119 122h20q-2 13-10 13t-10-13Z" fill="#FF6B81" stroke="#B83A50" stroke-width="4"/>
+</g>
+<path d="M180 172Q164 162 162 142" stroke="#2A86B5" stroke-width="12"/>
+<path d="M180 172Q164 162 162 142" stroke="#5BC8F5" stroke-width="6"/>
+<g transform="translate(125.2 63.2) scale(.6)" stroke-width="5">
+<path d="M82 214q-4-54 46-62q50 8 46 62Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><rect x="119" y="134" width="18" height="22" rx="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98c0-16 12-22 18-18M156 98c0-16-12-22-18-18" stroke="#B8C0E0" stroke-width="10"/>
+<path d="M104 118c0 32 48 32 48 0c-6 10-14 8-24 8s-18 2-24-8Z" fill="#B8C0E0" stroke="#7680A8"/>
+<ellipse cx="128" cy="136" rx="7" ry="8" fill="#FF6B81" stroke="#B83A50" stroke-width="4"/>
+<path d="M116 124q12-6 24 0M108 92q8-6 15-1M132 91q8-5 15 1" stroke="#7680A8"/>
+<path d="M114 104v4M136 104v4" stroke="#1B1F3B" stroke-width="7"/>
+<g stroke="#2A3366" stroke-width="3.5"><circle cx="117" cy="106" r="9"/><circle cx="139" cy="106" r="9"/></g>
+</g>
+<path d="M128 192v20M112 213h32" stroke="#8A5A2A" stroke-width="6"/>
+<ellipse cx="128" cy="181" rx="74" ry="12" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M98 176l30 4l30-4l-2-12l-28 4l-28-4Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M128 168v12M82 166q6 0 6 4t-6 4ZM190 166q6 0 6 4t-6 4ZM66 164h16v8q0 6-8 6t-8-6ZM174 164h16v8q0 6-8 6t-8-6Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M92 93h0M94 136h0M162 138h0" stroke="#B5835A" stroke-width="16"/>
+<path d="M92 93h0M94 136h0M162 138h0" stroke="#F6CFA8" stroke-width="10"/>
+<path d="M42 14h172q14 0 14 14v6q0 14-14 14h-78l-8 18l-10-18h-76q-14 0-14-14v-6q0-14 14-14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<g font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="28">
+<text x="128" y="38" font-size="18" fill="#1B1F3B" text-anchor="middle">Wir diskutieren!</text>
+<text x="22" y="94" fill="#FFD66B">?</text>
+<text x="37" y="89" fill="#FF6B81">!</text>
+<text x="166" y="86" fill="#5BC8F5">?</text>
+<text x="181" y="80" fill="#FFD66B">!</text>
+</g>
+</svg>

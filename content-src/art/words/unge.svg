@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient>
+<g id="h"><path d="M-28-8L-30-46L-4-26ZM28-8L30-46L4-26Z" fill="#D9653B" stroke="#8F3A1C"/><path d="M-26-17L-27-37L-13-27ZM26-17L27-37L13-27Z" fill="#3B2A20" stroke="none"/><path d="M-32-6Q-30-30 0-31Q30-30 32-6Q34 14 16 26Q8 32 0 32Q-8 32-16 26Q-34 14-32-6Z" fill="#D9653B" stroke="#8F3A1C"/><path d="M-30 4Q-16 14 0 14Q16 14 30 4Q26 24 12 31Q6 35 0 35Q-6 35-12 31Q-26 24-30 4Z" fill="#FFF4E0" stroke="#C9B48F"/><path d="M-6 26Q0 21 6 26Q5 31 0 31Q-5 31-6 26Z" fill="#1B1F3B" stroke="#1B1F3B"/></g></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M108 190Q136 216 168 206Q190 198 192 176Q190 160 176 164Q166 170 168 182Q162 192 144 190Q126 188 114 174Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M192 176Q190 160 176 164Q170 172 172 180Q182 186 190 184Q193 181 192 176Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M44 212C36 172 54 140 80 138C106 140 124 172 116 212Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M64 152Q80 164 96 152Q100 188 80 196Q60 188 64 152Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M66 178V204M94 178V204" stroke="#8F3A1C" stroke-width="15"/>
+<path d="M66 178V204M94 178V204" stroke="#D9653B" stroke-width="9"/>
+<path d="M222 188Q236 174 226 158" fill="none" stroke="#8F3A1C" stroke-width="14"/>
+<path d="M222 188Q236 174 226 158" fill="none" stroke="#D9653B" stroke-width="8"/>
+<circle cx="225" cy="155" r="6" fill="#FFF4E0" stroke="#C9B48F"/>
+<path d="M194 206Q184 182 206 174Q228 170 230 192Q230 208 212 208Z" fill="#D9653B" stroke="#8F3A1C"/>
+<g fill="#3B2A20" stroke="#22160F"><ellipse cx="66" cy="207" rx="9" ry="5"/><ellipse cx="94" cy="207" rx="9" ry="5"/><ellipse cx="180" cy="186" rx="7" ry="5"/><ellipse cx="194" cy="190" rx="7" ry="5"/></g>
+<use href="#h" transform="translate(80 112)"/>
+<use href="#h" transform="translate(200 150) scale(.66)" stroke-width="4.5"/>
+<path d="M72 109h0M96 109h0" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M61 99q7-5 14-1M86 98q7-4 14 1" fill="none" stroke="#8F3A1C"/>
+<path d="M74 147q6 6 12 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+<path d="M188 148q4-5 8 0M204 148q4-5 8 0" fill="none" stroke="#1B1F3B" stroke-width="2.5"/>
+<path d="M197 170q2 9 7 7q2-3 0-8Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M28 14H174Q188 14 188 28V40Q188 54 174 54H90L80 72L72 54H28Q14 54 14 40V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="101" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="24" fill="#1B1F3B" text-anchor="middle">Na, Junge!</text>
+</svg>

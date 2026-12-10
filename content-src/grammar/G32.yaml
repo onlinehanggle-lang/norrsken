@@ -1,0 +1,155 @@
+id: G32
+introduces: [vart, uppe, nere]
+intro: "Say where you are – and where you're going: [[var]] or [[vart]], like {de:wo} or {de:wohin}."
+
+teach:
+  - words: [vart]
+  - compare:
+      title: Where to?
+      big: "[[var]] = {de:wo}. [[vart]] = {de:wohin}."
+      md: "English says *where* for both – follow German."
+      rows:
+        - { sv: "Var@var~where är du?", de: "**Wo** bist du?", en: "Where are you?" }
+        - { sv: "Vart@vart ska du?", de: "**Wo** willst du **hin**?", en: "Where are you going?" }
+        - { sv: "Var@var~where bor ni?", de: "**Wo** wohnt ihr?", en: "Where do you live?" }
+        - { sv: "Vart@vart flyttar ni?", de: "**Wohin** zieht ihr?", en: "Where are you moving to?" }
+        - { sv: "Var@var~where kommer du från?", de: "**Woher** kommst du?", en: "Where are you from?", note: "*woher* is still **var** … **från**." }
+  - compare:
+      title: Here – to here
+      big: "Being: [[här]], [[där]]. Going: [[hit]], [[dit]]."
+      md: "{de:hier – hierher}, {de:dort – dorthin}."
+      rows:
+        - { sv: "Jag bor här.", de: "Ich wohne **hier**.", en: "I live here." }
+        - { sv: "Kom hit!", de: "Komm **her**!", en: "Come here!" }
+        - { sv: "Hon jobbar där.", de: "Sie arbeitet **dort**.", en: "She works there." }
+        - { sv: "Vi åker dit imorgon.", de: "Wir fahren morgen **hin**.", en: "We're going there tomorrow." }
+        - { sv: "Hur kommer jag dit?", de: "Wie komme ich **dahin**?", en: "How do I get there?" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "Where are you going?", sv: "Vart@vart ska du?", accept: ["Vart@vart ska ni?", "Vart@vart går du?", "Vart@vart går ni?", "Vart@vart åker du?", "Vart@vart åker ni?", "Vart@vart ska du gå?", "Vart@vart ska ni gå?", "Vart@vart ska du åka?", "Vart@vart ska ni åka?", "Vart@vart är du [på väg]@paa_vaeg?", "Vart@vart är ni [på väg]@paa_vaeg?"], note: "Going somewhere: **vart** = *wohin*." }
+        - speak: { en: "Come here!", sv: "Kom hit!", note: "Towards here: **hit** = *her*." }
+        - type: { en: "Where do you live?", sv: "Var@var~where bor du?", accept: ["Var@var~where bor ni?"], note: "Living is being: **var**." }
+        - read: { sv: "Hur kommer jag dit?", en: "How do I get there?", de: "Wie komme ich dahin?" }
+        - listen: { sv: "Vi åker dit imorgon.", en: "We're going there tomorrow.", de: "Wir fahren morgen hin." }
+
+  - words: [uppe, nere]
+  - table:
+      title: All the pairs
+      big: "Being there: **-e**. Going there: no **-e**."
+      md: "[[hemma]] and [[borta]] end in **-a** instead."
+      head: ["being", "going", "German"]
+      rows:
+        - ["[[ut==e==|ute]]", "[[ut]]", "draußen · hinaus"]
+        - ["[[inn==e==|inne]]", "[[in]]", "drinnen · hinein"]
+        - ["[[upp==e==|uppe]]", "[[upp]]", "oben · hinauf"]
+        - ["[[ner==e==|nere]]", "[[ner]]", "unten · hinunter"]
+        - ["[[hem==ma==|hemma]]", "[[hem]]", "zu Hause · nach Hause"]
+        - ["[[bort==a==|borta]]", "[[bort]]", "weg sein · weggehen"]
+  - compare:
+      title: Go or be?
+      big: "The verb decides: moving or being there?"
+      md: "Moving: [[gå]], [[åka]], [[komma]], [[flytta]]. Being: [[vara]], [[bo]], [[sitta]], [[stanna]]."
+      rows:
+        - { sv: "Hon går in i huset.", de: "Sie geht **ins** Haus.", en: "She goes into the house." }
+        - { sv: "Hon är inne i huset.", de: "Sie ist **drinnen** im Haus.", en: "She's inside the house." }
+        - { sv: "Han går upp på sitt rum.", de: "Er geht **hinauf** in sein Zimmer.", en: "He goes up to his room." }
+        - { sv: "Han är uppe på sitt rum.", de: "Er ist **oben** in seinem Zimmer.", en: "He's up in his room." }
+        - { sv: "Vi går ner till vattnet.", de: "Wir gehen **hinunter** zum Wasser.", en: "We walk down to the water." }
+        - { sv: "Vi sitter nere vid vattnet.", de: "Wir sitzen **unten** am Wasser.", en: "We're sitting down by the water." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "She's outside.", sv: "Hon är ute.", note: "Being there: **ute** = *draußen*." }
+        - speak: { en: "Come in!", sv: "Kom in!", note: "Moving: **in** = *herein*." }
+        - type: { en: "He's up in his room.", sv: "Han är uppe på sitt rum.", accept: ["Han är uppe i sitt rum."], note: "Being: **uppe**. His own room: **sitt**." }
+        - read: { sv: "Vi går ner till vattnet.", en: "We walk down to the water.", de: "Wir gehen hinunter zum Wasser." }
+        - listen: { sv: "Barnen är inne.", en: "The kids are inside.", de: "Die Kinder sind drinnen." }
+
+  - compare:
+      title: Awake and down
+      big: "[[uppe]] can mean *awake* – like {de:auf}."
+      md: "[[nere]] can mean *down*, sad – like English."
+      rows:
+        - { sv: "Är du uppe redan?", de: "Bist du schon **auf**?", en: "Are you up already?" }
+        - { sv: "Jag var uppe hela natten.", de: "Ich war die ganze Nacht **auf**.", en: "I was up all night." }
+        - { sv: "Jag går upp klockan sex.", de: "Ich stehe um sechs **auf**.", en: "I get up at six.", note: "Getting up is moving: **upp**." }
+        - { sv: "Hon är lite nere idag.", de: "Sie ist heute etwas **niedergeschlagen**.", en: "She's a bit down today." }
+  - compare:
+      title: No verb needed
+      big: "After [[ska]], [[måste]], [[vill]]: no *go* needed."
+      md: "Just like {de:Ich muss nach Hause}."
+      rows:
+        - { sv: "Jag måste hem.", de: "Ich muss **nach Hause**.", en: "I have to go home." }
+        - { sv: "Vart@vart ska ni i kväll?", de: "Wo wollt ihr heute Abend **hin**?", en: "Where are you going tonight?" }
+        - { sv: "Vi ska ut i kväll.", de: "Wir gehen heute Abend **aus**.", en: "We're going out tonight." }
+        - { sv: "Jag vill hem!", de: "Ich will **nach Hause**!", en: "I want to go home!" }
+        - { sv: "Hon ska dit imorgon.", de: "Sie geht morgen **hin**.", en: "She's going there tomorrow." }
+  - practice:
+      title: Over to you
+      items:
+        - type: { en: "I have to go home.", sv: "Jag måste hem.", accept: ["Jag måste gå hem.", "Jag måste åka hem."], note: "Like *Ich muss nach Hause* – no verb needed." }
+        - speak: { en: "We're going out tonight.", sv: "Vi ska ut i kväll.", accept: ["Vi ska ut i+kväll.", "Vi går ut i kväll.", "Vi går ut i+kväll.", "Vi ska gå ut i kväll.", "Vi ska gå ut i+kväll."] }
+        - read: { sv: "Är du uppe redan?", en: "Are you up already?", de: "Bist du schon auf?", note: "**uppe** = awake, like *auf*." }
+        - listen: { sv: "Jag vill hem!", en: "I want to go home!", de: "Ich will nach Hause!" }
+        - type: { en: "She's a bit down today.", sv: "Hon är lite nere idag.", accept: ["Hon är lite nere i dag.", "Idag är hon lite nere.", "I dag är hon lite nere."], note: "Sad: **nere** – like English *down*." }
+
+practice:
+  - type: { en: "Where's the car?", sv: "Var@var~where är bilen?", accept: ["Var@var~where står bilen?"], note: "Where it *is*: **var** = *wo*." }
+  - type: { en: "Where are we going?", sv: "Vart@vart ska vi?", accept: ["Vart@vart går vi?", "Vart@vart åker vi?", "Vart@vart ska vi gå?", "Vart@vart ska vi åka?", "Vart@vart är vi [på väg]@paa_vaeg?"], note: "Where *to*: **vart** = *wohin*." }
+  - speak: { en: "Where are you moving to?", sv: "Vart@vart flyttar du?", accept: ["Vart@vart flyttar ni?", "Vart@vart ska du flytta?", "Vart@vart ska ni flytta?"], note: "Moving house is moving: **vart**." }
+  - read: { sv: "Var@var~where kommer du från?", en: "Where are you from?", de: "Woher kommst du?", note: "*woher* is still **var** … **från**." }
+  - listen: { sv: "Var@var~where är barnen? – De är ute.", en: "Where are the kids? – They're outside.", de: "Wo sind die Kinder? – Sie sind draußen." }
+  - type: { en: "Come back here!", sv: "Kom tillbaka hit!", note: "Towards here: **hit**." }
+  - speak: { en: "I've never been there.", sv: "Jag har aldrig varit där.", accept: ["Där har jag aldrig varit."], note: "Being, not going: **där**." }
+  - type: { en: "We went there last year.", sv: "Vi åkte dit förra året.", accept: ["Förra året åkte vi dit.", "Vi reste dit förra året.", "Förra året reste vi dit."], note: "Going there: **dit** = *dorthin*." }
+  - read: { sv: "Hon kom hit för två år sedan.", en: "She came here two years ago.", de: "Sie ist vor zwei Jahren hierhergekommen." }
+  - listen: { sv: "Det är kallt ute.", en: "It's cold outside.", de: "Es ist kalt draußen." }
+  - speak: { en: "We're eating out tonight.", sv: "Vi äter ute i kväll.", accept: ["Vi äter ute i+kväll.", "I kväll äter vi ute.", "I+kväll äter vi ute."], note: "Eating happens somewhere: **ute**, not **ut**." }
+  - type: { en: "Stay inside!", sv: "Stanna inne!", note: "Staying is being: **inne** = *drinnen*." }
+  - read: { sv: "Barnen springer ut.", en: "The kids run outside.", de: "Die Kinder rennen hinaus." }
+  - listen: { sv: "Boken ligger där inne.", en: "The book is in there.", de: "Das Buch liegt da drinnen." }
+  - type: { en: "I'm on my way home.", sv: "Jag är [på väg]@paa_vaeg hem.", note: "**på väg** is moving: **hem**, even after **är**." }
+  - listen: { sv: "Är det någon hemma?", en: "Is anybody home?", de: "Ist jemand zu Hause?" }
+  - type: { en: "She's upstairs.", sv: "Hon är uppe.", accept: ["Hon är där uppe."], note: "Being: **uppe** = *oben*." }
+  - speak: { en: "Come down!", sv: "Kom ner!", note: "Moving: **ner** = *herunter*." }
+  - read: { sv: "Vi väntar där nere.", en: "We'll wait down there.", de: "Wir warten da unten.", note: "**där nere** = *da unten*." }
+  - listen: { sv: "Hon går upp klockan sex.", en: "She gets up at six.", de: "Sie steht um sechs auf." }
+  - speak: { en: "I'm going down to the shop.", sv: "Jag går ner till affären.", accept: ["Jag ska ner till affären.", "Jag ska gå ner till affären."] }
+  - read: { sv: "Vart@vart är du [på väg]@paa_vaeg?", en: "Where are you headed?", de: "Wohin bist du unterwegs?", note: "**på väg** is moving: **vart**, even with **är**." }
+  - listen: { sv: "Alla pengarna är borta!", en: "All the money is gone!", de: "Das ganze Geld ist weg!" }
+  - type: { en: "Take it away!", sv: "Ta bort den!", accept: ["Ta bort det!"], note: "Moving away: **bort**. Gone: **borta**." }
+  - speak: { en: "I have to go home now.", sv: "Jag måste hem nu.", accept: ["Nu måste jag hem.", "Jag måste gå hem nu.", "Jag måste åka hem nu."], note: "Like *Ich muss jetzt nach Hause*." }
+  - type: { en: "Call me when you get home!", sv: "Ring mig när du kommer hem!", accept: ["Ring när du kommer hem!", "Ring mig när du är hemma!", "Ring när du är hemma!"], note: "Getting home is moving: **kommer hem**." }
+  - type: { en: "We're travelling there next week.", sv: "Vi reser dit nästa vecka.", accept: ["Vi åker dit nästa vecka.", "Nästa vecka reser vi dit.", "Nästa vecka åker vi dit."] }
+
+patterns:
+  - id: where-to
+    title: "Where or where to?"
+    md: "Being: **var, här, där, hemma, ute, inne, uppe, nere** · Going: **vart, hit, dit, hem, ut, in, upp, ner**."
+    sentences:
+      - { sv: "Vart@vart ska du?", en: "Where are you going?", accept: ["Vart@vart ska ni?", "Vart@vart går du?", "Vart@vart går ni?", "Vart@vart åker du?", "Vart@vart åker ni?", "Vart@vart ska du gå?", "Vart@vart ska ni gå?", "Vart@vart ska du åka?", "Vart@vart ska ni åka?", "Vart@vart är du [på väg]@paa_vaeg?", "Vart@vart är ni [på väg]@paa_vaeg?"] }
+      - { sv: "Var@var~where är du?", en: "Where are you?", accept: ["Var@var~where är ni?"] }
+      - { sv: "Vart@vart flyttar ni?", en: "Where are you moving to?", accept: ["Vart@vart flyttar du?", "Vart@vart ska ni flytta?", "Vart@vart ska du flytta?"] }
+      - { sv: "Kom hit!", en: "Come here!" }
+      - { sv: "Hur kommer jag dit?", en: "How do I get there?", accept: ["Hur [tar jag mig]@ta_sig dit?"] }
+      - { sv: "Vi åker dit imorgon.", en: "We're going there tomorrow.", accept: ["Vi åker dit i morgon.", "Imorgon åker vi dit.", "I morgon åker vi dit.", "Vi ska dit imorgon.", "Vi ska dit i morgon."] }
+      - { sv: "Jag har aldrig varit där.", en: "I've never been there.", accept: ["Där har jag aldrig varit."] }
+      - { sv: "Jag måste hem.", en: "I have to go home.", accept: ["Jag måste gå hem.", "Jag måste åka hem."] }
+      - { sv: "Vi stannar hemma idag.", en: "We're staying home today.", accept: ["Vi stannar hemma i dag.", "Idag stannar vi hemma.", "I dag stannar vi hemma."] }
+      - { sv: "Jag är [på väg]@paa_vaeg hem.", en: "I'm on my way home." }
+      - { sv: "Hon är ute.", en: "She's outside.", accept: ["Hon är där ute."] }
+      - { sv: "Vi äter ute i kväll.", en: "We're eating out tonight.", accept: ["Vi äter ute i+kväll.", "I kväll äter vi ute.", "I+kväll äter vi ute."] }
+      - { sv: "Kom in!", en: "Come in!" }
+      - { sv: "Stanna inne!", en: "Stay inside!" }
+      - { sv: "Han är uppe på sitt rum.", en: "He's up in his room.", accept: ["Han är uppe i sitt rum."] }
+      - { sv: "Han går upp på sitt rum.", en: "He goes up to his room.", accept: ["Han går upp till sitt rum."] }
+      - { sv: "Vi väntar där nere.", en: "We'll wait down there." }
+      - { sv: "Kom ner!", en: "Come down!" }
+      - { sv: "Är du uppe redan?", en: "Are you up already?", accept: ["Är ni uppe redan?", "Är du redan uppe?", "Är ni redan uppe?"] }
+      - { sv: "Det är kallt ute.", en: "It's cold outside." }
+
+addSentences:
+  place:
+    - { sv: "Hon är inne i huset.", en: "She's inside the house.", accept: ["Hon är i huset."] }
+    - { sv: "Vi sitter nere vid vattnet.", en: "We're sitting down by the water.", accept: ["Vi sitter vid vattnet."] }

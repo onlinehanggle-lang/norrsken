@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#6BCB77" stop-opacity=".35"/><stop offset="1" stop-color="#6BCB77" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="104" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M30 110Q14 152 30 194M22 184L30 196L40 188M226 194Q242 152 226 110M216 116L226 106L234 118" fill="none" stroke="#B8C0E0" stroke-width="4"/>
+<path d="M42 192Q42 150 62 146Q82 150 82 192Z" fill="#8E7CF0" stroke="#5A47B8"/>
+<path d="M174 192Q174 150 194 146Q214 150 214 192Z" fill="#3DDBB0" stroke="#1E8F70"/>
+<g fill="none"><path d="M76 166Q86 178 92 186M78 156Q92 150 108 154" stroke="#5A47B8" stroke-width="11"/><path d="M180 166Q170 178 164 186M178 156Q164 150 148 154" stroke="#1E8F70" stroke-width="11"/>
+<path d="M76 166Q86 178 92 186M78 156Q92 150 108 154" stroke="#8E7CF0" stroke-width="6"/><path d="M180 166Q170 178 164 186M178 156Q164 150 148 154" stroke="#3DDBB0" stroke-width="6"/></g>
+<circle cx="62" cy="126" r="16" fill="#D9A273" stroke="#9A6A40"/>
+<path d="M46 124Q45 108 62 108Q79 108 78 124Q70 116 62 116Q54 116 46 124Z" fill="#3B2A20" stroke="#22160F"/>
+<path d="M178 126Q176 106 194 106Q212 106 210 126L212 142Q202 143 200 137H188Q186 143 176 142Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<circle cx="194" cy="127" r="16" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M179 124Q180 111 194 111Q208 111 209 122Q201 116 193 117Q185 118 179 124Z" fill="#F2CF6B" stroke="#B08F2E"/>
+<path d="M100 216Q96 160 128 156Q160 160 156 216Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<g transform="translate(128 106) scale(.5) translate(-128 -130)" stroke-width="6">
+<path d="M84 96C60 92 52 70 62 56C66 70 76 74 84 70C80 58 84 48 92 44C92 58 98 66 106 66L104 84ZM172 96C196 92 204 70 194 56C190 70 180 74 172 70C176 58 172 48 164 44C164 58 158 66 150 66L152 84Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#C98B4A" stroke="#8A5A2A"><ellipse cx="92" cy="104" rx="16" ry="9" transform="rotate(-35 92 104)"/><ellipse cx="164" cy="104" rx="16" ry="9" transform="rotate(35 164 104)"/>
+<path d="M120 196C118 214 138 214 136 196"/>
+<path d="M100 96C100 80 112 74 128 74S156 80 156 96V150C156 176 144 196 128 196S100 176 100 150Z"/></g>
+<path d="M104 150C104 136 116 132 128 132S152 136 152 150C152 174 142 190 128 190S104 174 104 150Z" fill="#8A5A2A" stroke="#5E3A22"/>
+<path d="M117 152v5M139 152v5M116 106v4M140 106v4" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M118 102h0M142 102h0" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M106 92q10-8 20-2M130 90q10-6 20 2" fill="none" stroke="#5E3A22"/>
+<path d="M108 166q20 22 40 0Z" fill="#FFFFFF" stroke="#5E3A22" stroke-width="5"/>
+</g>
+<g fill="none"><path d="M110 198Q100 194 92 186M146 198Q156 194 164 186" stroke="#B5835A" stroke-width="11"/><path d="M110 198Q100 194 92 186M146 198Q156 194 164 186" stroke="#F6CFA8" stroke-width="6"/></g>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="92" cy="186" r="6"/><circle cx="164" cy="186" r="6"/></g>
+<path d="M106 216Q106 192 128 188Q150 192 150 216Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="109" cy="144" r="8.5"/><circle cx="147" cy="144" r="8.5"/></g>
+<circle cx="128" cy="167" r="21" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M107 165Q107 146 128 146Q149 146 149 165Q142 155 128 155Q114 155 107 165Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M121 169h0M135 169h0M56 128h0M68 128h0M188 129h0M200 129h0" stroke="#1B1F3B" stroke-width="5"/>
+<path d="M121 176q7 8 14 0ZM56 134q6 6 12 0ZM188 135q6 6 12 0Z" fill="#FF6B81" stroke="#B83A50" stroke-width="2"/>
+</g>
+<path d="M36 14H218Q232 14 232 28V40Q232 54 218 54H82L64 80L66 54H36Q22 54 22 40V28Q22 14 36 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="127" y="42" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Ringelreihen!</text>
+</svg>

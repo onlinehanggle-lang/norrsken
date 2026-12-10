@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5BC8F5" stop-opacity=".35"/><stop offset="1" stop-color="#5BC8F5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="140" cy="218" rx="100" ry="8" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M106 146L104 204" stroke="#2A86B5" stroke-width="16"/>
+<path d="M106 146L104 204" stroke="#5BC8F5" stroke-width="10"/>
+<ellipse cx="106" cy="208" rx="10" ry="5.5" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M166 176L224 198" stroke="#7680A8" stroke-width="22"/>
+<path d="M166 176L224 198" stroke="#B8C0E0" stroke-width="16"/>
+<path d="M222 190Q238 192 240 204Q240 212 232 212H222Q214 210 216 198Z" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M72 136Q70 160 94 166L164 190Q182 192 184 176Q184 160 168 156L102 132Q80 124 72 136Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<path d="M88 142L86 204" stroke="#2A86B5" stroke-width="16"/>
+<path d="M88 142L86 204" stroke="#5BC8F5" stroke-width="10"/>
+<ellipse cx="87" cy="208" rx="10" ry="5.5" fill="#F6CFA8" stroke="#B5835A"/>
+<g transform="translate(-39 29.4) scale(.82)" stroke-width="3.7">
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="98" cy="112" r="7"/><circle cx="158" cy="112" r="7"/><circle cx="128" cy="108" r="30"/></g>
+<path d="M100 98C100 82 112 76 118 80M156 98C156 82 144 76 138 80" fill="none" stroke="#B8C0E0" stroke-width="7.3"/>
+<path d="M98 96Q128 84 158 96" fill="none" stroke="#B83A50" stroke-width="12"/>
+<path d="M98 96Q128 84 158 96" fill="none" stroke="#FF6B81" stroke-width="7"/>
+<path d="M104 118C104 150 152 150 152 118C146 128 138 126 128 126C118 126 110 128 104 118Z" fill="#B8C0E0" stroke="#7680A8"/>
+<path d="M115 129q13 13 26 0Z" fill="#FFFFFF" stroke="#7680A8"/>
+<path d="M113 124q15-7 30 0" fill="none" stroke="#7680A8"/>
+<path d="M110 108q7-5 14 0" fill="none" stroke="#1B1F3B"/>
+<path d="M139 107h0" stroke="#1B1F3B" stroke-width="8"/>
+<path d="M108 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M130 106a9 9 0 1 0 18 0a9 9 0 1 0-18 0M126 106h4" fill="none" stroke="#2A3366" stroke-width="2.5"/>
+</g>
+<path d="M28 96q5 7 0 10q-5-3 0-10ZM108 84q5 7 0 10q-5-3 0-10Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M136 128v-16l-6 7m6-7l6 7M156 134v-16l-6 7m6-7l6 7M176 140v-16l-6 7m6-7l6 7" fill="none" stroke="#B8C0E0"/>
+<path d="M28 14H208Q222 14 222 28V42Q222 56 208 56H72L60 78L56 56H28Q14 56 14 42V28Q14 14 28 14Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+</g>
+<text x="118" y="43" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="21" fill="#1B1F3B" text-anchor="middle">Immer in Form!</text>
+</svg>

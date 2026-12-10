@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<rect x="20" y="194" width="216" height="22" rx="5" fill="#3DDBB0" stroke="#1E8F70"/>
+<path d="M30 200v10M38 200v10M218 200v10M226 200v10" stroke="#1E8F70" stroke-width="2"/>
+<path d="M66 202Q26 204 28 172Q30 152 46 158" stroke="#8F3A1C" stroke-width="15"/>
+<path d="M66 202Q26 204 28 172Q30 152 46 158" stroke="#D9653B" stroke-width="9"/>
+<path d="M62 204Q54 144 100 132Q146 144 138 204Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M84 148Q100 186 116 148Q108 138 100 138Q92 138 84 148Z" fill="#FFF4E0" stroke="#C9B48F"/>
+<g fill="#FFF4E0" stroke="#C9B48F"><ellipse cx="86" cy="203" rx="12" ry="7"/><ellipse cx="114" cy="203" rx="12" ry="7"/></g>
+<path d="M68 100L70 58L96 82ZM132 100L130 58L104 82Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M75 88L76 70L87 80ZM125 88L124 70L113 80Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<ellipse cx="100" cy="110" rx="40" ry="33" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M90 80l3 10M100 78v11M110 80l-3 10" stroke="#8F3A1C"/>
+<path d="M78 103h16a8 8 0 0 1-16 0ZM106 103h16a8 8 0 0 1-16 0Z" fill="#1B1F3B" stroke="#1B1F3B" stroke-width="2"/>
+<path d="M76 101h20M104 101h20" stroke="#8F3A1C"/>
+<path d="M89 106h0M117 106h0" stroke="#FFFFFF" stroke-width="3"/>
+<path d="M95 115h10l-5 6Z" fill="#F38BC2" stroke="#B0538A" stroke-width="2"/>
+<path d="M92 125q4 5 8 0q4 5 8 0" stroke="#8F3A1C" stroke-width="2.5"/>
+<path d="M56 114l20 3M56 127l20-4M144 114l-20 3M144 127l-20-4" stroke="#FFF4E0" stroke-width="2"/>
+<g fill="#F38BC2" opacity=".5"><circle cx="76" cy="118" r="5"/><circle cx="124" cy="118" r="5"/></g>
+<path d="M0 0H42V10L15 32H42V42H0V32L27 10H0Z" transform="translate(169 157) rotate(12 21 21)" fill="#C79A2E" stroke="#C79A2E"/>
+<path d="M0 0H42V10L15 32H42V42H0V32L27 10H0Z" transform="translate(164 154) rotate(12 21 21)" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M218 140l3 7 7 3-7 3-3 7-3-7-7-3 7-3ZM154 146l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z" fill="#FFD66B" stroke="#C79A2E" stroke-width="2"/>
+</g>
+<path d="M152 16H230Q242 16 242 28V44Q242 56 230 56H172L150 74L158 56H152Q140 56 140 44V28Q140 16 152 16Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="191" y="45" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#1B1F3B" text-anchor="middle">Mjau!</text>
+</svg>

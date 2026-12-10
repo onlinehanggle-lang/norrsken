@@ -1,0 +1,183 @@
+id: G33
+introduces: []
+intro: "Say *someone, nothing, everyone* – and *I haven't seen anyone* the Swedish way."
+
+teach:
+  - table:
+      title: "Like en, ett"
+      big: "[[någon]] and [[ingen]] follow **en**, **ett**, plural."
+      md: "Said *nån, nåt, nåra*."
+      head: ["", "en word", "ett word", "plural"]
+      rows:
+        - ["*a*", "[[en bil]]", "[[ett hus]]", "[[bilar]]"]
+        - ["*some, any*", "[[någo==n== bil|någon bil]]", "[[någo==t== hus|något hus]]", "[[någr==a== bilar|några bilar]]"]
+        - ["*no*", "[[inge==n== bil|ingen bil]]", "[[inge==t== hus|inget hus]]", "[[ing==a== bilar|inga bilar]]"]
+  - compare:
+      title: "Some or any"
+      big: "One word for *some* **and** *any*."
+      md: "German: {de:irgendein, ein paar, einige}."
+      rows:
+        - { sv: "Jag har några frågor.", de: "Ich habe **ein paar** Fragen.", en: "I have **some** questions." }
+        - { sv: "Har du några frågor?", de: "Hast du **irgendwelche** Fragen?", en: "Do you have **any** questions?" }
+        - { sv: "Han bor i någon liten stad.", de: "Er wohnt in **irgendeiner** kleinen Stadt.", en: "He lives in **some** small town." }
+        - { sv: "Är det något fel?", de: "Stimmt **etwas** nicht?", en: "Is **anything** wrong?" }
+  - practice:
+      title: Quick check
+      items:
+        - type: { en: "Do you have any questions?", sv: "Har du några frågor?", accept: ["Har ni några frågor?"], note: "Plural *some* or *any*: **några**." }
+        - type: { en: "no house", sv: "inget hus", note: "**ett** hus → **inget**: the **-t** again." }
+        - speak: { en: "I have some questions.", sv: "Jag har några frågor.", accept: ["Jag har ett par frågor."] }
+        - read: { sv: "Han bor i någon liten stad.", en: "He lives in some small town.", de: "Er wohnt in irgendeiner kleinen Stadt." }
+        - listen: { sv: "Är det något fel?", en: "Is anything wrong?", de: "Stimmt etwas nicht?", note: "**något** – said *nåt*." }
+
+  - compare:
+      title: "Someone, something"
+      big: "[[någon]] = {de:jemand}. [[något]] = {de:etwas}."
+      md: "[[någonting]] = [[något]]."
+      rows:
+        - { sv: "Någon har tagit min telefon!", de: "**Jemand** hat mein Handy genommen!", en: "**Someone**'s taken my phone!" }
+        - { sv: "Har någon sett min telefon?", de: "Hat **jemand** mein Handy gesehen?", en: "Has **anyone** seen my phone?" }
+        - { sv: "Jag vill säga något.", de: "Ich will **etwas** sagen.", en: "I want to say **something**." }
+        - { sv: "Har det hänt något?", de: "Ist **etwas** passiert?", en: "Has **something** happened?" }
+        - { sv: "Något nytt?", de: "**Etwas** Neues?", en: "Anything new?", note: "Adjective after **något**: **-t** – {de:etwas Neues}." }
+  - compare:
+      title: "Nobody, nothing"
+      big: "[[ingen]] = {de:niemand}. [[inget]], [[ingenting]] = {de:nichts}."
+      md: "No [[inte]] needed – it's built in."
+      rows:
+        - { sv: "Ingen vet.", de: "**Niemand** weiß es.", en: "**Nobody** knows." }
+        - { sv: "Ingen svarar.", de: "**Niemand** geht ran.", en: "**Nobody**'s answering." }
+        - { sv: "Jag ser ingen.", de: "Ich sehe **niemanden**.", en: "I don't see **anyone**." }
+        - { sv: "Jag förstår ingenting.", de: "Ich verstehe **nichts**.", en: "I don't understand **anything**." }
+        - { sv: "Det gör inget.", de: "Das macht **nichts**.", en: "It doesn't matter." }
+        - { sv: "Inga problem!", de: "**Kein** Problem!", en: "**No** problem!", note: "Plural – but **inget problem** works too." }
+  - practice:
+      title: Your turn
+      items:
+        - type: { en: "Someone's taken my phone!", sv: "Någon har tagit min telefon!", note: "**någon** = *jemand*." }
+        - speak: { en: "I want to say something.", sv: "Jag vill säga något.", accept: ["Jag vill säga någonting."] }
+        - type: { en: "Nobody knows.", sv: "Ingen vet.", accept: ["Ingen vet det."], note: "**ingen** = *niemand* – no **inte**." }
+        - read: { sv: "Det gör inget.", en: "It doesn't matter.", de: "Das macht nichts." }
+        - listen: { sv: "Har någon sett min telefon?", en: "Has anyone seen my phone?", de: "Hat jemand mein Handy gesehen?", note: "**någon** – said *nån*." }
+
+  - compare:
+      title: "Two verbs? Split it"
+      big: "Second verb? **inte … någon** – like *not … anyone*."
+      md: "Never *har sett ingen*, though German says {de:niemanden gesehen}."
+      rows:
+        - { sv: "Jag ser ingen.", de: "Ich sehe **niemanden**.", en: "I don't see anyone.", note: "One verb: **ingen** – or **inte någon**." }
+        - { sv: "Jag har inte sett någon.", de: "Ich habe **niemanden** gesehen.", en: "I haven't seen **anyone**." }
+        - { sv: "Jag kan inte se någon.", de: "Ich kann **niemanden** sehen.", en: "I can't see **anyone**." }
+        - { sv: "Hon har inte sagt något.", de: "Sie hat **nichts** gesagt.", en: "She hasn't said **anything**." }
+        - { sv: "Vi har inte fått några svar.", de: "Wir haben **keine** Antworten bekommen.", en: "We haven't gotten **any** answers." }
+        - { sv: "Ingen har sett honom.", de: "**Niemand** hat ihn gesehen.", en: "**Nobody** has seen him.", note: "As the subject, **ingen** is fine." }
+  - compare:
+      title: "Side clause: split too"
+      big: "Side clause? **inte** before the verb, **någon** after."
+      md: "Never *att jag har ingen tid*."
+      rows:
+        - { sv: "Jag har ingen tid.", de: "Ich habe **keine** Zeit.", en: "I have no time." }
+        - { sv: "Jag kommer inte eftersom jag inte har någon tid.", de: "Ich komme nicht, weil ich **keine** Zeit habe.", en: "I'm not coming because I don't have any time." }
+        - { sv: "Hon säger att hon inte har några pengar.", de: "Sie sagt, dass sie **kein** Geld hat.", en: "She says she doesn't have any money." }
+        - { sv: "Jag vet att han inte har sett något.", de: "Ich weiß, dass er **nichts** gesehen hat.", en: "I know he hasn't seen anything." }
+        - { sv: "Jag vet att ingen kommer.", de: "Ich weiß, dass **niemand** kommt.", en: "I know nobody's coming.", note: "Subject again: **ingen** is fine." }
+  - practice:
+      title: Split it
+      items:
+        - type: { en: "I haven't seen anyone.", sv: "Jag har inte sett någon.", note: "Two verbs: **inte … någon**. Never *har sett ingen*." }
+        - speak: { en: "She hasn't said anything.", sv: "Hon har inte sagt något.", accept: ["Hon har inte sagt någonting."] }
+        - type: { en: "I can't see anyone.", sv: "Jag kan inte se någon.", note: "**kan** + **se**: two verbs, so split." }
+        - type: { en: "She says she doesn't have any money.", sv: "Hon säger att hon inte har några pengar.", accept: ["Hon säger hon inte har några pengar."], note: "Side clause: **inte har** … **några**." }
+        - listen: { sv: "Jag vet att han inte har sett något.", en: "I know he hasn't seen anything.", de: "Ich weiß, dass er nichts gesehen hat." }
+
+  - compare:
+      title: "Everyone, everything"
+      big: "[[alla]] = {de:alle}. [[allt]] = {de:alles}."
+      rows:
+        - { sv: "Alla är här.", de: "**Alle** sind da.", en: "**Everyone**'s here." }
+        - { sv: "Alla är trötta.", de: "**Alle** sind müde.", en: "**Everyone**'s tired.", note: "**alla** is plural – so **trötta**." }
+        - { sv: "Allt är klart.", de: "**Alles** ist fertig.", en: "**Everything**'s ready.", note: "**allt** + **-t**: **klart**." }
+        - { sv: "Tack för allt!", de: "Danke für **alles**!", en: "Thanks for **everything**!" }
+        - { sv: "Hon vet allt om honom.", de: "Sie weiß **alles** über ihn.", en: "She knows **everything** about him." }
+  - compare:
+      title: "all or all the"
+      big: "[[alla barn]]: in general. [[alla barnen]]: these ones."
+      md: "{de:alle Kinder} for both – follow English *the*."
+      rows:
+        - { sv: "Alla barn älskar djur.", de: "Alle Kinder lieben Tiere.", en: "All children love animals.", note: "Children in general: **barn**." }
+        - { sv: "Alla barnen sover.", de: "Alle Kinder schlafen.", en: "All **the** children are asleep.", note: "These children here: **barnen**." }
+        - { sv: "Jag har läst alla böckerna.", de: "Ich habe alle Bücher gelesen.", en: "I've read all **the** books." }
+  - practice:
+      title: Mix it up
+      items:
+        - type: { en: "Everyone's tired.", sv: "Alla är trötta.", note: "**alla** is plural – so **trötta**." }
+        - speak: { en: "Thanks for everything!", sv: "Tack för allt!" }
+        - type: { en: "All the children are asleep.", sv: "Alla barnen sover.", note: "*all **the** children* → **barnen**." }
+        - read: { sv: "Allt är klart.", en: "Everything's ready.", de: "Alles ist fertig." }
+        - listen: { sv: "Alla barn älskar djur.", en: "All children love animals.", de: "Alle Kinder lieben Tiere." }
+
+practice:
+  - type: { en: "some cars", sv: "några bilar", note: "Plural: **några** – like *ein paar*." }
+  - type: { en: "no children", sv: "inga barn", note: "Several children: **inga**." }
+  - speak: { en: "Do you have any questions?", sv: "Har du några frågor?", accept: ["Har ni några frågor?"], note: "*any* – still **några**." }
+  - read: { sv: "Hon har några vänner i @name:Stockholm.", en: "She has some friends in Stockholm.", de: "Sie hat ein paar Freunde in Stockholm." }
+  - listen: { sv: "Det kommer någon.", en: "Someone's coming.", de: "Da kommt jemand." }
+  - type: { en: "Someone's coming.", sv: "Någon kommer.", accept: ["Det kommer någon."] }
+  - speak: { en: "Has anyone seen my phone?", sv: "Har någon sett min telefon?", note: "*anyone* – still **någon**." }
+  - type: { en: "Anything new?", sv: "Något nytt?", accept: ["Någonting nytt?", "Är det något nytt?"], note: "**något** + **nytt** – like *etwas Neues*." }
+  - read: { sv: "Har det hänt något?", en: "Has something happened?", de: "Ist etwas passiert?" }
+  - type: { en: "Nobody's answering.", sv: "Ingen svarar.", accept: ["Det är ingen som svarar."] }
+  - speak: { en: "I don't understand anything.", sv: "Jag förstår ingenting.", accept: ["Jag förstår inget.", "Jag förstår inte något.", "Jag förstår inte någonting."], note: "One verb: **ingenting** right after it." }
+  - listen: { sv: "Inga problem!", en: "No problem!", de: "Kein Problem!" }
+  - type: { en: "I have no time.", sv: "Jag har ingen tid.", accept: ["Jag har inte tid.", "Jag har inte någon tid."] }
+  - type: { en: "I haven't seen anyone.", sv: "Jag har inte sett någon.", note: "Two verbs, so split: never *har sett ingen*." }
+  - speak: { en: "I don't want anything.", sv: "Jag vill inte ha något.", accept: ["Jag vill inte ha någonting."], note: "**vill ha** = two verbs: **inte … något**." }
+  - type: { en: "You don't have to do anything.", sv: "Du behöver inte göra något.", accept: ["Du behöver inte göra någonting.", "Ni behöver inte göra något.", "Ni behöver inte göra någonting.", "Du måste inte göra något.", "Ni måste inte göra något."], note: "*Du musst nichts tun* – Swedish splits it." }
+  - read: { sv: "Vi har inte fått några svar.", en: "We haven't gotten any answers.", de: "Wir haben keine Antworten bekommen." }
+  - listen: { sv: "Jag har inte träffat någon.", en: "I haven't met anyone.", de: "Ich habe niemanden getroffen." }
+  - read: { sv: "Ingen har sett honom.", en: "Nobody has seen him.", de: "Niemand hat ihn gesehen.", note: "**ingen** as the subject: no split." }
+  - type: { en: "I'm not coming because I don't have any time.", cue: "Use **eftersom**.", sv: "Jag kommer inte eftersom jag inte har någon tid.", accept: ["Jag kommer inte eftersom jag inte har tid."], note: "Side clause: **inte har** … **någon**." }
+  - speak: { en: "I know nobody's coming.", sv: "Jag vet att ingen kommer.", note: "**ingen** is the subject here – fine." }
+  - listen: { sv: "Han sa att han inte hade sett någon.", en: "He said he hadn't seen anyone.", de: "Er sagte, dass er niemanden gesehen hatte." }
+  - type: { en: "Everyone's here.", sv: "Alla är här." }
+  - speak: { en: "Everything's ready.", sv: "Allt är klart.", note: "**allt** + **-t**, like **det**." }
+  - read: { sv: "Hon vet allt om honom.", en: "She knows everything about him.", de: "Sie weiß alles über ihn." }
+  - type: { en: "I've read all the books.", sv: "Jag har läst alla böckerna.", note: "*all **the** books* → **böckerna**." }
+  - listen: { sv: "Alla barnen sover.", en: "All the children are asleep.", de: "Alle Kinder schlafen." }
+  - speak: { en: "We didn't buy anything.", sv: "Vi köpte ingenting.", accept: ["Vi köpte inget.", "Vi köpte inte något.", "Vi köpte inte någonting."], note: "One verb (**köpte**): **ingenting** is fine." }
+
+patterns:
+  - id: someone-noone
+    title: "någon, ingen, alla – and inte … någon"
+    md: "**någon** bil · **något** hus · **några** bilar · **ingen** = *nobody* · **alla** = *everyone*, **allt** = *everything*. Second verb or side clause: **inte … någon** – never *har sett ingen*."
+    sentences:
+      - { sv: "Någon kommer.", en: "Someone's coming.", accept: ["Det kommer någon."] }
+      - { sv: "Har du några frågor?", en: "Do you have any questions?", accept: ["Har ni några frågor?"] }
+      - { sv: "Jag vill säga något.", en: "I want to say something.", accept: ["Jag vill säga någonting."] }
+      - { sv: "Har någon sett min telefon?", en: "Has anyone seen my phone?" }
+      - { sv: "Är det något fel?", en: "Is anything wrong?", accept: ["Är något fel?"] }
+      - { sv: "Ingen vet.", en: "Nobody knows.", accept: ["Ingen vet det."] }
+      - { sv: "Jag har ingen tid.", en: "I have no time.", accept: ["Jag har inte tid.", "Jag har inte någon tid."] }
+      - { sv: "Jag förstår ingenting.", en: "I don't understand anything.", accept: ["Jag förstår inget.", "Jag förstår inte något.", "Jag förstår inte någonting."] }
+      - { sv: "Inga problem!", en: "No problem!", accept: ["Inget problem!"] }
+      - { sv: "Jag har inte sett någon.", en: "I haven't seen anyone." }
+      - { sv: "Hon har inte sagt något.", en: "She hasn't said anything.", accept: ["Hon har inte sagt någonting."] }
+      - { sv: "Jag kan inte se någon.", en: "I can't see anyone." }
+      - { sv: "Jag vill inte ha något.", en: "I don't want anything.", accept: ["Jag vill inte ha någonting."] }
+      - { sv: "Du behöver inte göra något.", en: "You don't have to do anything.", accept: ["Du behöver inte göra någonting.", "Ni behöver inte göra något.", "Ni behöver inte göra någonting.", "Du måste inte göra något.", "Ni måste inte göra något."] }
+      - { sv: "Vi har inte fått några svar.", en: "We haven't gotten any answers.", accept: ["Vi har inte fått något svar."] }
+      - { sv: "Hon säger att hon inte har några pengar.", en: "She says she doesn't have any money.", accept: ["Hon säger hon inte har några pengar."] }
+      - { sv: "Jag vet att ingen kommer.", en: "I know nobody's coming." }
+      - { sv: "Ingen har sett honom.", en: "Nobody has seen him." }
+      - { sv: "Alla är trötta.", en: "Everyone's tired." }
+      - { sv: "Allt är klart.", en: "Everything's ready." }
+
+addSentences:
+  modal-inf:
+    - { sv: "Vi kan inte göra något.", en: "We can't do anything.", accept: ["Vi kan inte göra någonting."] }
+    - { sv: "Du får inte säga det till någon!", en: "You mustn't tell anyone!", accept: ["Ni får inte säga det till någon!", "Du får inte berätta det för någon!", "Ni får inte berätta det för någon!"] }
+  biff:
+    - { sv: "Han sa att han inte hade sett någon.", en: "He said he hadn't seen anyone.", accept: ["Han sade att han inte hade sett någon.", "Han sa han inte hade sett någon.", "Han sade han inte hade sett någon."] }
+  definite-plural:
+    - { sv: "Alla barnen sover.", en: "All the children are asleep." }
+    - { sv: "Jag har läst alla böckerna.", en: "I've read all the books." }

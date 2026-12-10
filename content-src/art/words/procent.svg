@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FF6B81" stop-opacity=".3"/><stop offset="1" stop-color="#FF6B81" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="100" ry="9" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(-37.2 23.4) scale(.9)" stroke-width="3.3">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M108 112q7-6 14-2M136 110q7-4 14 2" stroke="#8F3A1C"/>
+<path d="M119 127h0M145 127h0" stroke="#1B1F3B" stroke-width="11"/>
+<path d="M121 125h0M147 125h0" stroke="#FFFFFF" stroke-width="3.4"/>
+<ellipse cx="133" cy="150" rx="7" ry="9" fill="#FF6B81" stroke="#B83A50"/>
+</g>
+<path d="M118 96q6 9 0 12q-6-3 0-12Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+<path d="M58 196Q38 184 46 160" stroke="#B5835A" stroke-width="12"/>
+<path d="M58 196Q38 184 46 160" stroke="#F6CFA8" stroke-width="6.5"/>
+<circle cx="47" cy="157" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+<rect x="136" y="72" width="74" height="128" rx="12" fill="#FF6B81" stroke="#B83A50"/>
+<rect x="144" y="84" width="58" height="104" rx="5" fill="#2A3366" stroke="#1B1F3B"/>
+<rect x="153" y="104" width="36" height="22" rx="4" stroke="#FFFFFF"/>
+<path d="M194 111v8" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M159 110v10" stroke="#FF6B81" stroke-width="4"/>
+<path d="M100 194Q124 196 138 180" stroke="#B5835A" stroke-width="12"/>
+<path d="M100 194Q124 196 138 180" stroke="#F6CFA8" stroke-width="6.5"/>
+<circle cx="140" cy="177" r="6.5" fill="#F6CFA8" stroke="#B5835A"/>
+</g>
+<text x="173" y="162" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="26" fill="#FF6B81" text-anchor="middle">1%</text>
+<path d="M32 14H224Q238 14 238 28V40Q238 54 224 54H96L74 74L76 54H32Q18 54 18 40V28Q18 14 32 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="41" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="20" fill="#1B1F3B" text-anchor="middle">Nur ein Prozent!</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E7CF0" stop-opacity=".4"/><stop offset="1" stop-color="#8E7CF0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="144" r="104" fill="url(#g)"/>
+<ellipse cx="128" cy="221" rx="106" ry="8" fill="#0B1026" opacity=".45"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(25.6 10.8) scale(.8)" stroke-width="3.8">
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFD66B" stroke="#C79A2E"/>
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="96" cy="84" r="14"/><circle cx="160" cy="84" r="14"/></g>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<circle cx="116" cy="130" r="5" fill="#1B1F3B"/>
+<circle cx="140" cy="130" r="5" fill="#1B1F3B"/>
+<path d="M104 112l14 5M152 112l-14 5" stroke="#8F3A1C"/>
+<path d="M118 146h16" stroke="#B83A50"/>
+<path d="M130 146q1 10 8 7q3-6-3-7" fill="#FF6B81" stroke="#B83A50" stroke-width="2.5"/>
+</g>
+<path d="M108 158Q84 160 68 148M148 158Q172 160 188 148" stroke="#B5835A" stroke-width="11"/>
+<path d="M108 158Q84 160 68 148M148 158Q172 160 188 148" stroke="#F6CFA8" stroke-width="5"/>
+<rect x="14" y="184" width="228" height="30" rx="4" fill="#C98B4A" stroke="#8A5A2A"/>
+<path d="M32 152a6 6 0 1 0 12 0a6 6 0 1 0-12 0M46 148a6 6 0 1 0 12 0a6 6 0 1 0-12 0M60 152a6 6 0 1 0 12 0a6 6 0 1 0-12 0M54 136a6 6 0 1 0 12 0a6 6 0 1 0-12 0M104 178a6 6 0 1 0 12 0a6 6 0 1 0-12 0M128 178a6 6 0 1 0 12 0a6 6 0 1 0-12 0M122 167a6 6 0 1 0 12 0a6 6 0 1 0-12 0M116 156a6 6 0 1 0 12 0a6 6 0 1 0-12 0" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M184 152a6 6 0 1 0 12 0a6 6 0 1 0-12 0M198 148a6 6 0 1 0 12 0a6 6 0 1 0-12 0M212 152a6 6 0 1 0 12 0a6 6 0 1 0-12 0M190 136a6 6 0 1 0 12 0a6 6 0 1 0-12 0M116 178a6 6 0 1 0 12 0a6 6 0 1 0-12 0M140 178a6 6 0 1 0 12 0a6 6 0 1 0-12 0M110 167a6 6 0 1 0 12 0a6 6 0 1 0-12 0M134 167a6 6 0 1 0 12 0a6 6 0 1 0-12 0M128 156a6 6 0 1 0 12 0a6 6 0 1 0-12 0" fill="#6BCB77" stroke="#3A8A45"/>
+<path d="M22 154H86Q84 184 54 184Q24 184 22 154ZM170 154H234Q232 184 202 184Q172 184 170 154Z" fill="#5BC8F5" stroke="#2A86B5"/>
+<g fill="#F6CFA8" stroke="#B5835A"><circle cx="66" cy="146" r="6.5"/><circle cx="190" cy="146" r="6.5"/></g>
+<path d="M168 92q5 8 0 11q-5-3 0-11Z" fill="#5BC8F5" stroke="#2A86B5" stroke-width="2"/>
+</g>
+<path d="M48 14H208Q220 14 220 26V42Q220 54 208 54H140L128 72L120 54H48Q36 54 36 42V26Q36 14 48 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="41.5" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Takes skill!</text>
+</svg>

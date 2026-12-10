@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#FFD66B" stop-opacity=".45"/><stop offset="1" stop-color="#FFD66B" stop-opacity="0"/></radialGradient></defs>
+<circle cx="128" cy="140" r="106" fill="url(#g)"/>
+<ellipse cx="128" cy="220" rx="90" ry="9" fill="#0B1026" opacity=".45"/>
+<g stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<g transform="translate(10.2 17.1) scale(.92)" stroke-width="3.3">
+<g fill="#D9653B" stroke="#8F3A1C"><circle cx="93" cy="110" r="13"/><circle cx="163" cy="110" r="13"/></g>
+<path d="M94 214Q92 172 128 166Q164 172 162 214Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M95 194Q128 204 161 194L162 204Q128 214 94 204Z" fill="#FF6B81" stroke="#B83A50"/>
+<circle cx="128" cy="124" r="36" fill="#F6CFA8" stroke="#B5835A"/>
+<path d="M93 118C92 92 110 84 128 84C146 84 164 92 163 118C156 104 144 100 128 100C112 100 100 104 93 118Z" fill="#D9653B" stroke="#8F3A1C"/>
+<path d="M100 94V76h7v18ZM113 89V67h7v22ZM124 87V61h8v26ZM136 89V67h7v22ZM149 94V76h7v18Z" fill="#FFFFFF" stroke="#AEB6D9"/>
+<path d="M103.5 72q-6-7 0-15q6 8 0 15ZM116.5 63q-6-7 0-15q6 8 0 15ZM128 57q-6-7 0-15q6 8 0 15ZM139.5 63q-6-7 0-15q6 8 0 15ZM152.5 72q-6-7 0-15q6 8 0 15Z" fill="#FFD66B" stroke="#C79A2E"/>
+<path d="M90 100C100 80 156 80 166 100" fill="none" stroke="#3A8A45" stroke-width="15"/>
+<path d="M90 100C100 80 156 80 166 100" fill="none" stroke="#6BCB77" stroke-width="9"/>
+<path d="M100 92h0M116 86h0M140 86h0M156 92h0" stroke="#FF6B81" stroke-width="6"/>
+<path d="M115 126h0M141 126h0" stroke="#1B1F3B" stroke-width="10"/>
+<path d="M117 123h0M143 123h0" stroke="#FFFFFF" stroke-width="3.5"/>
+<ellipse cx="128" cy="146" rx="6" ry="7" fill="#FF6B81" stroke="#B83A50"/>
+<path d="M104 140h0M152 140h0" stroke="#F38BC2" stroke-width="9" opacity=".5"/>
+</g>
+<path d="M64 112l-10-4M192 112l10-4M60 140h-11M196 140h11" stroke="#FFD66B"/>
+</g>
+<path d="M43 14H213Q227 14 227 28V36Q227 50 213 50H100L88 70L86 50H43Q29 50 29 36V28Q29 14 43 14Z" fill="#FFFFFF" stroke="#AEB6D9" stroke-width="3" stroke-linejoin="round"/>
+<text x="128" y="40" font-family="Space Grotesk Variable, Space Grotesk, sans-serif" font-weight="700" font-size="22" fill="#1B1F3B" text-anchor="middle">Sankta Lucia!</text>
+</svg>
