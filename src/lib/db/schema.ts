@@ -87,6 +87,8 @@ export interface SpeechLogRow {
   verdict: string;
   override?: 'right' | 'wrong';
   itemId?: string;
+  /** When each recognizer event came, in ms after the tap (see AsrTimeline). */
+  timeline?: Record<string, number>;
 }
 
 export interface UserVariantRow {

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
+  import { onDestroy, onMount } from 'svelte';
   import { fly } from 'svelte/transition';
   import Icon from '../ui/Icon.svelte';
   import VoiceHelp from '../ui/VoiceHelp.svelte';
@@ -7,6 +7,7 @@
   import { loadVoices, onVoicesChange, speak, swedishVoices, ttsSupported } from '../lib/speech/tts';
   import { asrSupported, listen, type ListenHandle } from '../lib/speech/asr';
   import { MIC_BLOCKED } from '../lib/speech/help';
+  import { haptic } from '../lib/feedback';
 
   let step = $state(0);
   let voices = $state<SpeechSynthesisVoice[]>([]);
@@ -16,6 +17,18 @@
   let micError = $state('');
   let goal = $state(settings.dailyGoalMin || 20);
   let micHandle: ListenHandle | null = null;
+  /** The microphone is really recording (see ListenOptions.onReady). */
+  let micReady = $state(false);
+  /** Still waiting for the microphone after a few seconds. */
+  let slowStart = $state(false);
+
+  /** Leaving the microphone step ends a test that's still running. */
+  function endMicTest() {
+    micHandle?.abort();
+    micHandle = null;
+    if (micState === 'listening') micState = 'idle';
+  }
+  onDestroy(endMicTest);
 
   onMount(() => {
     const refresh = () => (voices = swedishVoices());
@@ -31,16 +44,35 @@
   async function testMic() {
     // A second tap ends the attempt (like in the exercises) instead of starting another one.
     if (micState === 'listening') {
-      micHandle?.stop();
+      // Before "Speak now" nothing can have been said, so a tap just cancels, quietly.
+      if (!micReady) endMicTest();
+      else micHandle?.stop();
       return;
     }
     micState = 'listening';
+    micReady = false;
+    slowStart = false;
     heard = '';
     micError = '';
-    const h = listen({ maxMs: 6000, onInterim: (t) => (heard = t) });
+    const h = listen({
+      maxMs: 6000,
+      onInterim: (t) => (heard = t),
+      onReady: () => {
+        if (micState !== 'listening' || step !== 2) return;
+        micReady = true;
+        slowStart = false;
+        haptic('ready');
+      },
+    });
     micHandle = h;
+    const slow = setTimeout(() => {
+      if (micState === 'listening' && !micReady) slowStart = true;
+    }, 3000);
     const r = await h.result;
-    micHandle = null;
+    clearTimeout(slow);
+    slowStart = false;
+    if (micHandle === h) micHandle = null;
+    if (micState !== 'listening') return; // cancelled, or the step was left
     if (r.ok) {
       heard = r.alternatives[0]?.text ?? '';
       micState = 'ok';
@@ -52,8 +84,12 @@
           : r.error === 'network'
             ? 'Speech recognition needs an internet connection.'
             : r.error === 'no-speech'
-              ? 'Didn’t hear anything. Try again a bit louder.'
-              : r.error === 'aborted'
+              ? 'Didn’t hear anything. Wait for “Speak now”, then say it.'
+              : r.error === 'no-match'
+                ? 'Heard you, but couldn’t make out the words. Try again a little slower.'
+                : r.error === 'start-timeout'
+                  ? 'The microphone didn’t start. Tap to try again.'
+                  : r.error === 'aborted'
                 ? 'Tap the mic to try again.'
                 : r.error === 'language-not-supported'
                   ? 'Your phone can’t recognize Swedish speech right now. You can type instead.'
@@ -66,6 +102,7 @@
   }
 
   async function skipSpeaking() {
+    endMicTest();
     await saveSettings({ speakEnabled: false });
     step = 3;
   }
@@ -110,19 +147,25 @@
         </div>
       {:else if step === 2}
         <h1>Now you speak</h1>
-        <p class="muted">Speaking exercises use the microphone. Tap and say <b class="sv">“Hej, jag lär mig svenska!”</b></p>
+        <p class="muted">Speaking exercises use the microphone. Tap the mic, wait for <b>Speak now</b>, then say <b class="sv">“Hej, jag lär mig svenska!”</b></p>
         <div class="center big-play">
-          <button class="playbtn mic" class:on={micState === 'listening'} onclick={testMic} disabled={!asrSupported} aria-label="Test the microphone">
-            <Icon name={micState === 'listening' ? 'wave' : 'mic'} size={40} />
+          <button class="playbtn mic" class:on={micState === 'listening' && micReady} class:warming={micState === 'listening' && !micReady} onclick={testMic} disabled={!asrSupported} aria-label="Test the microphone">
+            <Icon name={micState === 'listening' && micReady ? 'wave' : 'mic'} size={40} />
           </button>
-          <div class="sv heard">{heard ? `“${heard}”` : micState === 'listening' ? 'Listening…' : ''}</div>
+          <div class="sv heard">{heard ? `“${heard}”` : micState === 'listening' ? (micReady ? 'Speak now!' : slowStart ? 'Starting the microphone…' : 'Wait…') : ''}</div>
           {#if micState === 'ok'}<div class="ok"><Icon name="check" size={18} stroke={2.6} /> Works!</div>{/if}
           {#if micError}<div class="warn">{micError}</div>{/if}
           {#if !asrSupported}<div class="warn">This browser can’t recognize speech. Use Chrome.</div>{/if}
         </div>
         <div class="actions">
           <button class="btn btn-ghost" onclick={skipSpeaking}>Skip, I’ll type instead</button>
-          <button class="btn btn-primary btn-block" onclick={() => (step = 3)}>Continue <Icon name="arrowRight" size={18} /></button>
+          <button
+            class="btn btn-primary btn-block"
+            onclick={() => {
+              endMicTest();
+              step = 3;
+            }}>Continue <Icon name="arrowRight" size={18} /></button
+          >
         </div>
       {:else}
         <h1>Your daily goal</h1>
@@ -226,6 +269,11 @@
     color: #120a33;
     background: radial-gradient(circle at 35% 30%, #c9c0ff, var(--violet) 65%);
     box-shadow: 0 18px 44px -12px rgba(142, 124, 240, 0.85);
+  }
+  /* Tapped, but the microphone isn't recording yet: don't invite speech. */
+  .playbtn.mic.warming {
+    opacity: 0.55;
+    filter: saturate(0.4);
   }
   .playbtn.mic.on {
     color: var(--teal-ink);

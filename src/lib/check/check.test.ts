@@ -84,6 +84,15 @@ describe('checkSpeech', () => {
   it('accepts learner-approved variants', () => {
     expect(checkSpeech({ accepted: ['hej'], alternatives: ['hey'], userVariants: ['hey'] }).verdict).toBe('right');
   });
+  it('accepts a single word said twice or in a tiny frame', () => {
+    expect(checkSpeech({ accepted: ['där'], alternatives: ['där där'] }).verdict).toBe('right');
+    expect(checkSpeech({ accepted: ['där'], alternatives: ['ja där'] }).verdict).toBe('right');
+    expect(checkSpeech({ accepted: ['en katt'], alternatives: ['en katt en katt'] })).toMatchObject({ verdict: 'right', hint: undefined });
+    expect(checkSpeech({ accepted: ['en katt'], alternatives: ['katt katt'] })).toMatchObject({ verdict: 'right', hint: 'missingArticle' });
+    // …but not a long sentence that merely contains it, and not another word said twice
+    expect(checkSpeech({ accepted: ['där'], alternatives: ['vi bor inte där nu'] }).verdict).not.toBe('right');
+    expect(checkSpeech({ accepted: ['där'], alternatives: ['dör dör'] }).verdict).not.toBe('right');
+  });
 });
 
 describe('checkTyped', () => {

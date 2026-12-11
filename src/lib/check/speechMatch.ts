@@ -82,6 +82,19 @@ export function checkSpeech(input: SpeechCheckInput): SpeechCheckResult {
         }
       }
 
+      // A lone short word is hard for the recognizer, so the app suggests saying it twice:
+      // the word said twice or inside a tiny frame ("där där", "ja där") counts.
+      if (single && tCore.length === 1 && aCore.length >= 2 && aCore.length <= 3 && aCore.includes(tCore[0])) {
+        const tArt = ARTICLES.has(t[0]) ? t[0] : undefined;
+        return {
+          verdict: 'right',
+          heard,
+          matched: key(t),
+          score: 0.95,
+          hint: tArt && !a.includes(tArt) ? 'missingArticle' : undefined,
+        };
+      }
+
       const sim = similarity(key(a), key(t));
       if (!single) {
         const aset = new Set(a);

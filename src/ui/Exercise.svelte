@@ -13,7 +13,7 @@
   import { db } from '../lib/db/schema';
   import { data } from '../lib/app.svelte';
   import { knownForms } from '../lib/content/loader';
-  import { feedback } from '../lib/feedback';
+  import { feedback, haptic } from '../lib/feedback';
   import { settings } from '../lib/settings.svelte';
   import { isFastTyping, suggestGrade, type ExerciseResult } from '../lib/exercise';
   import { toast } from '../lib/toast.svelte';
@@ -52,6 +52,12 @@
   let typeRes = $state<TypeCheckResult | null>(null);
   let heard = $state('');
   let interim = $state('');
+  /** The microphone is really recording (see ListenOptions.onReady). */
+  let micReady = $state(false);
+  /** Still waiting for the microphone after a few seconds. */
+  let slowStart = $state(false);
+  /** The answer is spoken shortly after feedback; it must never play into the microphone. */
+  let answerSpeech: ReturnType<typeof setTimeout> | undefined;
   let asrError = $state<AsrError | null>(null);
   let suggested = $state<Grade | undefined>();
   let input = $state<HTMLInputElement>();
@@ -119,7 +125,7 @@
       shaking = true;
       setTimeout(() => (shaking = false), 450);
     }
-    if (mode !== 'listen') setTimeout(() => void speak(item.promptSv && mode === 'read' ? item.promptSv : answer), v === 'self' ? 120 : 420);
+    if (mode !== 'listen') answerSpeech = setTimeout(() => void speak(item.promptSv && mode === 'read' ? item.promptSv : answer), v === 'self' ? 120 : 420);
   }
 
   // ---------- read / listen
@@ -155,17 +161,40 @@
   // ---------- speak
   async function toggleMic() {
     if (phase === 'listening') {
+      // Before "Speak now" nothing can have been said, so a tap just cancels, quietly.
+      if (!micReady) {
+        stopListening();
+        phase = verdict ? 'feedback' : 'ask';
+        return;
+      }
       listenHandle?.stop();
       return;
     }
+    clearTimeout(answerSpeech);
     asrError = null;
     interim = '';
+    micReady = false;
+    slowStart = false;
     phase = 'listening';
     if (attempts > 0) clock.extendCap(30_000);
     attempts++;
     clock.setAudioActive(true);
-    listenHandle = listen({ maxMs: isSentence ? 12_000 : 7_000, onInterim: (t) => (interim = t) });
+    listenHandle = listen({
+      maxMs: isSentence ? 12_000 : 7_000,
+      onInterim: (t) => (interim = t),
+      onReady: () => {
+        if (phase !== 'listening' || mode !== 'speak') return;
+        micReady = true;
+        slowStart = false;
+        haptic('ready');
+      },
+    });
+    const slow = setTimeout(() => {
+      if (phase === 'listening' && !micReady) slowStart = true;
+    }, 3000);
     const res = await listenHandle.result;
+    clearTimeout(slow);
+    slowStart = false;
     listenHandle = null;
     clock.setAudioActive(false);
     // After 'Type instead' or 'Say it aloud' the abandoned recording must not grade the answer.
@@ -173,6 +202,10 @@
     if (!res.ok) {
       phase = verdict ? 'feedback' : 'ask';
       asrError = res.error;
+      // Failed attempts are logged too, with their event timeline (Settings → Back up shares it).
+      void db.speechLog
+        .add({ ts: Date.now(), expected: answer, heard: [], verdict: res.error, itemId: variantKey, timeline: res.timeline })
+        .catch(() => undefined);
       return;
     }
     const alts = res.alternatives.map((a) => a.text);
@@ -182,7 +215,7 @@
     suggested = suggestGrade(r.verdict);
     overridden = false;
     try {
-      speechLogId = await db.speechLog.add({ ts: Date.now(), expected: answer, heard: alts, verdict: r.verdict, itemId: variantKey });
+      speechLogId = await db.speechLog.add({ ts: Date.now(), expected: answer, heard: alts, verdict: r.verdict, itemId: variantKey, timeline: res.timeline });
     } catch {
       speechLogId = undefined;
     }
@@ -362,33 +395,46 @@
     </div>
   {:else if mode === 'speak' && phase !== 'feedback'}
     <div class="mic-area">
-      <button class="mic" class:on={phase === 'listening'} onclick={toggleMic} aria-label={phase === 'listening' ? 'Stop listening' : 'Start speaking'}>
-        <Icon name={phase === 'listening' ? 'wave' : 'mic'} size={38} stroke={2.2} />
-        {#if phase === 'listening'}<span class="halo"></span><span class="halo h2"></span>{/if}
+      <button
+        class="mic"
+        class:on={phase === 'listening' && micReady}
+        class:warming={phase === 'listening' && !micReady}
+        onclick={toggleMic}
+        aria-label={phase === 'listening' ? 'Stop listening' : 'Start speaking'}
+      >
+        <Icon name={phase === 'listening' && micReady ? 'wave' : 'mic'} size={38} stroke={2.2} />
+        {#if phase === 'listening' && micReady}<span class="halo"></span><span class="halo h2"></span>{/if}
       </button>
-      <div class="hint">
+      <div class="hint" class:go={phase === 'listening' && micReady && !interim}>
         {#if phase === 'listening'}
-          {interim ? `“${interim}”` : 'Listening…'}
+          {interim ? `“${interim}”` : micReady ? 'Speak now!' : slowStart ? 'Starting the microphone…' : 'Wait…'}
         {:else}
-          Tap and speak
+          Tap, wait for “Speak now”
         {/if}
       </div>
-      {#if asrError}
-        <div class="err">
-          {#if asrError === 'no-speech'}Didn’t catch that. Try again.
-          {:else if asrError === 'not-allowed'}{MIC_BLOCKED}
-          {:else if asrError === 'network'}Speech recognition needs internet.
-          {:else if asrError === 'language-not-supported'}Your phone can’t recognize Swedish speech right now.
-          {:else if asrError === 'unsupported'}This browser can’t recognize speech.
-          {:else}Something went wrong with the microphone.{/if}
-        </div>
-      {/if}
+      {#if asrError}{@render micError()}{/if}
       <div class="alt-actions">
         <button class="btn btn-ghost btn-sm" onclick={sayAloudInstead}>Say it aloud, check myself</button>
         <button class="btn btn-ghost btn-sm" onclick={typeInstead}>Type instead</button>
       </div>
     </div>
   {/if}
+
+  <!-- A failed "Again" lands back on the feedback, so its message shows here. -->
+  {#if phase === 'feedback' && mode === 'speak' && asrError}{@render micError()}{/if}
+
+  {#snippet micError()}
+    <div class="err">
+      {#if asrError === 'no-speech'}Didn’t hear anything. Wait for “Speak now”, then say it.
+      {:else if asrError === 'no-match'}Heard you, but couldn’t make out the word. Say it a bit longer – or say it twice.
+      {:else if asrError === 'start-timeout'}The microphone didn’t start. Tap to try again.
+      {:else if asrError === 'not-allowed'}{MIC_BLOCKED}
+      {:else if asrError === 'network'}Speech recognition needs internet.
+      {:else if asrError === 'language-not-supported'}Your phone can’t recognize Swedish speech right now.
+      {:else if asrError === 'unsupported'}This browser can’t recognize speech.
+      {:else}Something went wrong with the microphone.{/if}
+    </div>
+  {/snippet}
 
   <!-- ===== feedback ===== -->
   {#if phase === 'feedback'}
@@ -557,6 +603,17 @@
   .mic:active {
     transform: scale(0.94);
   }
+  /* Tapped, but the microphone isn't recording yet: don't invite speech. */
+  .mic.warming {
+    opacity: 0.55;
+    filter: saturate(0.4);
+    animation: warm 0.9s ease-in-out infinite alternate;
+  }
+  @keyframes warm {
+    to {
+      transform: scale(0.96);
+    }
+  }
   .mic.on {
     background: radial-gradient(circle at 35% 30%, #7ff3d2, #2bc39b 70%);
     color: var(--teal-ink);
@@ -585,9 +642,16 @@
   .hint {
     font-family: var(--font-display);
     color: var(--text-2);
-    min-height: 26px;
+    min-height: 54px;
+    display: grid;
+    place-items: center;
     text-align: center;
     font-size: 18px;
+  }
+  .hint.go {
+    color: var(--teal);
+    font-size: 24px;
+    font-weight: 700;
   }
   .err {
     color: var(--coral);

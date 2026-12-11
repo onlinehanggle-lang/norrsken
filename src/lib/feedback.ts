@@ -2,12 +2,14 @@
 
 import { settings } from './settings.svelte';
 
-export type Cue = 'tap' | 'right' | 'almost' | 'wrong' | 'done';
+/** `ready`: the microphone is open, speak now (vibration only – a sound could be recorded). */
+export type Cue = 'tap' | 'ready' | 'right' | 'almost' | 'wrong' | 'done';
 
 export function haptic(kind: Cue): void {
   if (!settings.haptics || !('vibrate' in navigator)) return;
   const patterns: Record<Cue, number | number[]> = {
     tap: 6,
+    ready: 35,
     right: [10, 40, 14],
     almost: [10, 50, 10],
     wrong: [24, 60, 24],
@@ -32,7 +34,7 @@ function tone(freq: number, at: number, dur: number, gain = 0.05, type: Oscillat
   o.stop(at + dur + 0.05);
 }
 
-export function chime(kind: Exclude<Cue, 'tap'>): void {
+export function chime(kind: Exclude<Cue, 'tap' | 'ready'>): void {
   if (!settings.sounds) return;
   try {
     ctx ??= new AudioContext();
@@ -59,7 +61,7 @@ export function chime(kind: Exclude<Cue, 'tap'>): void {
   }
 }
 
-export function feedback(kind: Exclude<Cue, 'tap'>): void {
+export function feedback(kind: Exclude<Cue, 'tap' | 'ready'>): void {
   haptic(kind);
   chime(kind);
 }
